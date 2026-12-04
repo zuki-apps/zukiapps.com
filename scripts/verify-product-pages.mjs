@@ -15,14 +15,12 @@ const ROOT = process.cwd();
 const SKIP_SLUGS = new Set(['dreambit-legacy']);
 
 const UNPUBLISHED = new Set([
-  'questivo',
   'roamguard',
   'trickyrooms',
   'triggerlab',
-  'drawingpilot',
 ]);
 
-const IOS_ONLY = new Set([]);
+const IOS_ONLY = new Set(['drawingpilot']);
 const ANDROID_ONLY = new Set(['roamguard']);
 
 function fail(msg) {
