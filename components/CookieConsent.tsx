@@ -47,6 +47,22 @@ export default function CookieConsent() {
   const isRtl = locale === 'he' || locale === 'ar';
   const [visible, setVisible] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
+  const openedFromSettings = useRef(false);
+
+  useEffect(() => {
+    if (!measurementId) return;
+    const open = () => {
+      openedFromSettings.current = true;
+      setVisible(true);
+    };
+    window.addEventListener('zuki-open-cookie-settings', open);
+    return () => window.removeEventListener('zuki-open-cookie-settings', open);
+  }, []);
+
+  useEffect(() => {
+    if (!visible || !openedFromSettings.current) return;
+    panelRef.current?.querySelector<HTMLElement>('button')?.focus();
+  }, [visible]);
 
   useEffect(() => {
     if (!measurementId) return;
@@ -71,7 +87,9 @@ export default function CookieConsent() {
 
     function onKeyDown(e: KeyboardEvent) {
       if (e.key === 'Escape') {
-        writeAnalyticsConsent('rejected');
+        if (!openedFromSettings.current) {
+          writeAnalyticsConsent('rejected');
+        }
         setVisible(false);
         return;
       }

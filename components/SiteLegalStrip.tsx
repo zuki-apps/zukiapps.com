@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
+import CookieSettingsButton from '@/components/CookieSettingsButton';
 
 /** Site-wide legal / accessibility strip under every page. */
 export default async function SiteLegalStrip({ locale }: { locale: string }) {
@@ -49,6 +50,16 @@ export default async function SiteLegalStrip({ locale }: { locale: string }) {
             {t('accessibility')}
           </Link>
         </li>
+        {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ? (
+          <>
+            <li className="text-slate-500" aria-hidden>
+              |
+            </li>
+            <li>
+              <CookieSettingsButton className={linkClass} />
+            </li>
+          </>
+        ) : null}
       </ul>
     </nav>
   );
