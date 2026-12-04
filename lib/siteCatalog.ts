@@ -108,7 +108,7 @@ export const ZUKI_SITE_APPS: SiteCatalogEntry[] = [
     path: '/drawingpilot',
     name: 'DrawingPilot',
     description:
-      'AR drawing and tracing: float a photo over the live camera and trace it onto paper. Free on the App Store (id6840308228). Google Play is not listed yet. com.zuki.apps.drawingpilot.',
+      'Photo tracing: float a photo over the live camera and trace it onto paper. Free on the App Store (id6840308228). Google Play is not listed yet. com.zuki.apps.drawingpilot.',
   },
   { path: '/dreambit-legacy', name: 'DreamBit legacy archive', description: 'DreamBit Apps (2012–2016) archive stewarded by Zuki Apps — historic Play listings, press notes, UpdateStar Excellent for Whistle Camera - Legacy.' },
 ];

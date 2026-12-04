@@ -1,6 +1,6 @@
 # DrawingPilot — FAQ
 
-App: DrawingPilot: AR Drawing & Trace  
+App: DrawingPilot: Photo Tracer  
 Developer: Zuki Apps  
 Package: com.zuki.apps.drawingpilot  
 Version: 0.1.0  
@@ -16,7 +16,7 @@ Terms: https://zukiapps.com/drawingpilot/terms
 
 ## What is DrawingPilot?
 
-An AR drawing and tracing app, free on the App Store (https://apps.apple.com/il/app/drawingpilot-ar-drawing-trace/id6840308228). A reference image floats over the live camera so it can be traced onto paper. No account is needed. Package: com.zuki.apps.drawingpilot. Google Play is not listed yet.
+A photo tracing app, free on the App Store (https://apps.apple.com/app/id6840308228). A reference image floats over the live camera so it can be traced onto paper. No account is needed. Package: com.zuki.apps.drawingpilot. Google Play is not listed yet.
 
 ## Is DrawingPilot free?
 
