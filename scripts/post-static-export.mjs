@@ -80,6 +80,34 @@ export function dropPrefixedEnglish(outDir = OUT) {
   console.log('post-static-export: removed prefixed /en export');
 }
 
+/** English pages are rendered under /en, then mirrored. Point links at the unprefixed URL. */
+export function rewritePrefixedEnglishLinks(outDir = OUT) {
+  let files = 0;
+  const walk = (dir) => {
+    for (const ent of readdirSync(dir, { withFileTypes: true })) {
+      const full = join(dir, ent.name);
+      if (ent.isDirectory()) {
+        walk(full);
+        continue;
+      }
+      if (!ent.name.endsWith('.html')) continue;
+      const html = readFileSync(full, 'utf8');
+      if (!html.includes('/en/') && !html.includes('"/en"')) continue;
+      const next = html
+        .replaceAll('href="/en/', 'href="/')
+        .replaceAll('href="/en"', 'href="/"')
+        .replaceAll('\\"/en/', '\\"/')
+        .replaceAll('https://zukiapps.com/en/', 'https://zukiapps.com/');
+      if (next !== html) {
+        writeFileSync(full, next);
+        files++;
+      }
+    }
+  };
+  walk(outDir);
+  console.log(`post-static-export: rewrote /en links in ${files} HTML files`);
+}
+
 function copyTree(src, dest) {
   if (!existsSync(src)) return;
   if (statSync(src).isDirectory()) {
@@ -293,6 +321,7 @@ export function runPostStaticExport(outDir = OUT) {
   promoteLocaleHomePages(outDir);
   convertHtmlFilesToIndexDirs(outDir);
   dropPrefixedEnglish(outDir);
+  rewritePrefixedEnglishLinks(outDir);
   emitExtensionlessHtmlFiles(outDir);
   removeRscTxtArtifacts(outDir);
   mirrorAasaToWellKnown(outDir);
