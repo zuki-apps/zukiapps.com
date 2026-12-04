@@ -98,6 +98,12 @@ export function verifyStaticAssets(outDir) {
   if (!/X-Robots-Tag:\s*index,\s*follow/i.test(headers)) {
     errors.push('_headers missing X-Robots-Tag: index, follow (prevents accidental noindex)');
   }
+  if (!/X-Frame-Options:\s*DENY/i.test(headers)) {
+    errors.push('_headers missing X-Frame-Options: DENY');
+  }
+  if (!/frame-ancestors 'none'/.test(headers)) {
+    errors.push('_headers missing Content-Security-Policy frame-ancestors');
+  }
   if (!/\/apple-app-site-association[\s\S]*Content-Type:\s*application\/json/i.test(headers)) {
     errors.push('_headers missing Content-Type: application/json for /apple-app-site-association');
   }
