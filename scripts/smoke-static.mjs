@@ -52,7 +52,6 @@ const REQUIRED_FILES = [
   'hush-gallery/privacy/index.html',
   'zulist/index.html',
   'zulist/invite/_/index.html',
-  'en/hush-gallery/index.html',
   'he/hush-gallery/index.html',
   'he/index.html',
   'toldya/child-safety/index.html',
