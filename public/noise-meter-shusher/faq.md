@@ -4,7 +4,7 @@ Canonical page: https://zukiapps.com/noise-meter-shusher
 
 ## What is Noise Meter — Shusher?
 
-A mobile app that estimates ambient sound level using your phone’s microphone, runs timed measurement sessions, scores the environment, saves history on device, and optionally alerts you in-app when noise exceeds a threshold (Shusher).
+Noise Meter — Shusher (also searched as shushmeter or shushometer) estimates ambient sound level with the phone microphone, runs timed sessions, scores the room, saves history on the device, and can alert you in the app when noise crosses a threshold.
 
 ## Is it free?
 

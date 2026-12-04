@@ -69,6 +69,17 @@ export function mirrorDefaultLocaleToRoot(outDir = OUT) {
   console.log('post-static-export: mirrored out/en → out/');
 }
 
+/** English is served unprefixed. Drop the /en copy so Pages can 301 it. */
+export function dropPrefixedEnglish(outDir = OUT) {
+  const enDir = join(outDir, 'en');
+  if (existsSync(enDir)) {
+    rmSync(enDir, { recursive: true, force: true });
+  }
+  const enHtml = join(outDir, 'en.html');
+  if (existsSync(enHtml)) rmSync(enHtml);
+  console.log('post-static-export: removed prefixed /en export');
+}
+
 function copyTree(src, dest) {
   if (!existsSync(src)) return;
   if (statSync(src).isDirectory()) {
@@ -224,6 +235,11 @@ export function writeRedirectsFile(outDir = OUT) {
     '# Default locale home (static export has no middleware)',
     '/ /index.html 200',
     '',
+    '# Prefixed English duplicates the unprefixed pages',
+    '/en / 301',
+    '/en/ / 301',
+    '/en/* /:splat 301',
+    '',
     '# Legacy app slug redirects',
     ...getPagesRedirectLines(),
     '',
@@ -276,6 +292,7 @@ export function runPostStaticExport(outDir = OUT) {
   mirrorDefaultLocaleToRoot(outDir);
   promoteLocaleHomePages(outDir);
   convertHtmlFilesToIndexDirs(outDir);
+  dropPrefixedEnglish(outDir);
   emitExtensionlessHtmlFiles(outDir);
   removeRscTxtArtifacts(outDir);
   mirrorAasaToWellKnown(outDir);

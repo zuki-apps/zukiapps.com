@@ -98,17 +98,23 @@ export const ZUKI_SITE_APPS: SiteCatalogEntry[] = [
     description:
       'Italy ZTL alerts with on-device location. Free on the App Store and Google Play. com.zuki.apps.ztlguard.',
   },
+  {
+    path: '/questivo',
+    name: 'Questivo',
+    description:
+      'Scavenger hunts, quiz trails, and real-world missions. Join with a code. Free on the App Store (id6789838700) and Google Play. com.zuki.apps.questivo.',
+  },
+  {
+    path: '/drawingpilot',
+    name: 'DrawingPilot',
+    description:
+      'AR drawing and tracing: float a photo over the live camera and trace it onto paper. Free on the App Store (id6840308228). Google Play is not listed yet. com.zuki.apps.drawingpilot.',
+  },
   { path: '/dreambit-legacy', name: 'DreamBit legacy archive', description: 'DreamBit Apps (2012–2016) archive stewarded by Zuki Apps — historic Play listings, press notes, UpdateStar Excellent for Whistle Camera - Legacy.' },
 ];
 
 /** Unpublished / under-construction titles — About portfolio only, not home or JSON-LD ItemList. */
 export const ZUKI_IN_DEVELOPMENT_APPS: SiteCatalogEntry[] = [
-  {
-    path: '/drawingpilot',
-    name: 'DrawingPilot',
-    description:
-      'AR drawing and tracing: float a photo over the live camera and trace it onto paper. Coming soon. com.zuki.apps.drawingpilot.',
-  },
   {
     path: '/triggerlab',
     name: 'TriggerLab',
@@ -118,11 +124,6 @@ export const ZUKI_IN_DEVELOPMENT_APPS: SiteCatalogEntry[] = [
     path: '/trickyrooms',
     name: 'Tricky Rooms',
     description: 'Spot-the-mistake puzzle game. 30 hand-drawn rooms, one mistake in each. Coming soon. com.zuki.apps.trickyrooms.',
-  },
-  {
-    path: '/questivo',
-    name: 'Questivo',
-    description: 'Scavenger hunts and real-world missions. Create a quest, share a code. Coming soon. com.zuki.apps.questivo.',
   },
   {
     path: '/roamguard',

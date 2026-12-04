@@ -30,6 +30,8 @@ const TITLE_KEY: Record<HomeAppId, string> = {
   'contacts-toolbox': 'contactsToolbox.title',
   'coloring-my-photo': 'coloringMyPhoto.title',
   'ztl-guard': 'ztlGuard.title',
+  questivo: 'questivo.title',
+  drawingpilot: 'drawingPilot.title',
 };
 
 type OtherZukiAppsProps = {

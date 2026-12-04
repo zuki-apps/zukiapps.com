@@ -59,6 +59,9 @@ export function verifyLegacyRedirectRules(redirectsPath) {
   if (!text.includes('/ /index.html 200')) {
     errors.push('missing home rewrite');
   }
+  if (!text.includes('/en/* /:splat 301')) {
+    errors.push('missing prefixed English redirect: /en/*');
+  }
 
   return errors;
 }
@@ -73,6 +76,7 @@ export function verifyComplianceHtmlSiblings(outDir) {
   const { LOCALES } = require('../lib/legacySlugRedirects.js');
 
   for (const locale of LOCALES) {
+    if (locale === 'en') continue;
     if (!existsSync(join(outDir, `${locale}.html`))) {
       errors.push(`missing locale home sibling: ${locale}.html`);
     }
@@ -87,9 +91,10 @@ export function verifyComplianceHtmlSiblings(outDir) {
   return errors;
 }
 
-export function verifyLocaleHomes(outDir, locales) {
+export function verifyLocaleHomes(outDir, locales, defaultLocale = 'en') {
   const missing = [];
   for (const locale of locales) {
+    if (locale === defaultLocale) continue;
     const rel = `${locale}/index.html`;
     if (!existsSync(join(outDir, rel))) {
       missing.push(rel);

@@ -3,8 +3,8 @@
 App: DrawingPilot: AR Drawing & Trace  
 Developer: Zuki Apps  
 Package: com.zuki.apps.drawingpilot  
-Version: 0.1.0 (in development)  
-Platform: iOS & Android (store listings coming soon)  
+Version: 0.1.0  
+Platform: iOS on the App Store (id6840308228). Google Play is not listed yet.
 Category: Graphics & design — drawing and tracing  
 Price: Free with ads; DrawingPilot Pro is a one-time purchase (no subscription)  
 Site: https://zukiapps.com/drawingpilot  
@@ -16,7 +16,7 @@ Terms: https://zukiapps.com/drawingpilot/terms
 
 ## What is DrawingPilot?
 
-An AR drawing and tracing app. A reference image floats over the live camera so it can be traced onto paper. No account is needed. Package: com.zuki.apps.drawingpilot.
+An AR drawing and tracing app, free on the App Store (https://apps.apple.com/il/app/drawingpilot-ar-drawing-trace/id6840308228). A reference image floats over the live camera so it can be traced onto paper. No account is needed. Package: com.zuki.apps.drawingpilot. Google Play is not listed yet.
 
 ## Is DrawingPilot free?
 

@@ -2,7 +2,7 @@
   "drawingPilot": {
     "back": "Back to Home",
     "hero": {
-      "badge": "Coming soon · iOS & Android",
+      "badge": "Free · App Store",
       "title": "DrawingPilot — AR Drawing & Trace",
       "productName": "DrawingPilot: AR Drawing & Trace",
       "subtitle": "DrawingPilot",
@@ -10,10 +10,11 @@
       "socialProof": "Camera tracing · Line art on device · Time-lapse for Reels & TikTok · One-time Pro, no subscription · 12 languages",
       "structuredDataDescription": "DrawingPilot is an AR drawing and tracing app for iOS and Android. A reference image floats over the live camera so it can be traced onto paper. No account is needed; photos and projects stay on the device, and line art is created on the device. Pro is a one-time purchase, not a subscription.",
       "seoTitle": "DrawingPilot — AR Drawing & Tracing App | Zuki Apps",
-      "metaDescription": "Trace a photo onto paper with the live camera. Import from your gallery, Files or any app, make line art on your device and export time-lapse videos. Coming soon to iOS and Android."
+      "metaDescription": "Trace a photo onto paper with the live camera. Free on the App Store. Line art stays on your device. Android coming soon."
     },
     "pageNav": {
       "features": "Features",
+      "screenshots": "Screenshots",
       "howTo": "How to use",
       "tips": "Tips",
       "faq": "FAQ",
@@ -48,6 +49,60 @@
           "Folders, rename, duplicate, share and delete"
         ]
       }
+    },
+    "screenshots": {
+      "title": "DrawingPilot in action",
+      "subtitle": "Trace over the camera, make line art, and keep projects on the device.",
+      "items": [
+        {
+          "id": "ss-trace",
+          "title": "Trace over the camera",
+          "description": "A reference image floats over the live camera so you can follow it onto paper.",
+          "image": "/images/drawingpilot/01-trace.png",
+          "alt": "DrawingPilot camera trace screen with a photo overlay",
+          "category": "features"
+        },
+        {
+          "id": "ss-line-art",
+          "title": "Line art on device",
+          "description": "Turn a photo into line art, pencil, blueprint, or cartoon without uploading it.",
+          "image": "/images/drawingpilot/02-line-art.png",
+          "alt": "DrawingPilot line art conversion screen",
+          "category": "features"
+        },
+        {
+          "id": "ss-import",
+          "title": "Bring any image",
+          "description": "Import from the gallery, camera, Files, clipboard, or share from another app.",
+          "image": "/images/drawingpilot/03-import.png",
+          "alt": "DrawingPilot screen for importing a reference image",
+          "category": "features"
+        },
+        {
+          "id": "ss-projects",
+          "title": "Projects on device",
+          "description": "Keep drawings in folders. Rename, duplicate, share, or delete them on the phone.",
+          "image": "/images/drawingpilot/04-projects.png",
+          "alt": "DrawingPilot project list stored on the device",
+          "category": "features"
+        },
+        {
+          "id": "ss-steady",
+          "title": "Hold the overlay steady",
+          "description": "Lock the image, add a grid, and use anti-shake so the reference stays put.",
+          "image": "/images/drawingpilot/05-steady.png",
+          "alt": "DrawingPilot overlay controls for lock, grid, and steadiness",
+          "category": "features"
+        },
+        {
+          "id": "ss-start",
+          "title": "Start a drawing",
+          "description": "Prop up the phone, place paper underneath, and start tracing. No projector needed.",
+          "image": "/images/drawingpilot/06-start.png",
+          "alt": "DrawingPilot start screen for a new tracing project",
+          "category": "features"
+        }
+      ]
     },
     "tips": {
       "title": "Tips",
@@ -112,18 +167,18 @@
     },
     "status": {
       "title": "Availability",
-      "description": "DrawingPilot is in development. App Store and Google Play listings coming soon.",
+      "description": "DrawingPilot is free on the App Store. Google Play is not listed yet.",
       "version": "Version",
       "status": "Platform",
       "versionValue": "0.1.0",
-      "statusValue": "iOS & Android · Coming soon"
+      "statusValue": "iOS · App Store"
     },
     "download": {
       "title": "Download DrawingPilot",
-      "description": "Trace a photo onto paper with the live camera. Coming soon to the App Store and Google Play.",
+      "description": "Trace a photo onto paper with the live camera. Free on the App Store.",
       "soon": "Coming soon to the App Store and Google Play",
       "googlePlaySoon": "Coming soon on Google Play",
-      "appStoreUrl": "",
+      "appStoreUrl": "https://apps.apple.com/il/app/drawingpilot-ar-drawing-trace/id6840308228",
       "googlePlayUrl": "",
       "appIconAlt": "DrawingPilot app icon",
       "appStoreAlt": "Download on the App Store",

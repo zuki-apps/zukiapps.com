@@ -3,7 +3,9 @@
 App: Questivo — Quizzes, Missions & Real-World Challenges  
 Developer: Zuki Apps  
 Package: com.zuki.apps.questivo  
-Platform: iOS & Android (coming soon)  
+Platform: iOS and Android  
+App Store: https://apps.apple.com/us/app/questivo-scavenger-hunt/id6789838700  
+Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.questivo  
 Site: https://zukiapps.com/questivo  
 Support: https://zukiapps.com/questivo/support
 
@@ -11,7 +13,7 @@ Support: https://zukiapps.com/questivo/support
 
 ## What is Questivo?
 
-Questivo is a mobile app for scavenger hunts, quiz trails, and real-world missions. Hosts build quests and share a game code. Players join instantly — no account required to play. Package: com.zuki.apps.questivo.
+Questivo is a mobile app for scavenger hunts, quiz trails, and real-world missions. It is free on the App Store (id6789838700) and Google Play (com.zuki.apps.questivo). Hosts build quests and share a game code. Players join instantly — no account required to play.
 
 ## Do players need an account?
 
@@ -45,9 +47,9 @@ Only when a quest has a GPS checkpoint and you allow location. The phone checks 
 
 Yes. In the app: Settings → Delete account. Or use the form at https://zukiapps.com/questivo/delete-account.
 
-## When will Questivo be available on the App Store and Google Play?
+## Where can I download Questivo?
 
-Questivo is currently in development. Store listings are coming soon.
+Questivo is free on the App Store (https://apps.apple.com/us/app/questivo-scavenger-hunt/id6789838700) and Google Play (https://play.google.com/store/apps/details?id=com.zuki.apps.questivo).
 
 ## How do I get support?
 

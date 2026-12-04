@@ -10,6 +10,8 @@ import {
   TOLDYA_PUBLISHED,
   ZTL_GUARD_PUBLISHED,
   ZULI_COLLAGE_PUBLISHED,
+  QUESTIVO_PUBLISHED,
+  DRAWINGPILOT_PUBLISHED,
 } from '@/lib/appPublishState';
 
 /**
@@ -40,6 +42,8 @@ export const HOME_APP_IDS = [
   'contacts-toolbox',
   'coloring-my-photo',
   'ztl-guard',
+  'questivo',
+  'drawingpilot',
 ] as const;
 
 export type HomeAppId = (typeof HOME_APP_IDS)[number];
@@ -57,6 +61,8 @@ const HOME_PUBLISH_REQUIRED: Partial<Record<HomeAppId, boolean>> = {
   'contacts-toolbox': CONTACTS_TOOLBOX_PUBLISHED,
   'coloring-my-photo': COLORING_MY_PHOTO_PUBLISHED,
   'ztl-guard': ZTL_GUARD_PUBLISHED,
+  questivo: QUESTIVO_PUBLISHED,
+  drawingpilot: DRAWINGPILOT_PUBLISHED,
 };
 
 /** Home-visible apps (respects publish flags). */

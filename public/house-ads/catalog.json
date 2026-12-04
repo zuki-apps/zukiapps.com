@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "remoteCatalogUrl": "https://zukiapps.com/house-ads/catalog.json",
   "apps": [
     {
@@ -267,7 +267,7 @@
       "showHouseAds": true,
       "icon": "assets/icons/eventtick.png",
       "appStoreUrl": "https://apps.apple.com/us/app/eventtick-event-countdown/id6813929052",
-      "playStoreUrl": "",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.eventtick",
       "websiteUrl": "https://zukiapps.com/eventtick",
       "banner": "assets/banners/eventtick.png",
       "interstitial": "assets/interstitials/eventtick.jpg",
@@ -283,7 +283,7 @@
       "showHouseAds": true,
       "icon": "assets/icons/tally-nudge.png",
       "appStoreUrl": "https://apps.apple.com/us/app/tally-nudge/id6814104401",
-      "playStoreUrl": "",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.tallynudge",
       "websiteUrl": "https://zukiapps.com/tally-nudge",
       "banner": "assets/banners/tally-nudge.png",
       "interstitial": "assets/interstitials/tally-nudge.jpg",
@@ -315,7 +315,7 @@
       "showHouseAds": true,
       "icon": "assets/icons/photo-stamp.png",
       "appStoreUrl": "https://apps.apple.com/us/app/photo-stamp-date-location/id6804026637",
-      "playStoreUrl": "",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.photostamp",
       "websiteUrl": "https://zukiapps.com/photo-stamp",
       "banner": "assets/banners/photo-stamp.png",
       "interstitial": "assets/interstitials/photo-stamp.jpg",
@@ -330,7 +330,7 @@
       "promote": true,
       "showHouseAds": true,
       "icon": "assets/icons/ztl-guard.png",
-      "appStoreUrl": "https://apps.apple.com/il/app/ztlguard-italy/id6816073300",
+      "appStoreUrl": "https://apps.apple.com/us/app/ztlguard-italy/id6816073300",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.ztlguard",
       "websiteUrl": "https://zukiapps.com/ztl-guard",
       "banner": "assets/banners/ztl-guard.png",
@@ -417,6 +417,22 @@
       "interstitial": "assets/interstitials/drawingpilot.jpg",
       "creativeSource": "generated",
       "color": "#332A0F"
+    },
+    {
+      "id": "trickyrooms",
+      "name": "Tricky Rooms",
+      "tagline": "Spot the one thing wrong in each room",
+      "project": "TrickyRooms",
+      "promote": true,
+      "showHouseAds": true,
+      "icon": "assets/icons/trickyrooms.png",
+      "appStoreUrl": "",
+      "playStoreUrl": "",
+      "websiteUrl": "https://zukiapps.com/trickyrooms",
+      "banner": "assets/banners/trickyrooms.png",
+      "interstitial": "assets/interstitials/trickyrooms.jpg",
+      "creativeSource": "generated",
+      "color": "#33140F"
     }
   ]
 }

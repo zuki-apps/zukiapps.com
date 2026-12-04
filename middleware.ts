@@ -1,4 +1,4 @@
-import type { NextRequest } from 'next/server';
+import { NextResponse, type NextRequest } from 'next/server';
 import createMiddleware from 'next-intl/middleware';
 import { routing } from './routing';
 
@@ -19,6 +19,16 @@ function localeFromPathname(pathname: string) {
 }
 
 export default function middleware(request: NextRequest) {
+  const { pathname } = request.nextUrl;
+  // Default locale is unprefixed. /en and /en/… are the same pages and were
+  // being crawled as duplicates (Search Console: crawled, not indexed).
+  if (pathname === '/en' || pathname.startsWith('/en/')) {
+    const url = request.nextUrl.clone();
+    const stripped = pathname.replace(/^\/en(?=\/|$)/, '');
+    url.pathname = stripped === '' ? '/' : stripped;
+    return NextResponse.redirect(url, 308);
+  }
+
   const response = intlMiddleware(request);
   const locale = localeFromPathname(request.nextUrl.pathname);
   const dir = locale === 'he' || locale === 'ar' ? 'rtl' : 'ltr';

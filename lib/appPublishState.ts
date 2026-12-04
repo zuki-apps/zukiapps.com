@@ -55,10 +55,10 @@ export const ROAMGUARD_PILOT = false;
 export const ROAMGUARD_PUBLISHED = false;
 export const ROAMGUARD_APP_PATH = '/roamguard' as const;
 
-/** Questivo — hidden until published; legal pages for store compliance. */
-export const QUESTIVO_UNDER_CONSTRUCTION = true;
-export const QUESTIVO_PILOT = false;
-export const QUESTIVO_PUBLISHED = false;
+/** Questivo — live on the App Store and Google Play. */
+export const QUESTIVO_UNDER_CONSTRUCTION = false;
+export const QUESTIVO_PILOT = true;
+export const QUESTIVO_PUBLISHED = true;
 export const QUESTIVO_APP_PATH = '/questivo' as const;
 
 /** Coloring My Photo — on home when published. Live on App Store and Google Play. */
@@ -103,10 +103,10 @@ export const TRICKYROOMS_PILOT = false;
 export const TRICKYROOMS_PUBLISHED = false;
 export const TRICKYROOMS_APP_PATH = '/trickyrooms' as const;
 
-/** DrawingPilot — coming soon; legal pages live for store compliance. */
-export const DRAWINGPILOT_UNDER_CONSTRUCTION = true;
-export const DRAWINGPILOT_PILOT = false;
-export const DRAWINGPILOT_PUBLISHED = false;
+/** DrawingPilot — live on the App Store. Google Play is not listed yet. */
+export const DRAWINGPILOT_UNDER_CONSTRUCTION = false;
+export const DRAWINGPILOT_PILOT = true;
+export const DRAWINGPILOT_PUBLISHED = true;
 export const DRAWINGPILOT_APP_PATH = '/drawingpilot' as const;
 
 /** TriggerLab — coming soon; legal pages live for store compliance. */

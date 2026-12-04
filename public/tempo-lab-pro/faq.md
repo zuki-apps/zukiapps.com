@@ -4,7 +4,7 @@ Canonical page: https://zukiapps.com/tempo-lab-pro
 
 ## What is TempoLab Pro?
 
-A mobile app for practicing with your own audio files: change tempo and pitch, loop sections, add markers, use EQ/reverb/metronome, and export results. Built for musicians, singers, and anyone who learns by listening.
+TempoLab Pro (also searched as tempolab) is a tempo and pitch practice app. Change tempo and pitch, loop sections, add markers, use EQ/reverb/metronome, and export results. Built for musicians, singers, and anyone who learns by listening.
 
 ## Which platforms are supported?
 

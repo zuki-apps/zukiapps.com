@@ -2,8 +2,8 @@
   "home": {
     "title": "Zuki Apps",
     "subtitle": "Zuki Apps — Mobile Apps for iOS & Android",
-    "seoTitle": "Free iPhone & Android Apps — Quiz, Photo Vault | Zuki Apps",
-    "metaDescription": "Free apps for iPhone and Android: Football Trivia quiz, Hush Gallery private photo vault, Whistle Camera hands-free selfies, ZuList shared lists, and more.",
+    "seoTitle": "Zuki Apps — Free iPhone & Android Apps",
+    "metaDescription": "Zuki Apps publishes free iPhone and Android apps: quizzes, a private photo vault, shared lists, and utilities. There is no login on this website.",
     "tagline": "Creating smart and intuitive mobile applications that make everyday life easier",
     "appsGrid": {
       "title": "Our Apps"
@@ -199,6 +199,10 @@
         {
           "question": "Is there a public API documented here?",
           "answer": "No. This website does not document a public REST or GraphQL API for end users. Apps use their own clients on the device and normal app-store distribution."
+        },
+        {
+          "question": "How do I delete a Zuki account?",
+          "answer": "There is no single Zuki Apps website account. Delete the account inside the app that created it: ZuList at https://zukiapps.com/zulist/delete-account, ToldYa at https://zukiapps.com/toldya/delete-account, Hush Gallery at https://zukiapps.com/hush-gallery/delete-account, Questivo at https://zukiapps.com/questivo/delete-account, or ZTLGuard at https://zukiapps.com/ztl-guard/delete-account. You can also email zuki.apps.dev@gmail.com."
         }
       ]
     },
@@ -356,6 +360,28 @@
         "onDevice": "On Device",
         "detail": "Easy to Advanced",
         "share": "Save & Share"
+      }
+    },
+    "questivo": {
+      "title": "Questivo — Scavenger Hunts",
+      "subtitle": "Turn any place into a quest",
+      "description": "Create scavenger hunts and quiz trails, then share a game code. Free on the App Store and Google Play.",
+      "learnMore": "Learn more about Questivo →",
+      "features": {
+        "codes": "Join with a Code",
+        "missions": "Photo & GPS Missions",
+        "host": "Host Live"
+      }
+    },
+    "drawingPilot": {
+      "title": "DrawingPilot — AR Trace",
+      "subtitle": "Trace a photo onto paper",
+      "description": "Float a photo over the live camera and trace it by hand. Free on the App Store. Line art stays on your device.",
+      "learnMore": "Learn more about DrawingPilot →",
+      "features": {
+        "trace": "Camera Trace",
+        "lineArt": "Line Art",
+        "private": "On Device"
       }
     },
     "ztlGuard": {

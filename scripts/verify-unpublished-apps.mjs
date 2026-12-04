@@ -12,11 +12,9 @@ import { join } from 'node:path';
 const ROOT = process.cwd();
 
 const UNPUBLISHED = [
-  { slug: 'questivo', namespace: 'questivo', flag: 'QUESTIVO' },
   { slug: 'roamguard', namespace: 'roamGuard', flag: 'ROAMGUARD' },
   { slug: 'trickyrooms', namespace: 'trickyRooms', flag: 'TRICKYROOMS' },
   { slug: 'triggerlab', namespace: 'triggerLab', flag: 'TRIGGERLAB' },
-  { slug: 'drawingpilot', namespace: 'drawingPilot', flag: 'DRAWINGPILOT' },
 ];
 
 const LEGAL_PAGES = ['privacy', 'terms', 'support'];

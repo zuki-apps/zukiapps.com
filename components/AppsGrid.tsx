@@ -28,6 +28,8 @@ const TITLE_KEY: Record<HomeAppId, string> = {
   'contacts-toolbox': 'contactsToolbox.title',
   'coloring-my-photo': 'coloringMyPhoto.title',
   'ztl-guard': 'ztlGuard.title',
+  questivo: 'questivo.title',
+  drawingpilot: 'drawingPilot.title',
 };
 
 const EDGE_TO_EDGE = new Set<HomeAppId>([
@@ -43,6 +45,8 @@ const EDGE_TO_EDGE = new Set<HomeAppId>([
   'contacts-toolbox',
   'coloring-my-photo',
   'ztl-guard',
+  'questivo',
+  'drawingpilot',
 ]);
 
 export default async function AppsGrid({ locale }: { locale: string }) {

@@ -32,6 +32,9 @@ import {
   ImageIcon,
   Contact,
   Wifi,
+  PenLine,
+  Flag,
+  Camera,
 } from 'lucide-react';
 
 export type CarouselFeatureCell = {
@@ -593,6 +596,54 @@ export function getCarouselFeatureCells(appId: string): CarouselFeatureCell[] | 
           cellClass:
             'flex flex-col items-center p-4 bg-gradient-to-br from-indigo-950/65 to-slate-950/85 rounded-xl border-2 border-emerald-600/35 shadow-lg hover:shadow-xl hover:scale-105 hover:border-emerald-400/45 transition-all duration-300',
           iconClassName: 'w-8 h-8 text-emerald-300 mb-2',
+        },
+      ];
+    case 'questivo':
+      return [
+        {
+          Icon: Flag,
+          labelKey: 'questivo.features.codes',
+          cellClass:
+            'flex flex-col items-center p-4 bg-gradient-to-br from-indigo-950/65 to-slate-950/85 rounded-xl border-2 border-violet-600/35 shadow-lg hover:shadow-xl hover:scale-105 hover:border-violet-400/45 transition-all duration-300',
+          iconClassName: 'w-8 h-8 text-violet-300 mb-2',
+        },
+        {
+          Icon: MapPinned,
+          labelKey: 'questivo.features.missions',
+          cellClass:
+            'flex flex-col items-center p-4 bg-gradient-to-br from-indigo-950/65 to-slate-950/85 rounded-xl border-2 border-violet-600/30 shadow-lg hover:shadow-xl hover:scale-105 hover:border-violet-400/40 transition-all duration-300',
+          iconClassName: 'w-8 h-8 text-fuchsia-200 mb-2',
+        },
+        {
+          Icon: Users,
+          labelKey: 'questivo.features.host',
+          cellClass:
+            'flex flex-col items-center p-4 bg-gradient-to-br from-indigo-950/65 to-slate-950/85 rounded-xl border-2 border-violet-600/35 shadow-lg hover:shadow-xl hover:scale-105 hover:border-violet-400/45 transition-all duration-300',
+          iconClassName: 'w-8 h-8 text-violet-300 mb-2',
+        },
+      ];
+    case 'drawingpilot':
+      return [
+        {
+          Icon: Camera,
+          labelKey: 'drawingPilot.features.trace',
+          cellClass:
+            'flex flex-col items-center p-4 bg-gradient-to-br from-indigo-950/65 to-slate-950/85 rounded-xl border-2 border-cyan-600/35 shadow-lg hover:shadow-xl hover:scale-105 hover:border-cyan-400/45 transition-all duration-300',
+          iconClassName: 'w-8 h-8 text-cyan-300 mb-2',
+        },
+        {
+          Icon: PenLine,
+          labelKey: 'drawingPilot.features.lineArt',
+          cellClass:
+            'flex flex-col items-center p-4 bg-gradient-to-br from-indigo-950/65 to-slate-950/85 rounded-xl border-2 border-cyan-600/30 shadow-lg hover:shadow-xl hover:scale-105 hover:border-cyan-400/40 transition-all duration-300',
+          iconClassName: 'w-8 h-8 text-sky-200 mb-2',
+        },
+        {
+          Icon: Shield,
+          labelKey: 'drawingPilot.features.private',
+          cellClass:
+            'flex flex-col items-center p-4 bg-gradient-to-br from-indigo-950/65 to-slate-950/85 rounded-xl border-2 border-cyan-600/35 shadow-lg hover:shadow-xl hover:scale-105 hover:border-cyan-400/45 transition-all duration-300',
+          iconClassName: 'w-8 h-8 text-cyan-300 mb-2',
         },
       ];
     default:
