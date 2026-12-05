@@ -3,10 +3,10 @@
     "hero": {
       "title": "ToldYa!",
       "subtitle": "Told you so! Prove it.",
-      "description": "Social predictions (open beta) — post your call before it happens, let the Arena vote, resolve when you're right, and prove you called it. Free to join on iOS and Android; no ads, no in-app purchases; reputation only, no real money.",
-      "structuredDataDescription": "ToldYa! — social network for predictions, Arena voting, mandatory author resolution, private rooms, shareable result cards, and reputation. Open registration during beta. Android com.zuki.apps.toldya; iOS App Store id6756342206 by Zuki Apps.",
+      "description": "Social predictions (open beta) — post your call before it happens, let the Arena vote, resolve when you're right, and prove you called it. Free core on iOS and Android; no ads; optional ToldYa! Plus & Max subscriptions for more rooms and fuller stats. Reputation only — no real-money gambling.",
+      "structuredDataDescription": "ToldYa! — social network for predictions, Arena voting, mandatory author resolution, private rooms, shareable result cards, reputation, and optional Plus/Max memberships. Open registration during beta. 12 languages. Android com.zuki.apps.toldya; iOS App Store id6756342206 by Zuki Apps.",
       "seoTitle": "ToldYa! — Social Predictions | Zuki Apps",
-      "metaDescription": "ToldYa! — free social predictions app (open beta). Post calls, Arena voting, private rooms, and reputation. No ads. Available on iOS and Android."
+      "metaDescription": "ToldYa! — free-core social predictions (open beta). Arena voting, private rooms, reputation. Optional Plus & Max. No ads. iOS and Android."
     },
     "back": "Back to Home",
     "pageNav": {
@@ -93,12 +93,12 @@
     },
     "faq": {
       "title": "Frequently asked questions",
-      "subtitle": "Open beta on iOS and Android — free, no ads, no in-app purchases.",
+      "subtitle": "Open beta on iOS and Android — free core, no ads, optional Plus & Max memberships.",
       "viewAllSupport": "Support & help →",
       "items": [
         {
           "question": "What is ToldYa!?",
-          "answer": "ToldYa! is a free social predictions app from Zuki Apps. Post your call before it happens, vote in the Arena, build a reputation score, and prove you called it. Open beta on iOS and Android; no ads and no in-app purchases."
+          "answer": "ToldYa! is a social predictions app from Zuki Apps. Post your call before it happens, vote in the Arena, build a reputation score, and prove you called it. Core posting, voting, following, and reputation are free. Optional ToldYa! Plus and Max unlock more rooms and fuller stats. Open beta on iOS and Android; no ads; no real-money gambling."
         },
         {
           "question": "Do I need an invitation code?",
@@ -106,7 +106,11 @@
         },
         {
           "question": "Is ToldYa! free?",
-          "answer": "Yes. No ads and no in-app purchases in the current beta. Reputation and bragging rights only — no real-money gambling."
+          "answer": "Yes — the core app is free with no ads. Optional auto-renewing ToldYa! Plus and Max subscriptions (monthly or annual via App Store or Google Play) unlock extras such as more owned rooms, fuller personal stats, themes, and room tools. Membership never changes scores or leaderboards. Reputation and bragging rights only — no real-money gambling."
+        },
+        {
+          "question": "What are ToldYa! Plus and Max?",
+          "answer": "Optional memberships sold only through Apple App Store and Google Play. They renew automatically unless you cancel in your store account settings (or via Manage subscription in the app). Prices appear in the store at purchase. Refunds follow Apple or Google policies. Use Restore purchases if you reinstall. A subscription links to one ToldYa! account."
         },
         {
           "question": "How does Arena voting work?",
@@ -118,15 +122,15 @@
         },
         {
           "question": "Which languages are supported?",
-          "answer": "English and Hebrew, including full RTL layout for Hebrew."
+          "answer": "12 languages in the app, including English, Hebrew, and Arabic with full RTL for Hebrew and Arabic."
         },
         {
           "question": "How do I delete my account?",
-          "answer": "In the app: Settings → Delete account. Or follow https://zukiapps.com/toldya/delete-account. Deletion is permanent."
+          "answer": "In the app: Settings → Delete account. Or follow https://zukiapps.com/toldya/delete-account. Deletion is permanent. Cancelling a store subscription is separate — manage it in App Store or Google Play Subscriptions."
         },
         {
           "question": "Where do I report child safety concerns?",
-          "answer": "See https://zukiapps.com/toldya/child-safety for CSAE standards and the designated contact. General support: zuki.apps.dev@gmail.com."
+          "answer": "See https://zukiapps.com/toldya/child-safety for CSAE standards and the designated contact. General support: zukiapps@gmail.com."
         },
         {
           "question": "Where are the community rules?",
@@ -172,7 +176,7 @@
       "supportLabel": "Support & help",
       "deleteAccountLabel": "Delete account",
       "childSafetyLabel": "Child safety standards",
-      "supportEmail": "zuki.apps.dev@gmail.com",
+      "supportEmail": "zukiapps@gmail.com",
       "childSafetyEmail": "liorzukman@gmail.com",
       "safety": "https://zukiapps.com/toldya/safety"
     },
@@ -185,8 +189,8 @@
     },
     "privacy": {
       "title": "Privacy Policy",
-      "lastUpdated": "Last updated: August 2026",
-      "intro": "This Privacy Policy explains how Zuki Apps (“we”, “us”) processes personal data when you use the ToldYa! mobile application and related pages at zukiapps.com/toldya (the “Service”). ToldYa! is a social network for user-generated predictions, Arena voting, mandatory author resolution, outcome disputes, optional private rooms with friends, comments, direct messages, and reputation scoring. During open beta, new accounts may register without an invitation code.",
+      "lastUpdated": "Last updated: December 2026",
+      "intro": "This Privacy Policy explains how Zuki Apps (“we”, “us”) processes personal data when you use the ToldYa! mobile application and related pages at zukiapps.com/toldya (the “Service”). ToldYa! is a social network for user-generated predictions, Arena voting, mandatory author resolution, outcome disputes, optional private rooms, comments, direct messages, reputation scoring, and optional Plus/Max subscriptions. During open beta, new accounts may register without an invitation code.",
       "section1": {
         "title": "1. Who we are",
         "content": "The data controller for ToldYa! is Zuki Apps. Contact details are at the end of this Policy.",
@@ -204,7 +208,8 @@
           "Media: photos or videos you attach to predictions, if you choose to upload them.",
           "Device & usage data: device type, operating system, app version, push notification tokens (if you enable notifications), IP-derived region (where available), crash logs, and analytics events via Google Firebase Analytics and Crashlytics.",
           "Support & safety: information you send when contacting support or reporting content or users.",
-          "Communications metadata: timestamps and delivery status for notifications and messages."
+          "Communications metadata: timestamps and delivery status for notifications and messages.",
+          "Purchases & subscriptions: when you buy ToldYa! Plus or Max, we receive purchase/subscription identifiers and status from Apple or Google (for example transaction or purchase tokens, product ID, expiry, and renewal or refund notices) so we can unlock entitlements, restore purchases, and prevent abuse. We do not receive or store your full payment card number. Billing is handled by Apple or Google."
         ]
       },
       "section3": {
@@ -243,8 +248,8 @@
       },
       "section8": {
         "title": "8. Account deletion",
-        "content": "You can delete your account in the app (Settings → Delete account) or by following the instructions on our Delete Account page. Deletion is permanent and removes your profile, predictions, votes, comments, and messages from the live Service, subject to backup and legal retention described above.",
-        "content2": "Delete account: https://zukiapps.com/toldya/delete-account · Terms: https://zukiapps.com/toldya/terms · Support: https://zukiapps.com/toldya/support"
+        "content": "You can delete your account in the app (Settings → Delete account) or by following the instructions on our Delete Account page. Deletion is permanent and removes your profile, predictions, votes, comments, and messages from the live Service, subject to backup and legal retention described above. Deleting your ToldYa! account does not automatically cancel an App Store or Google Play subscription — cancel billing in the store’s subscription settings if you no longer want renewals. After deletion we remove our link between your account and the store subscription so it is not restored onto a different ToldYa! account without a new purchase flow.",
+        "content2": "Delete account: https://zukiapps.com/toldya/delete-account · Terms: https://zukiapps.com/toldya/terms · Support: https://zukiapps.com/toldya/support · Email: zukiapps@gmail.com"
       },
       "section9": {
         "title": "9. Your rights",
@@ -285,16 +290,21 @@
       "sectionContact": {
         "title": "Contact",
         "content": "Questions about this Privacy Policy or your data:",
-        "email": "zuki.apps.dev@gmail.com",
+        "email": "zukiapps@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL",
         "content2": "Terms: https://zukiapps.com/toldya/terms · Support: https://zukiapps.com/toldya/support · Child safety: https://zukiapps.com/toldya/child-safety"
       },
-      "metaDescription": "Privacy Policy for ToldYa! — account, UGC, resolution disputes, private rooms, Firebase, moderation, your rights, and account deletion."
+      "metaDescription": "Privacy Policy for ToldYa! — account, UGC, Plus/Max purchase data, resolution disputes, private rooms, Firebase, moderation, rights, and in-app account deletion.",
+      "section17": {
+        "title": "17. Purchases & subscriptions",
+        "content": "ToldYa! Plus and Max are optional auto-renewing subscriptions purchased through Apple App Store or Google Play. We process purchase history and subscription status solely for app functionality (entitlements, restore, fraud prevention). We do not sell this data or use it for cross-app tracking.",
+        "content2": "Apple and Google process your payment under their privacy policies. For refunds, contact Apple or Google under their refund policies. Manage or cancel anytime in your store account settings or via Manage subscription in ToldYa! when a plan is active."
+      }
     },
     "terms": {
       "title": "Terms of Use",
-      "lastUpdated": "Last updated: August 2026",
-      "intro": "These Terms of Use (“Terms”) govern your access to ToldYa! (“Service”, “app”), a social network operated by Zuki Apps. During open beta, anyone can register with email and password — no invitation code. By creating an account or using the Service, you agree to these Terms and our Privacy Policy. If you do not agree, do not use the Service.",
+      "lastUpdated": "Last updated: December 2026",
+      "intro": "These Terms of Use (“Terms”) govern your access to ToldYa! (“Service”, “app”), a social network operated by Zuki Apps. During open beta, anyone can register with email and password — no invitation code. Optional ToldYa! Plus and Max subscriptions are available through the App Store and Google Play. By creating an account or using the Service, you agree to these Terms and our Privacy Policy. If you do not agree, do not use the Service.",
       "section1": {
         "title": "1. Acceptance",
         "content": "You must be legally able to enter a binding agreement in your jurisdiction. If you use the Service on behalf of an organization, you represent that you have authority to bind that organization.",
@@ -302,7 +312,7 @@
       },
       "section2": {
         "title": "2. The Service",
-        "content": "ToldYa! is a social network where members post time-bound predictions, vote on others’ predictions in the Arena, comment, follow users, send direct messages, resolve outcomes after deadlines, optionally dispute outcomes, join private rooms with invited friends, share result cards, and build reputation scores by category. The Service is for entertainment, opinion, and community discussion only.",
+        "content": "ToldYa! is a social network where members post time-bound predictions, vote on others’ predictions in the Arena, comment, follow users, send direct messages, resolve outcomes after deadlines, optionally dispute outcomes, join private rooms with invited friends, share result cards, build reputation scores by category, and optionally subscribe to ToldYa! Plus or Max. The Service is for entertainment, opinion, and community discussion only. Core posting, voting, following, and reputation remain available without a paid subscription.",
         "content2": "There is no real-money wagering, betting, prizes with monetary value, or virtual currency redeemable for money. Private rooms are for friendly predictions among invited members only—not gambling or financial contracts. Predictions are not financial, legal, or professional advice."
       },
       "section3": {
@@ -373,12 +383,12 @@
       "section11": {
         "title": "11. Termination & account deletion",
         "content": "You may stop using the Service at any time and delete your account in Settings or via our Delete Account page. We may suspend or terminate your access for any violation of these Terms or for risk to users or the Service.",
-        "content2": "Upon termination, licenses you granted survive only as needed for legal compliance and backup deletion cycles."
+        "content2": "Upon termination, licenses you granted survive only as needed for legal compliance and backup deletion cycles. Deleting your ToldYa! account does not cancel an active App Store or Google Play subscription — cancel it in the store if you no longer want to be billed."
       },
       "section12": {
         "title": "12. Disclaimers & limitation of liability",
         "content": "THE SERVICE IS PROVIDED “AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND, TO THE MAXIMUM EXTENT PERMITTED BY LAW. WE DISCLAIM IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.",
-        "content2": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, ZUKI APPS WILL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR LOSS OF PROFITS, DATA, OR GOODWILL, ARISING FROM YOUR USE OF THE SERVICE. OUR TOTAL LIABILITY FOR ANY CLAIM RELATING TO THE SERVICE IS LIMITED TO THE GREATER OF USD $50 OR THE AMOUNT YOU PAID US IN THE TWELVE MONTHS BEFORE THE CLAIM (TYPICALLY ZERO FOR THE FREE APP)."
+        "content2": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, ZUKI APPS WILL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR LOSS OF PROFITS, DATA, OR GOODWILL, ARISING FROM YOUR USE OF THE SERVICE. OUR TOTAL LIABILITY FOR ANY CLAIM RELATING TO THE SERVICE IS LIMITED TO THE GREATER OF USD $50 OR THE AMOUNT YOU PAID US (INCLUDING THROUGH APPLE OR GOOGLE FOR SUBSCRIPTIONS) IN THE TWELVE MONTHS BEFORE THE CLAIM."
       },
       "section13": {
         "title": "13. Governing law",
@@ -417,9 +427,20 @@
         "content2": "You must use these tools responsibly. False or malicious reports may lead to enforcement action against your account."
       },
       "section19": {
-        "title": "Contact",
+        "title": "19. Subscriptions (ToldYa! Plus & Max)",
+        "content": "ToldYa! offers optional auto-renewing subscriptions: ToldYa! Plus and ToldYa! Max (monthly or annual), sold only through Apple App Store and Google Play. They unlock extras such as more owned rooms, fuller personal stats, themes, and room tools. A subscription never changes scores, reputation, rank, or leaderboards. Prices are shown in the store at purchase and may vary by storefront and tax. Payment is charged to your Apple ID or Google Play account when you confirm the purchase.",
+        "content2": "Subscriptions renew automatically for the same period at the then-current price unless you cancel at least 24 hours before the end of the current period (Apple) or before the period ends (Google Play). Manage or cancel in your store account settings (iOS: Settings → [your name] → Subscriptions; Android: Google Play → Payments & subscriptions → Subscriptions) or via Manage subscription in ToldYa! Settings → Membership. Refunds are handled by Apple or Google under their policies. Use Restore purchases if you reinstall. A subscription is linked to one ToldYa! account. Downgrade or expiry does not delete rooms or content, but paid-only limits and tools may apply until you resubscribe. Account deletion does not cancel store billing.",
+        "items": [
+          "Auto-renewal until cancelled in the App Store or Google Play (or via Manage subscription in the app)",
+          "Cancel anytime in store subscription settings; refunds follow Apple or Google policies",
+          "Restore purchases binds the store subscription to one ToldYa! account",
+          "We do not sell digital subscriptions outside Apple or Google"
+        ]
+      },
+      "section20": {
+        "title": "20. Contact",
         "content": "Questions about these Terms:",
-        "email": "zuki.apps.dev@gmail.com",
+        "email": "zukiapps@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL",
         "content2": "Privacy: https://zukiapps.com/toldya/privacy · Community: https://zukiapps.com/toldya/community · Support: https://zukiapps.com/toldya/support · Child safety: https://zukiapps.com/toldya/child-safety · Delete account: https://zukiapps.com/toldya/delete-account"
       }
@@ -429,7 +450,7 @@
       "intro": "You can permanently delete your ToldYa! account and associated personal data. This action cannot be undone.",
       "warning": {
         "title": "Important",
-        "content": "Deleting your account removes your profile, predictions, votes, comments, direct messages, follower relationships, private room memberships, dispute reports, and reputation data from the live Service. Some information may remain in encrypted backups for a limited time before automatic deletion, or where we must retain records by law."
+        "content": "Deleting your account removes your profile, predictions, votes, comments, direct messages, follower relationships, private room memberships, dispute reports, and reputation data from the live Service. Some information may remain in encrypted backups for a limited time before automatic deletion, or where we must retain records by law. Account deletion does not cancel ToldYa! Plus or Max — cancel those in App Store or Google Play Subscriptions to stop billing."
       },
       "steps": {
         "title": "Delete in the app (recommended)",
@@ -441,7 +462,7 @@
       },
       "stepsEmail": {
         "title": "Cannot access the app?",
-        "content": "Email zuki.apps.dev@gmail.com from the address linked to your account with the subject “Delete my ToldYa account”. Include your username so we can verify ownership. We may ask for additional verification before processing the request."
+        "content": "Email zukiapps@gmail.com from the address linked to your account with the subject “Delete my ToldYa account”. Include your username so we can verify ownership. We may ask for additional verification before processing the request."
       },
       "data": {
         "title": "Data removed",
@@ -450,7 +471,7 @@
         "item2": "Predictions, votes, comments, likes, and retweets",
         "item3": "Direct messages and notification history tied to your account",
         "item4": "Follower / following relationships, private room memberships, and category scores",
-        "item5": "Resolution notes, dispute reports tied to your account, and push notification tokens for your devices"
+        "item5": "Resolution notes, dispute reports tied to your account, push notification tokens, and our link to any store subscription entitlements"
       },
       "retention": {
         "title": "Retention",
@@ -459,14 +480,18 @@
       "contact": {
         "title": "Questions",
         "content": "For help with deletion or privacy requests:",
-        "email": "zuki.apps.dev@gmail.com",
+        "email": "zukiapps@gmail.com",
         "privacyLink": "Privacy Policy",
         "termsLink": "Terms of Use"
+      },
+      "subscriptionNote": {
+        "title": "Subscriptions",
+        "content": "If you have ToldYa! Plus or Max, cancel the subscription in the App Store or Google Play before or after deleting your account. Otherwise the store may continue to bill you."
       }
     },
     "community": {
       "title": "Community Guidelines",
-      "lastUpdated": "Last updated: August 2026",
+      "lastUpdated": "Last updated: December 2026",
       "intro": "ToldYa! is a social predictions app. Post calls, vote in the Arena, and prove you called it — without harassment, scams, or illegal content.",
       "section1": {
         "title": "1. Be respectful",
@@ -513,7 +538,7 @@
       "sectionContact": {
         "title": "Contact",
         "content": "Questions about these guidelines:",
-        "email": "zuki.apps.dev@gmail.com",
+        "email": "zukiapps@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL",
         "content2": "Terms: https://zukiapps.com/toldya/terms · Child safety: https://zukiapps.com/toldya/child-safety · Support: https://zukiapps.com/toldya/support"
       },
@@ -521,7 +546,7 @@
     },
     "childSafety": {
       "title": "Child Safety Standards",
-      "lastUpdated": "Last updated: August 2026",
+      "lastUpdated": "Last updated: December 2026",
       "intro": "ToldYa! is a social network operated by Zuki Apps. We maintain zero tolerance for child sexual abuse and exploitation (CSAE). This page describes our published standards, in-app reporting, moderation practices, and how to contact us regarding child safety.",
       "section1": {
         "title": "1. Zero tolerance",
@@ -566,7 +591,7 @@
         "title": "8. Designated child safety contact",
         "content": "The designated point of contact for child safety, CSAM prevention practices, and compliance with Google Play child safety standards is ready to respond to inquiries from platforms, regulators, and users:",
         "email": "liorzukman@gmail.com",
-        "content2": "For general app support (non–child-safety), you may also contact zuki.apps.dev@gmail.com. For privacy requests, see our Privacy Policy.",
+        "content2": "For general app support (non–child-safety), you may also contact zukiapps@gmail.com. For privacy requests, see our Privacy Policy.",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       },
       "metaDescription": "ToldYa! published child safety standards against CSAE — zero tolerance, in-app reporting, moderation, legal compliance, and designated contact."
@@ -575,15 +600,15 @@
       "badge": "Beta — free to join",
       "title": "Now in beta",
       "message": "ToldYa! is in open beta on the App Store and Google Play. Post predictions on the record, vote in the Arena, resolve when you're right, share result cards, and use private rooms with friends.",
-      "inviteNote": "Anyone can register with email and password — no invitation code. Free app: no ads, no in-app purchases, no real-money gambling. Not directed at children under 13.",
+      "inviteNote": "Anyone can register with email and password — no invitation code. Free core: no ads; optional Plus & Max via the stores; no real-money gambling. Not directed at children under 13.",
       "highlights": [
         "Post predictions your followers see; Arena voting with comments and reactions",
         "Authors must resolve after the deadline — accountability built in",
         "Category accuracy scores (0–100) and leaderboard — prove your expertise",
-        "Private rooms for predictions with friends (up to 8 members, not in public feeds)",
+        "Private rooms for predictions with friends (room limits depend on Free / Plus / Max)",
         "Share branded result cards when you called it",
-        "English and Hebrew with RTL · report, block, and safety tools",
-        "Free: no ads, no in-app purchases — reputation and bragging rights only"
+        "12 languages including English, Hebrew, and Arabic with RTL · report, block, and safety tools",
+        "Free core + optional ToldYa! Plus & Max — reputation and bragging rights only, never pay-to-win"
       ]
     },
     "support": {
@@ -594,7 +619,7 @@
       "contact": {
         "title": "Contact Us",
         "description": "Have a question or need assistance? Send us an email and we'll get back to you as soon as possible.",
-        "email": "zuki.apps.dev@gmail.com"
+        "email": "zukiapps@gmail.com"
       },
       "quickLinks": {
         "title": "Quick Links",
@@ -623,7 +648,7 @@
         "title": "Frequently Asked Questions",
         "q1": {
           "question": "What is ToldYa!?",
-          "answer": "ToldYa! is a social app for predictions — post your call before it happens, vote in the Arena, build a reputation score, and prove you called it. Free on iOS and Android with no ads and no in-app purchases. Open registration during beta."
+          "answer": "ToldYa! is a social app for predictions — post your call before it happens, vote in the Arena, build a reputation score, and prove you called it. Free core on iOS and Android with no ads. Optional Plus & Max memberships. Open registration during beta."
         },
         "q2": {
           "question": "Do I need an invitation code?",
@@ -634,16 +659,16 @@
           "answer": "Open the Delete Account page on zukiapps.com/toldya/delete-account for step-by-step instructions, or use in-app account settings where available. Deletion is permanent."
         },
         "q4": {
-          "question": "Does ToldYa! have ads or in-app purchases?",
-          "answer": "No. ToldYa! is free with no ads and no in-app purchases in the current beta."
+          "question": "Does ToldYa! have ads or subscriptions?",
+          "answer": "No ads. The core app is free. Optional ToldYa! Plus and Max auto-renewing subscriptions are sold through Apple and Google for more rooms, fuller stats, themes, and room tools. Membership never changes scores or leaderboards."
         },
         "q5": {
           "question": "Which languages are supported?",
-          "answer": "ToldYa! supports English and Hebrew, including full RTL layout for Hebrew."
+          "answer": "ToldYa! supports 12 languages, including English, Hebrew, and Arabic with full RTL for Hebrew and Arabic."
         },
         "q6": {
           "question": "How do I report child safety concerns?",
-          "answer": "See our Child Safety Standards page at https://zukiapps.com/toldya/safety for CSAE policy and the designated child safety contact. For general support, email zuki.apps.dev@gmail.com."
+          "answer": "See our Child Safety Standards page at https://zukiapps.com/toldya/safety for CSAE policy and the designated child safety contact. For general support, email zukiapps@gmail.com."
         },
         "q7": {
           "question": "How does Arena voting work?",
@@ -664,6 +689,10 @@
         "q11": {
           "question": "Where are the community rules?",
           "answer": "See https://zukiapps.com/toldya/community for Community Guidelines (respect, honest predictions, prohibited content, report and block). Child safety / CSAE: https://zukiapps.com/toldya/child-safety"
+        },
+        "q12": {
+          "question": "How do I cancel Plus or Max?",
+          "answer": "Cancel in your store account: iOS Settings → Subscriptions, or Google Play → Payments & subscriptions → Subscriptions. You can also use Manage subscription in ToldYa! Settings → Membership. Refunds follow Apple or Google policies."
         }
       },
       "additionalHelp": {

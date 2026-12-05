@@ -6,8 +6,6 @@ import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import ToldyaLegalNav from '@/components/ToldyaLegalNav';
 import { AlertTriangle } from 'lucide-react';
-import { PUBLISHER_EMAIL } from '@/lib/publisherContact';
-
 export default async function ToldyaDeleteAccountPage({
   params,
 }: {
@@ -80,12 +78,12 @@ export default async function ToldyaDeleteAccountPage({
 
               <section className="mb-8">
                 <h2 className="text-2xl font-bold text-emerald-600 mb-4">{t('stepsEmail.title')}</h2>
-                <p className="text-gray-700 leading-relaxed">
-                  {t('stepsEmail.content')}{' '}
-                  <a href={`mailto:${PUBLISHER_EMAIL}`} className="text-emerald-600 hover:underline">
-                    {PUBLISHER_EMAIL}
-                  </a>
-                </p>
+                <p className="text-gray-700 leading-relaxed">{t('stepsEmail.content')}</p>
+              </section>
+
+              <section className="mb-8">
+                <h2 className="text-2xl font-bold text-emerald-600 mb-4">{t('subscriptionNote.title')}</h2>
+                <p className="text-gray-700 leading-relaxed">{t('subscriptionNote.content')}</p>
               </section>
 
               <section className="mb-8">
@@ -109,8 +107,11 @@ export default async function ToldyaDeleteAccountPage({
                 <h2 className="text-2xl font-bold text-emerald-600 mb-4">{t('contact.title')}</h2>
                 <p className="text-gray-700 mb-4">{t('contact.content')}</p>
                 <p className="text-gray-700 mb-4">
-                  <a href={`mailto:${PUBLISHER_EMAIL}`} className="text-emerald-600 hover:underline">
-                    {PUBLISHER_EMAIL}
+                  <a
+                    href={`mailto:${t('contact.email')}`}
+                    className="text-emerald-600 hover:underline"
+                  >
+                    {t('contact.email')}
                   </a>
                 </p>
                 <p className="text-sm flex flex-wrap gap-x-4 gap-y-2">

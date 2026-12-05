@@ -26,6 +26,7 @@ const BODY_SECTIONS = [
   'section14',
   'section15',
   'section16',
+  'section17',
 ] as const;
 
 export async function generateMetadata({
@@ -116,6 +117,7 @@ export default async function ToldyaPrivacyPage({
                   'section14',
                   'section15',
                   'section16',
+                  'section17',
                 ]}
                 t={t}
                 tRaw={t.raw}

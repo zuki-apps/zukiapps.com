@@ -28,6 +28,7 @@ const BODY_SECTIONS = [
   'section16',
   'section17',
   'section18',
+  'section19',
 ] as const;
 
 export async function generateMetadata({
@@ -46,7 +47,7 @@ export async function generateMetadata({
   return {
     title: `${t('title')} — ToldYa! | Zuki Apps`,
     description:
-      'Terms of Use for ToldYa! — social network rules, resolution & disputes, private rooms, community standards, UGC safety tools, and account deletion.',
+      'Terms of Use for ToldYa! — social network rules, Plus/Max subscriptions, resolution & disputes, private rooms, community standards, UGC safety tools, and account deletion.',
     robots: { index: true, follow: true },
     alternates: {
       canonical: buildCanonical(locale, '/toldya/terms'),
@@ -111,7 +112,13 @@ export default async function ToldyaTermsPage({
 
               <LegalSections
                 sections={BODY_SECTIONS}
-                listSectionKeys={['section4', 'section5', 'section6', 'section18']}
+                listSectionKeys={[
+                  'section4',
+                  'section5',
+                  'section6',
+                  'section18',
+                  'section19',
+                ]}
                 withContent2={[
                   'section1',
                   'section2',
@@ -128,11 +135,12 @@ export default async function ToldyaTermsPage({
                   'section17',
                   'section18',
                   'section19',
+                  'section20',
                 ]}
                 t={t}
                 tRaw={t.raw}
                 rtl={rtl}
-                contactSectionKey="section19"
+                contactSectionKey="section20"
                 emailLabel={tCommon('email')}
                 addressLabel={tCommon('address')}
                 contactExtraLinks={[
