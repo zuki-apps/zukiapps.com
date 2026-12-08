@@ -12,6 +12,7 @@ import {
   ZULI_COLLAGE_PUBLISHED,
   QUESTIVO_PUBLISHED,
   DRAWINGPILOT_PUBLISHED,
+  TRICKYROOMS_PUBLISHED,
 } from '@/lib/appPublishState';
 
 /**
@@ -44,6 +45,7 @@ export const HOME_APP_IDS = [
   'ztl-guard',
   'questivo',
   'drawingpilot',
+  'trickyrooms',
 ] as const;
 
 export type HomeAppId = (typeof HOME_APP_IDS)[number];
@@ -63,6 +65,7 @@ const HOME_PUBLISH_REQUIRED: Partial<Record<HomeAppId, boolean>> = {
   'ztl-guard': ZTL_GUARD_PUBLISHED,
   questivo: QUESTIVO_PUBLISHED,
   drawingpilot: DRAWINGPILOT_PUBLISHED,
+  trickyrooms: TRICKYROOMS_PUBLISHED,
 };
 
 /** Home-visible apps (respects publish flags). */

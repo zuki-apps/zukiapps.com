@@ -97,10 +97,10 @@ export const ZTL_GUARD_PILOT = true;
 export const ZTL_GUARD_PUBLISHED = true;
 export const ZTL_GUARD_APP_PATH = '/ztl-guard' as const;
 
-/** Tricky Rooms — hidden until published; legal pages for store compliance. */
-export const TRICKYROOMS_UNDER_CONSTRUCTION = true;
-export const TRICKYROOMS_PILOT = false;
-export const TRICKYROOMS_PUBLISHED = false;
+/** Tricky Rooms — live on the App Store. Google Play is not listed yet. */
+export const TRICKYROOMS_UNDER_CONSTRUCTION = false;
+export const TRICKYROOMS_PILOT = true;
+export const TRICKYROOMS_PUBLISHED = true;
 export const TRICKYROOMS_APP_PATH = '/trickyrooms' as const;
 
 /** DrawingPilot — live on the App Store. Google Play is not listed yet. */

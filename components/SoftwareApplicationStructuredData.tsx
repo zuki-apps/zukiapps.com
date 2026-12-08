@@ -72,6 +72,7 @@ export default function SoftwareApplicationStructuredData({
     '/roamguard': '/images/roamguard-icon.png?v=1',
     '/questivo': '/images/questivo-icon.png?v=1',
     '/drawingpilot': '/images/drawingpilot-icon.png?v=1',
+    '/trickyrooms': '/images/trickyrooms-icon.png?v=1',
     '/coloring-my-photo': '/images/coloring-my-photo-icon.png?v=1',
     '/contacts-toolbox': '/images/contacts-toolbox-icon.png?v=1',
     '/ztl-guard': '/images/ztl-guard-icon.png?v=1',

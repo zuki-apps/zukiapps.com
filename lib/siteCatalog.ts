@@ -110,6 +110,12 @@ export const ZUKI_SITE_APPS: SiteCatalogEntry[] = [
     description:
       'Photo tracing: float a photo over the live camera and trace it onto paper. Free on the App Store (id6840308228). Google Play is not listed yet. com.zuki.apps.drawingpilot.',
   },
+  {
+    path: '/trickyrooms',
+    name: 'Tricky Rooms',
+    description:
+      'Spot-the-mistake puzzle game: 30 hand-drawn rooms in 6 themed halls, one mistake in each. Free on the App Store (id6822868371). Google Play is not listed yet. com.zuki.apps.trickyrooms.',
+  },
   { path: '/dreambit-legacy', name: 'DreamBit legacy archive', description: 'DreamBit Apps (2012–2016) archive stewarded by Zuki Apps — historic Play listings, press notes, UpdateStar Excellent for Whistle Camera - Legacy.' },
 ];
 
@@ -119,11 +125,6 @@ export const ZUKI_IN_DEVELOPMENT_APPS: SiteCatalogEntry[] = [
     path: '/triggerlab',
     name: 'TriggerLab',
     description: 'Event timer: measure the time between a start and a stop, down to the millisecond. Stopwatch, laps, reaction test. Coming soon. com.zuki.apps.triggerlab.',
-  },
-  {
-    path: '/trickyrooms',
-    name: 'Tricky Rooms',
-    description: 'Spot-the-mistake puzzle game. 30 hand-drawn rooms, one mistake in each. Coming soon. com.zuki.apps.trickyrooms.',
   },
   {
     path: '/roamguard',

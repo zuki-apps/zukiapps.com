@@ -16,11 +16,10 @@ const SKIP_SLUGS = new Set(['dreambit-legacy']);
 
 const UNPUBLISHED = new Set([
   'roamguard',
-  'trickyrooms',
   'triggerlab',
 ]);
 
-const IOS_ONLY = new Set(['drawingpilot']);
+const IOS_ONLY = new Set(['drawingpilot', 'trickyrooms']);
 const ANDROID_ONLY = new Set(['roamguard']);
 
 function fail(msg) {

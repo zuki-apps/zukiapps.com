@@ -13,7 +13,6 @@ const ROOT = process.cwd();
 
 const UNPUBLISHED = [
   { slug: 'roamguard', namespace: 'roamGuard', flag: 'ROAMGUARD' },
-  { slug: 'trickyrooms', namespace: 'trickyRooms', flag: 'TRICKYROOMS' },
   { slug: 'triggerlab', namespace: 'triggerLab', flag: 'TRIGGERLAB' },
 ];
 

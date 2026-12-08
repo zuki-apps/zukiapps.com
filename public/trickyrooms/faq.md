@@ -3,8 +3,9 @@
 App: Tricky Rooms — What is wrong?  
 Developer: Zuki Apps  
 Package: com.zuki.apps.trickyrooms  
-Version: 0.1.0 (in development; 1.0.0 planned)  
-Platform: iOS & Android (store listings coming soon)  
+Version: 0.1.0  
+Platform: iOS (App Store id6822868371); Android coming soon  
+App Store: https://apps.apple.com/app/id6822868371  
 Genre: Puzzle — spot the mistake  
 Site: https://zukiapps.com/trickyrooms  
 Support: https://zukiapps.com/trickyrooms/support
@@ -18,6 +19,10 @@ A cosy puzzle game with 30 hand-drawn rooms. Each one hides exactly one thing th
 ## Is Tricky Rooms free?
 
 Yes. It's free to download and play, with optional in-app purchases: refill lives, buy a pack of 5 hints, or unlock Unlimited (unlimited lives and no banner or full-screen ads).
+
+## Is Tricky Rooms on Android?
+
+Not yet. It's free on the App Store for iPhone and iPad now; Google Play is coming soon.
 
 ## What age is it for?
 

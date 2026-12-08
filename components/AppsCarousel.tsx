@@ -36,6 +36,7 @@ import {
   Palette,
   PenLine,
   Flag,
+  ScanSearch,
 } from 'lucide-react';
 
 interface AppData {
@@ -383,6 +384,19 @@ export default function AppsCarousel() {
       featuresKey: 'drawingPilot.features',
       learnMoreKey: 'drawingPilot.learnMore',
       link: `/${locale}/drawingpilot`,
+      isComingSoon: false,
+    },
+    trickyrooms: {
+      id: 'trickyrooms',
+      icon: <ScanSearch className="w-16 h-16 text-emerald-300" aria-hidden="true" />,
+      iconImage: HOME_APP_ICON_WEBP.trickyrooms,
+      iconEdgeToEdge: true,
+      titleKey: 'trickyRooms.title',
+      subtitleKey: 'trickyRooms.subtitle',
+      descriptionKey: 'trickyRooms.description',
+      featuresKey: 'trickyRooms.features',
+      learnMoreKey: 'trickyRooms.learnMore',
+      link: `/${locale}/trickyrooms`,
       isComingSoon: false,
     },
     }),

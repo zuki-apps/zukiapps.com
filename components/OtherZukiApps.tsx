@@ -32,6 +32,7 @@ const TITLE_KEY: Record<HomeAppId, string> = {
   'ztl-guard': 'ztlGuard.title',
   questivo: 'questivo.title',
   drawingpilot: 'drawingPilot.title',
+  trickyrooms: 'trickyRooms.title',
 };
 
 type OtherZukiAppsProps = {

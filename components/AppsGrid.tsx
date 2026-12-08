@@ -30,6 +30,7 @@ const TITLE_KEY: Record<HomeAppId, string> = {
   'ztl-guard': 'ztlGuard.title',
   questivo: 'questivo.title',
   drawingpilot: 'drawingPilot.title',
+  trickyrooms: 'trickyRooms.title',
 };
 
 const EDGE_TO_EDGE = new Set<HomeAppId>([
@@ -47,6 +48,7 @@ const EDGE_TO_EDGE = new Set<HomeAppId>([
   'ztl-guard',
   'questivo',
   'drawingpilot',
+  'trickyrooms',
 ]);
 
 export default async function AppsGrid({ locale }: { locale: string }) {
