@@ -1,6 +1,5 @@
 'use client';
 
-import Script from 'next/script';
 import { routing } from '@/routing';
 
 export interface DreambitArchiveItem {
@@ -52,7 +51,7 @@ export default function DreambitArchiveStructuredData({
   };
 
   return (
-    <Script
+    <script
       id="dreambit-archive-itemlist-structured-data"
       type="application/ld+json"
       dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}

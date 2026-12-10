@@ -49,6 +49,7 @@ export default async function AboutPage({
   const organizationLd = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': 'https://zukiapps.com/#organization',
     name: 'Zuki Apps',
     url: 'https://zukiapps.com',
     email: t('email'),

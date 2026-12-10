@@ -8,7 +8,6 @@ import Logo from '@/components/Logo';
 import AppIconFrame from '@/components/AppIconFrame';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import StarBackground from '@/components/StarBackground';
-import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import OtherZukiApps from '@/components/OtherZukiApps';
 import { ProductMarketingSections, ProductPageNav, DownloadStoreFab } from '@/lib/lazyProductComponents';
 import { GEO_CALC_ICON } from '@/lib/appIcons';
@@ -21,13 +20,6 @@ export default function GeoCalcPage() {
 
   return (
     <>
-      <BreadcrumbsStructuredData
-        locale={locale}
-        items={[
-          { name: tCommon('home'), path: '/' },
-          { name: t('hero.productName'), path: '/geo-calc' },
-        ]}
-      />
       <div className="min-h-screen relative overflow-hidden">
         <StarBackground />
 

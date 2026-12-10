@@ -6,7 +6,6 @@ import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import { Mail, HelpCircle, MessageCircle, FileText, Shield, UserX, Baby, BookOpen } from 'lucide-react';
 import { buildFaqPageJsonLd, collectNumberedSupportFaq } from '@/lib/supportFaq';
 
@@ -89,7 +88,7 @@ export default async function ToldyaSupportPage({
 
   return (
     <>
-      <Script
+      <script
         id="toldya-support-faq-ld"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}

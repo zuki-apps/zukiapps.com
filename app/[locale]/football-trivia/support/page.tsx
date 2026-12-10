@@ -7,7 +7,6 @@ import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import type { Metadata } from 'next';
 import { Mail, FileText, Shield, HelpCircle } from 'lucide-react';
-import Script from 'next/script';
 import { buildFaqPageJsonLd } from '@/lib/supportFaq';
 
 type FaqItem = { question: string; answer: string };
@@ -40,7 +39,7 @@ export default async function FootballTriviaSupportPage({ params }: { params: Pr
 
   return (
     <>
-      <Script
+      <script
         id="faq-structured-data-football-trivia"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}

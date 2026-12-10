@@ -16,7 +16,6 @@ import { HUSH_GALLERY_ICON } from '@/lib/appIcons';
 import StarBackground from '@/components/StarBackground';
 import ScreenshotLightbox from '@/components/ScreenshotLightbox';
 import OtherZukiApps from '@/components/OtherZukiApps';
-import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import StoreRatingBadge from '@/components/StoreRatingBadge';
 import { DownloadStoreFab } from '@/lib/lazyProductComponents';
 
@@ -51,13 +50,6 @@ export default function HushGalleryPage() {
 
   return (
     <>
-      <BreadcrumbsStructuredData
-        locale={locale}
-        items={[
-          { name: tCommon('home'), path: '/' },
-          { name: t('hero.subtitle'), path: '/hush-gallery' },
-        ]}
-      />
       <div className="min-h-screen relative overflow-hidden">
         <StarBackground />
 

@@ -12,7 +12,6 @@ import { buildCanonical, buildLanguageAlternates, getSiteUrl, openGraphLocale } 
 import { buildSoftwareCatalogItemList } from '@/lib/siteCatalog';
 import { PUBLISHER_PHONE_E164 } from '@/lib/publisherContact';
 import { Metadata, Viewport } from 'next';
-import Script from 'next/script';
 import '../globals.css';
 
 export function generateStaticParams() {
@@ -249,7 +248,7 @@ export default async function LocaleLayout({
     <NextIntlClientProvider messages={messages}>
       <LocaleHtmlSync locale={locale} dir={dir} />
       <SkipToContent locale={locale} />
-      <Script
+      <script
         id="zuki-schema-org-graph"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraphLd) }}

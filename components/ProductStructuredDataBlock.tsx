@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
+import ProductRootOnly from '@/components/ProductRootOnly';
 import SoftwareApplicationStructuredData from '@/components/SoftwareApplicationStructuredData';
 import { FaqStructuredData, HowToStructuredData } from '@/components/FaqHowToStructuredData';
 import { getAppStoreRating } from '@/lib/appStoreRatings';
@@ -37,19 +38,21 @@ export default async function ProductStructuredDataBlock({
     .map((src) => (src.startsWith('http') ? src : `${baseUrl}${src}`));
   const storeRating = getAppStoreRating(config.appPath);
 
+  const productName = t.has('hero.productName') ? t('hero.productName') : t('hero.title');
+
   return (
-    <>
+    <ProductRootOnly>
       <BreadcrumbsStructuredData
         locale={locale}
         items={[
           { name: tCommon('home'), path: '/' },
-          { name: t('hero.title'), path: config.appPath },
+          { name: productName, path: config.appPath },
         ]}
       />
       <SoftwareApplicationStructuredData
         locale={locale}
         appPath={config.appPath}
-        appName={t.has('hero.productName') ? t('hero.productName') : t('hero.title')}
+        appName={productName}
         appDescription={structuredDescription}
         operatingSystem={config.operatingSystem ?? 'iOS,Android'}
         applicationCategory={config.applicationCategory}
@@ -68,6 +71,6 @@ export default async function ProductStructuredDataBlock({
           steps={howToSteps}
         />
       )}
-    </>
+    </ProductRootOnly>
   );
 }

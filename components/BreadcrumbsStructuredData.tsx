@@ -1,4 +1,3 @@
-import Script from 'next/script';
 import { routing } from '@/routing';
 
 interface BreadcrumbsStructuredDataProps {
@@ -29,7 +28,7 @@ export default function BreadcrumbsStructuredData({ locale, items }: Breadcrumbs
   };
 
   return (
-    <Script
+    <script
       id="breadcrumb-structured-data"
       type="application/ld+json"
       dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbStructuredData) }}

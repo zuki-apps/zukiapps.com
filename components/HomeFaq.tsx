@@ -1,4 +1,3 @@
-import Script from 'next/script';
 import { getTranslations } from 'next-intl/server';
 import { CircleHelp } from 'lucide-react';
 import { buildCanonical } from '@/lib/hreflang';
@@ -29,7 +28,7 @@ export default async function HomeFaq({ locale }: { locale: string }) {
 
   return (
     <>
-      <Script
+      <script
         id="zuki-home-faq-structured-data"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

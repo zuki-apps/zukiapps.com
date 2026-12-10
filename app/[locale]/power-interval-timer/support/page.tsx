@@ -6,7 +6,6 @@ import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import { Mail, HelpCircle, MessageCircle, FileText, Shield } from 'lucide-react';
 import { buildFaqPageJsonLd, collectNumberedSupportFaq } from '@/lib/supportFaq';
 
@@ -57,7 +56,7 @@ export default async function SupportPage({
 
   return (
     <>
-      <Script
+      <script
         id="faq-structured-data"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
