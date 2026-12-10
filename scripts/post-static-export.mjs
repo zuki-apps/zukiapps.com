@@ -134,14 +134,36 @@ export function writeLlmsFull(outDir = OUT) {
   console.log('post-static-export: wrote llms-full.txt');
 }
 
+/** Subpages that exist for English-only apps. Static rules only: Pages allows 100 dynamic redirects. */
+const LIMITED_LOCALE_SUBPAGES = {
+  blockiva: ['privacy', 'support', 'terms'],
+  'coloring-my-photo': ['privacy', 'support', 'terms'],
+  'contacts-toolbox': ['privacy', 'support', 'terms'],
+  eventtick: ['privacy', 'support', 'terms'],
+  'photo-stamp': ['privacy', 'support', 'terms'],
+  questivo: ['delete-account', 'privacy', 'support', 'terms'],
+  roamguard: ['privacy', 'support', 'terms'],
+  'tally-nudge': ['privacy', 'support', 'terms'],
+  trickyrooms: ['privacy', 'support', 'terms'],
+  triggerlab: ['privacy', 'support', 'terms'],
+  drawingpilot: ['privacy', 'support', 'terms'],
+  'ztl-guard': ['delete-account', 'privacy', 'support', 'terms'],
+};
+
 function limitedLocaleRedirectLines() {
-  const lines = ['# Untranslated locale copies of English-only apps'];
+  const lines = [
+    '# Untranslated locale copies of English-only apps (static; no splats)',
+  ];
   for (const [slug, allowed] of Object.entries(readLimitedLocaleApps())) {
+    const paths = ['', ...(LIMITED_LOCALE_SUBPAGES[slug] ?? [])];
     for (const locale of LOCALES) {
       if (locale === 'en' || allowed.includes(locale)) continue;
-      lines.push(`/${locale}/${slug} /${slug} 301`);
-      lines.push(`/${locale}/${slug}/ /${slug} 301`);
-      lines.push(`/${locale}/${slug}/* /${slug}/:splat 301`);
+      for (const sub of paths) {
+        const from = sub ? `/${locale}/${slug}/${sub}` : `/${locale}/${slug}`;
+        const to = sub ? `/${slug}/${sub}` : `/${slug}`;
+        lines.push(`${from} ${to} 301`);
+        lines.push(`${from}/ ${to} 301`);
+      }
     }
   }
   return lines;
