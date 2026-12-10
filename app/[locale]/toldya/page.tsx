@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix, localePath } from '@/lib/localePath';
 
 import Link from 'next/link';
 import { useTranslations, useLocale } from 'next-intl';
@@ -28,13 +29,13 @@ export default function ToldyaPage() {
 
         <div className="max-w-7xl mx-auto px-4 pt-4 flex items-center justify-between relative z-10">
           <Link
-            href={`/${locale}`}
+            href={localePath(locale)}
             className="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 font-medium transition-colors"
           >
             <ArrowLeft className="w-5 h-5" />
             {t('back')}
           </Link>
-          <Link href={`/${locale}`} className="flex items-center">
+          <Link href={localePath(locale)} className="flex items-center">
             <Logo size="sm" />
           </Link>
         </div>
@@ -94,7 +95,7 @@ export default function ToldyaPage() {
               aria-label="Legal and support"
             >
               <Link
-                href={`/${locale}/toldya/privacy`}
+                href={`${localePrefix(locale)}/toldya/privacy`}
                 className="text-gray-400 hover:text-blue-400 transition-colors"
               >
                 {t('legalNav.privacy')}
@@ -103,7 +104,7 @@ export default function ToldyaPage() {
                 |
               </span>
               <Link
-                href={`/${locale}/toldya/terms`}
+                href={`${localePrefix(locale)}/toldya/terms`}
                 className="text-gray-400 hover:text-blue-400 transition-colors"
               >
                 {t('legalNav.terms')}
@@ -112,7 +113,7 @@ export default function ToldyaPage() {
                 |
               </span>
               <Link
-                href={`/${locale}/toldya/community`}
+                href={`${localePrefix(locale)}/toldya/community`}
                 className="text-gray-400 hover:text-blue-400 transition-colors"
               >
                 {t('legalNav.community')}
@@ -121,7 +122,7 @@ export default function ToldyaPage() {
                 |
               </span>
               <Link
-                href={`/${locale}/toldya/child-safety`}
+                href={`${localePrefix(locale)}/toldya/child-safety`}
                 className="text-gray-400 hover:text-blue-400 transition-colors"
               >
                 {t('legalNav.childSafety')}
@@ -130,7 +131,7 @@ export default function ToldyaPage() {
                 |
               </span>
               <Link
-                href={`/${locale}/toldya/delete-account`}
+                href={`${localePrefix(locale)}/toldya/delete-account`}
                 className="text-gray-400 hover:text-blue-400 transition-colors"
               >
                 {t('legalNav.deleteAccount')}
@@ -139,7 +140,7 @@ export default function ToldyaPage() {
                 |
               </span>
               <Link
-                href={`/${locale}/toldya/support`}
+                href={`${localePrefix(locale)}/toldya/support`}
                 className="inline-flex items-center gap-1.5 text-gray-400 hover:text-emerald-400 transition-colors"
               >
                 <Mail className="w-4 h-4" aria-hidden />

@@ -1,3 +1,4 @@
+import { localePrefix, localePath } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -75,7 +76,7 @@ export default async function DSACompliancePage({
               <p className="text-4xl font-bold text-blue-600">Zuki Apps</p>
               <div className="flex gap-2">
                 <Link
-                  href={`/${locale}`}
+                  href={localePath(locale)}
                   className="px-4 py-2 border-2 border-blue-600 bg-white text-blue-600 rounded-lg hover:bg-blue-600 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
@@ -204,28 +205,28 @@ export default async function DSACompliancePage({
                   </p>
                   <p className="text-gray-700 text-sm">
                     <Link
-                      href={`/${locale}/zulist`}
+                      href={`${localePrefix(locale)}/zulist`}
                       className="text-blue-600 hover:underline"
                     >
                       ZuList
                     </Link>
                     {' | '}
                     <Link
-                      href={`/${locale}/hush-gallery`}
+                      href={`${localePrefix(locale)}/hush-gallery`}
                       className="text-blue-600 hover:underline"
                     >
                       Hush Gallery
                     </Link>
                     {' | '}
                     <Link
-                      href={`/${locale}/whistle-camera`}
+                      href={`${localePrefix(locale)}/whistle-camera`}
                       className="text-blue-600 hover:underline"
                     >
                       Whistle Camera
                     </Link>
                     {' | '}
                     <Link
-                      href={`/${locale}/power-interval-timer`}
+                      href={`${localePrefix(locale)}/power-interval-timer`}
                       className="text-blue-600 hover:underline"
                     >
                       Power Interval Timer

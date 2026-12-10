@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix, localePath } from '@/lib/localePath';
 
 import Link from 'next/link';
 import { useTranslations, useLocale } from 'next-intl';
@@ -27,13 +28,13 @@ export default function RoamGuardPage() {
 
       <div className="max-w-7xl mx-auto px-4 pt-4 flex items-center justify-between relative z-10">
         <Link
-          href={`/${locale}`}
+          href={localePath(locale)}
           className="inline-flex items-center gap-2 text-cyan-400 hover:text-cyan-300 font-medium transition-colors"
         >
           <ArrowLeft className="w-5 h-5" />
           {t('back')}
         </Link>
-        <Link href={`/${locale}`} className="flex items-center">
+        <Link href={localePath(locale)} className="flex items-center">
           <Logo size="sm" />
         </Link>
       </div>
@@ -78,15 +79,15 @@ export default function RoamGuardPage() {
           </div>
 
           <div className="flex justify-center gap-4 text-sm flex-wrap mb-4">
-            <Link href={`/${locale}/roamguard/privacy`} className="text-cyan-400 hover:text-cyan-300 underline">
+            <Link href={`${localePrefix(locale)}/roamguard/privacy`} className="text-cyan-400 hover:text-cyan-300 underline">
               {tCommon('privacyPolicy')}
             </Link>
             <span className="text-gray-500">|</span>
-            <Link href={`/${locale}/roamguard/terms`} className="text-cyan-400 hover:text-cyan-300 underline">
+            <Link href={`${localePrefix(locale)}/roamguard/terms`} className="text-cyan-400 hover:text-cyan-300 underline">
               {tCommon('termsOfService')}
             </Link>
             <span className="text-gray-500">|</span>
-            <Link href={`/${locale}/roamguard/support`} className="text-cyan-400 hover:text-cyan-300 underline">
+            <Link href={`${localePrefix(locale)}/roamguard/support`} className="text-cyan-400 hover:text-cyan-300 underline">
               {tCommon('support')}
             </Link>
           </div>
@@ -138,15 +139,15 @@ export default function RoamGuardPage() {
           <p className="text-gray-400 mb-2">{t('footer.copyright')}</p>
           <p className="text-sm text-gray-400">{t('footer.tagline')}</p>
           <div className="flex justify-center gap-4 mt-4 text-sm flex-wrap">
-            <Link href={`/${locale}/roamguard/support`} className="text-gray-400 hover:text-cyan-400 transition-colors">
+            <Link href={`${localePrefix(locale)}/roamguard/support`} className="text-gray-400 hover:text-cyan-400 transition-colors">
               {tCommon('support')}
             </Link>
             <span className="text-gray-500">|</span>
-            <Link href={`/${locale}/roamguard/privacy`} className="text-gray-400 hover:text-cyan-400 transition-colors">
+            <Link href={`${localePrefix(locale)}/roamguard/privacy`} className="text-gray-400 hover:text-cyan-400 transition-colors">
               {tCommon('privacyPolicy')}
             </Link>
             <span className="text-gray-500">|</span>
-            <Link href={`/${locale}/roamguard/terms`} className="text-gray-400 hover:text-cyan-400 transition-colors">
+            <Link href={`${localePrefix(locale)}/roamguard/terms`} className="text-gray-400 hover:text-cyan-400 transition-colors">
               {tCommon('termsOfService')}
             </Link>
           </div>

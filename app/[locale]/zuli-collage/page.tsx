@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix, localePath } from '@/lib/localePath';
 
 import Link from 'next/link';
 import Image from 'next/image';
@@ -54,13 +55,13 @@ export default function ZuliCollagePage() {
 
         <div className="max-w-7xl mx-auto px-4 pt-4 flex items-center justify-between relative z-0">
           <Link
-            href={`/${locale}`}
+            href={localePath(locale)}
             className="inline-flex items-center gap-2 text-rose-400 hover:text-rose-300 font-medium transition-colors"
           >
             <ArrowLeft className="w-5 h-5" />
             {t('back')}
           </Link>
-          <Link href={`/${locale}`} className="flex items-center">
+          <Link href={localePath(locale)} className="flex items-center">
             <Logo size="sm" />
           </Link>
         </div>
@@ -95,15 +96,15 @@ export default function ZuliCollagePage() {
             <p className={`text-lg text-gray-400 mb-4 max-w-3xl ${rtl ? 'mr-0 ml-auto' : 'mx-auto'}`}>{t('hero.description')}</p>
             <p className={`text-sm text-rose-300/90 mb-8 max-w-3xl ${rtl ? 'mr-0 ml-auto' : 'mx-auto'}`}>{t('hero.socialProof')}</p>
             <div className={`flex gap-4 text-sm flex-wrap mb-6 ${rtl ? 'justify-end' : 'justify-center'}`}>
-              <Link href={`/${locale}/zuli-collage/privacy`} className="text-rose-400 hover:text-rose-300 underline">
+              <Link href={`${localePrefix(locale)}/zuli-collage/privacy`} className="text-rose-400 hover:text-rose-300 underline">
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/zuli-collage/terms`} className="text-rose-400 hover:text-rose-300 underline">
+              <Link href={`${localePrefix(locale)}/zuli-collage/terms`} className="text-rose-400 hover:text-rose-300 underline">
                 {tCommon('termsOfService')}
               </Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/zuli-collage/support`} className="text-rose-400 hover:text-rose-300 underline">
+              <Link href={`${localePrefix(locale)}/zuli-collage/support`} className="text-rose-400 hover:text-rose-300 underline">
                 {tCommon('support')}
               </Link>
             </div>
@@ -268,7 +269,7 @@ export default function ZuliCollagePage() {
             <h2 className="text-4xl font-bold text-center mb-12 text-white">{t('links.title')}</h2>
             <div className="grid md:grid-cols-2 gap-6">
               <Link
-                href={`/${locale}/zuli-collage/support`}
+                href={`${localePrefix(locale)}/zuli-collage/support`}
                 className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-rose-500/50 transition-all flex items-center gap-4 group border-2 border-rose-600/30 backdrop-blur-sm bg-opacity-90 ${locale === 'he' || locale === 'ar' ? 'flex-row-reverse' : ''}`}
               >
                 <div className="bg-rose-600/30 p-3 rounded-lg group-hover:bg-rose-600/50 border border-rose-500/50 transition-colors">
@@ -311,15 +312,15 @@ export default function ZuliCollagePage() {
             <p className="text-gray-400 mb-2">{t('footer.copyright')}</p>
             <p className="text-sm text-gray-400">{t('footer.tagline')}</p>
             <div className="flex justify-center gap-4 mt-4 text-sm flex-wrap">
-              <Link href={`/${locale}/zuli-collage/support`} className="text-gray-400 hover:text-rose-400 transition-colors">
+              <Link href={`${localePrefix(locale)}/zuli-collage/support`} className="text-gray-400 hover:text-rose-400 transition-colors">
                 {tCommon('support')}
               </Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/zuli-collage/privacy`} className="text-gray-400 hover:text-rose-400 transition-colors">
+              <Link href={`${localePrefix(locale)}/zuli-collage/privacy`} className="text-gray-400 hover:text-rose-400 transition-colors">
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/zuli-collage/terms`} className="text-gray-400 hover:text-rose-400 transition-colors">
+              <Link href={`${localePrefix(locale)}/zuli-collage/terms`} className="text-gray-400 hover:text-rose-400 transition-colors">
                 {tCommon('termsOfService')}
               </Link>
             </div>

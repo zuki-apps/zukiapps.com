@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix } from '@/lib/localePath';
 
 import { useEffect, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
@@ -169,15 +170,15 @@ export default function CookieConsent() {
           </div>
         </div>
         <p className="mt-1.5 text-xs text-indigo-200">
-          <Link href={`/${locale}/privacy`} prefetch={false} className={`text-sky-200 ${linkClass}`}>
+          <Link href={`${localePrefix(locale)}/privacy`} prefetch={false} className={`text-sky-200 ${linkClass}`}>
             {t('learnMorePrivacy')}
           </Link>
           {' · '}
-          <Link href={`/${locale}/dsa-compliance`} prefetch={false} className={`text-amber-200 ${linkClass}`}>
+          <Link href={`${localePrefix(locale)}/dsa-compliance`} prefetch={false} className={`text-amber-200 ${linkClass}`}>
             {t('learnMore')}
           </Link>
           {' · '}
-          <Link href={`/${locale}/accessibility`} prefetch={false} className={`text-emerald-200 ${linkClass}`}>
+          <Link href={`${localePrefix(locale)}/accessibility`} prefetch={false} className={`text-emerald-200 ${linkClass}`}>
             {t('learnMoreA11y')}
           </Link>
         </p>

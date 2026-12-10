@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -78,7 +79,7 @@ export default async function GeoCalcSupportPage({
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-amber-600">
               <h1 className="text-4xl font-bold text-amber-700">{brandName}</h1>
               <Link
-                href={`/${locale}/blockiva`}
+                href={`${localePrefix(locale)}/blockiva`}
                 className="px-4 py-2 border-2 border-amber-600 bg-white text-amber-700 rounded-lg hover:bg-amber-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
@@ -110,7 +111,7 @@ export default async function GeoCalcSupportPage({
                 <h3 className="text-2xl font-bold text-amber-700 mb-4">{t('quickLinks.title')}</h3>
                 <div className="grid md:grid-cols-2 gap-4">
                   <Link
-                    href={`/${locale}/blockiva/privacy`}
+                    href={`${localePrefix(locale)}/blockiva/privacy`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">
@@ -122,7 +123,7 @@ export default async function GeoCalcSupportPage({
                     </div>
                   </Link>
                   <Link
-                    href={`/${locale}/blockiva/terms`}
+                    href={`${localePrefix(locale)}/blockiva/terms`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">

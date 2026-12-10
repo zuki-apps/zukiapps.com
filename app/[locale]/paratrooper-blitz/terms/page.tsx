@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -74,7 +75,7 @@ export default async function ParatrooperBlitzTermsPage({
               <p className="text-4xl font-bold text-orange-600">{tApp('title')}</p>
               <div className="flex gap-2">
                 <Link
-                  href={`/${locale}/paratrooper-blitz`}
+                  href={`${localePrefix(locale)}/paratrooper-blitz`}
                   className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-600 rounded-lg hover:bg-orange-600 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
@@ -124,7 +125,7 @@ export default async function ParatrooperBlitzTermsPage({
                     <strong>{tCommon('address')}:</strong> {t('section19.address')}
                   </p>
                   <p className="text-gray-700 text-sm">
-                    <Link href={`/${locale}/paratrooper-blitz/privacy`} className="text-orange-600 hover:underline">
+                    <Link href={`${localePrefix(locale)}/paratrooper-blitz/privacy`} className="text-orange-600 hover:underline">
                       {tCommon('privacyPolicy')}
                     </Link>
                   </p>

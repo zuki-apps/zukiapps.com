@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -55,31 +56,31 @@ export default async function ToldyaSupportPage({
 
   const quickLinks = [
     {
-      href: `/${locale}/toldya/privacy`,
+      href: `${localePrefix(locale)}/toldya/privacy`,
       icon: Shield,
       title: t('quickLinks.privacy.title'),
       description: t('quickLinks.privacy.description'),
     },
     {
-      href: `/${locale}/toldya/terms`,
+      href: `${localePrefix(locale)}/toldya/terms`,
       icon: FileText,
       title: t('quickLinks.terms.title'),
       description: t('quickLinks.terms.description'),
     },
     {
-      href: `/${locale}/toldya/community`,
+      href: `${localePrefix(locale)}/toldya/community`,
       icon: BookOpen,
       title: t('quickLinks.community.title'),
       description: t('quickLinks.community.description'),
     },
     {
-      href: `/${locale}/toldya/delete-account`,
+      href: `${localePrefix(locale)}/toldya/delete-account`,
       icon: UserX,
       title: t('quickLinks.deleteAccount.title'),
       description: t('quickLinks.deleteAccount.description'),
     },
     {
-      href: `/${locale}/toldya/child-safety`,
+      href: `${localePrefix(locale)}/toldya/child-safety`,
       icon: Baby,
       title: t('quickLinks.childSafety.title'),
       description: t('quickLinks.childSafety.description'),
@@ -111,7 +112,7 @@ export default async function ToldyaSupportPage({
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-emerald-600">
               <h1 className="text-4xl font-bold text-emerald-700">{tHero('title')}</h1>
               <Link
-                href={`/${locale}/toldya`}
+                href={`${localePrefix(locale)}/toldya`}
                 className="px-4 py-2 border-2 border-emerald-600 bg-white text-emerald-700 rounded-lg hover:bg-emerald-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}

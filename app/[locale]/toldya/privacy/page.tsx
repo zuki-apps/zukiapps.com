@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -90,7 +91,7 @@ export default async function ToldyaPrivacyPage({
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-emerald-600">
               <p className="text-4xl font-bold text-emerald-700">{tApp('title')}</p>
               <Link
-                href={`/${locale}/toldya`}
+                href={`${localePrefix(locale)}/toldya`}
                 className="px-4 py-2 border-2 border-emerald-600 bg-white text-emerald-700 rounded-lg hover:bg-emerald-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
@@ -127,19 +128,19 @@ export default async function ToldyaPrivacyPage({
                 addressLabel={tCommon('address')}
                 contactExtraLinks={[
                   {
-                    href: `/${locale}/toldya/terms`,
+                    href: `${localePrefix(locale)}/toldya/terms`,
                     label: tCommon('termsOfService'),
                   },
                   {
-                    href: `/${locale}/toldya/community`,
+                    href: `${localePrefix(locale)}/toldya/community`,
                     label: tLegal('community'),
                   },
                   {
-                    href: `/${locale}/toldya/child-safety`,
+                    href: `${localePrefix(locale)}/toldya/child-safety`,
                     label: tLegal('childSafety'),
                   },
                   {
-                    href: `/${locale}/toldya/delete-account`,
+                    href: `${localePrefix(locale)}/toldya/delete-account`,
                     label: tCommon('deleteAccount'),
                   },
                 ]}

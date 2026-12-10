@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import AppIconFrame from '@/components/AppIconFrame';
@@ -66,7 +67,7 @@ export default async function AppsGrid({ locale }: { locale: string }) {
           return (
             <Link
               key={id}
-              href={`/${locale}/${id}`}
+              href={`${localePrefix(locale)}/${id}`}
               prefetch={false}
               className="group flex flex-col items-center p-6 rounded-2xl shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 border-2 backdrop-blur-md bg-opacity-90 bg-gradient-to-br from-indigo-950/85 to-violet-950/70 border-indigo-500/30 hover:border-amber-400/45"
               aria-label={`${t(TITLE_KEY[id])}`}

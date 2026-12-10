@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -84,7 +85,7 @@ export default async function ZuliCollagePrivacyPage({
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-rose-600">
               <p className="text-4xl font-bold text-rose-700">{brandName}</p>
               <Link
-                href={`/${locale}/zuli-collage`}
+                href={`${localePrefix(locale)}/zuli-collage`}
                 className="px-4 py-2 border-2 border-rose-600 bg-white text-rose-700 rounded-lg hover:bg-rose-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
@@ -108,7 +109,7 @@ export default async function ZuliCollagePrivacyPage({
                 addressLabel={tCommon('address')}
                 contactExtraLinks={[
                   {
-                    href: `/${locale}/zuli-collage/terms`,
+                    href: `${localePrefix(locale)}/zuli-collage/terms`,
                     label: tCommon('termsOfService'),
                   },
                 ]}

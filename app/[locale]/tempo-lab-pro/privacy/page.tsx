@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -67,7 +68,7 @@ export default async function TempoLabProPrivacyPage({
               <p className="text-4xl font-bold text-violet-600">TempoLab Pro</p>
               <div className="flex gap-2">
                 <Link
-                  href={`/${locale}/tempo-lab-pro`}
+                  href={`${localePrefix(locale)}/tempo-lab-pro`}
                   className="px-4 py-2 border-2 border-violet-600 bg-white text-violet-600 rounded-lg hover:bg-violet-600 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
@@ -151,7 +152,7 @@ export default async function TempoLabProPrivacyPage({
                   </p>
                   <p className="text-gray-700 text-sm">
                     <Link
-                      href={`/${locale}/tempo-lab-pro/terms`}
+                      href={`${localePrefix(locale)}/tempo-lab-pro/terms`}
                       className="text-violet-600 hover:underline"
                     >
                       {locale === 'he' || locale === 'ar' ? 'קרא את תנאי השימוש' : 'Read the Terms of Service'}

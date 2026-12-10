@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix, localePath } from '@/lib/localePath';
 
 import Link from 'next/link';
 import Image from 'next/image';
@@ -28,13 +29,13 @@ export default function TempoLabProPage() {
 
         <div className="max-w-7xl mx-auto px-4 pt-4 flex items-center justify-between relative z-0">
           <Link
-            href={`/${locale}`}
+            href={localePath(locale)}
             className="inline-flex items-center gap-2 text-violet-400 hover:text-violet-300 font-medium transition-colors"
           >
             <ArrowLeft className="w-5 h-5" />
             {t('back')}
           </Link>
-          <Link href={`/${locale}`} className="flex items-center">
+          <Link href={localePath(locale)} className="flex items-center">
             <Logo size="sm" />
           </Link>
         </div>
@@ -70,14 +71,14 @@ export default function TempoLabProPage() {
             </p>
             <div className="flex justify-center gap-4 text-sm">
               <Link
-                href={`/${locale}/tempo-lab-pro/privacy`}
+                href={`${localePrefix(locale)}/tempo-lab-pro/privacy`}
                 className="text-violet-400 hover:text-violet-300 underline transition-colors"
               >
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/tempo-lab-pro/terms`}
+                href={`${localePrefix(locale)}/tempo-lab-pro/terms`}
                 className="text-violet-400 hover:text-violet-300 underline transition-colors"
               >
                 {tCommon('termsOfService')}
@@ -200,7 +201,7 @@ export default function TempoLabProPage() {
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <Link
-                href={`/${locale}/tempo-lab-pro/support`}
+                href={`${localePrefix(locale)}/tempo-lab-pro/support`}
                 className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-violet-500/50 transition-all flex items-center gap-4 group border-2 border-violet-600/30 backdrop-blur-sm bg-opacity-90 ${locale === 'he' ? 'flex-row-reverse' : ''}`}
               >
                 <div className="bg-violet-600/30 p-3 rounded-lg group-hover:bg-violet-600/50 border border-violet-500/50 transition-colors">
@@ -232,21 +233,21 @@ export default function TempoLabProPage() {
             </p>
             <div className="flex justify-center gap-4 mt-4 text-sm">
               <Link
-                href={`/${locale}/tempo-lab-pro/support`}
+                href={`${localePrefix(locale)}/tempo-lab-pro/support`}
                 className="text-gray-400 hover:text-violet-400 transition-colors"
               >
                 {tCommon('support')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/tempo-lab-pro/privacy`}
+                href={`${localePrefix(locale)}/tempo-lab-pro/privacy`}
                 className="text-gray-400 hover:text-violet-400 transition-colors"
               >
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/tempo-lab-pro/terms`}
+                href={`${localePrefix(locale)}/tempo-lab-pro/terms`}
                 className="text-gray-400 hover:text-violet-400 transition-colors"
               >
                 {tCommon('termsOfService')}

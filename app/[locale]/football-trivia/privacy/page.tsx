@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -48,7 +49,7 @@ export default async function FootballTriviaPrivacyPage({ params }: { params: Pr
           <div className="bg-slate-50 rounded-2xl shadow-xl p-8 md:p-12">
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-blue-700">
               <p className="text-4xl font-bold text-blue-700">{tApp('hero.title')}</p>
-              <Link href={`/${locale}/football-trivia`} className="px-4 py-2 border-2 border-blue-700 bg-white text-blue-700 rounded-lg hover:bg-blue-700 hover:text-white transition-colors text-sm">
+              <Link href={`${localePrefix(locale)}/football-trivia`} className="px-4 py-2 border-2 border-blue-700 bg-white text-blue-700 rounded-lg hover:bg-blue-700 hover:text-white transition-colors text-sm">
                 {tCommon('back')}
               </Link>
             </div>
@@ -68,7 +69,7 @@ export default async function FootballTriviaPrivacyPage({ params }: { params: Pr
                   <p className="text-gray-700 mb-2"><strong>{tCommon('email')}:</strong> <a href={`mailto:${t('section8.email')}`} className="text-blue-700 hover:underline">{t('section8.email')}</a></p>
                   <p className="text-gray-700 mb-4"><strong>{tCommon('address')}:</strong> {t('section8.address')}</p>
                   <p className="text-gray-700 text-sm">
-                    <Link href={`/${locale}/football-trivia/terms`} className="text-blue-700 hover:underline">
+                    <Link href={`${localePrefix(locale)}/football-trivia/terms`} className="text-blue-700 hover:underline">
                       {locale === 'he' || locale === 'ar' ? 'קרא את תנאי השימוש' : 'Read the Terms of Service'}
                     </Link>
                   </p>

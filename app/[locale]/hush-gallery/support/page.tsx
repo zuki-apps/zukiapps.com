@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -90,7 +91,7 @@ export default async function SupportPage({
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-purple-600">
               <p className="text-4xl font-bold text-purple-600">{tHero('title')}</p>
               <Link
-                href={`/${locale}/hush-gallery`}
+                href={`${localePrefix(locale)}/hush-gallery`}
                 className="px-4 py-2 border-2 border-purple-600 bg-white text-purple-600 rounded-lg hover:bg-purple-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
@@ -104,7 +105,7 @@ export default async function SupportPage({
 
               <section className="mb-8">
                 <Link
-                  href={`/${locale}/hush-gallery#manual`}
+                  href={`${localePrefix(locale)}/hush-gallery#manual`}
                   className="inline-flex items-center gap-2 text-purple-600 hover:text-purple-800 font-semibold text-sm"
                 >
                   {locale === 'he' || locale === 'ar' ? 'מדריך משתמש מלא בעמוד האפליקציה' : 'Full user manual on the app page'}
@@ -132,7 +133,7 @@ export default async function SupportPage({
                 <h2 className="text-2xl font-bold text-purple-600 mb-4">{t('quickLinks.title')}</h2>
                 <div className="grid md:grid-cols-2 gap-4">
                   <Link
-                    href={`/${locale}/hush-gallery/privacy`}
+                    href={`${localePrefix(locale)}/hush-gallery/privacy`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">
@@ -144,7 +145,7 @@ export default async function SupportPage({
                     </div>
                   </Link>
                   <Link
-                    href={`/${locale}/hush-gallery/terms`}
+                    href={`${localePrefix(locale)}/hush-gallery/terms`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">
@@ -156,7 +157,7 @@ export default async function SupportPage({
                     </div>
                   </Link>
                   <Link
-                    href={`/${locale}/hush-gallery/delete-account`}
+                    href={`${localePrefix(locale)}/hush-gallery/delete-account`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">

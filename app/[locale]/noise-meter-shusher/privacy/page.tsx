@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -77,7 +78,7 @@ export default async function NoiseMeterShusherPrivacyPage({
               <p className="text-4xl font-bold text-violet-600">{tApp('title')}</p>
               <div className="flex gap-2">
                 <Link
-                  href={`/${locale}/noise-meter-shusher`}
+                  href={`${localePrefix(locale)}/noise-meter-shusher`}
                   className="px-4 py-2 border-2 border-violet-600 bg-white text-violet-600 rounded-lg hover:bg-violet-600 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
@@ -128,7 +129,7 @@ export default async function NoiseMeterShusherPrivacyPage({
                     <strong>{tCommon('address')}:</strong> {t('section8.address')}
                   </p>
                   <p className="text-gray-700 text-sm">
-                    <Link href={`/${locale}/noise-meter-shusher/terms`} className="text-violet-600 hover:underline">
+                    <Link href={`${localePrefix(locale)}/noise-meter-shusher/terms`} className="text-violet-600 hover:underline">
                       {tCommon('termsOfService')}
                     </Link>
                   </p>

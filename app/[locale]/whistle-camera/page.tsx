@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix, localePath } from '@/lib/localePath';
 
 import { useState } from 'react';
 import Link from 'next/link';
@@ -89,13 +90,13 @@ export default function WhistleCameraPage() {
 
         <div className="max-w-7xl mx-auto px-4 pt-4 flex items-center justify-between relative z-0">
           <Link
-            href={`/${locale}`}
+            href={localePath(locale)}
             className="inline-flex items-center gap-2 text-amber-400 hover:text-amber-300 font-medium transition-colors"
           >
             <ArrowLeft className="w-5 h-5" />
             {t('back')}
           </Link>
-          <Link href={`/${locale}`} className="flex items-center">
+          <Link href={localePath(locale)} className="flex items-center">
             <Logo size="sm" />
           </Link>
         </div>
@@ -145,15 +146,15 @@ export default function WhistleCameraPage() {
               logoAlt={t('press.awardLogoAlt')}
             />
             <div className="flex justify-center gap-4 text-sm flex-wrap mb-8">
-              <Link href={`/${locale}/whistle-camera/privacy`} className="text-amber-400 hover:text-amber-300 underline">
+              <Link href={`${localePrefix(locale)}/whistle-camera/privacy`} className="text-amber-400 hover:text-amber-300 underline">
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/whistle-camera/terms`} className="text-amber-400 hover:text-amber-300 underline">
+              <Link href={`${localePrefix(locale)}/whistle-camera/terms`} className="text-amber-400 hover:text-amber-300 underline">
                 {tCommon('termsOfService')}
               </Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/whistle-camera/support`} className="text-amber-400 hover:text-amber-300 underline">
+              <Link href={`${localePrefix(locale)}/whistle-camera/support`} className="text-amber-400 hover:text-amber-300 underline">
                 {tCommon('support')}
               </Link>
             </div>
@@ -364,7 +365,7 @@ export default function WhistleCameraPage() {
             </div>
             <div className="text-center mt-8">
               <Link
-                href={`/${locale}/whistle-camera/support`}
+                href={`${localePrefix(locale)}/whistle-camera/support`}
                 className="inline-flex items-center gap-2 px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white font-semibold rounded-lg transition-colors"
               >
                 {t('faq.viewAllSupport')}
@@ -404,7 +405,7 @@ export default function WhistleCameraPage() {
           <div className="max-w-4xl mx-auto">
             <div className="grid md:grid-cols-1 gap-6 max-w-md mx-auto">
               <Link
-                href={`/${locale}/whistle-camera/support`}
+                href={`${localePrefix(locale)}/whistle-camera/support`}
                 className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 border-2 border-amber-600/30 flex items-center gap-4 group ${locale === 'he' ? 'flex-row-reverse' : ''}`}
               >
                 <div className="bg-amber-600/30 p-3 rounded-lg border border-amber-500/50">
@@ -430,15 +431,15 @@ export default function WhistleCameraPage() {
             <p className="text-gray-400 mb-2">{t('footer.copyright')}</p>
             <p className="text-sm text-gray-400">{t('footer.tagline')}</p>
             <div className="flex justify-center gap-4 mt-4 text-sm">
-              <Link href={`/${locale}/whistle-camera/support`} className="text-gray-400 hover:text-amber-400">
+              <Link href={`${localePrefix(locale)}/whistle-camera/support`} className="text-gray-400 hover:text-amber-400">
                 {tCommon('support')}
               </Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/whistle-camera/privacy`} className="text-gray-400 hover:text-amber-400">
+              <Link href={`${localePrefix(locale)}/whistle-camera/privacy`} className="text-gray-400 hover:text-amber-400">
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/whistle-camera/terms`} className="text-gray-400 hover:text-amber-400">
+              <Link href={`${localePrefix(locale)}/whistle-camera/terms`} className="text-gray-400 hover:text-amber-400">
                 {tCommon('termsOfService')}
               </Link>
             </div>

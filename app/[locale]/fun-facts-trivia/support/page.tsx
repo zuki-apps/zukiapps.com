@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -78,7 +79,7 @@ export default async function FunFactsTriviaSupportPage({
               <p className="text-4xl font-bold text-amber-700">{tHero('title')}</p>
               <div className="flex gap-2">
                 <Link
-                  href={`/${locale}/fun-facts-trivia`}
+                  href={`${localePrefix(locale)}/fun-facts-trivia`}
                   className="px-4 py-2 border-2 border-amber-600 bg-white text-amber-700 rounded-lg hover:bg-amber-600 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
@@ -111,7 +112,7 @@ export default async function FunFactsTriviaSupportPage({
                 <h2 className="text-2xl font-bold text-amber-700 mb-4">{t('quickLinks.title')}</h2>
                 <div className="grid md:grid-cols-2 gap-4">
                   <Link
-                    href={`/${locale}/fun-facts-trivia/privacy`}
+                    href={`${localePrefix(locale)}/fun-facts-trivia/privacy`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">
@@ -123,7 +124,7 @@ export default async function FunFactsTriviaSupportPage({
                     </div>
                   </Link>
                   <Link
-                    href={`/${locale}/fun-facts-trivia/terms`}
+                    href={`${localePrefix(locale)}/fun-facts-trivia/terms`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">

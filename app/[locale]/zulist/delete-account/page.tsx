@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix } from '@/lib/localePath';
 
 import { useTranslations, useLocale } from 'next-intl';
 import Link from 'next/link';
@@ -33,7 +34,7 @@ export default function DeleteAccountPage() {
           <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-blue-600">
             <p className="text-4xl font-bold text-blue-600">{tApp('title')}</p>
             <Link
-              href={`/${locale}/zulist`}
+              href={`${localePrefix(locale)}/zulist`}
               className="px-4 py-2 border-2 border-blue-600 bg-white text-blue-600 rounded-lg hover:bg-blue-600 hover:text-white transition-colors text-sm"
             >
               {tCommon('back')}
@@ -144,10 +145,10 @@ export default function DeleteAccountPage() {
                 📧 {t('contact.email')}: <a href="mailto:zuki.apps.dev@gmail.com" className="text-blue-600 hover:underline">zuki.apps.dev@gmail.com</a>
               </p>
               <p className="text-gray-700 mb-2">
-                🌐 {t('contact.privacy')}: <Link href={`/${locale}/zulist/privacy`} className="text-blue-600 hover:underline">{t('contact.privacyLink')}</Link>
+                🌐 {t('contact.privacy')}: <Link href={`${localePrefix(locale)}/zulist/privacy`} className="text-blue-600 hover:underline">{t('contact.privacyLink')}</Link>
               </p>
               <p className="text-gray-700">
-                📄 {t('contact.terms')}: <Link href={`/${locale}/zulist/terms`} className="text-blue-600 hover:underline">{t('contact.termsLink')}</Link>
+                📄 {t('contact.terms')}: <Link href={`${localePrefix(locale)}/zulist/terms`} className="text-blue-600 hover:underline">{t('contact.termsLink')}</Link>
               </p>
             </section>
           </div>

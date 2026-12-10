@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import CookieSettingsButton from '@/components/CookieSettingsButton';
@@ -22,7 +23,7 @@ export default async function SiteLegalStrip({ locale }: { locale: string }) {
         }`}
       >
         <li>
-          <Link href={`/${locale}/about`} prefetch={false} className={linkClass}>
+          <Link href={`${localePrefix(locale)}/about`} prefetch={false} className={linkClass}>
             {tHome('footer.about')}
           </Link>
         </li>
@@ -30,7 +31,7 @@ export default async function SiteLegalStrip({ locale }: { locale: string }) {
           |
         </li>
         <li>
-          <Link href={`/${locale}/privacy`} prefetch={false} className={linkClass}>
+          <Link href={`${localePrefix(locale)}/privacy`} prefetch={false} className={linkClass}>
             {t('privacyShort')}
           </Link>
         </li>
@@ -38,7 +39,7 @@ export default async function SiteLegalStrip({ locale }: { locale: string }) {
           |
         </li>
         <li>
-          <Link href={`/${locale}/dsa-compliance`} prefetch={false} className={linkClass}>
+          <Link href={`${localePrefix(locale)}/dsa-compliance`} prefetch={false} className={linkClass}>
             {t('dsaCompliance')}
           </Link>
         </li>
@@ -46,7 +47,7 @@ export default async function SiteLegalStrip({ locale }: { locale: string }) {
           |
         </li>
         <li>
-          <Link href={`/${locale}/accessibility`} prefetch={false} className={linkClass}>
+          <Link href={`${localePrefix(locale)}/accessibility`} prefetch={false} className={linkClass}>
             {t('accessibility')}
           </Link>
         </li>

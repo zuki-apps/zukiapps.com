@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 
 /** Persistent control (IL convention): opens the accessibility statement — not an overlay widget. */
@@ -7,7 +8,7 @@ export default async function AccessibilityFab({ locale }: { locale: string }) {
 
   return (
     <a
-      href={`/${locale}/accessibility`}
+      href={`${localePrefix(locale)}/accessibility`}
       className={`fixed z-[90] bottom-4 ${
         isRtl ? 'right-4' : 'left-4'
       } inline-flex items-center gap-2 rounded-full border border-emerald-400/50 bg-indigo-950/95 px-3.5 py-2.5 text-sm font-semibold text-emerald-100 shadow-lg shadow-black/40 backdrop-blur-md hover:bg-indigo-900 hover:border-emerald-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300`}

@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix, localePath } from '@/lib/localePath';
 
 import type { ReactNode } from 'react';
 import Link from 'next/link';
@@ -102,13 +103,13 @@ export default function DreambitLegacyPage() {
 
         <div className="max-w-7xl mx-auto px-4 pt-2 flex items-center justify-between relative z-10">
           <Link
-            href={`/${locale}`}
+            href={localePath(locale)}
             className="inline-flex items-center gap-2 text-amber-300/90 hover:text-amber-200 font-semibold transition-colors"
           >
             <ArrowLeft className="w-5 h-5" />
             {t('nav.backHome')}
           </Link>
-          <Link href={`/${locale}`} className="flex items-center">
+          <Link href={localePath(locale)} className="flex items-center">
             <Logo size="sm" />
           </Link>
         </div>
@@ -178,7 +179,7 @@ export default function DreambitLegacyPage() {
             <p className="text-slate-400 text-sm mb-3">{t('currentApps.body')}</p>
             <p className="text-center">
               <Link
-                href={`/${locale}`}
+                href={localePath(locale)}
                 className="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-violet-600/90 hover:bg-violet-500 text-white text-sm font-semibold transition-colors"
               >
                 {t('currentApps.cta')}
@@ -189,14 +190,14 @@ export default function DreambitLegacyPage() {
           <p className="text-center text-slate-400 text-sm mb-6">{t('legalLinksIntro')}</p>
           <div className="flex flex-wrap justify-center gap-4 mb-12">
             <Link
-              href={`/${locale}/dreambit-legacy/privacy`}
+              href={`${localePrefix(locale)}/dreambit-legacy/privacy`}
               className="text-violet-300 hover:text-violet-200 underline text-sm font-semibold"
             >
               {t('nav.privacy')}
             </Link>
             <span className="text-slate-600">|</span>
             <Link
-              href={`/${locale}/dreambit-legacy/terms`}
+              href={`${localePrefix(locale)}/dreambit-legacy/terms`}
               className="text-violet-300 hover:text-violet-200 underline text-sm font-semibold"
             >
               {t('nav.terms')}

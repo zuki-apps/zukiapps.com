@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -69,7 +70,7 @@ export default async function QuestivoDeleteAccountPage({
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-violet-600">
               <h1 className="text-4xl font-bold text-violet-800">{tApp('title')}</h1>
               <Link
-                href={`/${locale}/questivo`}
+                href={`${localePrefix(locale)}/questivo`}
                 className="px-4 py-2 border-2 border-violet-600 bg-white text-violet-800 rounded-lg hover:bg-violet-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
@@ -149,10 +150,10 @@ export default async function QuestivoDeleteAccountPage({
                   </a>
                 </p>
                 <p className="text-sm flex flex-wrap gap-x-4 gap-y-2">
-                  <Link href={`/${locale}/questivo/privacy`} className="text-violet-700 hover:underline">
+                  <Link href={`${localePrefix(locale)}/questivo/privacy`} className="text-violet-700 hover:underline">
                     {t('contact.privacyLink')}
                   </Link>
-                  <Link href={`/${locale}/questivo/terms`} className="text-violet-700 hover:underline">
+                  <Link href={`${localePrefix(locale)}/questivo/terms`} className="text-violet-700 hover:underline">
                     {t('contact.termsLink')}
                   </Link>
                 </p>

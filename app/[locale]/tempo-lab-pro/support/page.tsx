@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -78,7 +79,7 @@ export default async function TempoLabProSupportPage({
               <p className="text-4xl font-bold text-violet-600">{tHero('title')}</p>
               <div className="flex gap-2">
                 <Link
-                  href={`/${locale}/tempo-lab-pro`}
+                  href={`${localePrefix(locale)}/tempo-lab-pro`}
                   className="px-4 py-2 border-2 border-violet-600 bg-white text-violet-600 rounded-lg hover:bg-violet-600 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
@@ -121,7 +122,7 @@ export default async function TempoLabProSupportPage({
                 </h2>
                 <div className="grid md:grid-cols-2 gap-4">
                   <Link
-                    href={`/${locale}/tempo-lab-pro/privacy`}
+                    href={`${localePrefix(locale)}/tempo-lab-pro/privacy`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">
@@ -137,7 +138,7 @@ export default async function TempoLabProSupportPage({
                     </div>
                   </Link>
                   <Link
-                    href={`/${locale}/tempo-lab-pro/terms`}
+                    href={`${localePrefix(locale)}/tempo-lab-pro/terms`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">

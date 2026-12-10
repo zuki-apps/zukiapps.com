@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -6,6 +7,7 @@ import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import type { Metadata } from 'next';
+import { appShortName } from '@/lib/appShortName';
 
 const STEPS = ['step1', 'step2', 'step3', 'step4', 'step5'] as const;
 const DELETED = ['deleted1', 'deleted2', 'deleted3'] as const;
@@ -51,7 +53,7 @@ export default async function ZtlGuardDeleteAccountPage({
   const tCommon = await getTranslations({ locale, namespace: 'common' });
   const tApp = await getTranslations({ locale, namespace: 'ztlGuard.hero' });
   const rtl = locale === 'he' || locale === 'ar';
-  const brandName = tApp('subtitle');
+  const brandName = appShortName(tApp);
 
   return (
     <>
@@ -73,7 +75,7 @@ export default async function ZtlGuardDeleteAccountPage({
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-orange-600">
               <p className="text-4xl font-bold text-orange-800">ZTLGuard</p>
               <Link
-                href={`/${locale}/ztl-guard`}
+                href={`${localePrefix(locale)}/ztl-guard`}
                 className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-800 rounded-lg hover:bg-orange-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
@@ -137,7 +139,7 @@ export default async function ZtlGuardDeleteAccountPage({
                   </a>
                 </p>
                 <p className="text-gray-700">
-                  <Link href={`/${locale}/ztl-guard/privacy`} className="text-orange-800 underline">
+                  <Link href={`${localePrefix(locale)}/ztl-guard/privacy`} className="text-orange-800 underline">
                     {tCommon('privacyPolicy')}
                   </Link>
                 </p>

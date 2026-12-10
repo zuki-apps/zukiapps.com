@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix, localePath } from '@/lib/localePath';
 
 import { useState } from 'react';
 import Link from 'next/link';
@@ -61,13 +62,13 @@ export default function HushGalleryPage() {
         {/* Header with Logo and Back Button */}
         <div className="max-w-7xl mx-auto px-4 pt-4 flex items-center justify-between relative z-0">
           <Link
-            href={`/${locale}`}
+            href={localePath(locale)}
             className="inline-flex items-center gap-2 text-purple-400 hover:text-purple-300 font-medium transition-colors"
           >
             <ArrowLeft className="w-5 h-5" />
             {t('back')}
           </Link>
-          <Link href={`/${locale}`} className="flex items-center">
+          <Link href={localePath(locale)} className="flex items-center">
             <Logo size="sm" />
           </Link>
         </div>
@@ -111,28 +112,28 @@ export default function HushGalleryPage() {
             />
             <div className="flex justify-center gap-4 text-sm flex-wrap mb-8">
               <Link
-                href={`/${locale}/hush-gallery/privacy`}
+                href={`${localePrefix(locale)}/hush-gallery/privacy`}
                 className="text-purple-400 hover:text-purple-300 underline transition-colors"
               >
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/hush-gallery/terms`}
+                href={`${localePrefix(locale)}/hush-gallery/terms`}
                 className="text-purple-400 hover:text-purple-300 underline transition-colors"
               >
                 {tCommon('termsOfService')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/hush-gallery/support`}
+                href={`${localePrefix(locale)}/hush-gallery/support`}
                 className="text-purple-400 hover:text-purple-300 underline transition-colors"
               >
                 {tCommon('support')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/hush-gallery/delete-account`}
+                href={`${localePrefix(locale)}/hush-gallery/delete-account`}
                 className="text-purple-400 hover:text-purple-300 underline transition-colors"
               >
                 {tCommon('deleteAccount')}
@@ -432,7 +433,7 @@ export default function HushGalleryPage() {
             </div>
             <div className="text-center mt-8">
               <Link
-                href={`/${locale}/hush-gallery/support`}
+                href={`${localePrefix(locale)}/hush-gallery/support`}
                 className="inline-flex items-center gap-2 px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white font-semibold rounded-lg transition-colors"
               >
                 {t('faq.viewAllSupport')}
@@ -646,7 +647,7 @@ export default function HushGalleryPage() {
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <Link
-                href={`/${locale}/hush-gallery/support`}
+                href={`${localePrefix(locale)}/hush-gallery/support`}
                 className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-purple-500/50 transition-all flex items-center gap-4 group border-2 border-purple-600/30 backdrop-blur-sm bg-opacity-90 ${rtl ? 'flex-row-reverse' : ''}`}
               >
                 <div className="bg-purple-600/30 p-3 rounded-lg group-hover:bg-purple-600/50 border border-purple-500/50 transition-colors">
@@ -680,28 +681,28 @@ export default function HushGalleryPage() {
             </p>
             <div className="flex justify-center gap-4 mt-4 text-sm">
               <Link
-                href={`/${locale}/hush-gallery/support`}
+                href={`${localePrefix(locale)}/hush-gallery/support`}
                 className="text-gray-400 hover:text-purple-400 transition-colors"
               >
                 {tCommon('support')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/hush-gallery/privacy`}
+                href={`${localePrefix(locale)}/hush-gallery/privacy`}
                 className="text-gray-400 hover:text-purple-400 transition-colors"
               >
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/hush-gallery/terms`}
+                href={`${localePrefix(locale)}/hush-gallery/terms`}
                 className="text-gray-400 hover:text-purple-400 transition-colors"
               >
                 {tCommon('termsOfService')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/hush-gallery/delete-account`}
+                href={`${localePrefix(locale)}/hush-gallery/delete-account`}
                 className="text-gray-400 hover:text-purple-400 transition-colors"
               >
                 {tCommon('deleteAccount')}

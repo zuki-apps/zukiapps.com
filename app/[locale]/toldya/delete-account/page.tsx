@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -42,7 +43,7 @@ export default async function ToldyaDeleteAccountPage({
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-emerald-600">
               <p className="text-4xl font-bold text-emerald-700">{tApp('title')}</p>
               <Link
-                href={`/${locale}/toldya`}
+                href={`${localePrefix(locale)}/toldya`}
                 className="px-4 py-2 border-2 border-emerald-600 bg-white text-emerald-700 rounded-lg hover:bg-emerald-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
@@ -115,10 +116,10 @@ export default async function ToldyaDeleteAccountPage({
                   </a>
                 </p>
                 <p className="text-sm flex flex-wrap gap-x-4 gap-y-2">
-                  <Link href={`/${locale}/toldya/privacy`} className="text-emerald-600 hover:underline">
+                  <Link href={`${localePrefix(locale)}/toldya/privacy`} className="text-emerald-600 hover:underline">
                     {t('contact.privacyLink')}
                   </Link>
-                  <Link href={`/${locale}/toldya/terms`} className="text-emerald-600 hover:underline">
+                  <Link href={`${localePrefix(locale)}/toldya/terms`} className="text-emerald-600 hover:underline">
                     {t('contact.termsLink')}
                   </Link>
                 </p>

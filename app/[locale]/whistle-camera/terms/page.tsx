@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -76,7 +77,7 @@ export default async function WhistleCameraTermsPage({
               <p className="text-4xl font-bold text-amber-600">Whistle Camera</p>
               <div className="flex gap-2">
                 <Link
-                  href={`/${locale}/whistle-camera`}
+                  href={`${localePrefix(locale)}/whistle-camera`}
                   className="px-4 py-2 border-2 border-amber-600 bg-white text-amber-600 rounded-lg hover:bg-amber-600 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
@@ -148,7 +149,7 @@ export default async function WhistleCameraTermsPage({
                   <p className="text-gray-700 text-sm">
                     {locale === 'he' || locale === 'ar' ? '🔒 ' : '🔒 '}
                     <Link
-                      href={`/${locale}/whistle-camera/privacy`}
+                      href={`${localePrefix(locale)}/whistle-camera/privacy`}
                       className="text-amber-600 hover:underline"
                     >
                       {locale === 'he' || locale === 'ar' ? 'קרא את מדיניות הפרטיות' : 'Read the Privacy Policy'}

@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -68,7 +69,7 @@ export default async function SudokuPuzzleTermsPage({
               <p className="text-4xl font-bold text-teal-600">{tApp('title')}</p>
               <div className="flex gap-2">
                 <Link
-                  href={`/${locale}/sudoku-puzzle`}
+                  href={`${localePrefix(locale)}/sudoku-puzzle`}
                   className="px-4 py-2 border-2 border-teal-600 bg-white text-teal-600 rounded-lg hover:bg-teal-600 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
@@ -139,7 +140,7 @@ export default async function SudokuPuzzleTermsPage({
                   </p>
                   <p className="text-gray-700 text-sm">
                     <Link
-                      href={`/${locale}/sudoku-puzzle/privacy`}
+                      href={`${localePrefix(locale)}/sudoku-puzzle/privacy`}
                       className="text-teal-600 hover:underline"
                     >
                       {locale === 'he' || locale === 'ar' ? 'קרא את מדיניות הפרטיות' : 'Read the Privacy Policy'}

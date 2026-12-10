@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -67,7 +68,7 @@ export default async function DreambitLegacyTermsPage({
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-indigo-400/25">
               <h1 className="text-2xl md:text-3xl font-extrabold text-white">{t('title')}</h1>
               <Link
-                href={`/${locale}/dreambit-legacy`}
+                href={`${localePrefix(locale)}/dreambit-legacy`}
                 className="text-violet-300 hover:text-violet-200 text-sm font-semibold whitespace-nowrap"
               >
                 ← {tRoot('nav.backHome')}
@@ -89,7 +90,7 @@ export default async function DreambitLegacyTermsPage({
               </a>
             </p>
             <p className="mt-6 text-sm text-slate-400">
-              <Link href={`/${locale}/dreambit-legacy/privacy`} className="text-violet-300 hover:underline">
+              <Link href={`${localePrefix(locale)}/dreambit-legacy/privacy`} className="text-violet-300 hover:underline">
                 {tRoot('nav.privacy')}
               </Link>
             </p>

@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -60,7 +61,7 @@ export default async function FootballTriviaSupportPage({ params }: { params: Pr
           <div className="bg-slate-50 rounded-2xl shadow-xl p-8 md:p-12">
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-blue-700">
               <p className="text-4xl font-bold text-blue-700">{tApp('hero.title')}</p>
-              <Link href={`/${locale}/football-trivia`} className="px-4 py-2 border-2 border-blue-700 bg-white text-blue-700 rounded-lg hover:bg-blue-700 hover:text-white transition-colors text-sm">
+              <Link href={`${localePrefix(locale)}/football-trivia`} className="px-4 py-2 border-2 border-blue-700 bg-white text-blue-700 rounded-lg hover:bg-blue-700 hover:text-white transition-colors text-sm">
                 {tCommon('back')}
               </Link>
             </div>
@@ -83,7 +84,7 @@ export default async function FootballTriviaSupportPage({ params }: { params: Pr
               <section className="mb-8">
                 <h2 className="text-2xl font-bold text-blue-700 mb-4">{t('quickLinks.title')}</h2>
                 <div className="grid md:grid-cols-2 gap-4">
-                  <Link href={`/${locale}/football-trivia/privacy`} className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200">
+                  <Link href={`${localePrefix(locale)}/football-trivia/privacy`} className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200">
                     <div className="flex items-start gap-3">
                       <Shield className="w-5 h-5 text-blue-700 flex-shrink-0 mt-1" />
                       <div>
@@ -92,7 +93,7 @@ export default async function FootballTriviaSupportPage({ params }: { params: Pr
                       </div>
                     </div>
                   </Link>
-                  <Link href={`/${locale}/football-trivia/terms`} className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200">
+                  <Link href={`${localePrefix(locale)}/football-trivia/terms`} className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200">
                     <div className="flex items-start gap-3">
                       <FileText className="w-5 h-5 text-blue-700 flex-shrink-0 mt-1" />
                       <div>

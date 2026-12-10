@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix, localePath } from '@/lib/localePath';
 
 import Link from 'next/link';
 import Image from 'next/image';
@@ -29,13 +30,13 @@ export default function NoiseMeterShusherPage() {
 
         <div className="max-w-7xl mx-auto px-4 pt-4 flex items-center justify-between relative z-0">
           <Link
-            href={`/${locale}`}
+            href={localePath(locale)}
             className="inline-flex items-center gap-2 text-violet-400 hover:text-violet-300 font-medium transition-colors"
           >
             <ArrowLeft className="w-5 h-5" />
             {t('back')}
           </Link>
-          <Link href={`/${locale}`} className="flex items-center">
+          <Link href={localePath(locale)} className="flex items-center">
             <Logo size="sm" />
           </Link>
         </div>
@@ -69,21 +70,21 @@ export default function NoiseMeterShusherPage() {
             <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">{t('hero.description')}</p>
             <div className="flex justify-center gap-4 text-sm flex-wrap">
               <Link
-                href={`/${locale}/noise-meter-shusher/privacy`}
+                href={`${localePrefix(locale)}/noise-meter-shusher/privacy`}
                 className="text-violet-400 hover:text-violet-300 underline transition-colors"
               >
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/noise-meter-shusher/terms`}
+                href={`${localePrefix(locale)}/noise-meter-shusher/terms`}
                 className="text-violet-400 hover:text-violet-300 underline transition-colors"
               >
                 {tCommon('termsOfService')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/noise-meter-shusher/support`}
+                href={`${localePrefix(locale)}/noise-meter-shusher/support`}
                 className="text-violet-400 hover:text-violet-300 underline transition-colors"
               >
                 {tCommon('support')}
@@ -182,7 +183,7 @@ export default function NoiseMeterShusherPage() {
             <h2 className="text-4xl font-bold text-center mb-12 text-white">{t('links.title')}</h2>
             <div className="grid md:grid-cols-1 gap-6 max-w-xl mx-auto">
               <Link
-                href={`/${locale}/noise-meter-shusher/support`}
+                href={`${localePrefix(locale)}/noise-meter-shusher/support`}
                 className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-violet-500/50 transition-all flex items-center gap-4 group border-2 border-violet-600/30 backdrop-blur-sm bg-opacity-90 ${locale === 'he' || locale === 'ar' ? 'flex-row-reverse' : ''}`}
               >
                 <div className="bg-violet-600/30 p-3 rounded-lg group-hover:bg-violet-600/50 border border-violet-500/50 transition-colors">
@@ -207,21 +208,21 @@ export default function NoiseMeterShusherPage() {
             <p className="text-sm text-gray-400">{t('footer.tagline')}</p>
             <div className="flex justify-center gap-4 mt-4 text-sm flex-wrap">
               <Link
-                href={`/${locale}/noise-meter-shusher/support`}
+                href={`${localePrefix(locale)}/noise-meter-shusher/support`}
                 className="text-gray-400 hover:text-violet-400 transition-colors"
               >
                 {tCommon('support')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/noise-meter-shusher/privacy`}
+                href={`${localePrefix(locale)}/noise-meter-shusher/privacy`}
                 className="text-gray-400 hover:text-violet-400 transition-colors"
               >
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
               <Link
-                href={`/${locale}/noise-meter-shusher/terms`}
+                href={`${localePrefix(locale)}/noise-meter-shusher/terms`}
                 className="text-gray-400 hover:text-violet-400 transition-colors"
               >
                 {tCommon('termsOfService')}

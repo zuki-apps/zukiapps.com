@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -7,6 +8,7 @@ import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import LegalSections from '@/components/LegalSections';
 import type { Metadata } from 'next';
+import { appShortName } from '@/lib/appShortName';
 
 const BODY_SECTIONS = [
   'section1',
@@ -34,7 +36,7 @@ export async function generateMetadata({
   const tHero = await getTranslations({ locale, namespace: 'timeSince' });
 
   return {
-    title: `${t('title')} — ${tHero('hero.subtitle')} | Zuki Apps`,
+    title: `${t('title')} — ${appShortName(tHero, 'hero.')} | Zuki Apps`,
     description: t('metaDescription'),
     robots: { index: true, follow: true },
     alternates: {
@@ -59,7 +61,7 @@ export default async function TimeSinceTermsPage({
   const tCommon = await getTranslations({ locale, namespace: 'common' });
   const tApp = await getTranslations({ locale, namespace: 'timeSince.hero' });
   const rtl = locale === 'he' || locale === 'ar';
-  const brandName = tApp('subtitle');
+  const brandName = appShortName(tApp);
 
   return (
     <>
@@ -81,7 +83,7 @@ export default async function TimeSinceTermsPage({
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-orange-600">
               <p className="text-4xl font-bold text-orange-700">{brandName}</p>
               <Link
-                href={`/${locale}/timesince`}
+                href={`${localePrefix(locale)}/timesince`}
                 className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-700 rounded-lg hover:bg-orange-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
@@ -105,7 +107,7 @@ export default async function TimeSinceTermsPage({
                 addressLabel={tCommon('address')}
                 contactExtraLinks={[
                   {
-                    href: `/${locale}/timesince/privacy`,
+                    href: `${localePrefix(locale)}/timesince/privacy`,
                     label: tCommon('privacyPolicy'),
                   },
                 ]}

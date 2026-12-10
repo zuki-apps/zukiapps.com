@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -77,7 +78,7 @@ export default async function HushGalleryPrivacyPage({
               <p className="text-4xl font-bold text-purple-600">Hush Gallery</p>
               <div className="flex gap-2">
                 <Link
-                  href={`/${locale}/hush-gallery`}
+                  href={`${localePrefix(locale)}/hush-gallery`}
                   className="px-4 py-2 border-2 border-purple-600 bg-white text-purple-600 rounded-lg hover:bg-purple-600 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
@@ -171,7 +172,7 @@ export default async function HushGalleryPrivacyPage({
                   <p className="text-gray-700 text-sm">
                     {locale === 'he' || locale === 'ar' ? '📄 ' : '📄 '}
                     <Link
-                      href={`/${locale}/hush-gallery/terms`}
+                      href={`${localePrefix(locale)}/hush-gallery/terms`}
                       className="text-purple-600 hover:underline"
                     >
                       {locale === 'he' || locale === 'ar' ? 'קרא את תנאי השימוש' : 'Read the Terms of Service'}

@@ -1,3 +1,4 @@
+import { localePrefix, localePath } from '@/lib/localePath';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -91,7 +92,7 @@ export default async function AboutPage({
         <div className="max-w-3xl mx-auto px-4 py-8 relative z-10">
           <div className="mb-6 flex items-center justify-between gap-4">
             <Link
-              href={`/${locale}`}
+              href={localePath(locale)}
               className={`inline-flex items-center gap-2 text-indigo-300 hover:text-indigo-200 font-medium transition-colors ${isRtl ? 'flex-row-reverse' : ''}`}
             >
               <ArrowLeft className="w-5 h-5" />
@@ -118,7 +119,7 @@ export default async function AboutPage({
                 <p>{tHome('story.p1')}</p>
                 <p>
                   <Link
-                    href={`/${locale}/dreambit-legacy`}
+                    href={`${localePrefix(locale)}/dreambit-legacy`}
                     className="font-semibold text-amber-300 hover:text-amber-200 underline decoration-amber-400/60 underline-offset-4 transition-colors"
                   >
                     {tHome('story.dreambitLegacyLink')}
@@ -149,7 +150,7 @@ export default async function AboutPage({
             <ul className={`list-disc space-y-2 mb-10 text-gray-300 ${isRtl ? 'list-inside' : 'list-inside'}`}>
               {ZUKI_SITE_APPS.map((app) => (
                 <li key={app.path}>
-                  <Link href={`/${locale}${app.path}`} className="text-indigo-300 hover:underline">
+                  <Link href={`${localePrefix(locale)}${app.path}`} className="text-indigo-300 hover:underline">
                     {app.name}
                   </Link>
                   <span className="text-gray-400"> — {app.description}</span>
@@ -162,18 +163,18 @@ export default async function AboutPage({
             <ul className="list-disc list-inside space-y-2 mb-10 text-gray-300">
               {ZUKI_IN_DEVELOPMENT_APPS.map((app) => (
                 <li key={app.path}>
-                  <Link href={`/${locale}${app.path}`} className="text-teal-300 hover:underline">
+                  <Link href={`${localePrefix(locale)}${app.path}`} className="text-teal-300 hover:underline">
                     {app.name}
                   </Link>
                   <span className="text-gray-400"> — {app.description}</span>
                   <span className="text-gray-500">
                     {' '}
                     (
-                    <Link href={`/${locale}${app.path}/privacy`} className="text-teal-400/80 hover:underline">
+                    <Link href={`${localePrefix(locale)}${app.path}/privacy`} className="text-teal-400/80 hover:underline">
                       {tCommon('privacyPolicy')}
                     </Link>
                     {' · '}
-                    <Link href={`/${locale}${app.path}/terms`} className="text-teal-400/80 hover:underline">
+                    <Link href={`${localePrefix(locale)}${app.path}/terms`} className="text-teal-400/80 hover:underline">
                       {tCommon('termsOfService')}
                     </Link>
                     )

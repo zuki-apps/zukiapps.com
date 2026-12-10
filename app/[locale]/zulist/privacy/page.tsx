@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -86,7 +87,7 @@ export default async function PrivacyPolicyPage({
             <p className="text-4xl font-bold text-blue-600">{tApp('title')}</p>
             <div className="flex gap-2">
               <Link
-                href={`/${locale}/zulist`}
+                href={`${localePrefix(locale)}/zulist`}
                 className="px-4 py-2 border-2 border-blue-600 bg-white text-blue-600 rounded-lg hover:bg-blue-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
@@ -115,8 +116,8 @@ export default async function PrivacyPolicyPage({
               emailLabel={tCommon('email')}
               addressLabel={tCommon('address')}
               contactExtraLinks={[
-                { href: `/${locale}/zulist/terms`, label: tCommon('termsOfService') },
-                { href: `/${locale}/zulist/delete-account`, label: tCommon('deleteAccount') },
+                { href: `${localePrefix(locale)}/zulist/terms`, label: tCommon('termsOfService') },
+                { href: `${localePrefix(locale)}/zulist/delete-account`, label: tCommon('deleteAccount') },
               ]}
             />
           </div>

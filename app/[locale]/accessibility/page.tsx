@@ -1,3 +1,4 @@
+import { localePath } from '@/lib/localePath';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -65,7 +66,7 @@ export default async function AccessibilityPage({
         <div className="max-w-3xl mx-auto px-4 py-8 relative z-10">
           <div className="mb-6 flex items-center justify-between gap-4">
             <Link
-              href={`/${locale}`}
+              href={localePath(locale)}
               className={`inline-flex items-center gap-2 text-indigo-300 hover:text-indigo-200 font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 ${isRtl ? 'flex-row-reverse' : ''}`}
             >
               <ArrowLeft className="w-5 h-5" aria-hidden />

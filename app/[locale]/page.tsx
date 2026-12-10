@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import Link from 'next/link';
 import Image from 'next/image';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
@@ -74,7 +75,7 @@ export default async function Home({
                 {t('aboutTeaser.body')}
               </p>
               <Link
-                href={`/${locale}/about`}
+                href={`${localePrefix(locale)}/about`}
                 prefetch={false}
                 className="inline-flex items-center gap-1 text-indigo-300 hover:text-indigo-200 font-semibold text-sm transition-colors"
               >
@@ -257,7 +258,7 @@ export default async function Home({
             </p>
             <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm">
               <Link
-                href={`/${locale}/dreambit-legacy`}
+                href={`${localePrefix(locale)}/dreambit-legacy`}
                 prefetch={false}
                 className="text-gray-400 hover:text-amber-300 transition-colors"
               >
@@ -283,7 +284,7 @@ export default async function Home({
               </a>
               <span className="text-slate-600 hidden sm:inline">|</span>
               <Link
-                href={`/${locale}/about`}
+                href={`${localePrefix(locale)}/about`}
                 prefetch={false}
                 className="text-gray-400 hover:text-indigo-300 transition-colors"
               >
@@ -291,7 +292,7 @@ export default async function Home({
               </Link>
               <span className="text-slate-600 hidden sm:inline">|</span>
               <Link
-                href={`/${locale}/dsa-compliance`}
+                href={`${localePrefix(locale)}/dsa-compliance`}
                 prefetch={false}
                 className="text-gray-400 hover:text-blue-400 transition-colors"
               >
@@ -299,7 +300,7 @@ export default async function Home({
               </Link>
               <span className="text-slate-600 hidden sm:inline">|</span>
               <Link
-                href={`/${locale}/accessibility`}
+                href={`${localePrefix(locale)}/accessibility`}
                 prefetch={false}
                 className="text-indigo-100 hover:text-emerald-300 transition-colors font-medium"
               >

@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix } from '@/lib/localePath';
 
 import { useState } from 'react';
 import dynamic from 'next/dynamic';
@@ -568,7 +569,7 @@ export default function ProductMarketingSections({
             {hasSupportPage && (
               <div className="text-center mt-8">
                 <Link
-                  href={`/${locale}/${slug}/support`}
+                  href={`${localePrefix(locale)}/${slug}/support`}
                   className={`inline-flex items-center gap-2 px-6 py-3 ${a.cta} ${a.ctaHover} text-white font-semibold rounded-lg transition-colors`}
                 >
                   {t('faq.viewAllSupport')}

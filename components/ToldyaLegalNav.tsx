@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 
@@ -35,7 +36,7 @@ export default async function ToldyaLegalNav({ locale, current }: ToldyaLegalNav
       <nav className="flex flex-wrap gap-x-4 gap-y-2 text-sm mb-4" aria-label={tLinks('navTitle')}>
         {NAV_ITEMS.map((item) => {
           const isCurrent = current === item.key;
-          const href = `/${locale}${item.path}`;
+          const href = `${localePrefix(locale)}${item.path}`;
           const displayLabel =
             item.key === 'product' ? tLinks('productPage') : tLegal(item.labelKey!);
 

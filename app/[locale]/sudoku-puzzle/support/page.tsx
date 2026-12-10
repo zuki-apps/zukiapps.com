@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -78,7 +79,7 @@ export default async function SudokuPuzzleSupportPage({
               <p className="text-4xl font-bold text-teal-600">{tHero('title')}</p>
               <div className="flex gap-2">
                 <Link
-                  href={`/${locale}/sudoku-puzzle`}
+                  href={`${localePrefix(locale)}/sudoku-puzzle`}
                   className="px-4 py-2 border-2 border-teal-600 bg-white text-teal-600 rounded-lg hover:bg-teal-600 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
@@ -121,7 +122,7 @@ export default async function SudokuPuzzleSupportPage({
                 </h2>
                 <div className="grid md:grid-cols-2 gap-4">
                   <Link
-                    href={`/${locale}/sudoku-puzzle/privacy`}
+                    href={`${localePrefix(locale)}/sudoku-puzzle/privacy`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">
@@ -137,7 +138,7 @@ export default async function SudokuPuzzleSupportPage({
                     </div>
                   </Link>
                   <Link
-                    href={`/${locale}/sudoku-puzzle/terms`}
+                    href={`${localePrefix(locale)}/sudoku-puzzle/terms`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">

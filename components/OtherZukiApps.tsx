@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix, localePath } from '@/lib/localePath';
 
 import Link from 'next/link';
 import { useTranslations, useLocale } from 'next-intl';
@@ -61,7 +62,7 @@ export default function OtherZukiApps({ currentAppId, limit = 4 }: OtherZukiApps
           {others.map((id) => (
             <Link
               key={id}
-              href={`/${locale}/${id}`}
+              href={`${localePrefix(locale)}/${id}`}
               className="flex flex-col items-center gap-3 p-4 rounded-xl bg-white/5 border border-white/10 hover:border-white/25 hover:bg-white/10 transition-colors"
               aria-label={tHome(TITLE_KEY[id])}
             >
@@ -93,7 +94,7 @@ export default function OtherZukiApps({ currentAppId, limit = 4 }: OtherZukiApps
           ))}
         </div>
         <p className="text-center mt-6">
-          <Link href={`/${locale}`} className="text-indigo-300 hover:text-indigo-200 underline text-sm">
+          <Link href={localePath(locale)} className="text-indigo-300 hover:text-indigo-200 underline text-sm">
             {tCommon('otherZukiApps.viewAll')}
           </Link>
         </p>

@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix } from '@/lib/localePath';
 
 import { useState, useRef, useEffect, useCallback, useMemo } from 'react';
 import Link from 'next/link';
@@ -81,7 +82,7 @@ export default function AppsCarousel() {
       descriptionKey: 'zulist.description',
       featuresKey: 'zulist.features',
       learnMoreKey: 'zulist.learnMore',
-      link: `/${locale}/zulist`,
+      link: `${localePrefix(locale)}/zulist`,
       isComingSoon: false,
       monsters: ['zuli-04.webp', 'zuli-15.webp'],
     },
@@ -95,7 +96,7 @@ export default function AppsCarousel() {
       descriptionKey: 'hushGallery.description',
       featuresKey: 'hushGallery.features',
       learnMoreKey: 'hushGallery.learnMore',
-      link: `/${locale}/hush-gallery`,
+      link: `${localePrefix(locale)}/hush-gallery`,
       isComingSoon: false,
     },
     'whistle-camera': {
@@ -108,7 +109,7 @@ export default function AppsCarousel() {
       descriptionKey: 'whistleCamera.description',
       featuresKey: 'whistleCamera.features',
       learnMoreKey: 'whistleCamera.learnMore',
-      link: `/${locale}/whistle-camera`,
+      link: `${localePrefix(locale)}/whistle-camera`,
       isComingSoon: false,
     },
     'geo-calc': {
@@ -121,7 +122,7 @@ export default function AppsCarousel() {
       descriptionKey: 'geoCalc.description',
       featuresKey: 'geoCalc.features',
       learnMoreKey: 'geoCalc.learnMore',
-      link: `/${locale}/geo-calc`,
+      link: `${localePrefix(locale)}/geo-calc`,
       isComingSoon: false,
     },
     'power-interval-timer': {
@@ -133,7 +134,7 @@ export default function AppsCarousel() {
       descriptionKey: 'powerIntervalTimer.description',
       featuresKey: 'powerIntervalTimer.features',
       learnMoreKey: 'powerIntervalTimer.learnMore',
-      link: `/${locale}/power-interval-timer`,
+      link: `${localePrefix(locale)}/power-interval-timer`,
       isComingSoon: false,
     },
     'bit-scope': {
@@ -145,7 +146,7 @@ export default function AppsCarousel() {
       descriptionKey: 'bitScope.description',
       featuresKey: 'bitScope.features',
       learnMoreKey: 'bitScope.learnMore',
-      link: `/${locale}/bit-scope`,
+      link: `${localePrefix(locale)}/bit-scope`,
       isComingSoon: false,
     },
     'track-ledger': {
@@ -157,7 +158,7 @@ export default function AppsCarousel() {
       descriptionKey: 'trackLedger.description',
       featuresKey: 'trackLedger.features',
       learnMoreKey: 'trackLedger.learnMore',
-      link: `/${locale}/track-ledger`,
+      link: `${localePrefix(locale)}/track-ledger`,
       isComingSoon: false,
     },
     'noise-meter-shusher': {
@@ -169,7 +170,7 @@ export default function AppsCarousel() {
       descriptionKey: 'noiseMeterShusher.description',
       featuresKey: 'noiseMeterShusher.features',
       learnMoreKey: 'noiseMeterShusher.learnMore',
-      link: `/${locale}/noise-meter-shusher`,
+      link: `${localePrefix(locale)}/noise-meter-shusher`,
       isComingSoon: false,
     },
     'paratrooper-blitz': {
@@ -181,7 +182,7 @@ export default function AppsCarousel() {
       descriptionKey: 'paratrooperBlitz.description',
       featuresKey: 'paratrooperBlitz.features',
       learnMoreKey: 'paratrooperBlitz.learnMore',
-      link: `/${locale}/paratrooper-blitz`,
+      link: `${localePrefix(locale)}/paratrooper-blitz`,
       isComingSoon: false,
     },
     'sudoku-puzzle': {
@@ -193,7 +194,7 @@ export default function AppsCarousel() {
       descriptionKey: 'sudokuPuzzle.description',
       featuresKey: 'sudokuPuzzle.features',
       learnMoreKey: 'sudokuPuzzle.learnMore',
-      link: `/${locale}/sudoku-puzzle`,
+      link: `${localePrefix(locale)}/sudoku-puzzle`,
       isComingSoon: false,
     },
     'tempo-lab-pro': {
@@ -205,7 +206,7 @@ export default function AppsCarousel() {
       descriptionKey: 'tempoLabPro.description',
       featuresKey: 'tempoLabPro.features',
       learnMoreKey: 'tempoLabPro.learnMore',
-      link: `/${locale}/tempo-lab-pro`,
+      link: `${localePrefix(locale)}/tempo-lab-pro`,
       isComingSoon: false,
     },
     'football-trivia': {
@@ -217,7 +218,7 @@ export default function AppsCarousel() {
       descriptionKey: 'footballTrivia.description',
       featuresKey: 'footballTrivia.features',
       learnMoreKey: 'footballTrivia.learnMore',
-      link: `/${locale}/football-trivia`,
+      link: `${localePrefix(locale)}/football-trivia`,
       isComingSoon: false,
     },
     'fun-facts-trivia': {
@@ -229,7 +230,7 @@ export default function AppsCarousel() {
       descriptionKey: 'funFactsTrivia.description',
       featuresKey: 'funFactsTrivia.features',
       learnMoreKey: 'funFactsTrivia.learnMore',
-      link: `/${locale}/fun-facts-trivia`,
+      link: `${localePrefix(locale)}/fun-facts-trivia`,
       isComingSoon: false,
     },
     'zuli-collage': {
@@ -241,7 +242,7 @@ export default function AppsCarousel() {
       descriptionKey: 'zuliCollage.description',
       featuresKey: 'zuliCollage.features',
       learnMoreKey: 'zuliCollage.learnMore',
-      link: `/${locale}/zuli-collage`,
+      link: `${localePrefix(locale)}/zuli-collage`,
       isComingSoon: false,
     },
     timesince: {
@@ -254,7 +255,7 @@ export default function AppsCarousel() {
       descriptionKey: 'timeSince.description',
       featuresKey: 'timeSince.features',
       learnMoreKey: 'timeSince.learnMore',
-      link: `/${locale}/timesince`,
+      link: `${localePrefix(locale)}/timesince`,
       isComingSoon: false,
     },
     toldya: {
@@ -266,7 +267,7 @@ export default function AppsCarousel() {
       descriptionKey: 'toldya.description',
       featuresKey: 'toldya.features',
       learnMoreKey: 'toldya.learnMore',
-      link: `/${locale}/toldya`,
+      link: `${localePrefix(locale)}/toldya`,
       isComingSoon: false,
     },
     eventtick: {
@@ -279,7 +280,7 @@ export default function AppsCarousel() {
       descriptionKey: 'eventTick.description',
       featuresKey: 'eventTick.features',
       learnMoreKey: 'eventTick.learnMore',
-      link: `/${locale}/eventtick`,
+      link: `${localePrefix(locale)}/eventtick`,
       isComingSoon: false,
     },
     'tally-nudge': {
@@ -292,7 +293,7 @@ export default function AppsCarousel() {
       descriptionKey: 'tallyNudge.description',
       featuresKey: 'tallyNudge.features',
       learnMoreKey: 'tallyNudge.learnMore',
-      link: `/${locale}/tally-nudge`,
+      link: `${localePrefix(locale)}/tally-nudge`,
       isComingSoon: false,
     },
     blockiva: {
@@ -305,7 +306,7 @@ export default function AppsCarousel() {
       descriptionKey: 'blockiva.description',
       featuresKey: 'blockiva.features',
       learnMoreKey: 'blockiva.learnMore',
-      link: `/${locale}/blockiva`,
+      link: `${localePrefix(locale)}/blockiva`,
       isComingSoon: false,
     },
     'photo-stamp': {
@@ -318,7 +319,7 @@ export default function AppsCarousel() {
       descriptionKey: 'photoStamp.description',
       featuresKey: 'photoStamp.features',
       learnMoreKey: 'photoStamp.learnMore',
-      link: `/${locale}/photo-stamp`,
+      link: `${localePrefix(locale)}/photo-stamp`,
       isComingSoon: false,
     },
     'contacts-toolbox': {
@@ -331,7 +332,7 @@ export default function AppsCarousel() {
       descriptionKey: 'contactsToolbox.description',
       featuresKey: 'contactsToolbox.features',
       learnMoreKey: 'contactsToolbox.learnMore',
-      link: `/${locale}/contacts-toolbox`,
+      link: `${localePrefix(locale)}/contacts-toolbox`,
       isComingSoon: false,
     },
     'coloring-my-photo': {
@@ -344,7 +345,7 @@ export default function AppsCarousel() {
       descriptionKey: 'coloringMyPhoto.description',
       featuresKey: 'coloringMyPhoto.features',
       learnMoreKey: 'coloringMyPhoto.learnMore',
-      link: `/${locale}/coloring-my-photo`,
+      link: `${localePrefix(locale)}/coloring-my-photo`,
       isComingSoon: false,
     },
     'ztl-guard': {
@@ -357,7 +358,7 @@ export default function AppsCarousel() {
       descriptionKey: 'ztlGuard.description',
       featuresKey: 'ztlGuard.features',
       learnMoreKey: 'ztlGuard.learnMore',
-      link: `/${locale}/ztl-guard`,
+      link: `${localePrefix(locale)}/ztl-guard`,
       isComingSoon: false,
     },
     questivo: {
@@ -370,7 +371,7 @@ export default function AppsCarousel() {
       descriptionKey: 'questivo.description',
       featuresKey: 'questivo.features',
       learnMoreKey: 'questivo.learnMore',
-      link: `/${locale}/questivo`,
+      link: `${localePrefix(locale)}/questivo`,
       isComingSoon: false,
     },
     drawingpilot: {
@@ -383,7 +384,7 @@ export default function AppsCarousel() {
       descriptionKey: 'drawingPilot.description',
       featuresKey: 'drawingPilot.features',
       learnMoreKey: 'drawingPilot.learnMore',
-      link: `/${locale}/drawingpilot`,
+      link: `${localePrefix(locale)}/drawingpilot`,
       isComingSoon: false,
     },
     trickyrooms: {
@@ -396,7 +397,7 @@ export default function AppsCarousel() {
       descriptionKey: 'trickyRooms.description',
       featuresKey: 'trickyRooms.features',
       learnMoreKey: 'trickyRooms.learnMore',
-      link: `/${locale}/trickyrooms`,
+      link: `${localePrefix(locale)}/trickyrooms`,
       isComingSoon: false,
     },
     }),
@@ -654,7 +655,7 @@ export default function AppsCarousel() {
                 ) : (
                   <div className="text-center">
                     <Link
-                      href={app.link || `/${locale}/${app.id}`}
+                      href={app.link || `${localePrefix(locale)}/${app.id}`}
                       className="inline-block bg-gradient-to-r from-blue-500 via-blue-600 to-blue-700 text-white px-8 py-4 rounded-xl font-extrabold text-lg hover:from-blue-400 hover:via-blue-500 hover:to-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-400 focus:ring-offset-2 focus:ring-offset-indigo-950 transition-all shadow-xl hover:shadow-2xl hover:shadow-blue-500/50 hover:scale-105 active:scale-95 border-2 border-blue-400"
                       aria-label={`${t(app.learnMoreKey)} - ${t(app.titleKey)}`}
                     >

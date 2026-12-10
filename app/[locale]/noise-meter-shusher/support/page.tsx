@@ -1,3 +1,4 @@
+import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -78,7 +79,7 @@ export default async function NoiseMeterShusherSupportPage({
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-violet-600">
               <h1 className="text-4xl font-bold text-violet-600">{tHero('title')}</h1>
               <Link
-                href={`/${locale}/noise-meter-shusher`}
+                href={`${localePrefix(locale)}/noise-meter-shusher`}
                 className="px-4 py-2 border-2 border-violet-600 bg-white text-violet-600 rounded-lg hover:bg-violet-600 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
@@ -110,7 +111,7 @@ export default async function NoiseMeterShusherSupportPage({
                 <h3 className="text-2xl font-bold text-violet-600 mb-4">{t('quickLinks.title')}</h3>
                 <div className="grid md:grid-cols-2 gap-4">
                   <Link
-                    href={`/${locale}/noise-meter-shusher/privacy`}
+                    href={`${localePrefix(locale)}/noise-meter-shusher/privacy`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">
@@ -122,7 +123,7 @@ export default async function NoiseMeterShusherSupportPage({
                     </div>
                   </Link>
                   <Link
-                    href={`/${locale}/noise-meter-shusher/terms`}
+                    href={`${localePrefix(locale)}/noise-meter-shusher/terms`}
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">

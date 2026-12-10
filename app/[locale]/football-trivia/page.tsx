@@ -1,4 +1,5 @@
 'use client';
+import { localePrefix, localePath } from '@/lib/localePath';
 
 import Link from 'next/link';
 import Image from 'next/image';
@@ -29,13 +30,13 @@ export default function FootballTriviaPage() {
 
         <div className="max-w-7xl mx-auto px-4 pt-4 flex items-center justify-between relative z-0">
           <Link
-            href={`/${locale}`}
+            href={localePath(locale)}
             className="inline-flex items-center gap-2 text-sky-300 hover:text-slate-200 font-medium transition-colors"
           >
             <ArrowLeft className="w-5 h-5" />
             {t('back')}
           </Link>
-          <Link href={`/${locale}`} className="flex items-center">
+          <Link href={localePath(locale)} className="flex items-center">
             <Logo size="sm" />
           </Link>
         </div>
@@ -75,11 +76,11 @@ export default function FootballTriviaPage() {
               </div>
             )}
             <div className="flex justify-center gap-4 text-sm">
-              <Link href={`/${locale}/football-trivia/privacy`} className="text-sky-300 hover:text-slate-200 underline transition-colors">
+              <Link href={`${localePrefix(locale)}/football-trivia/privacy`} className="text-sky-300 hover:text-slate-200 underline transition-colors">
                 {tCommon('privacyPolicy')}
               </Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/football-trivia/terms`} className="text-sky-300 hover:text-slate-200 underline transition-colors">
+              <Link href={`${localePrefix(locale)}/football-trivia/terms`} className="text-sky-300 hover:text-slate-200 underline transition-colors">
                 {tCommon('termsOfService')}
               </Link>
             </div>
@@ -150,11 +151,11 @@ export default function FootballTriviaPage() {
             <p className="text-gray-400 mb-2">{t('footer.copyright')}</p>
             <p className="text-sm text-gray-400">{t('footer.tagline')}</p>
             <div className="flex justify-center gap-4 mt-4 text-sm">
-              <Link href={`/${locale}/football-trivia/support`} className="text-gray-400 hover:text-sky-300 transition-colors">{tCommon('support')}</Link>
+              <Link href={`${localePrefix(locale)}/football-trivia/support`} className="text-gray-400 hover:text-sky-300 transition-colors">{tCommon('support')}</Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/football-trivia/privacy`} className="text-gray-400 hover:text-sky-300 transition-colors">{tCommon('privacyPolicy')}</Link>
+              <Link href={`${localePrefix(locale)}/football-trivia/privacy`} className="text-gray-400 hover:text-sky-300 transition-colors">{tCommon('privacyPolicy')}</Link>
               <span className="text-gray-400">|</span>
-              <Link href={`/${locale}/football-trivia/terms`} className="text-gray-400 hover:text-sky-300 transition-colors">{tCommon('termsOfService')}</Link>
+              <Link href={`${localePrefix(locale)}/football-trivia/terms`} className="text-gray-400 hover:text-sky-300 transition-colors">{tCommon('termsOfService')}</Link>
             </div>
             <div className="mt-4 flex justify-center">
               <a href="https://buymeacoffee.com/sivzuk" target="_blank" rel="noopener noreferrer" className="inline-block hover:opacity-80 transition-opacity" aria-label={tHome('footer.support')}>
