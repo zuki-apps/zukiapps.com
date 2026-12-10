@@ -10,6 +10,7 @@ Zuki Apps is a small independent publisher. This website has no end-user login; 
 - [Robots](https://zukiapps.com/robots.txt): crawler rules
 - [Web manifest](https://zukiapps.com/manifest.json): PWA hints
 - [llms.txt](https://zukiapps.com/llms.txt): this file
+- [llms-full.txt](https://zukiapps.com/llms-full.txt): every published FAQ in one file
 - [ai.txt](https://zukiapps.com/ai.txt): short AI discovery stub
 - [Site facts JSON](https://zukiapps.com/site-facts.json): apps catalog (static; `/api/site-facts` is not served on the static host)
 - [App Store developer](https://apps.apple.com/us/developer/lior-zukman/id1845410217): Lior Zukman (id1845410217)
@@ -39,8 +40,8 @@ Zuki Apps is a small independent publisher. This website has no end-user login; 
 - [TempoLab Pro](https://zukiapps.com/tempo-lab-pro): tempo and pitch practice lab for musicians (also searched as tempolab); Android com.zuki.apps.tempolabpro; iOS id6760204327; [FAQ](https://zukiapps.com/tempo-lab-pro/faq.md)
 - [ZuList](https://zukiapps.com/zulist): shared shopping lists with real-time sync (also typed zuslist); Android com.zuki.apps.zulist; iOS id6753878439; [FAQ](https://zukiapps.com/zulist/faq.md). Delete account: https://zukiapps.com/zulist/delete-account
 - [Zuli Collage](https://zukiapps.com/zuli-collage): photo collage + Zuli Monsters stickers (formerly Collagio; `/collagio` redirects here); Android package `com.zuki.apps.collagio`; iOS id6774583525; [FAQ](https://zukiapps.com/zuli-collage/faq.md)
-- [ToldYa!](https://zukiapps.com/toldya): social predictions (beta); free core + optional Plus/Max; 12 languages; Android com.zuki.apps.toldya; iOS id6756342206; [FAQ](https://zukiapps.com/toldya/faq.md); [privacy](https://zukiapps.com/toldya/privacy); [terms](https://zukiapps.com/toldya/terms)
-- [Time Since](https://zukiapps.com/timesince): streak tracker quit/build modes; Android com.zuki.apps.timesince; iOS id6787023926; [FAQ](https://zukiapps.com/timesince/faq.md)
+- [ToldYa!](https://zukiapps.com/toldya): social predictions app (also searched as toldya); free core + optional Plus/Max; 12 languages; Android com.zuki.apps.toldya; iOS id6756342206; [FAQ](https://zukiapps.com/toldya/faq.md); [privacy](https://zukiapps.com/toldya/privacy); [terms](https://zukiapps.com/toldya/terms)
+- [Time Since](https://zukiapps.com/timesince): streak tracker app (also searched as time since app); quit/build modes; Android com.zuki.apps.timesince; iOS id6787023926; [FAQ](https://zukiapps.com/timesince/faq.md)
 - [GEO Calc](https://zukiapps.com/geo-calc): offline WGS84 coordinate converter (DD, DMS, UTM, MGRS, Vincenty distance); Android com.zuki.apps.geocalc; iOS id6787519144; [FAQ](https://zukiapps.com/geo-calc/faq.md)
 - [EventTick](https://zukiapps.com/eventtick): Lifestyle event countdown and Home Screen widgets (iPhone and Android); 8 styles; Free 3 events + AdMob; Premium `com.zuki.apps.eventtick.premium` $3.99; iOS [id6813929052](https://apps.apple.com/us/app/eventtick-event-countdown/id6813929052); Android [`com.zuki.apps.eventtick`](https://play.google.com/store/apps/details?id=com.zuki.apps.eventtick); [FAQ](https://zukiapps.com/eventtick/faq.md)
 - [TallyNudge](https://zukiapps.com/tally-nudge): tactile tally counter; Free 4 counters + AdMob; Premium `tallynudge_premium` $2.99; widget layouts in 0.9.1 are in-app previews, not Home Screen widgets; iOS [id6814104401](https://apps.apple.com/us/app/tally-nudge/id6814104401); [Google Play](https://play.google.com/store/apps/details?id=com.zuki.apps.tallynudge); Android `com.zuki.apps.tallynudge`; [FAQ](https://zukiapps.com/tally-nudge/faq.md)

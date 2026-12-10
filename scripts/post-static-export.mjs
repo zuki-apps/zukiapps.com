@@ -25,6 +25,7 @@ const require = createRequire(import.meta.url);
 const { getPagesRedirectLines, LOCALES } = require('../lib/legacySlugRedirects.js');
 
 const OUT = 'out';
+const ROOT = join(fileURLToPath(new URL('.', import.meta.url)), '..');
 const localeSet = new Set(LOCALES);
 
 /** Legal / store-compliance segments exported as {segment}/index.html */
@@ -78,6 +79,72 @@ export function dropPrefixedEnglish(outDir = OUT) {
   const enHtml = join(outDir, 'en.html');
   if (existsSync(enHtml)) rmSync(enHtml);
   console.log('post-static-export: removed prefixed /en export');
+}
+
+/** Apps listed in lib/appLocales.ts with a partial locale set. */
+function readLimitedLocaleApps() {
+  const src = readFileSync(join(ROOT, 'lib/appLocales.ts'), 'utf8');
+  /** @type {Record<string, string[]>} */
+  const map = {};
+  for (const match of src.matchAll(/'\/([^']+)': \[([^\]]*)\]/g)) {
+    map[match[1]] = [...match[2].matchAll(/'(\w+)'/g)].map((item) => item[1]);
+  }
+  return map;
+}
+
+/** English-only (or partial) apps: drop other locale HTML so Google is not offered a duplicate. */
+export function dropUntranslatedLocalePages(outDir = OUT) {
+  const limited = readLimitedLocaleApps();
+  let removed = 0;
+  for (const [slug, allowed] of Object.entries(limited)) {
+    for (const locale of LOCALES) {
+      if (locale === 'en' || allowed.includes(locale)) continue;
+      for (const rel of [`${locale}/${slug}`, `${locale}/${slug}.html`]) {
+        const full = join(outDir, rel);
+        if (!existsSync(full)) continue;
+        rmSync(full, { recursive: true, force: true });
+        removed++;
+      }
+    }
+  }
+  console.log(`post-static-export: removed ${removed} untranslated locale exports`);
+}
+
+/** One file of the existing FAQ markdown, for AI crawlers. */
+export function writeLlmsFull(outDir = OUT) {
+  const publicDir = join(ROOT, 'public');
+  const parts = [
+    '# Zuki Apps — full FAQ',
+    '',
+    'Each section is the published FAQ for one app. The HTML page linked inside the FAQ is the canonical page. Do not treat this file as a second set of facts.',
+    '',
+  ];
+  const dirs = readdirSync(publicDir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+    .sort();
+  for (const name of dirs) {
+    const faq = join(publicDir, name, 'faq.md');
+    if (!existsSync(faq)) continue;
+    parts.push(readFileSync(faq, 'utf8').trim(), '', '---', '');
+  }
+  const body = `${parts.join('\n').trim()}\n`;
+  writeFileSync(join(publicDir, 'llms-full.txt'), body);
+  if (existsSync(outDir)) writeFileSync(join(outDir, 'llms-full.txt'), body);
+  console.log('post-static-export: wrote llms-full.txt');
+}
+
+function limitedLocaleRedirectLines() {
+  const lines = ['# Untranslated locale copies of English-only apps'];
+  for (const [slug, allowed] of Object.entries(readLimitedLocaleApps())) {
+    for (const locale of LOCALES) {
+      if (locale === 'en' || allowed.includes(locale)) continue;
+      lines.push(`/${locale}/${slug} /${slug} 301`);
+      lines.push(`/${locale}/${slug}/ /${slug} 301`);
+      lines.push(`/${locale}/${slug}/* /${slug}/:splat 301`);
+    }
+  }
+  return lines;
 }
 
 /** English pages are rendered under /en, then mirrored. Point links at the unprefixed URL. */
@@ -268,6 +335,8 @@ export function writeRedirectsFile(outDir = OUT) {
     '/en/ / 301',
     '/en/* /:splat 301',
     '',
+    ...limitedLocaleRedirectLines(),
+    '',
     '# Legacy app slug redirects',
     ...getPagesRedirectLines(),
     '',
@@ -323,6 +392,8 @@ export function runPostStaticExport(outDir = OUT) {
   dropPrefixedEnglish(outDir);
   rewritePrefixedEnglishLinks(outDir);
   emitExtensionlessHtmlFiles(outDir);
+  dropUntranslatedLocalePages(outDir);
+  writeLlmsFull(outDir);
   removeRscTxtArtifacts(outDir);
   mirrorAasaToWellKnown(outDir);
   writeRedirectsFile(outDir);

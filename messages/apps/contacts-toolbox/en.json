@@ -171,7 +171,7 @@
     "privacy": {
       "title": "Privacy Policy",
       "metaDescription": "Privacy Policy for Contacts Toolbox — Contacts Organizer.",
-      "lastUpdated": "Last updated: September 2026",
+      "lastUpdated": "Last updated: December 2026",
       "intro": "This Privacy Policy explains how Zuki Apps handles information when you use Contacts Toolbox and related pages at zukiapps.com/contacts-toolbox.",
       "section1": {
         "title": "1. Who we are",
@@ -184,10 +184,11 @@
         "items": [
           "Contact records you choose to organize, processed on device (not uploaded to Zuki Apps)",
           "Groups, match suggestions, edit history, and Premium status stored on device",
-          "Advertising identifier and ad performance data via Google AdMob (if you allow tracking on iOS)",
+          "Device identifiers and ad performance data via Google AdMob (on iOS we do not request or use the advertising identifier, IDFA)",
           "Crash and diagnostic data via Firebase Crashlytics",
-          "Feedback and support messages you send",
-          "Purchase records handled by Apple or Google — tokens only, not full card data"
+          "A random anonymous user ID from Firebase Authentication, created only to verify Premium purchases — no name, email, or account",
+          "Purchase receipts or tokens from Apple or Google, sent to our server to verify Premium — never card data",
+          "Feedback and support messages you send"
         ]
       },
       "section3": {
@@ -197,23 +198,23 @@
           "Organize and deduplicate contacts on your device",
           "Operate and improve Contacts Toolbox",
           "Respond to support requests",
-          "Validate in-app purchases"
+          "Verify in-app purchases on our server and detect refunds"
         ],
         "content2": "We do not sell your personal information."
       },
       "section4": {
         "title": "4. Advertising and tracking",
-        "content": "The free version shows Google AdMob ads. On iOS we ask for App Tracking Transparency permission before initializing ads. You can deny tracking; ads may still appear in a non-personalized form.",
+        "content": "The free version shows Google AdMob ads. We do not track you across other companies' apps or websites. On iOS we do not ask for App Tracking Transparency permission and do not use the advertising identifier (IDFA). Where required (EEA, UK, Switzerland), Google's consent form lets you choose how ads are personalized.",
         "content2": "We do not upload your address book to Zuki Apps servers. Premium removes ads."
       },
       "section5": {
         "title": "5. Storage and retention",
         "content": "Contact edits and history remain on device until you uninstall or clear them.",
-        "content2": "Ad and purchase partners retain data under their own policies."
+        "content2": "To verify Premium, our server (Firebase Cloud Functions) checks your purchase with Apple or Google and does not store the receipt. The anonymous user ID stays in Firebase Authentication, and server logs are kept for about 30 days. Ad and purchase partners retain data under their own policies."
       },
       "section6": {
         "title": "6. Third-party services",
-        "content": "Apple App Store, Google Play Billing, Google AdMob, and Firebase (Analytics and Crashlytics) process data under their own policies.",
+        "content": "Apple App Store, Google Play Billing, Google AdMob, and Firebase (Analytics, Crashlytics, Authentication, and Cloud Functions) process data under their own policies.",
         "content2": "We do not sell your personal information or your address book."
       },
       "section7": {

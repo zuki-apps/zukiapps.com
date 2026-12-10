@@ -8,7 +8,7 @@
 
 ## What is Time Since?
 
-Streak tracker for iOS and Android. Live on the [App Store](https://apps.apple.com/il/app/time-since-streak-tracker/id6787023926) and [Google Play](https://play.google.com/store/apps/details?id=com.zuki.apps.timesince). Quit & build modes, goal rings, widgets, share cards.
+Time Since (also searched as time since app) is a streak tracker for iOS and Android. Live on the [App Store](https://apps.apple.com/il/app/time-since-streak-tracker/id6787023926) and [Google Play](https://play.google.com/store/apps/details?id=com.zuki.apps.timesince). Quit and build modes, goal rings, widgets, share cards.
 
 ## Where can I download Time Since?
 

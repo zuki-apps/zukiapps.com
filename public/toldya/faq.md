@@ -7,7 +7,7 @@
 
 ## What is ToldYa!?
 
-ToldYa! is a social predictions app from Zuki Apps. Post your call before it happens, vote in the Arena, build a reputation score, and prove you called it. Core posting, voting, following, and reputation are free. Optional ToldYa! Plus and Max unlock more rooms and fuller stats. Open beta on iOS and Android; no ads; no real-money gambling.
+ToldYa (also searched as toldya) is a social predictions app from Zuki Apps. Post your call before it happens, vote in the Arena, build a reputation score, and prove you called it. Core posting, voting, following, and reputation are free. Optional ToldYa! Plus and Max unlock more rooms and fuller stats. Open beta on iOS and Android; no ads; no real-money gambling.
 
 ## Do I need an invitation code?
 

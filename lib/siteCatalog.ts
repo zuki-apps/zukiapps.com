@@ -13,7 +13,7 @@ export type SiteCatalogEntry = {
 };
 
 export const ZUKI_SITE_APPS: SiteCatalogEntry[] = [
-  { path: '/zulist', name: 'ZuList', description: 'Shopping and shared lists — Flutter, iOS and Android.' },
+  { path: '/zulist', name: 'ZuList', description: 'Shared shopping lists, also searched as ZusList. Free on iPhone and Android.' },
   { path: '/hush-gallery', name: 'Hush Gallery', description: 'Private photo and video gallery with secure storage.' },
   { path: '/whistle-camera', name: 'Whistle Camera', description: 'Hands-free camera app: whistle for selfies, pet photos, and group shots. Practice calibration, offline capture, Pro video. iOS & Android.' },
   { path: '/power-interval-timer', name: 'Power Interval Timer', description: 'Tabata and HIIT interval workout timer.' },
@@ -43,7 +43,7 @@ export const ZUKI_SITE_APPS: SiteCatalogEntry[] = [
     path: '/timesince',
     name: 'Time Since',
     description:
-      'Streak tracker (quit & build modes, goal rings, widgets, share cards). Free on the App Store and Google Play (com.zuki.apps.timesince).',
+      'Time Since is a streak tracker app (quit and build modes). Free on the App Store and Google Play (com.zuki.apps.timesince).',
   },
   {
     path: '/geo-calc',
@@ -54,7 +54,7 @@ export const ZUKI_SITE_APPS: SiteCatalogEntry[] = [
   {
     path: '/toldya',
     name: 'ToldYa!',
-    description: 'Social predictions (open beta): Arena voting, reputation, private rooms. Free, no ads. English & Hebrew. iOS & Android.',
+    description: 'ToldYa is a social predictions app (open beta): Arena voting, reputation, private rooms. Free, no ads. iOS and Android.',
   },
   {
     path: '/eventtick',

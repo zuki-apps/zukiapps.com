@@ -1,0 +1,1668 @@
+# Zuki Apps — full FAQ
+
+Each section is the published FAQ for one app. The HTML page linked inside the FAQ is the canonical page. Do not treat this file as a second set of facts.
+
+# FAQ — Bit Scope - Bit & Number Calculator
+
+Canonical page: https://zukiapps.com/bit-scope
+
+## What is Bit Scope?
+
+Bit Scope is a bit-level calculator and converter for developers. It converts between binary, octal, decimal, and hex; supports IEEE 754 floats; includes bitwise operations; and bundles converters and (with Premium) utilities like CRC and hash.
+
+## Is Bit Scope free?
+
+Yes. The calculator, bitwise tools, converters, history, and learning examples are free. Premium is a one-time purchase that removes ads and unlocks the Utilities tab.
+
+## Is Premium a subscription?
+
+No. Premium is a one-time in-app purchase. Future Premium-only tools are included without a recurring fee.
+
+## Which platforms are supported?
+
+iPhone and iPad (iOS). Android availability follows your Google Play listing. See store links on [zukiapps.com/bit-scope](https://zukiapps.com/bit-scope).
+
+## What languages are supported?
+
+12 base languages with regional variants (e.g. en-US, pt-BR, zh-Hans). Hebrew and Arabic include full RTL layout.
+
+## How do I open the bit canvas?
+
+On the Calculator tab, open the bit grid preview or modal (tap the grid / bit visualization control). Tap any bit to toggle it; values update across all representations.
+
+## What is MSB vs LSB bit order?
+
+MSB lists bits from most significant to least. LSB reverses the visual order. Choose the view that matches your datasheet or protocol diagram.
+
+## What endianness settings do?
+
+Big-endian stores the most significant byte first; little-endian stores the least significant byte first. Bit Scope shows how your integer maps to bytes for each mode.
+
+## Can I use custom bit widths?
+
+Yes. Select a preset (8, 16, 32, 64) or enter a custom width (within app limits) for masks and registers that are not power-of-two aligned.
+
+## How does copy work?
+
+Tap the copy icon on a result card or tool output. Text is copied without extra spaces (e.g. binary groups may be stripped per field). A checkmark confirms success.
+
+## Which tools are free vs Premium?
+
+Free: Base64, color picker, timestamp, value comparator, batch converter—and all calculator features. Premium: CRC, hash, ASCII/Unicode viewer, QR generator, hex dump—and adding utility tools to custom widgets.
+
+## Why does CRC say input is too large?
+
+Very large inputs can exceed safe calculation limits on device. Shorten the input or split the data block. Bit Scope shows a clear message instead of failing silently.
+
+---
+
+# Blockiva – Block Puzzle — FAQ (machine-readable)
+
+> Canonical page: https://zukiapps.com/blockiva/support
+> Product page: https://zukiapps.com/blockiva
+> App Store: https://apps.apple.com/us/app/blockiva-block-puzzle/id6813509536 (id6813509536)
+> Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.blockiva · Android `com.zuki.apps.blockiva`
+> Icon: https://zukiapps.com/images/blockiva-icon.png?v=1
+
+## What is Blockiva – Block Puzzle?
+
+Blockiva is a rotating-rules block puzzle for iOS and Android by Zuki Apps. Place shapes, clear rows and columns, then survive the next rule. Tagline: Place. Clear. Survive the rule. Free on the App Store (id6813509536) and Google Play. Package: `com.zuki.apps.blockiva`.
+
+## Is this Block Blast?
+
+No. Blockiva is its own rotating-rules puzzle. We do not name competitors in ads.
+
+## Do I need an account?
+
+No. Scores and settings stay on your device.
+
+## What are the five rotating rules?
+
+Locked Tiles, Frozen Row, Shadow Blocks, Double Score, and Fake Block. A new rule appears every N turns.
+
+## What difficulties are available?
+
+Chill 10×10 (5 turns), Classic 8×8 (3 turns), Intense 7×7 (2 turns), and Chaos 6×6 (1 turn).
+
+## How do ads work?
+
+Free players may see a menu banner and an interstitial after game over, with a 2-minute cooldown. Remove Ads (`blockiva_remove_ads`) is a one-time purchase. Recommended price USD $2.99.
+
+## How many shuffles do I get?
+
+One shuffle per game on Free. When nothing fits, the run ends. Premium adds extra shuffles and a continue.
+
+## Does Fake Block count toward clears?
+
+No. Fake Block does not count toward clears — do not try to complete a line with it.
+
+## Is Remove Ads a subscription?
+
+No. `blockiva_remove_ads` is a one-time in-app purchase.
+
+## How do I get support?
+
+Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/blockiva/support.
+
+---
+
+# Coloring My Photo — FAQ
+
+App: Coloring My Photo  
+Developer: Zuki Apps  
+Package: com.zuki.apps.coloringmyphoto  
+Platform: iOS (App Store id6789850054) and Android (Google Play)  
+Site: https://zukiapps.com/coloring-my-photo  
+Support: https://zukiapps.com/coloring-my-photo/support  
+App Store: https://apps.apple.com/app/id6789850054  
+Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.coloringmyphoto
+
+---
+
+## What is Coloring My Photo?
+
+Coloring My Photo turns your personal photos into interactive color-by-number pages on iOS and Android. All processing happens on your device. Free on the App Store (id6789850054) and Google Play. Package: com.zuki.apps.coloringmyphoto.
+
+## Does my photo leave the phone?
+
+No. Photos are processed locally to create coloring pages. Zuki Apps does not upload your photos to any server.
+
+## How many colors can I use?
+
+12, 16, 24, or 32 colors. Free goes up to 16 (plus one Premium-quality trial). Premium unlocks 32 colors.
+
+## What is Easy / Medium / Advanced?
+
+How detailed the coloring page is. Easy produces fewer, larger regions. Advanced is a Premium unlock.
+
+## Do I need an account?
+
+No account is required. Preferences and saved projects are stored on your device.
+
+## Can I drop the background?
+
+Yes — subject isolation keeps the person, pet, or object and turns the background into blank paper.
+
+## What does Premium include?
+
+Premium removes ads and the export watermark, unlocks Advanced detail, 32 colors, PDF export, and the subject isolation feature.
+
+## What photos work best?
+
+Photos where the subject fills the frame with even lighting. Pets, portraits, and single objects work well. Busy crowd photos or very dark/flash-split images may produce noisy regions.
+
+## What if processing fails?
+
+Try a clearer photo with good lighting, use Easy detail level, and make sure the image is not extremely small or busy.
+
+## Can I restore Premium?
+
+Yes. Use Restore on the Premium screen with the same Apple ID or Google account you used to purchase.
+
+## Where can I download Coloring My Photo?
+
+Coloring My Photo is free on the App Store (id6789850054) and Google Play (com.zuki.apps.coloringmyphoto).
+
+## How do I share a coloring page?
+
+Save as an image, share a .cmpage file to continue on another device, or export as a PDF with Premium.
+
+## How do I get support?
+
+Email zuki.apps@gmail.com or visit https://zukiapps.com/coloring-my-photo/support.
+
+---
+
+# Contacts Toolbox — FAQ
+
+App: Contacts Toolbox  
+Developer: Zuki Apps  
+Package: com.zuki.apps.contactstoolbox  
+Platform: iOS (App Store id6813645876) and Android (Google Play)  
+Site: https://zukiapps.com/contacts-toolbox  
+Support: https://zukiapps.com/contacts-toolbox/support  
+App Store: https://apps.apple.com/us/app/contacts-toolbox-organizer/id6813645876  
+Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.contactstoolbox
+
+---
+
+## What is Contacts Toolbox?
+
+Contacts Toolbox is a contacts organizer for iOS and Android. It finds duplicates, enables bulk edits, and shows insights about incomplete contacts — entirely on your device. Free on the App Store (id6813645876) and Google Play. Package: com.zuki.apps.contactstoolbox.
+
+## Does it read my phone contacts?
+
+Yes. After you grant permission it reads and updates the system Contacts app on this device. Matching and edits stay on device — nothing is uploaded.
+
+## Does it upload my contacts?
+
+No. Matching, merges, and bulk edits run entirely on your device.
+
+## Do I need an account?
+
+No. Contacts Toolbox works without any sign-in or account.
+
+## What is free vs Premium?
+
+Free includes browse, scan, and duplicate preview. Premium (product ID: contacts_toolbox_premium) unlocks applying merges, bulk edits, insights, CSV export, and removes ads.
+
+## Can I undo a merge or bulk edit?
+
+Yes. History snapshots let you reverse operations you have applied.
+
+## What formats can I export?
+
+CSV export is a Premium feature. Free users can preview suggestions without exporting.
+
+## Where can I download Contacts Toolbox?
+
+Contacts Toolbox is free on the App Store (id6813645876) and Google Play (com.zuki.apps.contactstoolbox).
+
+## How do I restore Premium?
+
+Use Restore purchases after reinstall with the same Apple ID or Google account. Product ID: contacts_toolbox_premium.
+
+## How do I get support?
+
+Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/contacts-toolbox/support.
+
+---
+
+# DrawingPilot — FAQ
+
+App: DrawingPilot: Photo Tracer  
+Developer: Zuki Apps  
+Package: com.zuki.apps.drawingpilot  
+Version: 0.2.0  
+Platform: iOS on the App Store (id6840308228). Google Play is not listed yet.
+Category: Graphics & design — drawing and tracing  
+Price: Free with ads; DrawingPilot Pro is a one-time purchase (no subscription)  
+Site: https://zukiapps.com/drawingpilot  
+Support: https://zukiapps.com/drawingpilot/support  
+Privacy: https://zukiapps.com/drawingpilot/privacy  
+Terms: https://zukiapps.com/drawingpilot/terms
+
+---
+
+## What is DrawingPilot?
+
+A photo tracing app, free on the App Store (https://apps.apple.com/app/id6840308228). A reference image floats over the live camera so it can be traced onto paper. No account is needed. Package: com.zuki.apps.drawingpilot. Google Play is not listed yet.
+
+## Is DrawingPilot free?
+
+Yes. It is free to download and use, with ads (Google AdMob) and a few limits: 10 projects, 60-second recordings, line art and pencil styles. DrawingPilot Pro is a one-time in-app purchase that removes ads and unlocks unlimited projects, HD conversions, blueprint and cartoon styles and recordings of any length. It is not a subscription.
+
+## Where can images come from?
+
+Your gallery, the camera, Files or Google Drive, the clipboard, Share → DrawingPilot from any app (Photos, Safari, Pinterest, WhatsApp…), or free images from Openverse.
+
+## Where do the free images come from?
+
+Openverse, a search engine for Creative Commons and public-domain images run by the WordPress Foundation. Searches go directly from the app to Openverse. The creator and licence are shown before you use an image.
+
+## Do you upload the camera or my drawings?
+
+No. The camera is a live guide. Photos, projects, line art and videos stay on the device unless you save, share or export them. DrawingPilot has no server of its own.
+
+## Can I export a time-lapse for Reels or TikTok?
+
+Yes. Record a tracing session, then Export: Reels/TikTok (9:16), square (1:1) or original, at up to 16× speed. The video is saved to your photo library and shared.
+
+## Can I change ad consent?
+
+Yes. Settings → Ad privacy choices. On iPhone, the App Tracking Transparency prompt asks before the advertising identifier is used.
+
+---
+
+# FAQ — DreamBit Apps legacy archive
+
+Canonical page: https://zukiapps.com/dreambit-legacy
+
+## Are DreamBit Apps still updated?
+
+No. Titles on this archive page are historic and unmaintained. They may fail on modern OS versions. Prefer current Zuki Apps products when available.
+
+## Is Zuki Apps the same developer as DreamBit Apps?
+
+Yes. DreamBit Apps was the earlier publishing name. Zuki Apps hosts this archive and publishes the current product lineup on zukiapps.com.
+
+## Where can I find the UpdateStar Excellent award?
+
+Whistle Camera - Legacy earned UpdateStar’s Excellent award from verified installers (5/5). That applies to the legacy UpdateStar product page, not App Store or Google Play star ratings for the current Whistle Camera.
+
+## Do the Google Play links still work?
+
+Where a listing remains on Google Play, the button opens that package ID. Some older listings may disappear from the store over time; this page still documents the historic package names.
+
+---
+
+# EventTick — FAQ (machine-readable)
+
+> Canonical page: https://zukiapps.com/eventtick/support
+> Product page: https://zukiapps.com/eventtick
+> App Store: https://apps.apple.com/us/app/eventtick-event-countdown/id6813929052 (id6813929052)
+> Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.eventtick · Android `com.zuki.apps.eventtick`
+> Icon: https://zukiapps.com/images/eventtick-icon.png?v=1
+
+## What is EventTick?
+
+EventTick is a Lifestyle countdown app for iOS and Android by Zuki Apps. Name a date, pick a style, and keep it on your Home Screen. Free on the App Store (id6813929052) and Google Play. Package: `com.zuki.apps.eventtick`.
+
+## Do I need an account?
+
+No. Events stay on your device. Crash and usage diagnostics go to Firebase.
+
+## What is included for free?
+
+Three events, three countdown styles (Breaking Down, Total Days, Weeks & Days), four accents, Minimal and Compact widgets, and optional ads (AdMob banner plus occasional interstitial).
+
+## What does Premium add?
+
+Unlimited events, all eight countdown styles and eight accents, every widget look, and no ads. Product ID: `com.zuki.apps.eventtick.premium`. Recommended price USD $3.99, one-time, not a subscription.
+
+## Which countdown styles are available?
+
+Breaking Down, Total Days, Weeks & Days, Months & Days, The Big Number, Orbit, Momentum, and Immersive. Free unlocks the first three; Premium unlocks all eight.
+
+## Does EventTick have Home Screen widgets?
+
+Yes on iPhone and Android. Pin a countdown on the Home Screen. Free includes Minimal and Compact looks; Premium unlocks the rest.
+
+## Does EventTick show ads?
+
+Yes on the free plan: a banner and an occasional interstitial via Google AdMob. Premium removes ads.
+
+## Where are my events stored?
+
+On your device. Uninstalling EventTick deletes local events.
+
+## How do I restore Premium?
+
+Open Settings and tap Restore purchases with the same Apple ID or Google account. Product ID: `com.zuki.apps.eventtick.premium`.
+
+## How do I get support?
+
+Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/eventtick/support.
+
+---
+
+# Football Trivia Master — FAQ (machine-readable)
+
+> Canonical page: https://zukiapps.com/football-trivia/support  
+> Product page: https://zukiapps.com/football-trivia  
+> App: iOS & Android · Package `com.zuki.apps.footballtrivia` · Support: zuki.apps.dev@gmail.com  
+> faq source: FootballTrivia/marketing/faq.yaml
+
+## What is Football Trivia Master?
+
+Free football quiz with **450+ timed questions**, four themed categories, streak scoring, and global leaderboards. Independent entertainment by Zuki Apps — not affiliated with FIFA or any league.
+
+## Getting started
+
+**Q: Is it free?**  
+A: Yes. Optional ads between sessions; one-time purchase removes ads in Settings.
+
+**Q: Account required?**  
+A: No account to play. Sign in with Game Center (iOS) or Play Games (Android) for leaderboards only.
+
+**Q: Languages?**  
+A: 12 languages including English, Hebrew, Arabic, French, German, Spanish, and more — change in Settings.
+
+## Gameplay
+
+**Q: Questions per round?**  
+A: 10 multiple-choice questions per round.
+
+**Q: Hard Mode?**  
+A: Home-screen toggle limits every question to 12 seconds for maximum challenge and special achievements.
+
+**Q: Offline?**  
+A: Yes — questions are stored in the app. Leaderboards, ads, and purchases need internet.
+
+## Support
+
+Email: zuki.apps.dev@gmail.com · Web: https://zukiapps.com/football-trivia/support  
+Privacy: https://zukiapps.com/football-trivia/privacy
+
+---
+
+# FAQ — Fun Facts! Trivia
+
+Canonical page: https://zukiapps.com/fun-facts-trivia
+
+## What is Fun Facts! Trivia?
+
+A free mobile trivia game by Zuki Apps. Each round has 10 timed multiple-choice questions across eight fact categories, with scoring, streaks, stats, and optional leaderboards.
+
+## Is it free?
+
+Yes. The app is free to download and play. Optional Premium removes ads with a one-time purchase (not a subscription).
+
+## iOS and Android?
+
+Yes — available on the App Store and Google Play.
+
+## Do I need an account?
+
+No account is required to play. Game Center (iOS) or Google Play Games (Android) is only needed for leaderboards and achievements.
+
+## How many questions per game?
+
+10 questions per round.
+
+## What categories are available?
+
+Science & Nature · History & Culture · Geography & World · Odd Facts & Records · Movies & Film · Amazing Facts · Sports & Games · World Records.
+
+## What are the difficulty levels?
+
+- Easy — 20 seconds per question - Medium — 15 seconds - Hard — 12 seconds Harder modes increase score multipliers.
+
+## How does scoring work?
+
+Points come from base value × difficulty, plus time bonus, plus streak bonus (up to +50%), plus a +150 perfect-round bonus if you get 10/10. See the [user manual](../how-to/user_manual.md) for details.
+
+## What happens when time runs out?
+
+The question counts as incorrect and your streak resets.
+
+## Are questions the same every time?
+
+Questions are drawn from a large bundled bank (~395 per language) and shuffled so rounds feel fresh.
+
+## Can I play offline?
+
+Yes. Questions are stored in the app. Leaderboards, ads, and purchases need internet.
+
+## Which languages are supported?
+
+Arabic, German, English, Spanish, French, Hebrew, Italian, Japanese, Korean, Portuguese, Russian, and Chinese (with regional variants where available).
+
+---
+
+# GEO Calc — FAQ (machine-readable)
+
+> Canonical page: https://zukiapps.com/geo-calc/support  
+> Product page: https://zukiapps.com/geo-calc  
+> Publisher: Zuki Apps · App: iOS App Store + Android Google Play · Package `com.zuki.apps.geocalc` · Support: zuki.apps@gmail.com
+
+> App icon: https://zukiapps.com/images/geo-calc-icon.png
+
+## What is GEO Calc?
+
+Offline WGS84 coordinate tools for field professionals. Live on the [App Store](https://apps.apple.com/il/app/geo-calc-coordinates/id6787519144) and [Google Play](https://play.google.com/store/apps/details?id=com.zuki.apps.geocalc). Convert DD, DMS, UTM, and MGRS; Vincenty geodesic distance and bearing; map measure; waypoints and GPX export.
+
+## Where can I download GEO Calc?
+
+Free on the [App Store](https://apps.apple.com/il/app/geo-calc-coordinates/id6787519144) for iPhone and iPad, and on [Google Play](https://play.google.com/store/apps/details?id=com.zuki.apps.geocalc) for Android.
+
+## Offline & accuracy
+
+**Q: Does GEO Calc need internet?**  
+A: Core conversion, distance, and map measure work offline. Ads and analytics may use network when available.
+
+**Q: Is it survey-grade?**  
+A: Uses standard WGS84 geodesy (Vincenty, ellipsoidal area). Not a substitute for certified survey instruments or legal boundaries.
+
+**Q: Do I need GPS?**  
+A: Converter and distance tools work from typed coordinates. GPS is optional for map centering.
+
+## Formats & export
+
+**Q: What formats are supported?**  
+A: Decimal Degrees (DD), DMS, UTM, and MGRS on WGS84.
+
+**Q: Can I export GPX?**  
+A: Yes — save waypoints locally and export GPX 1.1 for GIS or GPS devices.
+
+## Account & pricing
+
+**Q: Do I need an account?**  
+A: No. Waypoints stay on your device.
+
+**Q: Is there a subscription?**  
+A: No. v1.0 is free with ads. No in-app purchases at launch.
+
+## Screenshots
+
+https://zukiapps.com/images/geo-calc/screenshot-home.png  
+https://zukiapps.com/images/geo-calc/screenshot-converter.png  
+https://zukiapps.com/images/geo-calc/screenshot-distance.png  
+https://zukiapps.com/images/geo-calc/screenshot-map.png  
+https://zukiapps.com/images/geo-calc/screenshot-navigate.png  
+https://zukiapps.com/images/geo-calc/screenshot-live-gps.png  
+https://zukiapps.com/images/geo-calc/screenshot-direct.png  
+https://zukiapps.com/images/geo-calc/screenshot-satellite.png
+
+## Legal
+
+Privacy: https://zukiapps.com/geo-calc/privacy  
+Terms: https://zukiapps.com/geo-calc/terms  
+App Store: https://apps.apple.com/il/app/geo-calc-coordinates/id6787519144  
+Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.geocalc
+
+---
+
+# Hush Gallery — FAQ (machine-readable)
+
+> Canonical page: https://zukiapps.com/hush-gallery/support  
+> Product page: https://zukiapps.com/hush-gallery  
+> App: iOS & Android · Package `com.zuki.apps.hushGallery` · Support: zuki.apps.dev@gmail.com
+
+> App icon: https://zukiapps.com/images/hush-gallery-icon.png
+
+## What is Hush Gallery?
+
+Hush Gallery by Zuki Apps. Private photo and video gallery. Media stored in app-private storage, organized with tags, optional Premium App Lock (PIN/biometric), optional cloud backup (iCloud / Google Drive).
+
+## Has Hush Gallery been covered in the press?
+
+Yes. On 1 December 2014 Android Authority named the original Android Hush Gallery Indie App of the Day (Joe Hindy). That review describes the 2014 DreamBit Apps listing, not the current Zuki Apps build. Product page: https://zukiapps.com/hush-gallery  
+Android Authority: https://www.androidauthority.com/hush-gallery-review-571092/
+
+## Import & share
+
+**Q: How do I import photos?**  
+A: Tap + → Import from Gallery / Take Photo / Take Video. Optionally delete originals after import.
+
+**Q: Share from WhatsApp or Photos?**  
+A: Select media → Share → Hush Gallery. iOS uses Share Extension; Android uses share intent.
+
+**Q: Delete originals after import?**  
+A: Per-import dialog, or Settings → Deletion → Auto-Delete Source Files. iOS uses Photos asset IDs when available.
+
+## Tags & organization
+
+**Q: Tags?**  
+A: Create tags, filter All/Untagged/custom. Batch tag in selection mode. Free: 5 tags. Premium: unlimited.
+
+## Free vs Premium
+
+**Free:** private gallery, import/export, 5 tags, ads (rewarded ad = 24h ad-free).  
+**Premium (one-time):** no ads, unlimited tags, App Lock, cloud backup.
+
+## Security & backup
+
+**App Lock:** Premium. Settings → Security → PIN + biometric + auto-lock.  
+**Cloud backup:** Premium. iCloud (iOS) or Google Drive (Android).  
+**Encryption:** Coming soon in app Settings; media today is in private app directory.
+
+## Export & delete
+
+**Export:** per-item or batch → Export to Gallery (metadata preserved where supported).  
+**Swipe delete:** swipe thumbnail → 5s undo snackbar.
+
+## Account & data
+
+**Delete account:** Settings → Account → Delete Account. See /hush-gallery/delete-account.  
+**Uninstall:** local data removed unless exported; restore via cloud backup if enabled.
+
+## Screenshots
+
+https://zukiapps.com/images/hush-gallery/screenshot-gallery.png  
+https://zukiapps.com/images/hush-gallery/screenshot-tags.png  
+https://zukiapps.com/images/hush-gallery/screenshot-lock.png  
+https://zukiapps.com/images/hush-gallery/screenshot-backup.png  
+https://zukiapps.com/images/hush-gallery/screenshot-settings.png
+
+## Legal
+
+Privacy: https://zukiapps.com/hush-gallery/privacy  
+Terms: https://zukiapps.com/hush-gallery/terms
+
+---
+
+# FAQ — Noise Meter — Shusher
+
+Canonical page: https://zukiapps.com/noise-meter-shusher
+
+## What is Noise Meter — Shusher?
+
+Noise Meter — Shusher (also searched as shushmeter or shushometer) estimates ambient sound level with the phone microphone, runs timed sessions, scores the room, saves history on the device, and can alert you in the app when noise crosses a threshold.
+
+## Is it free?
+
+Yes. Core metering, sessions, Shusher, and limited history are free. Premium is a one-time upgrade for charts, CSV export, longer sessions, themes, more history, and no ads.
+
+## iPhone or Android?
+
+Both. Bundle ID: `com.zuki.apps.noisemeter`.
+
+## What languages are supported?
+
+12 locales including English, Hebrew, Arabic, French, German, Italian, Japanese, Korean, Chinese, Portuguese, Russian, and Spanish. Change language in Settings.
+
+## How accurate is the decibel reading?
+
+It is an approximate level based on consumer phone hardware. Position, case, wind, and device model all affect results. Not calibrated for professional SPL, OSHA, or legal noise-ordinance enforcement.
+
+## Why does my reading differ from a real sound meter?
+
+Professional meters use calibrated microphones and specific measurement standards. Phones are tuned for speech and vary by manufacturer.
+
+## Can I use this in a dispute with a neighbor or landlord?
+
+Use readings as informal context only. For legal or compliance matters, hire a qualified acoustician with calibrated equipment.
+
+## Does the app record or upload audio?
+
+No continuous recording or cloud upload of raw audio. The app processes level data locally for metering and sessions.
+
+## When is the microphone active?
+
+While the app is open and metering or running a session—not as a background listener.
+
+## Why does iOS ask for tracking (ATT)?
+
+Free tier uses ads. Apple requires permission before personalized ad tracking. Premium removes ads.
+
+## Are Shusher alerts push notifications?
+
+No. They appear inside the app while the live meter is active.
+
+## Shusher doesn’t alert me
+
+Check: Shusher enabled in Settings · threshold not set too high · meter tab open and mic running · live level actually exceeds threshold.
+
+---
+
+# FAQ — Paratrooper Blitz
+
+Canonical page: https://zukiapps.com/paratrooper-blitz
+
+## Is Paratrooper Blitz free?
+
+Yes. The game is free to download and play. Optional one-time Remove Ads purchase removes banner and interstitial ads.
+
+## What age is the game for?
+
+Rated Teen (13+). Mild military-style arcade action—no gore, no chat, no user-generated content.
+
+## Does it work offline?
+
+Core gameplay works offline. Leaderboards, achievements, ads, and purchases need network and store services.
+
+## Which languages are supported?
+
+English, Arabic, German, Spanish, French, Hebrew, Italian, Japanese, Korean, Portuguese, Russian, and Chinese (Simplified). Change in Settings.
+
+## What’s the difference between Arcade and Classic?
+
+Arcade: slide left/right, shoot up. Classic: rotate turret 360° and aim manually.
+
+## How do I lose?
+
+Four parachutists land on the **same side** of your turret, or a bomb hits the ground.
+
+## Why did my score go down when I fired?
+
+Each shot costs 1 point (classic Paratrooper rule).
+
+## Do paratroopers ever land off-screen?
+
+No—drops stay within the play area.
+
+## Why didn’t my score appear on the leaderboard?
+
+You must sign in to Google Play Games (Android) or Game Center (iOS). Open **Global Rankings** from the home menu once to complete sign-in, then play a full round.
+
+## Are Arcade and Classic scores separate?
+
+Yes—each mode has its own leaderboard.
+
+## How many achievements are there?
+
+14 trophies with an in-app catalog showing requirements.
+
+## What does Remove Ads include?
+
+Removes the home banner and post-game interstitial. One-time non-consumable purchase.
+
+---
+
+# Photo Stamp — FAQ
+
+App: Photo Stamp: Date & Location  
+Developer: Zuki Apps  
+Package: com.zuki.apps.photostamp  
+Platform: iOS (App Store id6804026637) and Android (Google Play)  
+Site: https://zukiapps.com/photo-stamp  
+Support: https://zukiapps.com/photo-stamp/support
+App Store: https://apps.apple.com/us/app/photo-stamp-date-location/id6804026637
+Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.photostamp
+
+---
+
+## What is Photo Stamp?
+
+Photo Stamp adds date, time, and location to photos and videos you already have. Processing stays entirely on your device. Package: com.zuki.apps.photostamp.
+
+## Are my photos uploaded?
+
+No. There is no account and no upload. All media stays on your device. No AI cloud processing.
+
+## Does Photo Stamp overwrite originals?
+
+No. Export creates a new file. The original photo or video is never overwritten.
+
+## Do you need location permission?
+
+No GPS permission is required to stamp your gallery. Location appears on the stamp only if the file already has it in its EXIF metadata, or if you type a place name manually.
+
+## Is this a GPS camera or AI editor?
+
+No. Photo Stamp reads existing EXIF metadata from files already in your library. It is not a GPS camera, survey tool, or AI editor.
+
+## What is free vs Photo Stamp Pro?
+
+Free includes 30 photo and 3 video exports per week, plus ads (never in the editor or during export). Photo Stamp Pro is a $4.99 one-time unlock (com.zuki.apps.photostamp.premium_lifetime) for unlimited exports, premium styles, full resolution, and no ads.
+
+## How long does stamping take?
+
+Most stamps take about 10–20 seconds. Everything processes on your device.
+
+## Does Photo Stamp work with videos?
+
+Yes. Select a video from your library and stamp it the same way as a photo.
+
+## How do I restore Pro after reinstalling?
+
+Use Restore on the Pro screen with the same Apple ID or Google account. Product ID: com.zuki.apps.photostamp.premium_lifetime.
+
+## Where can I download Photo Stamp?
+
+Photo Stamp is free on the App Store (id6804026637) and Google Play (com.zuki.apps.photostamp).
+
+## How do I get support?
+
+Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/photo-stamp/support.
+
+---
+
+# FAQ — Power Interval Timer - Tabata & HIIT
+
+Canonical page: https://zukiapps.com/power-interval-timer
+
+## What is Power Interval Timer?
+
+Power Interval Timer by Zuki Apps. A minimal interval timer for Tabata, HIIT, and custom work/rest rounds. It runs offline and focuses on clarity mid-workout.
+
+## Do I need an account?
+
+No. Timers are stored on your device.
+
+## Does it work without internet?
+
+Yes. Core timing, sounds, and saved timers work offline. Ads and purchase verification may need connectivity when those features are used.
+
+## Which devices are supported?
+
+iPhone, iPad, Android phones/tablets, Apple TV, and Android TV.
+
+## Can I do classic Tabata?
+
+Yes — 20 s work, 10 s rest, 8 rounds (adjust prepare/cooldown as you like).
+
+## Can I skip rest or end early?
+
+Use **Skip** for the current phase or **Stop** to end the session.
+
+## How do I pause with gloves on?
+
+Tap anywhere on the timer face to start/pause.
+
+## How many clock styles are there?
+
+Ten display modes. Three are free (Circular, Digital, Linear); seven are Premium.
+
+## Can I use my own photo on a timer?
+
+Yes — pick from your gallery when creating/editing a timer (system photo picker on modern Android).
+
+## Dark mode?
+
+Settings → Theme: Light, Dark, or System.
+
+## What’s included in Premium?
+
+Unlimited saved timers, all display modes, no ads. One-time purchase (not a subscription).
+
+## How much is Premium?
+
+Price is shown in the app from your local App Store or Google Play (varies by country).
+
+---
+
+# Questivo — FAQ
+
+App: Questivo — Quizzes, Missions & Real-World Challenges  
+Developer: Zuki Apps  
+Package: com.zuki.apps.questivo  
+Platform: iOS and Android  
+App Store: https://apps.apple.com/us/app/questivo-scavenger-hunt/id6789838700  
+Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.questivo  
+Site: https://zukiapps.com/questivo  
+Support: https://zukiapps.com/questivo/support
+
+---
+
+## What is Questivo?
+
+Questivo is a mobile app for scavenger hunts, quiz trails, and real-world missions. It is free on the App Store (id6789838700) and Google Play (com.zuki.apps.questivo). Hosts build quests and share a game code. Players join instantly — no account required to play.
+
+## Do players need an account?
+
+No account is required to play. Players join with a nickname and a game code. Hosts can sign in with Google to save and sync quests.
+
+## How do I join a quest?
+
+Open Questivo, tap Play, enter the host's game code, or scan the quest QR code. No registration needed to play.
+
+## What permissions does Questivo use?
+
+Camera for photo missions, photos for image selection, and location for GPS checkpoint missions only. Deny permissions and the related mission types will not work. Indoor quests do not use GPS.
+
+## Is Questivo free?
+
+Free to download. Many quests are free to play. Some quests use a one-time unlock. Host Pro is a subscription for larger live rooms — 5 guests free, 50 with Pro. There are no ads.
+
+## Can I create my own quest?
+
+Yes. Use the guided wizard to add riddles, photo missions, GPS checkpoints, QR scans, and a story. Share a code or QR with players.
+
+## What mission types does Questivo support?
+
+Riddles, photo capture, GPS checkpoint arrivals, QR code scans, and numeric/text codes. Indoor, outdoor, or hybrid quest layouts are supported.
+
+## Does Questivo track my location continuously?
+
+Only when a quest has a GPS checkpoint and you allow location. The phone checks that you arrived at the checkpoint. Location is not tracked continuously.
+
+## Can I delete my host account?
+
+Yes. In the app: Settings → Delete account. Or use the form at https://zukiapps.com/questivo/delete-account.
+
+## Where can I download Questivo?
+
+Questivo is free on the App Store (https://apps.apple.com/us/app/questivo-scavenger-hunt/id6789838700) and Google Play (https://play.google.com/store/apps/details?id=com.zuki.apps.questivo).
+
+## How do I get support?
+
+Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/questivo/support.
+
+---
+
+# Roam Guard — FAQ
+
+App: Roam Guard  
+Developer: Zuki Apps  
+Package: com.zuki.apps.roamguard  
+Platform: Android (Google Play — coming soon)  
+Site: https://zukiapps.com/roamguard  
+Support: https://zukiapps.com/roamguard/support
+
+---
+
+## What is Roam Guard?
+
+Roam Guard is an Android app for travelers that monitors per-app mobile data in real time and warns you before your eSIM or roaming package runs out. Package: com.zuki.apps.roamguard.
+
+## Does Roam Guard upload my usage to the cloud?
+
+No. Usage statistics are processed and stored on your device. You may manually export a CSV (Pro feature) and share it yourself. Optional crash reports via Firebase Crashlytics are sent only if the app crashes.
+
+## Does Roam Guard read my browsing history?
+
+No. Roam Guard uses Android usage and network stats, not browser history.
+
+## What is the VPN for?
+
+Ultra Saver mode uses a local VPN on your phone to block mobile data for apps you have not approved. Traffic is not sent to Roam Guard servers — it stays on-device.
+
+## Is Roam Guard free?
+
+Yes. Core monitoring, alerts, travel modes, and one travel profile are free. Roam Guard Pro is an optional one-time upgrade via Google Play — no subscription.
+
+## Does Roam Guard work on iPhone?
+
+Roam Guard v1.0.0 is Android only (Android 10 / API 29 or later).
+
+## Why does Roam Guard need Usage Access permission?
+
+Android requires this special permission for apps to read per-app mobile data usage. Without it, Roam Guard cannot monitor which apps are using data.
+
+## Can I monitor two SIMs or an eSIM separately?
+
+Yes, on dual-SIM Android phones. Choose which line to monitor in the app. Dashboard, alerts, and statistics apply to the selected line only. Per-line stats may require Phone permission. Some device manufacturers still report combined mobile data regardless of permission — Roam Guard explains this in the app when it applies.
+
+## What are smart detections?
+
+Heuristics that label likely usage patterns — photo backup, video streaming, cloud sync, app updates, and large downloads — so you know what is draining your package.
+
+## What does Roam Guard Pro include?
+
+Unlimited travel profiles, unlimited app ignore rules, full usage history, CSV export, home screen widget, Quick Settings tile, premium themes, and full smart insights. One-time purchase — no subscription.
+
+## How do I restore Pro on a new phone?
+
+Same Google account → Settings → Upgrade to Pro → Restore purchases.
+
+## How do I get support?
+
+Email zuki.apps@gmail.com or visit https://zukiapps.com/roamguard/support.
+
+---
+
+# FAQ — Sudoku Fun Go - Classic Sudoku
+
+Canonical page: https://zukiapps.com/sudoku-puzzle
+
+## Do I need an account?
+
+No. Open the app and tap New Game. Game Center (iOS) or Google Play Games (Android) is optional for leaderboards and achievements.
+
+## Is the app free?
+
+Yes. Sudoku Fun Go by Zuki Apps is free to download and play. Ads support development. You can remove ads with a one-time in-app purchase.
+
+## Which devices are supported?
+
+iPhone and iPad (iOS), and Android phones and tablets with Google Play services. Requires a recent OS version — see the store listing for details.
+
+## What are the difficulty levels?
+
+| Level | For whom | |-------|----------| | Easy | Beginners — fewer empty cells | | Medium | Balanced daily challenge | | Hard | Experienced solvers | | Expert | Maximum empty cells — bravest players only |
+
+## Can I pause mid-game?
+
+Yes. Tap pause; the timer stops until you resume. Your puzzle is saved automatically.
+
+## What happens if I quit?
+
+If you leave without finishing, that puzzle’s progress is lost. Use Continue Game on the home screen to return to an in-progress puzzle.
+
+## How do notes work?
+
+Turn on Notes, tap a cell, then tap digits to mark candidates. When you place a confirmed number, matching notes in the row, column, and box can auto-clear (if enabled in Settings).
+
+## Do hints hurt my score?
+
+Yes. Each hint costs 300 points from your final score. Use them when stuck, but fewer hints = higher rank.
+
+## How many mistakes are allowed?
+
+Mistakes are tracked and reduce your score (−500 each). The puzzle does not end on a wrong entry — you can keep solving.
+
+## How is my score calculated?
+
+Base = 10,000 × difficulty multiplier (Easy ×1, Medium ×2, Hard ×3, Expert ×5) Minus 2 points per second, 500 per mistake, 300 per hint. Example: Expert, 10 minutes, 0 mistakes, 0 hints → up to 48,800 before time penalty details.
+
+## Why is my leaderboard empty?
+
+Sign in to Game Center or Play Games, complete a puzzle to submit a score, then open Statistics → Friends or Global. Install from the Play Store or App Store (not sideload) for full Play Games / billing support on Android.
+
+## How do achievements unlock?
+
+Automatically when you meet goals (first win, streaks, flawless solve, etc.). Open Statistics → Achievements to view progress.
+
+---
+
+# TallyNudge — FAQ (machine-readable)
+
+> Canonical page: https://zukiapps.com/tally-nudge/support
+> Product page: https://zukiapps.com/tally-nudge
+> App Store: https://apps.apple.com/us/app/tally-nudge/id6814104401 (id6814104401)
+> Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.tallynudge · Android `com.zuki.apps.tallynudge`
+> Icon: https://zukiapps.com/images/tally-nudge-icon.png?v=1
+
+## What is TallyNudge?
+
+TallyNudge is a dark, tactile tally counter and clicker for iOS and Android by Zuki Apps. Free on the App Store (id6814104401) and Google Play. Package: `com.zuki.apps.tallynudge`.
+
+## Do I need an account?
+
+No. Counters stay on your device. Crash and usage diagnostics go to Firebase.
+
+## What is included for free?
+
+Up to 4 counters, core counting, and optional ads (AdMob banner plus occasional interstitial, 4-minute cooldown). Premium unlocks unlimited counters, history, volume-button counting, extra widget layouts, and no ads.
+
+## Does TallyNudge have Home Screen widgets?
+
+Not in 0.9.1. The Widgets tab shows four in-app preview layouts so you can pick how a counter looks. Those are not iOS or Android Home Screen widgets.
+
+## What is the Premium product ID?
+
+`tallynudge_premium`. Recommended price USD $2.99, one-time, not a subscription. Payments are processed by Apple or Google Play.
+
+## Does TallyNudge show ads?
+
+Yes on the free plan: Google AdMob banner and interstitial with a 4-minute cooldown. Premium removes ads.
+
+## Can I count with volume buttons?
+
+Yes on Premium. Volume up increments, volume down decrements, so you can keep your eyes on the set.
+
+## Where are my counters stored?
+
+On your device. Uninstalling the app deletes local counters and history.
+
+## How do I restore Premium?
+
+Open Settings and tap Restore purchases with the same Apple ID or Google account. Product ID: `tallynudge_premium`.
+
+## How do I get support?
+
+Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/tally-nudge/support.
+
+---
+
+# FAQ — TempoLab Pro - Tempo & Pitch
+
+Canonical page: https://zukiapps.com/tempo-lab-pro
+
+## What is TempoLab Pro?
+
+TempoLab Pro (also searched as tempolab) is a tempo and pitch practice app. Change tempo and pitch, loop sections, add markers, use EQ/reverb/metronome, and export results. Built for musicians, singers, and anyone who learns by listening.
+
+## Which platforms are supported?
+
+iOS and Android. iPad and large Android tablets get an enhanced layout with side navigation.
+
+## Is it free?
+
+Yes to download and practice. Ads appear in the free tier. A one-time Remove Ads purchase unlocks Premium features.
+
+## What languages are supported?
+
+17 locales including English, Hebrew, Arabic, Chinese (Simplified & Traditional), French, German, Italian, Japanese, Korean, Portuguese (BR & PT), Russian, and Spanish.
+
+## What file formats can I import?
+
+Common formats such as MP3, M4A, WAV, and FLAC (device-dependent). If import fails, try another format or a non-DRM copy.
+
+## Why can’t I import my Apple Music / Spotify song?
+
+Streaming downloads are often DRM-protected. TempoLab Pro only works with files you have rights to use locally — recordings you made, purchased downloads without DRM, or stems shared with you.
+
+## Does changing tempo change pitch?
+
+Not by default. Tempo and pitch are independent. Vinyl mode links them intentionally for creative/record-style playback.
+
+## How precise is looping?
+
+You can nudge loop points by ±10 milliseconds — enough to align by ear to transients and grid.
+
+## What is formant correction?
+
+When shifting pitch on vocals, formant processing helps the voice keep a more natural character instead of sounding overly thin or heavy.
+
+## What’s the difference between waveform and spectrogram?
+
+Waveform shows amplitude over time; spectrogram shows frequency content. Both help you navigate — use whichever reads faster for your material.
+
+## Does Practice mode increase tempo automatically?
+
+Yes. You set start speed, end speed, and step size; the app ramps speed during the session.
+
+## Is there a metronome?
+
+Yes — use it alongside your track or with tap tempo to match BPM.
+
+---
+
+# Time Since — FAQ (machine-readable)
+
+> Canonical page: https://zukiapps.com/timesince/support  
+> Product page: https://zukiapps.com/timesince  
+> Publisher: Zuki Apps · App: iOS App Store + Android Google Play · Package `com.zuki.apps.timesince` · Support: zuki.apps@gmail.com
+
+> App icon: https://zukiapps.com/images/timesince-icon.png
+
+## What is Time Since?
+
+Time Since (also searched as time since app) is a streak tracker for iOS and Android. Live on the [App Store](https://apps.apple.com/il/app/time-since-streak-tracker/id6787023926) and [Google Play](https://play.google.com/store/apps/details?id=com.zuki.apps.timesince). Quit and build modes, goal rings, widgets, share cards.
+
+## Where can I download Time Since?
+
+Free on the [App Store](https://apps.apple.com/il/app/time-since-streak-tracker/id6787023926) for iPhone and iPad, and on [Google Play](https://play.google.com/store/apps/details?id=com.zuki.apps.timesince) for Android.
+
+## Getting started
+
+**Q: Do I need an account?**  
+A: No. Open the app and tap Add a streak.
+
+**Q: How do I add my first streak?**  
+A: Name it, choose quit or build mode, optionally set a goal (7, 30, 90 days), and save.
+
+**Q: What if I slip or miss a day?**  
+A: Reset in one tap. Your all-time best record is preserved in Records.
+
+## Modes
+
+**Quit / avoiding:** Count time since you stepped away — smoking, drinking, social media, etc.  
+**Build:** Stack consecutive days for exercise, reading, meditation, or daily practice.
+
+## Widgets & share
+
+**Q: How do I add a home screen widget?**  
+A: Long-press home screen → Widgets → Time Since → pick streak and style. Premium unlocks up to 5 widgets and ring style.
+
+**Q: Can I share a milestone?**  
+A: Yes — generate a streak card image from the app and post to social or messages.
+
+## Premium
+
+**Free:** Up to 3 streaks, 1 widget, ad-supported.  
+**Premium (one-time):** Unlimited streaks, 5 widgets, extra styles, no ads. Product ID: com.zuki.apps.timesince.premium. Restore from Settings.
+
+## Data & privacy
+
+**Q: Where is my data stored?**  
+A: On your device only. Uninstalling removes streaks. No cloud account for streak content.
+
+**Q: Is this a medical or sobriety treatment app?**  
+A: No — personal tracking tool only. Consult a professional for substance use support.
+
+## Platforms
+
+iPhone, iPad, and Android. 12 languages including English, Hebrew (RTL), and Arabic (RTL).
+
+## Screenshots
+
+https://zukiapps.com/images/timesince/screenshot-home.png  
+https://zukiapps.com/images/timesince/screenshot-widget.png  
+https://zukiapps.com/images/timesince/screenshot-detail.png  
+https://zukiapps.com/images/timesince/screenshot-records.png  
+https://zukiapps.com/images/timesince/screenshot-share.png  
+https://zukiapps.com/images/timesince/screenshot-editor.png
+
+## Legal
+
+Privacy: https://zukiapps.com/timesince/privacy  
+Terms: https://zukiapps.com/timesince/terms  
+App Store: https://apps.apple.com/il/app/time-since-streak-tracker/id6787023926  
+Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.timesince
+
+---
+
+# ToldYa! — FAQ (machine-readable)
+
+> Canonical page: https://zukiapps.com/toldya  
+> Support: https://zukiapps.com/toldya/support  
+> App: iOS & Android · Android `com.zuki.apps.toldya` · iOS App Store `6756342206`  
+> Icon: https://zukiapps.com/images/toldya-icon.png
+
+## What is ToldYa!?
+
+ToldYa (also searched as toldya) is a social predictions app from Zuki Apps. Post your call before it happens, vote in the Arena, build a reputation score, and prove you called it. Core posting, voting, following, and reputation are free. Optional ToldYa! Plus and Max unlock more rooms and fuller stats. Open beta on iOS and Android; no ads; no real-money gambling.
+
+## Do I need an invitation code?
+
+No. Anyone can register with email and password. No invitation code.
+
+## Is ToldYa! free?
+
+Yes — the core app is free with no ads. Optional auto-renewing ToldYa! Plus and Max subscriptions (monthly or annual via App Store or Google Play) unlock extras such as more owned rooms, fuller personal stats, themes, and room tools. Membership never changes scores or leaderboards. Reputation and bragging rights only — no real-money gambling.
+
+## What are ToldYa! Plus and Max?
+
+Optional memberships sold only through Apple App Store and Google Play. They renew automatically unless you cancel in your store account settings (or via Manage subscription in the app). Prices appear in the store at purchase. Refunds follow Apple or Google policies. Use Restore purchases if you reinstall. A subscription links to one ToldYa! account.
+
+## How does Arena voting work?
+
+Post a prediction, then the community votes on whether your call will happen. After the deadline the author must submit the outcome. Results update your category reputation score.
+
+## What are private rooms?
+
+Private rooms let invited friends make predictions visible only in that room — not in public feeds or global leaderboards. Room ownership limits depend on Free / Plus / Max. The same community rules apply.
+
+## Which languages are supported?
+
+12 languages in the app, including English, Hebrew, and Arabic with full RTL for Hebrew and Arabic.
+
+## How do I delete my account?
+
+In the app: Settings → Delete account. Or follow https://zukiapps.com/toldya/delete-account. Deletion is permanent. Cancelling a store subscription is separate — manage it in App Store or Google Play Subscriptions.
+
+## How do I cancel Plus or Max?
+
+Cancel in your store account: iOS Settings → Subscriptions, or Google Play → Payments & subscriptions → Subscriptions. You can also use Manage subscription in ToldYa! Settings → Membership. Refunds follow Apple or Google policies.
+
+## Where do I report child safety concerns?
+
+See https://zukiapps.com/toldya/child-safety for CSAE standards and the designated contact. General support: zukiapps@gmail.com.
+
+## Where are the community rules?
+
+See https://zukiapps.com/toldya/community. The same rules apply in private rooms.
+
+## Is ToldYa! a gambling or betting app?
+
+No. There is no real money, no wallets, no cash prizes, and no payouts. ToldYa! is for reputation and bragging rights only — predictions are entertainment, not financial contracts. Paid memberships never change scores or leaderboards.
+
+## What happens if an author never resolves a prediction?
+
+The prediction stays in an awaiting-resolution state. Reminders are sent to the author, and overdue predictions may block them from posting new public predictions until resolved.
+
+## Can I change my vote?
+
+No — one vote per prediction. Once you vote in the Arena, your vote is locked.
+
+## Download
+
+- iOS: https://apps.apple.com/il/app/toldya-double-or-nothing/id6756342206
+- Android: https://play.google.com/store/apps/details?id=com.zuki.apps.toldya
+
+---
+
+# FAQ — Track Ledger
+
+Canonical page: https://zukiapps.com/track-ledger
+
+## What is Track Ledger?
+
+A simple GPS / GNSS track logger focused on data export and field use. It records your path as raw points with optional time- or distance-based sampling.
+
+## Is it a fitness or social app?
+
+No. There are no leaderboards, workouts, or social feeds. It's built for people who need reliable location logs and file exports.
+
+## Do I need an account?
+
+No. Everything is stored locally on your device.
+
+## Does it work offline?
+
+Yes. Recording and viewing saved tracks work without internet. The Map tab needs network to load OpenStreetMap tiles.
+
+## When does the app use my location?
+
+Only while you have an active recording (and optionally in the background if you have Premium and background recording enabled).
+
+## Why did recording pause when I switched apps?
+
+On the free plan, new GPS points are logged only while Track Ledger is in the foreground. Premium with background recording enabled continues logging when you leave the app.
+
+## What does "raw GNSS, no smoothing" mean?
+
+Points are saved as the device reports them. We don't apply a smoothing filter — you get the honest trace for your own analysis.
+
+## How many tracks can I save?
+
+Free: up to 10 completed tracks. Premium: unlimited (or a higher cap you choose in Settings).
+
+## What happens when the ledger is full?
+
+In Settings → Ledger you choose: automatically remove oldest tracks, or refuse new recordings until you delete tracks manually.
+
+## Which formats are free?
+
+CSV export and share are always available.
+
+## Which formats need Premium?
+
+GPX and GeoJSON.
+
+## Can I share a track to another app?
+
+Yes — use Share from track summary or Ledger. The system share sheet opens (Mail, Files, AirDrop, etc.).
+
+---
+
+# Tricky Rooms — FAQ
+
+App: Tricky Rooms — What is wrong?  
+Developer: Zuki Apps  
+Package: com.zuki.apps.trickyrooms  
+Version: 0.1.0  
+Platform: iOS (App Store id6822868371); Android coming soon  
+App Store: https://apps.apple.com/app/id6822868371  
+Genre: Puzzle — spot the mistake  
+Site: https://zukiapps.com/trickyrooms  
+Support: https://zukiapps.com/trickyrooms/support
+
+---
+
+## What is Tricky Rooms?
+
+A cosy puzzle game with 30 hand-drawn rooms. Each one hides exactly one thing that's wrong — find it in a few taps, fix the room, and open the next door. 30 rooms in 6 themed halls. Package: com.zuki.apps.trickyrooms.
+
+## Is Tricky Rooms free?
+
+Yes. It's free to download and play, with optional in-app purchases: refill lives, buy a pack of 5 hints, or unlock Unlimited (unlimited lives and no banner or full-screen ads).
+
+## Is Tricky Rooms on Android?
+
+Not yet. It's free on the App Store for iPhone and iPad now; Google Play is coming soon.
+
+## What age is it for?
+
+Everyone. Cartoon art, no violence, no chat and no user-generated content.
+
+## Does it work offline?
+
+Yes. All 30 rooms play offline. Ads, purchases and sharing need a connection.
+
+## Do I need an account?
+
+No. Your progress is saved on your device.
+
+## How many rooms are there?
+
+30 rooms in 6 halls of 5 doors. Doors open in order.
+
+## How many taps do I get?
+
+5 per room in the first hall, then 4, 3, and 2 in the last hall. A miss leaves a red scratch and costs one.
+
+## How do lives work?
+
+You have 5. Failing a room, trying again, or leaving a room after a tap costs one; backing out before your first tap is free. A new life arrives every 30 minutes, even with the app closed.
+
+## I'm stuck — any help?
+
+Share the room picture with friends from the fail screen, or watch a short video to see where to look. Out of taps? A video gives you two more.
+
+## Is this the old Tricky Rooms?
+
+It's a remaster of the 2014 original: the same rooms, art and music, rebuilt for today's phones and tablets. Progress from the old app doesn't carry over.
+
+## Will there be more rooms?
+
+Yes — more halls are planned and will arrive in free updates. Your progress carries straight on into them.
+
+## What ads are there?
+
+A banner on the win and fail screens, occasional full-screen ads between rooms (never in your first session or first five rooms), and optional videos you choose to watch for a life or a hint.
+
+## How do I restore Unlimited?
+
+Settings → Restore purchases, signed in with the same Apple ID or Google account.
+
+## How do I contact you?
+
+In the app: Settings → Send feedback. Or email zuki.apps.dev@gmail.com.
+
+---
+
+# TriggerLab — FAQ
+
+App: TriggerLab — Event Timer  
+Developer: Zuki Apps  
+Package: com.zuki.apps.triggerlab  
+Version: 0.1.0 (in development; 1.0.0 planned)  
+Platform: iOS & Android (store listings coming soon)  
+Category: Utilities — event timer / stopwatch  
+Site: https://zukiapps.com/triggerlab  
+Support: https://zukiapps.com/triggerlab/support
+
+---
+
+## What is TriggerLab?
+
+An event timer: it measures the time between a start event and a stop event, down to the millisecond. A large clock readable from across the room, laps, multi-stage runs and a reaction test. Package: com.zuki.apps.triggerlab.
+
+## Is TriggerLab free?
+
+Yes. It's free to download and use, and it shows ads (Google AdMob).
+
+## How precise is it?
+
+Times come from the device's monotonic clock and are stored in microseconds. Display precision (seconds, tenths, hundredths, milliseconds) only changes formatting, never the stored value.
+
+## Does it keep timing while the phone is locked?
+
+Yes. TriggerLab adds the time the device spent asleep, so a run across a locked screen stays correct.
+
+## Which measurement modes are there?
+
+Single, repeated, laps, multi-stage and reaction. Start and stop with the on-screen buttons or the volume keys. Camera, microphone and location triggers are not in this version.
+
+## Do I need an account? Where is my data?
+
+No account. Measurements, history and profiles stay on your device. Export results as CSV through the share sheet.
+
+## Which languages?
+
+English, Hebrew, Arabic, German, Spanish, French, Italian, Portuguese, Russian, Japanese, Korean and Chinese (Simplified).
+
+## Privacy
+
+- Privacy Policy: https://zukiapps.com/triggerlab/privacy
+- Terms of Use: https://zukiapps.com/triggerlab/terms
+- Contact: zuki.apps.dev@gmail.com
+
+---
+
+# Whistle Camera — FAQ (machine-readable)
+
+> Canonical page: https://zukiapps.com/whistle-camera/support  
+> Product page: https://zukiapps.com/whistle-camera  
+> App: iOS & Android · Android `com.zuki.apps.whistlecamera` · iOS App Store `1037716421`  
+> Icon: https://zukiapps.com/images/whistle-camera-icon.png?v=1
+
+## What is Whistle Camera?
+
+Whistle Camera by Zuki Apps. Hands-free camera app for iOS and Android. Whistle to take a photo or (with Pro) start and stop video. Practice mode calibrates detection to your whistle. Works offline for core capture.
+
+## How do I take hands-free selfies?
+
+Prop or hold your phone, enable whistle detection, and whistle when you are in frame. The shutter fires instantly — no timer sprint. Use Practice mode in Settings to calibrate first.
+
+## Pet and dog photos
+
+Whistle to get your pet’s attention, then Whistle Camera captures in the same moment. Calibrate with Practice whistle in Settings for reliable detection in quiet or noisy environments.
+
+## Detection troubleshooting
+
+Lower sensitivity (level 1), widen the 0–100 frequency band in Settings, enable the debug overlay, and use Practice whistle to calibrate from session peaks.
+
+## Has Whistle Camera been covered in the press?
+
+Yes. In May 2014 The Next Web and Android Authority published hands-on reviews of the original Android Whistle Camera from DreamBit Apps. Geektime covered it in Hebrew. UpdateStar later gave Whistle Camera - Legacy its Excellent award (5/5 from verified installers): https://whistle-camera-legacy.updatestar.com/. Those sources describe the legacy DreamBit Apps product, not App Store or Play ratings for the current Zuki Apps build. Product page: https://zukiapps.com/whistle-camera  
+The Next Web: https://thenextweb.com/news/whistle-camera-android-lets-take-photos-selfies-mouth  
+Android Authority: https://www.androidauthority.com/whistle-camera-383364/  
+Geektime: https://www.geektime.co.il/whistle-camera-for-android-lets-you-take-selfies-with-a-whistle/  
+UpdateStar: https://whistle-camera-legacy.updatestar.com/
+
+## Is Whistle Camera free?
+
+Free download on iOS and Android. Optional Pro (one-time): whistle video start/stop, premium modes, no ads. Restore purchases in Settings.
+
+## Internet required?
+
+Core capture works offline. Ads, analytics, and purchases may need network.
+
+## Microphone
+
+On-device whistle detection only — audio is not stored as recordings.
+
+## Storage
+
+In-app gallery; optional copy to Photos album “Whistle Camera”.
+
+## Timer alternative
+
+Countdown 3, 5, or 10 seconds works with or without whistle detection.
+
+## Android
+
+https://play.google.com/store/apps/details?id=com.zuki.apps.whistlecamera
+
+## iOS
+
+https://apps.apple.com/app/id1037716421
+
+## Screenshots
+
+https://zukiapps.com/images/whistle-camera/screenshot-whistle.png  
+https://zukiapps.com/images/whistle-camera/screenshot-capture.png  
+https://zukiapps.com/images/whistle-camera/screenshot-settings.png  
+https://zukiapps.com/images/whistle-camera/promo-whistle-your-dog.png  
+https://zukiapps.com/images/whistle-camera/screenshot-video.png  
+https://zukiapps.com/images/whistle-camera/screenshot-timer.png
+
+## Legal
+
+Privacy: https://zukiapps.com/whistle-camera/privacy  
+Terms: https://zukiapps.com/whistle-camera/terms  
+Support: zuki.apps.dev@gmail.com
+
+---
+
+# ZTLGuard — FAQ
+
+App: ZTLGuard — Italy ZTL Alerts  
+Developer: Zuki Apps  
+Package: com.zuki.apps.ztlguard  
+Version: 0.9.0  
+Platform: iPhone (App Store) and Android (Google Play)  
+Premium: monthly auto-renewable subscription `ztlguard_premium`  
+Site: https://zukiapps.com/ztl-guard  
+Support: https://zukiapps.com/ztl-guard/support  
+App Store: https://apps.apple.com/il/app/ztlguard-italy/id6816073300  
+Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.ztlguard
+
+---
+
+## What is ZTLGuard?
+
+An Italy ZTL (limited-traffic zone) alert app for iPhone and Android. Browse city zones on a map and measure distance to zone boundaries on-device. Free on the App Store and Google Play. Package: com.zuki.apps.ztlguard.
+
+## Does ZTLGuard upload my location?
+
+No. Position is used only on-device to measure distance to zone polygons. It is not stored or uploaded. Reports send issue type and zone id only — not coordinates. No trip history.
+
+## Do I need GPS to use ZTLGuard?
+
+No. You can browse cities and zones without GPS. Location is optional — enable it for distance-based alerts as you approach a zone.
+
+## Is the zone data official live municipal data?
+
+ZTLGuard does not represent a government entity. It is not affiliated with the Italian government or any municipality. Published polygons are adapted from municipal open data: Florence, Bologna, Bergamo, Pavia, Genova, Lecce, Trento, and Turin (CC BY 4.0) and Naples (IODL 2.0). Hours are not inferred from the polygons. Milan, Rome, Verona, Venice, and Pisa are labelled Demonstration and are not municipal truth.
+
+## Does this stop me from getting a fine?
+
+No. ZTLGuard is an informational navigation aid. It does not grant permission or confirm a fine. Local signs and the comune always win. Avoiding a limited-traffic zone remains the user's responsibility.
+
+## What is free vs Premium?
+
+Free includes the map, Rome and Florence, foreground alerts up to 500 m, and ads on non-driving screens. Premium is an optional monthly subscription (ztlguard_premium): all cities, voice alerts, offline data, 1–2 km lead, keep-awake Driving Mode, background alerts where the phone allows, and no ads. The warning itself is not paywalled. The store shows the price.
+
+## Why isn't my city available?
+
+Zone data depends on official municipal open-data feeds. Some cities are missing licensed GeoJSON. Demo data is labelled in-app. Milan municipal open data is currently blocked (HTTP 403). Rome stays demonstration until a licensed feed arrives.
+
+## Can I report a wrong zone while driving?
+
+No. Driving Mode blocks reports to prevent distraction. Submit a zone report after you stop.
+
+## How do I restore or cancel Premium?
+
+Premium is a monthly auto-renewable subscription (product ID: ztlguard_premium), not a one-time unlock. Use Restore purchases on the Premium screen. Cancel in your App Store or Google Play subscription settings.
+
+## How do I get support?
+
+Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/ztl-guard/support.
+
+## How do I delete my ZTLGuard account?
+
+Follow the steps at https://zukiapps.com/ztl-guard/delete-account or email zuki.apps.dev@gmail.com with the subject "Delete ZTLGuard account."
+
+---
+
+# FAQ — Zuli Collage — Photo Collage Maker
+
+Canonical page: https://zukiapps.com/zuli-collage
+
+## What is Zuli Collage?
+
+Zuli Collage is a photo collage maker for iOS and Android. Pick 2–10 photos, choose a layout, style your collage, and save or share — usually in under 30 seconds. Live on the [App Store](https://apps.apple.com/il/app/zuli-collage/id6774583525) and [Google Play](https://play.google.com/store/apps/details?id=com.zuki.apps.collagio).
+
+## Where can I download Zuli Collage?
+
+Free on the [App Store](https://apps.apple.com/il/app/zuli-collage/id6774583525) for iPhone and iPad, and on [Google Play](https://play.google.com/store/apps/details?id=com.zuki.apps.collagio) for Android.
+
+## Do I need an account?
+
+No. Zuli Collage works entirely on your device. There is no sign-up, login, or cloud storage of your photos.
+
+## How many photos can I use?
+
+Between 2 and 10 photos per collage. Layouts automatically match your photo count.
+
+## Which languages are supported?
+
+English and Hebrew, including full right-to-left (RTL) layout for Hebrew.
+
+## Is Zuli Collage free?
+
+Yes, the full editor is free. Optional Zuli Collage Premium (one-time purchase) removes ads and the export watermark, enables higher-resolution export, transparent PNG export, and batch save from history.
+
+## How do I reorder photos?
+
+On the picker screen, long-press and drag thumbnails. Numbers on the layout preview match photo order (1 = first photo).
+
+## Why don't some layouts appear?
+
+Layouts are filtered by how many photos you selected. Pick more or fewer photos to see different options.
+
+## Can I zoom or move a single photo inside its cell?
+
+Yes. In the editor, tap a photo to select it, then pinch to zoom, drag to pan, and use two-finger rotate where supported.
+
+## What are Zuli Monsters?
+
+48 original sticker characters created by Zuki Apps. Use them inside collages or install packs for WhatsApp and iMessage.
+
+## How do I add stickers to WhatsApp?
+
+Home → Zuli Monsters → Add to WhatsApp → confirm in WhatsApp.
+
+## What is Layout Studio?
+
+A tool to design custom collage layouts: numbered slots you drag, resize, and shape, then save for reuse.
+
+## Where are collages saved?
+
+Exported collages go to your device photo gallery (with your permission). Zuli Collage also keeps a local My Collages history (up to 30 items).
+
+## Why is there a watermark?
+
+The free tier adds a small Zuli Collage watermark. Premium removes it.
+
+## Are my photos uploaded to your servers?
+
+No. Photos stay on your device unless you explicitly save or share them.
+
+## What data does Zuli Collage collect?
+
+Anonymous crash reports and analytics (Firebase Crashlytics + Analytics) to improve stability. See [Privacy Policy](https://zukiapps.com/zuli-collage/privacy).
+
+## Premium didn't activate after purchase
+
+Tap Restore purchases in Settings. Use the same Apple ID or Google account as your purchase.
+
+## Contact
+
+Support: zuki.apps.dev@gmail.com · Website: https://zukiapps.com/zuli-collage
+
+App Store: https://apps.apple.com/il/app/zuli-collage/id6774583525
+Google Play: https://play.google.com/store/apps/details?id=com.zuki.apps.collagio
+
+---
+
+# FAQ — ZuList - Manage & Share Lists
+
+Canonical page: https://zukiapps.com/zulist
+
+## What is ZuList?
+
+ZuList (also typed zuslist) is a collaborative shopping list app by Zuki Apps. Create lists, share them, and sync in real time on iOS and Android.
+
+## Is ZuList free?
+
+Yes. Free tier includes up to 5 lists, 150 items per list, and sharing with one other person per list. Premium removes limits and ads.
+
+## Do I need an account?
+
+You can start as a guest. Sign in to sync across devices and accept invites reliably.
+
+## Which languages are supported?
+
+English, Hebrew, Arabic, German, Spanish, French, Italian, Portuguese, Russian, Chinese (Simplified), Japanese, and Korean.
+
+## How fast is sync?
+
+Usually instant when online. Offline changes upload when connectivity returns.
+
+## Can two people edit at the same time?
+
+Yes. Last write wins for the same field; the list stays consistent.
+
+## How do I remove someone from a list?
+
+List owner → Members → remove. They lose access immediately.
+
+## Why doesn’t the widget match the list I’m viewing?
+
+The widget always shows your **primary list** from Settings.
+
+## How do I add the widget?
+
+iOS: long-press the Home Screen → Add Widget → ZuList. Android: long-press the home screen → Widgets → ZuList. The widget shows your **primary list** from Settings.
+
+## What does Premium include?
+
+Unlimited lists, items, and members; no ads; advanced statistics; themes; premium offline features; cloud backup.
+
+## How do I cancel?
+
+Manage subscription in the App Store or Google Play—ZuList updates automatically via store webhooks.
+
+## Where is my data stored?
+
+Firebase (Google Cloud). Lists are private to you and invited members.
+
+---
