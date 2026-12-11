@@ -1,10 +1,10 @@
-# FAQ — ZuList - Manage & Share Lists
+# FAQ — ZuList (ZusList)
 
 Canonical page: https://zukiapps.com/zulist
 
 ## What is ZuList?
 
-ZuList (also typed zuslist) is a collaborative shopping list app by Zuki Apps. Create lists, share them, and sync in real time on iOS and Android.
+ZuList, also called ZusList, is a collaborative shopping list app by Zuki Apps. Create lists, share them, and sync in real time on iOS and Android.
 
 ## Is ZuList free?
 

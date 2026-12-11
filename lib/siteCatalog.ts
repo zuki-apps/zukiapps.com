@@ -13,7 +13,7 @@ export type SiteCatalogEntry = {
 };
 
 export const ZUKI_SITE_APPS: SiteCatalogEntry[] = [
-  { path: '/zulist', name: 'ZuList', description: 'Shared shopping lists, also searched as ZusList. Free on iPhone and Android.' },
+  { path: '/zulist', name: 'ZuList', description: 'Shared shopping lists, also called ZusList. Free on iPhone and Android.' },
   { path: '/hush-gallery', name: 'Hush Gallery', description: 'Private photo and video gallery with secure storage.' },
   { path: '/whistle-camera', name: 'Whistle Camera', description: 'Hands-free camera app: whistle for selfies, pet photos, and group shots. Practice calibration, offline capture, Pro video. iOS & Android.' },
   { path: '/power-interval-timer', name: 'Power Interval Timer', description: 'Tabata and HIIT interval workout timer.' },

@@ -56,7 +56,7 @@ export async function generateMetadata({
       'Flutter',
       'Zuki Apps',
       'ZuList',
-      'ZuList - Manage & Share Lists',
+      'ZuList (ZusList)',
       'Hush Gallery',
       'Hush Gallery - Hide Photos & Videos',
       'Whistle Camera',
