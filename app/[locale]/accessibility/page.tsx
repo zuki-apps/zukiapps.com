@@ -9,7 +9,7 @@ import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import StarField from '@/components/StarField';
 import type { Metadata } from 'next';
 import { ArrowLeft } from 'lucide-react';
-import { PUBLISHER_PHONE_E164 } from '@/lib/publisherContact';
+import { PUBLISHER_PHONES } from '@/lib/publisherContact';
 
 export async function generateMetadata({
   params,
@@ -104,15 +104,17 @@ export default async function AccessibilityPage({
                       zuki.apps.dev@gmail.com
                     </a>
                   </li>
-                  <li>
-                    <a
-                      href={`tel:${PUBLISHER_PHONE_E164}`}
-                      className="text-indigo-300 hover:text-indigo-200 underline underline-offset-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
-                      dir="ltr"
-                    >
-                      {PUBLISHER_PHONE_E164}
-                    </a>
-                  </li>
+                  {PUBLISHER_PHONES.map((phone) => (
+                    <li key={phone.e164}>
+                      <a
+                        href={`tel:${phone.e164}`}
+                        className="text-indigo-300 hover:text-indigo-200 underline underline-offset-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
+                        dir="ltr"
+                      >
+                        {phone.display}
+                      </a>
+                    </li>
+                  ))}
                 </ul>
               </section>
             </div>

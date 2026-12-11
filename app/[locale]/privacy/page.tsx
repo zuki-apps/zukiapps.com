@@ -9,7 +9,7 @@ import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import StarField from '@/components/StarField';
 import type { Metadata } from 'next';
 import { ArrowLeft } from 'lucide-react';
-import { PUBLISHER_PHONE_E164 } from '@/lib/publisherContact';
+import { PUBLISHER_PHONES } from '@/lib/publisherContact';
 
 export async function generateMetadata({
   params,
@@ -89,13 +89,16 @@ export default async function SitePrivacyPage({
                 </section>
               ))}
               <p className="text-sm text-indigo-200">
-                <a
-                  href={`tel:${PUBLISHER_PHONE_E164}`}
-                  className="underline underline-offset-2 hover:text-white"
-                  dir="ltr"
-                >
-                  {PUBLISHER_PHONE_E164}
-                </a>
+                {PUBLISHER_PHONES.map((phone) => (
+                  <a
+                    key={phone.e164}
+                    href={`tel:${phone.e164}`}
+                    className="underline underline-offset-2 hover:text-white me-3"
+                    dir="ltr"
+                  >
+                    {phone.display}
+                  </a>
+                ))}
               </p>
             </div>
           </article>

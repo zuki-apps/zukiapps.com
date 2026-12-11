@@ -10,7 +10,11 @@ import StarField from '@/components/StarField';
 import type { Metadata } from 'next';
 import { ArrowLeft, Code, Mail, Phone, Sparkles } from 'lucide-react';
 import { ZUKI_IN_DEVELOPMENT_APPS, ZUKI_SITE_APPS } from '@/lib/siteCatalog';
-import { PUBLISHER_PHONE_E164 } from '@/lib/publisherContact';
+import {
+  PUBLISHER_PHONES,
+  PUBLISHER_POSTAL_ADDRESS,
+  PUBLISHER_SAME_AS,
+} from '@/lib/publisherContact';
 
 export async function generateMetadata({
   params,
@@ -54,20 +58,9 @@ export default async function AboutPage({
     name: 'Zuki Apps',
     url: 'https://zukiapps.com',
     email: t('email'),
-    telephone: PUBLISHER_PHONE_E164,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: 'Nachshol 36',
-      addressLocality: 'SAAR',
-      postalCode: '22805',
-      addressCountry: 'IL',
-    },
-    sameAs: [
-      'https://x.com/zuki_apps',
-      'https://www.instagram.com/zuki.apps/',
-      'https://play.google.com/store/apps/dev?id=7972373639235841172',
-      'https://apps.apple.com/us/developer/lior-zukman/id1845410217',
-    ],
+    telephone: PUBLISHER_PHONES.map((phone) => phone.e164),
+    address: PUBLISHER_POSTAL_ADDRESS,
+    sameAs: [...PUBLISHER_SAME_AS],
   };
 
   return (
@@ -193,13 +186,16 @@ export default async function AboutPage({
                 <Mail className="w-4 h-4" aria-hidden="true" />
                 {t('email')}
               </a>
-              <a
-                href={`tel:${PUBLISHER_PHONE_E164}`}
-                className={`inline-flex items-center gap-2 text-indigo-300 hover:underline ${isRtl ? 'flex-row-reverse' : ''}`}
-              >
-                <Phone className="w-4 h-4" aria-hidden="true" />
-                {t('phone')}
-              </a>
+              {PUBLISHER_PHONES.map((phone) => (
+                <a
+                  key={phone.e164}
+                  href={`tel:${phone.e164}`}
+                  className={`inline-flex items-center gap-2 text-indigo-300 hover:underline ${isRtl ? 'flex-row-reverse' : ''}`}
+                >
+                  <Phone className="w-4 h-4" aria-hidden="true" />
+                  <span dir="ltr">{phone.display}</span>
+                </a>
+              ))}
             </div>
             <p className="text-gray-400 text-sm mt-4">{t('address')}</p>
           </article>

@@ -10,7 +10,11 @@ import AccessibilityFab from '@/components/AccessibilityFab';
 import { pickSharedClientMessages } from '@/lib/loadAppMessages';
 import { buildCanonical, buildLanguageAlternates, getSiteUrl, openGraphLocale } from '@/lib/hreflang';
 import { buildSoftwareCatalogItemList } from '@/lib/siteCatalog';
-import { PUBLISHER_PHONE_E164 } from '@/lib/publisherContact';
+import {
+  PUBLISHER_PHONES,
+  PUBLISHER_POSTAL_ADDRESS,
+  PUBLISHER_SAME_AS,
+} from '@/lib/publisherContact';
 import { Metadata, Viewport } from 'next';
 import '../globals.css';
 
@@ -180,6 +184,9 @@ export default async function LocaleLayout({
     description:
       'Independent mobile software publisher (Zuki Apps). Developer based in Israel; consumer apps on iOS and Android (Flutter). Product pages list each app, support contact, and legal policies.',
     areaServed: 'Worldwide',
+    email: 'zuki.apps.dev@gmail.com',
+    telephone: PUBLISHER_PHONES.map((phone) => phone.e164),
+    address: PUBLISHER_POSTAL_ADDRESS,
     knowsAbout: [
       'Mobile applications',
       'iOS',
@@ -188,20 +195,11 @@ export default async function LocaleLayout({
       'GPS logging',
       'Privacy-first apps',
     ],
-    sameAs: [
-      'https://play.google.com/store/apps/dev?id=7972373639235841172',
-      'https://apps.apple.com/us/developer/lior-zukman/id1845410217',
-      'https://x.com/zuki_apps',
-      'https://www.instagram.com/zuki.apps/',
-      'https://www.facebook.com/profile.php?id=61581736876235',
-      'https://www.tiktok.com/@zukiapps',
-      'https://www.youtube.com/@ZukiApps',
-      'https://whatsapp.com/channel/0029VbCgjkcDzgTDclgLLR0T',
-    ],
+    sameAs: [...PUBLISHER_SAME_AS],
     contactPoint: {
       '@type': 'ContactPoint',
       email: 'zuki.apps.dev@gmail.com',
-      telephone: PUBLISHER_PHONE_E164,
+      telephone: PUBLISHER_PHONES.map((phone) => phone.e164),
       contactType: 'Customer Service',
       areaServed: 'Worldwide',
       availableLanguage: ['en', 'he'],

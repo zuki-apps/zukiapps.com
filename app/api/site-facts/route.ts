@@ -4,8 +4,7 @@ import { routing } from '@/routing';
 import { ZUKI_SITE_APPS, buildSoftwareCatalogItemList } from '@/lib/siteCatalog';
 import {
   PUBLISHER_EMAIL,
-  PUBLISHER_PHONE_DISPLAY,
-  PUBLISHER_PHONE_E164,
+  PUBLISHER_PHONES,
 } from '@/lib/publisherContact';
 
 /**
@@ -25,8 +24,8 @@ export async function GET() {
       name: 'Zuki Apps',
       url: baseUrl,
       email: PUBLISHER_EMAIL,
-      telephone: PUBLISHER_PHONE_E164,
-      phoneDisplay: PUBLISHER_PHONE_DISPLAY,
+      telephone: PUBLISHER_PHONES.map((phone) => phone.e164),
+      phoneDisplay: PUBLISHER_PHONES.map((phone) => phone.display),
     },
     site: {
       origin: baseUrl,
