@@ -10,6 +10,7 @@ import {
   updateGoogleConsent,
   writeAnalyticsConsent,
 } from '@/lib/analyticsConsent';
+import { installOutboundClickTracking } from '@/lib/outboundAnalytics';
 
 const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 
@@ -64,6 +65,8 @@ export default function CookieConsent() {
     if (!visible || !openedFromSettings.current) return;
     panelRef.current?.querySelector<HTMLElement>('button')?.focus();
   }, [visible]);
+
+  useEffect(() => installOutboundClickTracking(), []);
 
   useEffect(() => {
     if (!measurementId) return;

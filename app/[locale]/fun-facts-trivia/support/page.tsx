@@ -91,6 +91,14 @@ export default async function FunFactsTriviaSupportPage({
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
               <p className="text-gray-400 mb-8">{t('subtitle')}</p>
 
+              <Link
+                href={`${localePrefix(locale)}/fun-facts-trivia`}
+                className="mb-8 block rounded-lg border border-amber-600 bg-white p-6 hover:shadow-lg"
+              >
+                <h2 className="text-2xl font-bold text-amber-700">{t('product.title')}</h2>
+                <p className="mt-2 text-gray-700">{t('product.description')}</p>
+              </Link>
+
               <section className="bg-white rounded-lg p-6 mb-8 border-l-4 border-amber-600">
                 <div className="flex items-start gap-4">
                   <Mail className="w-6 h-6 text-amber-600 flex-shrink-0 mt-1" />
