@@ -177,30 +177,34 @@
     },
     "privacy": {
       "title": "Privacy Policy",
-      "lastUpdated": "Last updated: January 2025",
+      "lastUpdated": "Last updated: December 13, 2026",
       "section1": {
         "title": "1. Information We Collect",
-        "content": "Sudoku Fun Go collects minimal information necessary to provide the service. We collect information you provide directly (e.g. when you contact support). Game progress, statistics, and settings are stored locally on your device."
+        "content": "Sudoku Fun Go is provided by Zuki Apps. Game progress, statistics, and settings are stored on your device and are not sent to us. If you use Apple or Google device backup, they may be included in your own backup. The app also downloads a list of other Zuki Apps from zukiapps.com, so our website receives your IP address as with any web request. If you email support, we receive the address and message you send, plus the app version and device type you include. To verify a Remove Ads purchase, the app signs in anonymously with Firebase Authentication and sends the product ID, platform, and the Apple signed transaction or Google Play purchase token to our verification service. That service receives an anonymous user ID with the request. Firebase Crashlytics collects crash reports, including stack traces, app version, device model, operating system version, and diagnostic logs. If ads are shown, Google AdMob and its advertising partners may collect device identifiers, coarse location inferred from IP address, ad interactions, and diagnostics used to deliver and measure ads. Where required, Google's consent form records your advertising choices. If you use Game Center or Google Play Games, scores and achievements are sent to Apple or Google."
       },
       "section2": {
         "title": "2. How We Use Your Information",
-        "content": "We use the information to provide, maintain, and improve our services. Locally stored data (puzzles, stats, settings) is not transmitted to our servers except as needed for optional services (e.g. Game Center / Play Games)."
+        "content": "We use this information to run the game, verify and restore Remove Ads, detect refunds, keep the purchase check available, diagnose crashes, show ads on the free version, remember advertising consent where the law requires it, provide optional leaderboards and achievements, and answer support requests. On iPhone and iPad the app does not ask for permission to track you, and ad requests ask Google for non-personalized ads."
       },
       "section3": {
         "title": "3. Information Sharing",
-        "content": "We do not sell or share your personal information with third parties. Leaderboard scores and achievements are shared with the respective platform (Apple Game Center, Google Play Games) when you use those features."
+        "content": "We do not sell your personal information. We share data only with service providers that process it for the purposes in this policy: Google AdMob for ads, Google Firebase for anonymous authentication, purchase verification, and crash reports, and Apple or Google for payments and, when you use them, Game Center or Play Games. Ad networks and other SDKs that receive this data must protect it with the same or equal protection described in this policy, including Google's published privacy commitments. We may also disclose information if the law requires it. Leaderboard scores and achievements are shared with Apple Game Center or Google Play Games only when you use those features."
       },
       "section4": {
         "title": "4. Data Security",
-        "content": "We implement appropriate security measures. Your game data is stored locally on your device. If you use Game Center or Play Games, their policies apply to data processed by those services."
+        "content": "Purchase checks and crash reports are sent over encrypted connections. The Remove Ads entitlement is stored in the device secure storage. Access to verification is limited to confirming whether Remove Ads is owned. We do not receive your game data. Apple, Google, and Firebase protect the data they process under their own security practices, which we rely on to provide the same or equal protection."
       },
       "section5": {
-        "title": "5. Your Rights",
-        "content": "You can clear local data via the app's Settings (e.g. reset statistics). You may also delete the app at any time. For platform-specific data (e.g. Game Center), you can manage that in your device or account settings."
+        "title": "5. Your Rights and Deletion Requests",
+        "content": "You can reset statistics on the Statistics screen in the app, and delete game data from your device by deleting the app. Where the advertising privacy options entry is shown, you can change consent there. Game Center and Play Games data can be managed in your device or account settings. To ask for access, correction, or deletion of data we hold, email zuki.apps.dev@gmail.com with the subject \"Sudoku Fun Go data deletion\" and describe the request. The anonymous account is not connected to your name or email address, so for purchase verification data please include your platform and the approximate date and time you bought or restored Remove Ads. We may not be able to identify the account without this. We delete the anonymous Firebase account and the verification records we can identify, and we ask our processors to delete related data where they provide that option. Apple and Google keep purchase records for your store account; request those from Apple or Google. We respond to deletion requests by email."
       },
       "section6": {
         "title": "6. Advertising and In-App Purchases",
-        "content": "The app may show ads (e.g. via Google Mobile Ads). We may use device identifiers and usage data for ad delivery and measurement in accordance with our ad providers' policies. In-app purchases (e.g. remove ads) are processed by Apple or Google; we do not store payment details."
+        "content": "The free version may show ads through Google Mobile Ads. Ad delivery and measurement may use device identifiers, coarse location derived from IP address, and ad interaction data. On iOS, requests ask for non-personalized ads, and the advertising identifier is not used for tracking because the app does not request tracking permission. After you buy Remove Ads, ads are not shown. Apple or Google process the payment. We do not receive card numbers. We send the store purchase proof to our verification service so Remove Ads can be unlocked and restored."
+      },
+      "section7": {
+        "title": "7. Data Retention and Deletion",
+        "content": "Local game data remains on the device until you reset it or delete the app. The Remove Ads entitlement and purchase record are kept in device secure storage. On Android they are removed when the app is deleted. On iPhone and iPad they may remain in the device Keychain after the app is deleted. The store can restore the purchase later. The anonymous Firebase Authentication account is kept until it is deleted after a verified deletion request, and Firebase Authentication then removes the account data from live and backup systems within 180 days. Firebase Authentication also keeps logged IP addresses for a few weeks. Firebase Crashlytics keeps crash reports and related installation identifiers for 90 days, then starts removing them. Cloud Functions uses IP addresses only temporarily to provide the service. Verification logs that record the anonymous user ID, platform, and result follow the Google Cloud log retention for this project and are removed when that retention period ends. Ad partners retain advertising data under their own policies. Support emails are kept only as long as needed to answer the request and handle follow-up, then deleted."
       },
       "section8": {
         "title": "8. Contact Us",
@@ -208,7 +212,7 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       },
-      "metaDescription": "Sudoku Fun Go privacy policy — how we handle your data on iOS and Android."
+      "metaDescription": "Sudoku Fun Go privacy policy — data collection, sharing, retention, deletion, ads, crash reports, and purchase checks."
     },
     "pageNav": {
       "features": "Features",

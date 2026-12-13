@@ -140,6 +140,15 @@ export default async function SudokuPuzzlePrivacyPage({
                   </p>
                 </section>
 
+                <section>
+                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                    {t('section7.title')}
+                  </h2>
+                  <p className="text-gray-700 leading-relaxed">
+                    {t('section7.content')}
+                  </p>
+                </section>
+
                 <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-teal-600 mt-8">
                   <h2 className="text-2xl font-bold text-teal-600 mb-4">
                     {t('section8.title')}
