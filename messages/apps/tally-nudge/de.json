@@ -1,0 +1,455 @@
+{
+  "tallyNudge": {
+    "back": "Zurück zur Startseite",
+    "hero": {
+      "badge": "Live im App Store & Google Play",
+      "title": "TallyNudge — Tally Counter & Clicker",
+      "productName": "TallyNudge — Tally Counter & Clicker",
+      "subtitle": "Zählen Sie alles mit einem haptischen Tippen",
+      "description": "Ein dunkler, taktiler Zähler für Wiederholungen, Wasser, Runden und Inventar. Eine riesige Schaltfläche, optionale Zielwerte und Verlauf auf dem Gerät. Die kostenlose Version enthält 4 Zähler mit Werbung. Die Widget-Layouts in 0.9.1 sind In-App-Vorschauen, keine Widgets für den Startbildschirm.",
+      "socialProof": "12 Sprachen · Produktivität · Auf dem Gerät · Optional Premium · Kostenlos für iOS & Android",
+      "structuredDataDescription": "TallyNudge ist ein Produktivitäts-Zähler und Clicker für iOS und Android von Zuki Apps. Kostenlos im App Store (id6814104401) und bei Google Play. Riesige +/− Tasten, Haptik, optionale Klickgeräusche, Zielwerte und Verlauf auf dem Gerät. Kostenlos: 4 Zähler, AdMob Banner und Interstitial (4 Minuten Abklingzeit). Das Premium-Produkt tallynudge_premium ist ein einmaliger Kauf für 2,99 USD: unbegrenzte Zähler, Verlauf, Zählen über Lautstärketasten, zusätzliche Widget-Layouts, keine Werbung. Widget-Layouts in 0.9.1 sind In-App-Vorschauen, keine Widgets für den Betriebssystem-Startbildschirm. Die Zähler bleiben auf dem Gerät. Firebase Crashlytics und Analytics. Paket com.zuki.apps.tallynudge.",
+      "seoTitle": "TallyNudge — Zählwerk & Klicker | Zuki Apps",
+      "metaDescription": "Dunkler taktiler Zähler für Wiederholungen, Wasser, Runden und Inventar. Kostenlos im App Store und bei Google Play. Kein Konto erforderlich. Optionaler einmaliger Premium-Kauf."
+    },
+    "pageNav": {
+      "features": "Funktionen",
+      "howTo": "Anwendung",
+      "faq": "FAQ",
+      "download": "Download",
+      "screenshots": "Screenshots",
+      "manual": "Anleitung",
+      "tips": "Tipps"
+    },
+    "features": {
+      "title": "Zählen Sie alles, ganz nach Ihren Bedingungen",
+      "play": {
+        "title": "Eine riesige Taste",
+        "description": "Tippen Sie, um hoch- oder runterzuzählen. Große +/− Steuerelemente, Haptik und optionale Klickgeräusche.",
+        "items": [
+          "Benannte Zähler mit Akzenten",
+          "Optionale Zielwerte und Feier-Animation",
+          "Funktioniert offline"
+        ]
+      },
+      "create": {
+        "title": "Zielwerte, Verlauf und Layouts",
+        "description": "Setzen Sie sich ein Ziel für einen Zähler — 50 Wiederholungen, 8 Gläser, 10 Runden. Verlauf und das Zählen über die Lautstärketasten sind Premium-Funktionen. Widget-Layouts in 0.9.1 sind nur In-App-Vorschauen.",
+        "items": [
+          "Vier In-App Widget-Vorschau-Layouts",
+          "Verlauf mit Premium",
+          "Zählen per Lauter-/Leiser-Taste mit Premium"
+        ]
+      },
+      "host": {
+        "title": "Kostenlos und Premium",
+        "description": "Die kostenlose Version enthält Werbung (Banner + gelegentliche Interstitials, 4 Minuten Abklingzeit). Premium ist ein einmaliger Kauf — kein Abonnement.",
+        "items": [
+          "Kostenloser Plan: 4 Zähler und Werbung",
+          "Premium: unbegrenzte Zähler, Verlauf, Lautstärketasten, zusätzliche Layouts, keine Werbung",
+          "Produkt-ID: tallynudge_premium · Wiederherstellung über die Einstellungen"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Häufig gestellte Fragen",
+      "subtitle": "Zähler, Werbung, Widgets und Premium.",
+      "viewAllSupport": "Vollständigen Support & FAQ anzeigen",
+      "items": [
+        {
+          "question": "Was ist TallyNudge?",
+          "answer": "TallyNudge ist ein dunkler, taktiler Zähler und Clicker für iOS und Android. Kostenlos im App Store (id6814104401) und bei Google Play erhältlich. Paket: com.zuki.apps.tallynudge."
+        },
+        {
+          "question": "Benötige ich ein Konto?",
+          "answer": "Nein. Die Zähler bleiben auf Ihrem Gerät. Diagnoseberichte zu Abstürzen und Nutzung werden an Firebase gesendet."
+        },
+        {
+          "question": "Was ist in der kostenlosen Version enthalten?",
+          "answer": "Bis zu 4 Zähler, grundlegende Zählfunktionen und optionale Werbung (Banner plus gelegentliche Interstitials). Premium schaltet unbegrenzte Zähler, Verlauf, Zählen über Lautstärketasten, zusätzliche Widget-Layouts sowie Werbefreiheit frei."
+        },
+        {
+          "question": "Hat TallyNudge Widgets für den Startbildschirm?",
+          "answer": "Nicht in Version 0.9.1. Der Widget-Tab zeigt vier In-App-Vorschau-Layouts, damit Sie auswählen können, wie ein Zähler aussieht. Dies sind keine Widgets für den iOS- oder Android-Startbildschirm."
+        },
+        {
+          "question": "Was ist die Produkt-ID für Premium?",
+          "answer": "tallynudge_premium. Empfohlener Preis 2,99 USD, einmaliger Kauf, kein Abonnement. Zahlungen werden von Apple oder Google Play verarbeitet."
+        },
+        {
+          "question": "Zeigt TallyNudge Werbung an?",
+          "answer": "Ja, in der kostenlosen Version: Google AdMob Banner und Interstitials mit einer 4-minütigen Abklingzeit. Premium entfernt die Werbung."
+        },
+        {
+          "question": "Kann ich mit den Lautstärketasten zählen?",
+          "answer": "Ja, mit Premium. Lauter zählt hoch, Leiser zählt runter, damit Sie sich voll auf Ihr Training konzentrieren können."
+        },
+        {
+          "question": "Wo werden meine Zähler gespeichert?",
+          "answer": "Auf Ihrem Gerät. Wenn Sie die App deinstallieren, werden die lokalen Zähler und der Verlauf gelöscht."
+        },
+        {
+          "question": "Wie stelle ich Premium wieder her?",
+          "answer": "Öffnen Sie die Einstellungen und tippen Sie auf „Käufe wiederherstellen“, während Sie mit derselben Apple ID oder demselben Google-Konto angemeldet sind. Produkt-ID: tallynudge_premium."
+        },
+        {
+          "question": "Wie erhalte ich Support?",
+          "answer": "Senden Sie eine E-Mail an zuki.apps.dev@gmail.com oder besuchen Sie https://zukiapps.com/tally-nudge/support."
+        }
+      ]
+    },
+    "status": {
+      "title": "Verfügbarkeit",
+      "description": "TallyNudge ist kostenlos im App Store und bei Google Play erhältlich.",
+      "version": "Version",
+      "status": "Plattform",
+      "statusValue": "App Store (iOS) · Google Play (Android)"
+    },
+    "download": {
+      "title": "TallyNudge herunterladen",
+      "description": "Taktiler Strichzähler und Klicker. Kostenlos im App Store und bei Google Play.",
+      "soon": "",
+      "googlePlaySoon": "Demnächst auf Google Play",
+      "appIconAlt": "TallyNudge — Tally Counter & Clicker App-Symbol",
+      "appStoreAlt": "Im App Store laden",
+      "googlePlayAlt": "Bei Google Play herunterladen"
+    },
+    "footer": {
+      "copyright": "© 2026 TallyNudge — Tally Counter & Clicker — Alle Rechte vorbehalten",
+      "tagline": "Ein Teil von Zuki Apps · by Zuki.Apps"
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "metaDescription": "Datenschutzerklärung für TallyNudge — Tally Counter & Clicker.",
+      "lastUpdated": "Letzte Aktualisierung: September 2026",
+      "intro": "Diese Datenschutzerklärung erläutert, wie Zuki Apps Informationen verarbeitet, wenn Sie TallyNudge und die zugehörigen Seiten unter zukiapps.com/tally-nudge nutzen.",
+      "section1": {
+        "title": "1. Wer wir sind",
+        "content": "Verantwortlicher für die Datenverarbeitung ist Zuki Apps. Die Kontaktdaten finden Sie am Ende dieser Erklärung.",
+        "content2": "Diese Erklärung gilt für die TallyNudge-App und die von uns für das Produkt veröffentlichten rechtlichen Seiten."
+      },
+      "section2": {
+        "title": "2. Daten, die wir erheben",
+        "content": "TallyNudge ist für die Ausführung auf dem Gerät konzipiert. Wir erheben nur begrenzte Daten zum Betrieb der App und für optionale Käufe.",
+        "items": [
+          "Zählernamen, Werte, Verlauf und Premium-Status, die auf dem Gerät gespeichert werden",
+          "Absturz- und Nutzungsdiagnosedaten, die an Firebase Crashlytics und Firebase Analytics gesendet werden",
+          "Werbeidentifikatoren, sofern Sie das Tracking erlauben (iOS App Tracking Transparency)",
+          "Feedback- und Support-Nachrichten, die Sie senden",
+          "Kaufbelege, die von Apple oder Google verarbeitet werden – nur Token, keine vollständigen Kartendaten"
+        ]
+      },
+      "section3": {
+        "title": "3. Wie wir Informationen verwenden",
+        "content": "Wir verwenden Informationen für folgende Zwecke:",
+        "items": [
+          "Betrieb und Verbesserung von TallyNudge",
+          "Anzeige von Werbung für kostenlose Nutzer (Google AdMob)",
+          "Beantwortung von Support-Anfragen",
+          "Validierung von In-App-Käufen"
+        ],
+        "content2": "Wir verkaufen Ihre personenbezogenen Daten nicht."
+      },
+      "section4": {
+        "title": "4. Werbung und Tracking",
+        "content": "Kostenlose Nutzer sehen möglicherweise Google AdMob-Banner und Interstitials (mit einer Abkühlphase von ca. 4 Minuten). Unter iOS fragen wir vor personalisierter Werbung um Erlaubnis zum Tracking.",
+        "content2": "Sie können das Werbe-Tracking in den Systemeinstellungen einschränken. Premium entfernt Werbung."
+      },
+      "section5": {
+        "title": "5. Speicherung und Aufbewahrung",
+        "content": "Zählerdaten verbleiben auf Ihrem Gerät, bis Sie die App deinstallieren.",
+        "content2": "Werbe- und Zahlungsdienstleister speichern Daten gemäß ihren eigenen Richtlinien."
+      },
+      "section6": {
+        "title": "6. Dienste von Drittanbietern",
+        "content": "Google AdMob (Werbung), Firebase (Crashlytics und Analytics), der Apple App Store und Google Play Billing verarbeiten Daten möglicherweise gemäß ihren eigenen Richtlinien.",
+        "content2": "Absturzberichte werden in Release-Builds mit Firebase Crashlytics gesendet. Wir verkaufen Ihre personenbezogenen Daten nicht."
+      },
+      "section7": {
+        "title": "7. Ihre Rechte und Kinder",
+        "content": "Je nach Ihrer Gerichtsbarkeit haben Sie möglicherweise das Recht auf Auskunft, Berichtigung, Löschung oder Widerspruch gegen bestimmte Verarbeitungen. Kontaktieren Sie uns, um Ihre Rechte auszuüben.",
+        "content2": "TallyNudge ist ein allgemeines Dienstprogramm. Es richtet sich nicht an Kinder unter 13 Jahren."
+      },
+      "section8": {
+        "title": "8. Änderungen",
+        "content": "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Wir veröffentlichen die überarbeitete Version mit einem neuen Datum der letzten Aktualisierung."
+      },
+      "sectionContact": {
+        "title": "Kontakt",
+        "content": "Fragen zu dieser Datenschutzerklärung:"
+      }
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "metaDescription": "Nutzungsbedingungen für TallyNudge — Tally Counter & Clicker.",
+      "lastUpdated": "Letzte Aktualisierung: September 2026",
+      "intro": "Bitte lesen Sie diese Bedingungen sorgfältig durch, bevor Sie TallyNudge verwenden. Durch das Herunterladen oder die Nutzung der App erklären Sie sich mit diesen Bedingungen und unserer Datenschutzerklärung einverstanden.",
+      "section1": {
+        "title": "1. Annahme der Bedingungen",
+        "content": "Diese Bedingungen regeln Ihre Nutzung von TallyNudge, das von Zuki Apps betrieben wird. Wenn Sie nicht einverstanden sind, nutzen Sie den Dienst nicht.",
+        "content2": "Wenn Sie den Dienst im Namen einer Organisation nutzen, erklären Sie, dass Sie befugt sind, diese Organisation zu binden."
+      },
+      "section2": {
+        "title": "2. Beschreibung des Dienstes",
+        "content": "TallyNudge umfasst:",
+        "items": [
+          "Auf dem Gerät gespeicherte Zähler, Ziele und In-App-Widget-Layout-Vorschauen",
+          "Optionale Werbung für kostenlose Nutzer",
+          "Optionales Premium über die App-Stores (tallynudge_premium)"
+        ]
+      },
+      "section3": {
+        "title": "3. Fair Use",
+        "content": "TallyNudge ist ein Dienstprogramm. Zählerdaten werden auf Ihrem Gerät gespeichert und können gelöscht werden, wenn Sie die App deinstallieren.",
+        "content2": "Versuchen Sie nicht, den Dienst zurückzuentwickeln oder zu missbrauchen, sofern dies nicht gesetzlich zulässig ist."
+      },
+      "section4": {
+        "title": "4. Käufe",
+        "content": "Premium wird von Apple oder Google abgewickelt. Es gelten deren Geschäftsbedingungen und Rückerstattungsrichtlinien.",
+        "content2": "Verwenden Sie nach einer Neuinstallation bei Bedarf die Funktion „Käufe wiederherstellen“."
+      },
+      "section5": {
+        "title": "5. Zulässige Nutzung",
+        "content": "Sie erklären sich damit einverstanden, Folgendes zu unterlassen:",
+        "items": [
+          "Nutzung des Dienstes für rechtswidrige Zwecke",
+          "Rückentwicklung der App, sofern nicht gesetzlich zulässig",
+          "Beeinträchtigung von Sicherheits- oder Kauffunktionen"
+        ]
+      },
+      "section6": {
+        "title": "6. Haftungsausschluss",
+        "content": "DIE APP WIRD OHNE MÄNGELGEWÄHR UND OHNE GEWÄHRLEISTUNG FÜR DIE HANDELSÜBLICHE QUALITÄT ODER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK BEREITGESTELLT.",
+        "content2": "Wir garantieren keinen ununterbrochenen oder fehlerfreien Dienst."
+      },
+      "section7": {
+        "title": "7. Haftungsbeschränkung",
+        "content": "Soweit gesetzlich zulässig, haftet Zuki Apps nicht für indirekte, beiläufig entstandene oder Folgeschäden, die aus der Nutzung des Dienstes resultieren."
+      },
+      "section8": {
+        "title": "8. Änderungen",
+        "content": "Wir können diese Bedingungen ändern. Die fortgesetzte Nutzung nach dem Datum des Inkrafttretens gilt als Zustimmung."
+      },
+      "sectionContact": {
+        "title": "Kontakt",
+        "content": "Fragen zu diesen Bedingungen:"
+      }
+    },
+    "support": {
+      "title": "Support & Hilfe",
+      "subtitle": "Antworten zu TallyNudge — Tally Counter & Clicker finden.",
+      "metaTitle": "Support & Hilfe — TallyNudge — Tally Counter & Clicker | Zuki Apps",
+      "metaDescription": "TallyNudge FAQ — Zähler, Werbung, In-App-Widget-Vorschau, Premium und Käufe wiederherstellen.",
+      "contact": {
+        "title": "Kontaktieren Sie uns",
+        "description": "Schreiben Sie uns eine E-Mail und wir werden uns so schnell wie möglich bei Ihnen melden."
+      },
+      "quickLinks": {
+        "title": "Schnellzugriffe",
+        "privacy": {
+          "title": "Datenschutzrichtlinie",
+          "description": "Wie TallyNudge mit Ihren Daten umgeht"
+        },
+        "terms": {
+          "title": "Nutzungsbedingungen",
+          "description": "Bedingungen zur Nutzung von TallyNudge — Tally Counter & Clicker"
+        }
+      },
+      "faq": {
+        "title": "Häufig gestellte Fragen",
+        "q1": {
+          "question": "Wie viele Zähler kann ich hinzufügen?",
+          "answer": "Die kostenlose Version umfasst 4 Zähler. Premium schaltet unbegrenzte Zähler frei."
+        },
+        "q2": {
+          "question": "Gibt es Widgets für den Startbildschirm?",
+          "answer": "Nicht in 0.9.1. Der Tab „Widgets“ zeigt nur In-App-Vorschau-Layouts."
+        },
+        "q3": {
+          "question": "Wie stelle ich Premium wieder her?",
+          "answer": "Verwenden Sie nach der Neuinstallation „Käufe wiederherstellen“ in den Einstellungen. Produkt-ID: tallynudge_premium."
+        },
+        "q4": {
+          "question": "Wo werden meine Zähler gespeichert?",
+          "answer": "Auf Ihrem Gerät. Bei Deinstallation der App werden lokale Zähler und der Verlauf gelöscht."
+        },
+        "q5": {
+          "question": "Zeigt TallyNudge Werbung an?",
+          "answer": "Ja, im kostenlosen Plan über Google AdMob (Banner und Interstitial, 4-Minuten-Abklingzeit). Premium entfernt Werbung."
+        },
+        "q6": {
+          "question": "Was bewirkt die Zählung per Lautstärketaste?",
+          "answer": "Nur Premium. Lauter erhöht den aktiven Zähler; Leiser verringert ihn."
+        },
+        "q7": {
+          "question": "Ist Premium ein Abonnement?",
+          "answer": "Nein. TallyNudge Premium ist ein Einmalkauf. Empfohlener Preis USD $2.99."
+        },
+        "q8": {
+          "question": "Wie erreiche ich den Support?",
+          "answer": "Senden Sie eine E-Mail an zuki.apps.dev@gmail.com. Wir antworten in der Regel innerhalb von 24–48 Stunden."
+        }
+      },
+      "additionalHelp": {
+        "title": "Benötigen Sie weitere Hilfe?",
+        "description": "Wenn Sie keine Antwort gefunden haben, schreiben Sie an zuki.apps.dev@gmail.com. Wir antworten in der Regel innerhalb von 24–48 Stunden."
+      }
+    },
+    "howToUse": {
+      "title": "Bedienung",
+      "subtitle": "Zum Zählen tippen. Optional ein Ziel festlegen.",
+      "steps": [
+        {
+          "title": "Zähler erstellen",
+          "description": "Geben Sie ihm einen Namen, wählen Sie einen Akzent und eine Schrittweite. Die kostenlose Version enthält 4 Zähler."
+        },
+        {
+          "title": "Nach oben oder unten tippen",
+          "description": "Jedes Tippen ändert den Wert. Optional mit Min-, Max-Wert und Ziel sowie einer Feier beim Erreichen des Ziels."
+        },
+        {
+          "title": "Layouts vorschauen",
+          "description": "Öffnen Sie den Tab „Widgets“, um vier In-App-Layouts zu sehen. Dies sind in 0.9.1 keine Widgets für den Startbildschirm."
+        }
+      ]
+    },
+    "screenshots": {
+      "title": "Bildschirmfotos",
+      "subtitle": "Zählerliste, große Taste, In-App-Layouts und Einstellungen.",
+      "featuresTitle": "App-Bildschirme",
+      "items": [
+        {
+          "id": "home",
+          "title": "Alles mit einem Tippen zählen",
+          "description": "Eine dunkle Liste benannter Zähler – Wiederholungen, Wasser, Runden, Inventar.",
+          "image": "/images/tally-nudge/01-home.png",
+          "alt": "TallyNudge Hauptliste der Zähler",
+          "category": "features"
+        },
+        {
+          "id": "detail",
+          "title": "Ein riesiger Knopf",
+          "description": "Große +/− Bedienelemente, Haptik und optionale Klickgeräusche.",
+          "image": "/images/tally-nudge/02-detail.png",
+          "alt": "TallyNudge Zähler-Detailansicht mit großem Knopf",
+          "category": "features"
+        },
+        {
+          "id": "widgets",
+          "title": "Layouts für jeden Zählvorgang",
+          "description": "Vier In-App-Vorschau-Layouts in 0.9.1 – keine Home-Screen-Widgets.",
+          "image": "/images/tally-nudge/03-widgets.png",
+          "alt": "TallyNudge In-App-Widget-Layout-Vorschau",
+          "category": "features"
+        },
+        {
+          "id": "settings",
+          "title": "Einmal zahlen · keine Werbung",
+          "description": "TallyNudge Premium ist ein einmaliger Kauf. Wiederherstellung über die Einstellungen.",
+          "image": "/images/tally-nudge/04-settings.png",
+          "alt": "TallyNudge Einstellungen und Premium",
+          "category": "features"
+        },
+        {
+          "id": "banner",
+          "title": "Alles mit einem taktilen Tippen zählen",
+          "description": "Dunkler Zähler. Ein riesiger Knopf.",
+          "image": "/images/tally-nudge/feature.webp",
+          "alt": "TallyNudge Play-Funktionsgrafik",
+          "category": "banner"
+        },
+        {
+          "id": "life-gym",
+          "title": "Wiederholungen beim Training",
+          "description": "Riesiges + neben der Kettlebell – behalten Sie den Satz im Blick.",
+          "image": "/images/tally-nudge/life-gym.webp",
+          "alt": "TallyNudge Lifestyle – Telefon-Zähler neben einer Kettlebell",
+          "category": "lifestyle"
+        },
+        {
+          "id": "life-water",
+          "title": "Gläser statt Raten",
+          "description": "Ein Ziel für den Wasserverbrauch, das auf dem Gerät gespeichert bleibt.",
+          "image": "/images/tally-nudge/life-water.webp",
+          "alt": "TallyNudge Lifestyle – Wasserglas-Zähler auf einem Telefon",
+          "category": "lifestyle"
+        },
+        {
+          "id": "life-door",
+          "title": "Türzählungen",
+          "description": "Inventar oder Personenanzahl zählen, ohne eine Tabelle zu öffnen.",
+          "image": "/images/tally-nudge/life-door.webp",
+          "alt": "TallyNudge Lifestyle – Zähler an einer Tür",
+          "category": "lifestyle"
+        }
+      ],
+      "moreTitle": "Lifestyle"
+    },
+    "manual": {
+      "title": "Benutzerhandbuch",
+      "subtitle": "Zähler, Ziele, Layouts und Premium.",
+      "sections": [
+        {
+          "title": "1. Zähler",
+          "steps": [
+            "Erstellen Sie einen benannten Zähler mit einer Akzentfarbe und Schrittweite.",
+            "Die kostenlose Version erlaubt 4 Zähler. Premium hebt dieses Limit auf.",
+            "Tippen Sie auf + oder − in der Detailansicht. Optional mit Min- und Max-Werten."
+          ]
+        },
+        {
+          "title": "2. Ziele und Verlauf",
+          "steps": [
+            "Legen Sie ein Ziel fest (50 Wiederholungen, 8 Gläser, 10 Runden) und feiern Sie das Erreichen.",
+            "Der Verlauf kürzlicher Änderungen ist eine Premium-Funktion."
+          ]
+        },
+        {
+          "title": "3. Widget-Layouts",
+          "steps": [
+            "Öffnen Sie den Reiter „Widgets“, um eine Vorschau der vier Layouts zu sehen.",
+            "In 0.9.1 sind dies nur In-App-Vorschauen – keine Home-Screen-Widgets."
+          ]
+        },
+        {
+          "title": "4. Premium und Werbung",
+          "steps": [
+            "Die kostenlose Version zeigt AdMob-Banner und Interstitial-Anzeigen (4-Minuten-Cooldown).",
+            "Erwerben Sie tallynudge_premium in den Einstellungen für unbegrenzte Zähler, Verlauf, Lautstärketasten-Nutzung, zusätzliche Layouts und Werbefreiheit.",
+            "Stellen Sie Käufe nach einer Neuinstallation über dasselbe Store-Konto wieder her."
+          ]
+        }
+      ]
+    },
+    "tips": {
+      "title": "Tipps & Tricks",
+      "subtitle": "Holen Sie mehr aus TallyNudge heraus.",
+      "items": [
+        {
+          "title": "Benennen Sie die Gewohnheit",
+          "description": "Verwenden Sie einen spezifischen Namen (Liegestütze, Wasser), damit die Liste übersichtlich bleibt."
+        },
+        {
+          "title": "Setzen Sie ein Ziel",
+          "description": "Ein Ziel macht aus einer rohen Zahl eine abgeschlossene Einheit."
+        },
+        {
+          "title": "Lautstärketasten (Premium)",
+          "description": "Zählen Sie, ohne auf den Bildschirm zu schauen – nützlich für Sätze und Türzählungen."
+        },
+        {
+          "title": "Verlauf ist lokal (Premium)",
+          "description": "Kürzliche Änderungen bleiben auf dem Gerät. Es gibt kein Cloud-Backup."
+        },
+        {
+          "title": "Layouts sind Vorschauen",
+          "description": "Erwarten Sie in Version 0.9.1 kein OS Home-Screen-Widget."
+        },
+        {
+          "title": "Wiederherstellen nach Neuinstallation",
+          "description": "Premium ist mit Ihrer Apple ID oder Ihrem Google-Konto verknüpft – tippen Sie in den Einstellungen auf „Wiederherstellen“."
+        }
+      ]
+    }
+  }
+}

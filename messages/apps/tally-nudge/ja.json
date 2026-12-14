@@ -1,0 +1,455 @@
+{
+  "tallyNudge": {
+    "back": "ホームに戻る",
+    "hero": {
+      "badge": "App Store & Google Playで配信中",
+      "title": "TallyNudge — タリーカウンター・クリッカー",
+      "productName": "TallyNudge — タリーカウンター・クリッカー",
+      "subtitle": "タップ操作で手軽にカウント",
+      "description": "トレーニングのレップ数、水分摂取量、周回数、在庫管理などに最適な、ダークテーマのタリーカウンターです。巨大なボタン、目標設定、デバイス内履歴保存機能を搭載。無料版は広告付きで4つまでカウンターを作成可能。バージョン0.9.1のウィジェットレイアウトはアプリ内のプレビューであり、ホーム画面用ウィジェットではありません。",
+      "socialProof": "12言語対応 · 生産性向上 · デバイス内保存 · Premium版あり · iOS & Androidで無料配信中",
+      "structuredDataDescription": "TallyNudgeはZuki Appsが開発したiOSおよびAndroid向けの生産性タリーカウンター・クリッカーです。App Store (id6814104401) および Google Playで無料で入手可能。巨大な+/-ボタン、触覚フィードバック、クリック音、目標設定、デバイス内履歴保存機能を搭載。無料版：カウンター4つまで、AdMobバナーおよびインタースティシャル広告（4分間隔）。Premium版（tallynudge_premium）は$2.99の買い切り型で、カウンター無制限、履歴閲覧、音量ボタン操作、追加のウィジェットレイアウト、広告非表示が可能です。バージョン0.9.1のウィジェットレイアウトはアプリ内のプレビューであり、OSのホーム画面用ウィジェットではありません。カウンターデータはデバイス内に保存されます。Firebase CrashlyticsおよびAnalyticsを使用。パッケージ名：com.zuki.apps.tallynudge。",
+      "seoTitle": "TallyNudge — タリーカウンター・クリッカー | Zuki Apps",
+      "metaDescription": "トレーニング、水分摂取、周回数、在庫管理に最適なダークテーマのタリーカウンター。App StoreとGoogle Playで無料配信中。アカウント登録不要。オプションで買い切り型のPremium版あり。"
+    },
+    "pageNav": {
+      "features": "主な機能",
+      "howTo": "使い方",
+      "faq": "FAQ",
+      "download": "ダウンロード",
+      "screenshots": "スクリーンショット",
+      "manual": "マニュアル",
+      "tips": "ヒント"
+    },
+    "features": {
+      "title": "あらゆるカウントを、思いのままに",
+      "play": {
+        "title": "巨大なボタン",
+        "description": "タップでカウントの増減が可能。大きな+/-操作パネル、触覚フィードバック、オプションのクリック音に対応しています。",
+        "items": [
+          "アクセントカラー付きのカウンター名設定",
+          "目標設定と達成時の演出",
+          "オフライン対応"
+        ]
+      },
+      "create": {
+        "title": "目標、履歴、レイアウト",
+        "description": "レップ数50回、水8杯、10周など、カウンターに目標を設定できます。履歴機能と音量ボタンでのカウント操作はPremium版の機能です。バージョン0.9.1のウィジェットレイアウトはアプリ内プレビュー専用です。",
+        "items": [
+          "4種類のアプリ内ウィジェットプレビューレイアウト",
+          "Premium版の履歴機能",
+          "Premium版の音量ボタンによるカウント操作"
+        ]
+      },
+      "host": {
+        "title": "無料版とPremium版",
+        "description": "無料版には広告が含まれます（バナーおよび4分間隔のインタースティシャル広告）。Premium版はサブスクリプションではなく、一度の購入で永久に利用可能です。",
+        "items": [
+          "無料プラン：カウンター4つまで、広告あり",
+          "Premiumプラン：無制限カウンター、履歴、音量ボタン操作、追加レイアウト、広告非表示",
+          "製品ID: tallynudge_premium · 設定画面から復元可能"
+        ]
+      }
+    },
+    "faq": {
+      "title": "よくある質問",
+      "subtitle": "カウンター、広告、ウィジェット、Premium版について",
+      "viewAllSupport": "サポートとFAQの全一覧",
+      "items": [
+        {
+          "question": "TallyNudgeとは何ですか？",
+          "answer": "TallyNudgeはiOSおよびAndroid向けの、ダークテーマで触覚フィードバックに対応したタリーカウンターです。App Store (id6814104401) および Google Playで無料で配信しています。パッケージ名: com.zuki.apps.tallynudge。"
+        },
+        {
+          "question": "アカウント登録は必要ですか？",
+          "answer": "いいえ、不要です。カウンターデータはすべてデバイス内に保存されます。クラッシュ診断や使用状況の分析データのみFirebaseに送信されます。"
+        },
+        {
+          "question": "無料版には何が含まれますか？",
+          "answer": "最大4つまでのカウンター作成と基本カウント機能が含まれます（バナーおよびインタースティシャル広告が表示されます）。Premium版を購入すると、カウンター無制限、履歴機能、音量ボタンでのカウント操作、追加のウィジェットレイアウト、広告非表示が利用可能になります。"
+        },
+        {
+          "question": "ホーム画面用ウィジェットはありますか？",
+          "answer": "バージョン0.9.1の時点では非対応です。「ウィジェット」タブにある4つのレイアウトはアプリ内のプレビュー表示用であり、iOSやAndroidのホーム画面用ウィジェットではありません。"
+        },
+        {
+          "question": "Premium版の製品IDは何ですか？",
+          "answer": "tallynudge_premiumです。推奨価格は$2.99（買い切り型、サブスクリプションではありません）。決済はAppleまたはGoogle Playを通じて行われます。"
+        },
+        {
+          "question": "広告は表示されますか？",
+          "answer": "無料プランではGoogle AdMobのバナーおよび4分間隔のインタースティシャル広告が表示されます。Premium版では広告は表示されません。"
+        },
+        {
+          "question": "音量ボタンでカウントできますか？",
+          "answer": "はい、Premium版で可能です。音量アップボタンで増加、音量ダウンボタンで減少するため、画面を見ずに操作できます。"
+        },
+        {
+          "question": "カウンターデータはどこに保存されますか？",
+          "answer": "すべてお使いのデバイス内に保存されます。アプリをアンインストールすると、ローカルのカウンターデータや履歴は削除されます。"
+        },
+        {
+          "question": "Premium版の復元方法は？",
+          "answer": "「設定」を開き、購入時と同じApple IDまたはGoogleアカウントで「購入を復元」をタップしてください。製品ID: tallynudge_premium。"
+        },
+        {
+          "question": "サポートへの問い合わせ方法は？",
+          "answer": "zuki.apps.dev@gmail.com までメールでお問い合わせいただくか、https://zukiapps.com/tally-nudge/support をご確認ください。"
+        }
+      ]
+    },
+    "status": {
+      "title": "配信状況",
+      "description": "TallyNudgeはApp StoreおよびGoogle Playで無料配信中です。",
+      "version": "バージョン",
+      "status": "プラットフォーム",
+      "statusValue": "App Store (iOS) · Google Play (Android)"
+    },
+    "download": {
+      "title": "TallyNudgeをダウンロード",
+      "description": "直感的に使えるカウント・クリックカウンター。App StoreおよびGoogle Playで無料配信中。",
+      "soon": "",
+      "googlePlaySoon": "Google Playで近日配信予定",
+      "appIconAlt": "TallyNudge — Tally Counter & Clicker アプリアイコン",
+      "appStoreAlt": "App Storeからダウンロード",
+      "googlePlayAlt": "Google Playで手に入れよう"
+    },
+    "footer": {
+      "copyright": "© 2026 TallyNudge — Tally Counter & Clicker — All rights reserved",
+      "tagline": "Zuki Appsの製品 · by Zuki.Apps"
+    },
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "metaDescription": "TallyNudge — Tally Counter & Clicker のプライバシーポリシー。",
+      "lastUpdated": "最終更新日: 2026年9月",
+      "intro": "本プライバシーポリシーでは、ユーザーがTallyNudgeおよび関連ページ（zukiapps.com/tally-nudge）を利用する際、Zuki Appsがどのように情報を扱うかを説明します。",
+      "section1": {
+        "title": "1. 運営者情報",
+        "content": "データ管理者はZuki Appsです。連絡先は本ポリシーの末尾に記載されています。",
+        "content2": "本ポリシーは、TallyNudgeアプリおよび本製品のために公開している法的なページに適用されます。"
+      },
+      "section2": {
+        "title": "2. 収集する情報",
+        "content": "TallyNudgeはデバイス上で動作するように設計されています。アプリの実行およびオプション購入に必要な限定的なデータのみを収集します。",
+        "items": [
+          "デバイス内に保存されるカウンター名、数値、履歴、Premiumステータス",
+          "Firebase CrashlyticsおよびFirebase Analyticsに送信されるクラッシュ診断および使用状況データ",
+          "トラッキングを許可した場合の広告識別子（iOSのApp Tracking Transparency）",
+          "送信されたフィードバックおよびサポートメッセージ",
+          "AppleまたはGoogleを通じて処理される購入記録（トークンのみで、完全なカード情報は含みません）"
+        ]
+      },
+      "section3": {
+        "title": "3. 情報の利用目的",
+        "content": "収集した情報は以下の目的で使用します：",
+        "items": [
+          "TallyNudgeの運営および改善",
+          "無料ユーザー向けの広告表示（Google AdMob）",
+          "サポート依頼への対応",
+          "アプリ内購入の確認"
+        ],
+        "content2": "お客様の個人情報を販売することはありません。"
+      },
+      "section4": {
+        "title": "4. 広告とトラッキング",
+        "content": "無料ユーザーには、Google AdMobのバナー広告およびインタースティシャル広告が表示される場合があります（約4分間のインターバルあり）。iOSでは、パーソナライズされた広告を表示する前にトラッキングの許可を求めます。",
+        "content2": "広告トラッキングはシステム設定から制限できます。Premiumに登録すると広告は非表示になります。"
+      },
+      "section5": {
+        "title": "5. 保存および保持期間",
+        "content": "カウンターデータは、アプリをアンインストールするまでデバイス内に保持されます。",
+        "content2": "広告および決済パートナーは、各社のポリシーに基づいてデータを保持します。"
+      },
+      "section6": {
+        "title": "6. 第三者サービス",
+        "content": "Google AdMob（広告）、Firebase（CrashlyticsおよびAnalytics）、Apple App Store、およびGoogle Play Billingは、各社のポリシーに基づいてデータを処理する場合があります。",
+        "content2": "リリース版ではFirebase Crashlyticsを通じてクラッシュレポートが送信されます。お客様の個人情報を販売することはありません。"
+      },
+      "section7": {
+        "title": "7. ユーザーの権利と児童の利用",
+        "content": "居住地域に応じて、個人データのアクセス、修正、削除、または特定の処理への異議申し立てを行う権利を有する場合があります。権利を行使する場合は当社までご連絡ください。",
+        "content2": "TallyNudgeは一般向けのユーティリティアプリです。13歳未満の児童を対象としたものではありません。"
+      },
+      "section8": {
+        "title": "8. 本ポリシーの変更",
+        "content": "本ポリシーを随時更新することがあります。改定した場合は、更新された「最終更新日」とともに新しいバージョンを掲載します。"
+      },
+      "sectionContact": {
+        "title": "お問い合わせ",
+        "content": "本プライバシーポリシーに関するご質問はこちらへ："
+      }
+    },
+    "terms": {
+      "title": "利用規約",
+      "metaDescription": "TallyNudge — Tally Counter & Clicker の利用規約。",
+      "lastUpdated": "最終更新日: 2026年9月",
+      "intro": "TallyNudgeを使用する前に、本利用規約をよくお読みください。アプリをダウンロードまたは使用した時点で、本規約およびプライバシーポリシーに同意したものとみなされます。",
+      "section1": {
+        "title": "1. 規約への同意",
+        "content": "本規約は、Zuki Appsが運営するTallyNudgeの利用について定めるものです。本規約に同意できない場合は、本サービスを利用しないでください。",
+        "content2": "組織を代表して本サービスを利用する場合、その組織を法的に拘束する権限があるものとみなされます。"
+      },
+      "section2": {
+        "title": "2. サービスの内容",
+        "content": "TallyNudgeには以下が含まれます：",
+        "items": [
+          "デバイス上のカウンター、ターゲット設定、アプリ内ウィジェットのレイアウトプレビュー",
+          "無料ユーザー向けのオプション広告",
+          "アプリストアを通じたオプションのPremium登録（tallynudge_premium）"
+        ]
+      },
+      "section3": {
+        "title": "3. 公正な利用",
+        "content": "TallyNudgeはユーティリティアプリです。カウンターデータはデバイスに保存され、アンインストールを行うとデータが削除される場合があります。",
+        "content2": "法律で認められている場合を除き、本サービスの逆コンパイルや不正利用は行わないでください。"
+      },
+      "section4": {
+        "title": "4. 購入",
+        "content": "Premiumの処理はAppleまたはGoogleが行います。それぞれの利用規約および返金ポリシーが適用されます。",
+        "content2": "再インストールした場合は、必要に応じて「購入の復元」を使用してください。"
+      },
+      "section5": {
+        "title": "5. 利用規約の遵守",
+        "content": "お客様は以下の行為を行わないことに同意するものとします：",
+        "items": [
+          "違法な目的で本サービスを使用すること",
+          "法律で認められている範囲を超えて本アプリをリバースエンジニアリングすること",
+          "セキュリティや購入機能を妨害すること"
+        ]
+      },
+      "section6": {
+        "title": "6. 免責事項",
+        "content": "本アプリは現状有姿で提供され、商品性や特定の目的への適合性に関する保証は一切行いません。",
+        "content2": "本サービスの継続的またはエラーのない動作を保証するものではありません。"
+      },
+      "section7": {
+        "title": "7. 責任の制限",
+        "content": "法律で認められる最大限の範囲において、Zuki Appsは本サービスの利用から生じる間接的、付随的、または派生的な損害に対して一切の責任を負いません。"
+      },
+      "section8": {
+        "title": "8. 規約の変更",
+        "content": "本規約は変更される場合があります。改定後の発効日以降も本サービスを継続して利用した場合、変更に同意したものとみなされます。"
+      },
+      "sectionContact": {
+        "title": "お問い合わせ",
+        "content": "本規約に関するお問い合わせ："
+      }
+    },
+    "support": {
+      "title": "サポート・ヘルプ",
+      "subtitle": "TallyNudge — Tally Counter & Clickerに関する回答を検索できます。",
+      "metaTitle": "サポート・ヘルプ — TallyNudge — Tally Counter & Clicker | Zuki Apps",
+      "metaDescription": "TallyNudge FAQ — カウンター、広告、アプリ内ウィジェットプレビュー、Premium、購入の復元について。",
+      "contact": {
+        "title": "お問い合わせ",
+        "description": "メールでご連絡いただければ、可能な限り迅速に回答いたします。"
+      },
+      "quickLinks": {
+        "title": "クイックリンク",
+        "privacy": {
+          "title": "プライバシーポリシー",
+          "description": "TallyNudgeにおけるデータの取り扱いについて"
+        },
+        "terms": {
+          "title": "利用規約",
+          "description": "TallyNudge — Tally Counter & Clickerの利用規約"
+        }
+      },
+      "faq": {
+        "title": "よくある質問",
+        "q1": {
+          "question": "カウンターはいくつ追加できますか？",
+          "answer": "無料版では4つまで利用可能です。Premiumにアップグレードすると無制限に追加できます。"
+        },
+        "q2": {
+          "question": "ホーム画面ウィジェットはありますか？",
+          "answer": "バージョン0.9.1時点では対応しておりません。Widgetsタブはアプリ内のレイアウトプレビューのみとなります。"
+        },
+        "q3": {
+          "question": "Premiumを復元するにはどうすればいいですか？",
+          "answer": "再インストール後、設定画面から「購入の復元」を行ってください。プロダクトID: tallynudge_premium。"
+        },
+        "q4": {
+          "question": "カウンターのデータはどこに保存されますか？",
+          "answer": "デバイス本体に保存されます。アプリをアンインストールすると、ローカルのカウンターと履歴は削除されます。"
+        },
+        "q5": {
+          "question": "TallyNudgeには広告が表示されますか？",
+          "answer": "無料版ではGoogle AdMobの広告（バナーおよびインタースティシャル、4分ごとのクールダウン）が表示されます。Premiumに加入すると広告は削除されます。"
+        },
+        "q6": {
+          "question": "音量ボタンでのカウント機能は何ができますか？",
+          "answer": "Premium限定機能です。音量アップボタンでアクティブなカウンターの値を増やし、音量ダウンボタンで減らすことができます。"
+        },
+        "q7": {
+          "question": "Premiumはサブスクリプションですか？",
+          "answer": "いいえ。TallyNudge Premiumは買い切り型の購入です。推奨価格はUSD $2.99です。"
+        },
+        "q8": {
+          "question": "サポートへの連絡方法は？",
+          "answer": "zuki.apps.dev@gmail.com までメールをお送りください。通常24〜48時間以内に返信いたします。"
+        }
+      },
+      "additionalHelp": {
+        "title": "解決しない場合",
+        "description": "解決策が見つからない場合は、zuki.apps.dev@gmail.com までご連絡ください。通常24〜48時間以内に返信いたします。"
+      }
+    },
+    "howToUse": {
+      "title": "使い方",
+      "subtitle": "タップしてカウント。目標を設定することも可能です。",
+      "steps": [
+        {
+          "title": "カウンターを作成",
+          "description": "名前を付け、アクセントカラーを選び、増減幅を設定します。無料版では4つまでカウンターを作成できます。"
+        },
+        {
+          "title": "タップでカウント",
+          "description": "タップするごとに値が変化します。オプションで最小値、最大値、目標値を設定でき、目標達成時にはお祝いの演出が表示されます。"
+        },
+        {
+          "title": "レイアウトをプレビュー",
+          "description": "Widgetsタブを開くと、4つのアプリ内レイアウトをプレビューできます。これらは0.9.1時点ではホーム画面ウィジェットではありません。"
+        }
+      ]
+    },
+    "screenshots": {
+      "title": "スクリーンショット",
+      "subtitle": "カウンターリスト、巨大ボタン、アプリ内レイアウト、設定画面など。",
+      "featuresTitle": "アプリ画面",
+      "items": [
+        {
+          "id": "home",
+          "title": "タップするだけですべてをカウント",
+          "description": "レップ数、水分摂取量、ラップ数、在庫数など、カウンターに名前を付けてリスト表示できます。",
+          "image": "/images/tally-nudge/01-home.png",
+          "alt": "TallyNudgeのカウンター一覧画面",
+          "category": "features"
+        },
+        {
+          "id": "detail",
+          "title": "巨大なボタン",
+          "description": "大きな+/−ボタン、触覚フィードバック、そしてオプションのクリック音を備えています。",
+          "image": "/images/tally-nudge/02-detail.png",
+          "alt": "TallyNudgeの巨大ボタン付きカウンター詳細画面",
+          "category": "features"
+        },
+        {
+          "id": "widgets",
+          "title": "あらゆるカウントに対応するレイアウト",
+          "description": "0.9.1では4種類のアプリ内プレビューレイアウトが利用可能です（ホーム画面ウィジェットではありません）。",
+          "image": "/images/tally-nudge/03-widgets.png",
+          "alt": "TallyNudgeのアプリ内ウィジェットレイアウトのプレビュー",
+          "category": "features"
+        },
+        {
+          "id": "settings",
+          "title": "買い切り型・広告なし",
+          "description": "TallyNudge Premiumは一度購入すれば無期限で利用可能です。設定から復元できます。",
+          "image": "/images/tally-nudge/04-settings.png",
+          "alt": "TallyNudgeの設定とPremium画面",
+          "category": "features"
+        },
+        {
+          "id": "banner",
+          "title": "タップするだけで何でもカウント",
+          "description": "ダークモード対応のカウンター。巨大なボタンが一つあるだけのシンプルな設計です。",
+          "image": "/images/tally-nudge/feature.webp",
+          "alt": "TallyNudgeの機能紹介グラフィック",
+          "category": "banner"
+        },
+        {
+          "id": "life-gym",
+          "title": "トレーニングの記録",
+          "description": "ケトルベルの横に巨大な+ボタンを。セット数に集中できます。",
+          "image": "/images/tally-nudge/life-gym.webp",
+          "alt": "TallyNudgeのライフスタイル画像 — ケトルベルの横にあるスマホのカウンター",
+          "category": "lifestyle"
+        },
+        {
+          "id": "life-water",
+          "title": "グラスの数も、推測ではなく記録で",
+          "description": "水分摂取の目標を設定し、デバイス上で管理できます。",
+          "image": "/images/tally-nudge/life-water.webp",
+          "alt": "TallyNudgeのライフスタイル画像 — コップとスマホのカウンター",
+          "category": "lifestyle"
+        },
+        {
+          "id": "life-door",
+          "title": "人数のカウント",
+          "description": "スプレッドシートを開くことなく、在庫や人数をカウントできます。",
+          "image": "/images/tally-nudge/life-door.webp",
+          "alt": "TallyNudgeのライフスタイル画像 — ドアの横でカウンターを使用中",
+          "category": "lifestyle"
+        }
+      ],
+      "moreTitle": "ライフスタイル"
+    },
+    "manual": {
+      "title": "ユーザーマニュアル",
+      "subtitle": "カウンター、目標、レイアウト、Premium機能について。",
+      "sections": [
+        {
+          "title": "1. カウンター",
+          "steps": [
+            "アクセントカラーとステップ数（増減値）を指定してカウンターを作成します。",
+            "無料版では最大4つまで作成可能です。Premium版で制限が解除されます。",
+            "詳細画面で+または−をタップします。最小値と最大値の制限設定も可能です。"
+          ]
+        },
+        {
+          "title": "2. 目標と履歴",
+          "steps": [
+            "目標（50レップ、グラス8杯、10周など）を設定し、達成をお祝いしましょう。",
+            "最近の変更履歴はPremium機能です。"
+          ]
+        },
+        {
+          "title": "3. ウィジェットレイアウト",
+          "steps": [
+            "「ウィジェット」タブを開くと、4つのレイアウトをプレビューできます。",
+            "0.9.1では、これらはアプリ内プレビュー専用です。ホーム画面ウィジェットではありません。"
+          ]
+        },
+        {
+          "title": "4. Premiumと広告",
+          "steps": [
+            "無料版ではAdMobのバナー広告とインタースティシャル広告（4分間のクールダウンあり）が表示されます。",
+            "設定からtallynudge_premiumを購入すると、カウンター無制限、履歴閲覧、音量ボタン操作、追加レイアウト、広告非表示が利用可能になります。",
+            "再インストールした場合は、同じストアアカウントを使用して購入の復元を行ってください。"
+          ]
+        }
+      ]
+    },
+    "tips": {
+      "title": "ヒントとコツ",
+      "subtitle": "TallyNudgeをもっと使いこなすために。",
+      "items": [
+        {
+          "title": "習慣に名前を付ける",
+          "description": "「腕立て伏せ」「水分」など具体的な名前を付けると、リストが見やすくなります。"
+        },
+        {
+          "title": "目標を設定する",
+          "description": "目標を設定することで、ただのカウントが「完了できるセッション」に変わります。"
+        },
+        {
+          "title": "音量ボタン（Premium）",
+          "description": "画面を見ずにカウントできるため、トレーニングのセット数や人数のカウントに便利です。"
+        },
+        {
+          "title": "履歴はローカル保存（Premium）",
+          "description": "最近の変更履歴はデバイス内にのみ保存されます。クラウドバックアップはありません。"
+        },
+        {
+          "title": "レイアウトはプレビューです",
+          "description": "0.9.1の時点では、OSのホーム画面ウィジェットには対応していません。"
+        },
+        {
+          "title": "再インストール後の復元",
+          "description": "Premium権限はApple IDまたはGoogleアカウントに紐付いています。設定から「復元」をタップしてください。"
+        }
+      ]
+    }
+  }
+}

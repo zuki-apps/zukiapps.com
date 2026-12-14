@@ -1,0 +1,382 @@
+{
+  "drawingPilot": {
+    "back": "Retour à l'accueil",
+    "hero": {
+      "badge": "Gratuit · App Store",
+      "title": "DrawingPilot — Photo Tracer",
+      "productName": "DrawingPilot: Photo Tracer",
+      "subtitle": "DrawingPilot",
+      "description": "Superposez une photo à la caméra en temps réel et calquez-la sur papier. Importez-la depuis votre galerie, l'appareil photo, Fichiers, n'importe quelle application ou trouvez une image gratuite pour la transformer en dessin au trait sur votre appareil.",
+      "socialProof": "Calquage par caméra · Dessin au trait sur l'appareil · Time-lapse pour Reels & TikTok · Pro en achat unique, sans abonnement · 12 langues",
+      "structuredDataDescription": "DrawingPilot est une application de calquage photo pour iOS et Android. Une image de référence flotte au-dessus de la caméra en temps réel pour être calquée sur papier. Aucun compte requis ; les photos et projets restent sur l'appareil et le dessin au trait est généré sur l'appareil. La version Pro est un achat unique et non un abonnement.",
+      "seoTitle": "DrawingPilot — Photo Tracer | Zuki Apps",
+      "metaDescription": "Calquez une photo sur papier grâce à la caméra en temps réel. Gratuit sur l'App Store. Le dessin au trait reste sur votre appareil. Bientôt sur Android."
+    },
+    "pageNav": {
+      "features": "Fonctionnalités",
+      "screenshots": "Captures d'écran",
+      "howTo": "Mode d'emploi",
+      "tips": "Astuces",
+      "faq": "FAQ",
+      "download": "Télécharger"
+    },
+    "features": {
+      "title": "Fonctionnalités clés",
+      "modes": {
+        "title": "Calquer par-dessus la caméra",
+        "description": "Placez la référence là où votre main peut la suivre.",
+        "items": [
+          "Opacité, taille, rotation, inversion et verrouillage",
+          "Pincer, glisser et faire pivoter la superposition",
+          "Grille, flash et vue stabilisée en cas de tremblement du téléphone"
+        ]
+      },
+      "action": {
+        "title": "Dessin au trait sur votre appareil",
+        "description": "Transformez une photo en lignes sans rien envoyer nulle part.",
+        "items": [
+          "Contours, crayon, blueprint et dessin animé",
+          "Un curseur de détail",
+          "La conversion s'exécute sur le téléphone"
+        ]
+      },
+      "social": {
+        "title": "Vos dessins vous appartiennent",
+        "description": "Les projets sont enregistrés sur l'appareil.",
+        "items": [
+          "Galerie, appareil photo, Fichiers, collage, partage depuis n'importe quelle application, ou images gratuites",
+          "Enregistrez une session et exportez un time-lapse pour Reels, TikTok ou Instagram",
+          "Dossiers, renommer, dupliquer, partager et supprimer"
+        ]
+      }
+    },
+    "screenshots": {
+      "title": "DrawingPilot en action",
+      "subtitle": "Calquez via la caméra, créez des dessins au trait et conservez vos projets sur l'appareil.",
+      "items": [
+        {
+          "id": "ss-trace",
+          "title": "Calquer par-dessus la caméra",
+          "description": "Une image de référence flotte au-dessus de la caméra en temps réel pour vous permettre de la suivre sur papier.",
+          "image": "/images/drawingpilot/01-trace.png",
+          "alt": "Écran de calquage par caméra DrawingPilot avec superposition de photo",
+          "category": "features"
+        },
+        {
+          "id": "ss-line-art",
+          "title": "Dessin au trait sur l'appareil",
+          "description": "Transformez une photo en dessin au trait, crayon, blueprint ou dessin animé sans aucun téléchargement.",
+          "image": "/images/drawingpilot/02-line-art.png",
+          "alt": "Écran de conversion en dessin au trait de DrawingPilot",
+          "category": "features"
+        },
+        {
+          "id": "ss-import",
+          "title": "Importez n'importe quelle image",
+          "description": "Importez depuis la galerie, l'appareil photo, Fichiers, le presse-papiers ou partagez depuis une autre application.",
+          "image": "/images/drawingpilot/03-import.png",
+          "alt": "Écran d'importation d'une image de référence sur DrawingPilot",
+          "category": "features"
+        },
+        {
+          "id": "ss-projects",
+          "title": "Projets sur l'appareil",
+          "description": "Rangez vos dessins dans des dossiers. Renommez, dupliquez, partagez ou supprimez-les directement sur le téléphone.",
+          "image": "/images/drawingpilot/04-projects.png",
+          "alt": "Liste des projets stockés sur l'appareil dans DrawingPilot",
+          "category": "features"
+        },
+        {
+          "id": "ss-steady",
+          "title": "Stabilisez la superposition",
+          "description": "Verrouillez l'image, activez la grille et l'anti-tremblement pour que la référence reste bien en place.",
+          "image": "/images/drawingpilot/05-steady.png",
+          "alt": "Commandes de superposition DrawingPilot pour le verrouillage, la grille et la stabilité",
+          "category": "features"
+        },
+        {
+          "id": "ss-start",
+          "title": "Commencer un dessin",
+          "description": "Posez le téléphone, placez du papier en dessous et commencez à calquer. Aucun projecteur requis.",
+          "image": "/images/drawingpilot/06-start.png",
+          "alt": "Écran de démarrage d'un nouveau projet de calquage sur DrawingPilot",
+          "category": "features"
+        }
+      ]
+    },
+    "tips": {
+      "title": "Astuces",
+      "subtitle": "Pour un calquage plus net.",
+      "items": [
+        {
+          "title": "Réduisez l'opacité",
+          "description": "Gardez la photo assez discrète pour bien voir le trait de crayon sur le papier."
+        },
+        {
+          "title": "Verrouillez l'image",
+          "description": "Verrouillez la superposition une fois alignée pour éviter qu'un doigt ne la déplace en plein tracé."
+        },
+        {
+          "title": "Partez d'un dessin au trait",
+          "description": "Convertissez d'abord une photo chargée en contours si vous préférez suivre moins de détails."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Foire aux questions",
+      "subtitle": "Des réponses rapides sur le calque, les photos, les images gratuites, Pro et les publicités.",
+      "viewAllSupport": "Voir l'assistance et la FAQ complètes",
+      "items": [
+        {
+          "question": "Est-ce que DrawingPilot est gratuit ?",
+          "answer": "Oui, l'application est gratuite au téléchargement et à l'utilisation, avec des publicités et quelques limites (10 projets, enregistrements de 60 secondes, styles d'art au trait et de crayon). DrawingPilot Pro est un achat unique qui supprime les publicités et débloque un nombre illimité de projets, les conversions HD, les styles plan et dessin animé ainsi que des enregistrements de toute durée. Ce n'est pas un abonnement."
+        },
+        {
+          "question": "Envoyez-vous ma caméra ou mes dessins ?",
+          "answer": "Non. La caméra est utilisée comme un retour en temps réel pour le calque. Les photos, projets et dessins au trait restent sur votre appareil, sauf si vous les enregistrez, les partagez ou les exportez vous-même. DrawingPilot ne possède ni compte ni serveur propre."
+        },
+        {
+          "question": "D'où viennent les images gratuites ?",
+          "answer": "D'Openverse, un moteur de recherche d'images Creative Commons et du domaine public. Le créateur et la licence sont affichés avant que vous n'utilisiez une image, et la page source est conservée avec le projet. Veuillez respecter la licence, par exemple en créditant le créateur ou en évitant les images non commerciales pour un travail rémunéré."
+        },
+        {
+          "question": "Puis-je envoyer une photo depuis une autre application ?",
+          "answer": "Oui. Utilisez Partager → DrawingPilot dans Photos, Safari, Fichiers, Pinterest, WhatsApp et d'autres applications. Vous pouvez également sélectionner une image depuis Fichiers ou Google Drive, ou en coller une depuis le presse-papiers."
+        },
+        {
+          "question": "Puis-je créer un accéléré (time-lapse) pour les Reels ou TikTok ?",
+          "answer": "Oui. Enregistrez une session de calque, puis appuyez sur Exporter : choisissez Reels/TikTok (9:16), carré (1:1) ou le format d'origine, ainsi qu'une vitesse allant jusqu'à 16×. La vidéo est enregistrée dans votre photothèque et ouvre la feuille de partage."
+        },
+        {
+          "question": "Quelles langues DrawingPilot prend-il en charge ?",
+          "answer": "L'anglais, l'hébreu, l'arabe, l'allemand, l'espagnol, le français, l'italien, le portugais, le russe, le japonais, le coréen et le chinois (simplifié)."
+        },
+        {
+          "question": "Puis-je désactiver les publicités personnalisées ?",
+          "answer": "Oui. Ouvrez Paramètres → Choix de confidentialité des annonces pour consulter ou modifier votre consentement publicitaire. Sur iPhone, vous pouvez également refuser le suivi dans la invite Transparence du suivi dans les applications. DrawingPilot Pro supprime les publicités."
+        },
+        {
+          "question": "Où mes projets sont-ils stockés ?",
+          "answer": "Sur votre appareil. Vous pouvez les ranger dans des dossiers, les renommer, les dupliquer, les partager ou les supprimer. La désinstallation de l'application supprime cette copie."
+        },
+        {
+          "question": "L'art au trait utilise-t-il un serveur ?",
+          "answer": "Non. Les conversions en art au trait, crayon, plan et dessin animé s'exécutent sur le téléphone."
+        }
+      ]
+    },
+    "status": {
+      "title": "Disponibilité",
+      "description": "DrawingPilot est gratuit sur l'App Store. Google Play n'est pas encore répertorié.",
+      "version": "Version",
+      "status": "Plateforme",
+      "statusValue": "iOS · App Store"
+    },
+    "download": {
+      "title": "Télécharger DrawingPilot",
+      "description": "Calquez une photo sur du papier grâce à la caméra en temps réel. Gratuit sur l'App Store.",
+      "soon": "Bientôt disponible sur l'App Store et Google Play",
+      "googlePlaySoon": "Bientôt disponible sur Google Play",
+      "appIconAlt": "Icône de l'application DrawingPilot",
+      "appStoreAlt": "Télécharger dans l'App Store",
+      "googlePlayAlt": "Disponible sur Google Play"
+    },
+    "footer": {
+      "copyright": "© 2026 DrawingPilot — Tous droits réservés",
+      "tagline": "Fait partie de Zuki Apps · par Zuki.Apps"
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "metaDescription": "Politique de confidentialité pour DrawingPilot. Aucun compte, les photos restent sur votre appareil, recherche d'images gratuites via Openverse, publicités par Google AdMob avec consentement.",
+      "lastUpdated": "Dernière mise à jour : Novembre 2026",
+      "intro": "Cette Politique de confidentialité explique comment Zuki Apps traite les informations lorsque vous utilisez DrawingPilot et les pages que nous publions à ce sujet.",
+      "section1": {
+        "title": "1. Qui nous sommes",
+        "content": "Le responsable du traitement des données est Zuki Apps. Les coordonnées se trouvent à la fin de cette Politique.",
+        "content2": "Cette Politique s'applique à l'application DrawingPilot pour iOS et Android ainsi qu'aux pages légales que nous publions pour celle-ci."
+      },
+      "section2": {
+        "title": "2. Informations que nous collectons",
+        "content": "DrawingPilot ne possède ni compte ni serveur propre. Vos dessins restent sur votre appareil. Certaines fonctionnalités utilisent des services d'autres sociétés, décrits ci-dessous.",
+        "items": [
+          "Caméra : le retour caméra en temps réel est affiché afin que vous puissiez calquer une image sur du papier, et vous pouvez enregistrer cette session. Nous ne téléchargeons pas l'aperçu de la caméra. Un enregistrement, ou un accéléré que vous exportez, n'est enregistré dans votre photothèque que lorsque vous l'enregistrez.",
+          "Photos et projets : les images que vous importez depuis votre galerie, votre caméra, Fichiers, le presse-papiers ou une autre application (Partager → DrawingPilot), l'art au trait, les noms de projets et les dossiers restent sur votre appareil. L'art au trait et les exportations vidéo sont créés sur l'appareil. Nous ne recevons pas ces fichiers.",
+          "Recherche d'images gratuites (Openverse) : lorsque vous recherchez des images gratuites, les mots saisis sont envoyés directement depuis l'application à Openverse (api.openverse.org, géré par la WordPress Foundation) pour trouver des images Creative Commons et du domaine public. Les miniatures et les images se chargent depuis Openverse et depuis les sites qui les hébergent, lesquels voient votre adresse IP comme n'importe quel site web. Nous ne recevons ni ne stockons vos recherches. La page source d'une image que vous utilisez est enregistrée avec le projet sur votre appareil.",
+          "Achats : DrawingPilot Pro est un achat intégré unique traité par Apple ou Google. Nous ne recevons pas vos coordonnées de paiement. L'application vérifie votre achat auprès de la boutique sur votre appareil.",
+          "Publicité : Google AdMob peut traiter l'identifiant publicitaire de votre appareil, votre adresse IP et vos interactions avec les annonces pour afficher et mesurer des publicités. Sur iOS, l'identifiant publicitaire n'est utilisé que si vous autorisez le suivi. L'application peut également afficher des publicités pour d'autres applications Zuki Apps. Les utilisateurs Pro ne voient aucune publicité.",
+          "Rapports de plantage et diagnostics (Firebase Crashlytics) : modèle d'appareil, version du système d'exploitation, version de l'application, écrans visités avant un plantage et détails techniques du plantage. Ceux-ci n'incluent pas vos photos, noms de projets ou mots de recherche.",
+          "Analytique d'utilisation (Firebase Analytics), uniquement après obtention de votre consentement : écrans ouverts et événements de fonctionnalités globaux. Les événements ne contiennent jamais de noms de projets, de contenus d'images ou de mots de recherche."
+        ]
+      },
+      "section3": {
+        "title": "3. Comment nous utilisons les informations",
+        "content": "Nous utilisons les informations pour :",
+        "items": [
+          "Afficher la caméra de calque et enregistrer ce que vous choisissez de conserver",
+          "Rechercher des images gratuites lorsque vous le demandez (Openverse)",
+          "Débloquer Pro après un achat via Apple ou Google",
+          "Afficher et mesurer des publicités (Google AdMob)",
+          "Détecter et corriger les plantages",
+          "Comprendre quelles fonctionnalités sont utilisées, si vous y avez consenti"
+        ],
+        "content2": "Nous ne vendons pas vos informations personnelles."
+      },
+      "section4": {
+        "title": "4. Publicité et consentement",
+        "content": "Le cas échéant, votre consentement est demandé avant l'affichage de publicités personnalisées, via le formulaire de consentement de Google. Sur iOS, l'invite App Tracking Transparency d'Apple vous demande votre accord avant l'utilisation de l'identifiant publicitaire.",
+        "content2": "Vous pouvez consulter ou modifier votre consentement aux publicités dans l'application sous Paramètres → Choix de confidentialité publicitaire, et limiter le suivi publicitaire dans les réglages de votre appareil."
+      },
+      "section5": {
+        "title": "5. Stockage et sécurité",
+        "content": "Les photos, projets, dessins au trait et vidéos restent sur votre appareil, sauf si vous les enregistrez, les partagez ou les exportez vous-même. Nous n'exploitons aucun serveur pour DrawingPilot et ne stockons pas vos données. Les données transmises par les services ci-dessous sont cryptées lors de leur transit.",
+        "content2": "Google conserve les données publicitaires, de plantage et d'analyse conformément à ses propres politiques. Openverse traite les requêtes de recherche selon la politique de confidentialité de la WordPress Foundation. Apple et Google gèrent les achats conformément à leurs propres politiques."
+      },
+      "section6": {
+        "title": "6. Services tiers",
+        "content": "Google AdMob et Firebase (Crashlytics, Analytics) traitent les données conformément à la politique de confidentialité de Google. Openverse traite les recherches d'images selon la politique de confidentialité de la WordPress Foundation, et les images que vous ouvrez se chargent depuis leurs sites d'origine. Apple (App Store) et Google (Google Play) traitent les achats intégrés.",
+        "content2": "L'enregistrement d'une capture utilise votre photothèque. Le partage d'un projet ou d'une vidéo utilise la feuille de partage de votre appareil ; nous ne voyons pas ce que vous partagez ni avec qui. Les images partagées dans DrawingPilot depuis d'autres applications sont uniquement copiées dans l'application sur votre appareil."
+      },
+      "section7": {
+        "title": "7. Vos droits et les enfants",
+        "content": "Selon votre région, vous pouvez disposer de droits d'accès ou de suppression des données. Supprimez les projets dans l'application, ou désinstallez l'application pour effacer tout ce qui est stocké sur l'appareil. Nous ne détenons aucun compte ni aucune donnée côté serveur vous concernant. Pour les données détenues par Google, Apple ou Openverse, consultez leurs outils de contrôle de la confidentialité ou envoyez-nous un e-mail et nous vous aiderons.",
+        "content2": "DrawingPilot ne s'adresse pas aux enfants de moins de 13 ans et ne fait pas partie d'un programme Conçu pour les familles."
+      },
+      "section8": {
+        "title": "8. Modifications",
+        "content": "Nous pouvons mettre à jour cette Politique de temps à autre. Nous publierons la version révisée avec une nouvelle date de dernière mise à jour."
+      },
+      "sectionContact": {
+        "title": "Contact",
+        "content": "Questions concernant cette politique de confidentialité :"
+      }
+    },
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "metaDescription": "Conditions d'utilisation de DrawingPilot, une application de calque photo.",
+      "lastUpdated": "Dernière mise à jour : novembre 2026",
+      "intro": "Veuillez lire attentivement ces conditions d'utilisation avant d'utiliser DrawingPilot. En accédant à l'application ou en l'utilisant, vous acceptez ces conditions.",
+      "section1": {
+        "title": "1. Acceptation des conditions",
+        "content": "Ces conditions régissent votre accès et votre utilisation de DrawingPilot (« Service », « App »), exploité par Zuki Apps.",
+        "content2": "Si vous utilisez le Service au nom d'un mineur, vous déclarez être le parent ou le tuteur légal et accepter ces conditions en son nom."
+      },
+      "section2": {
+        "title": "2. Description du service",
+        "content": "DrawingPilot vous aide à calquer une image de référence sur papier. Le Service comprend :",
+        "items": [
+          "Une image de référence superposée à la caméra en temps réel, avec des options de taille, de rotation, d'opacité et de verrouillage",
+          "L'importation depuis votre galerie, votre appareil photo, Fichiers, le presse-papiers ou d'autres applications, ainsi que des dessins au trait sur l'appareil",
+          "La recherche d'images gratuites via Openverse",
+          "Des projets stockés sur votre appareil, des enregistrements sauvegardés dans votre photothèque et des exportations en accéléré pour Reels, TikTok et Instagram",
+          "Des publicités diffusées par Google AdMob et un achat Pro unique facultatif"
+        ]
+      },
+      "section3": {
+        "title": "3. Votre contenu et les images de tiers",
+        "content": "Vous conservez les droits sur les photos et les dessins que vous créez. Vous êtes responsable du droit de calquer ou d'importer une image, y compris les images que vous partagez dans l'application depuis d'autres applications.",
+        "content2": "Les images gratuites proviennent d'Openverse sous des licences Creative Commons ou du domaine public choisies par leurs créateurs. Le créateur et la licence sont indiqués avant que vous n'utilisiez une image ; vous devez respecter cette licence (par exemple, créditer le créateur ou ne pas utiliser une image non commerciale à des fins commerciales). Nous ne possédons pas ces images et ne concédons pas de licence à leur sujet."
+      },
+      "section4": {
+        "title": "4. Licence et achats",
+        "content": "Zuki Apps vous accorde une licence personnelle, non exclusive et non transférable pour utiliser l'application sur des appareils que vous possédez ou contrôlez. L'application est gratuite au téléchargement et affiche des publicités.",
+        "content2": "DrawingPilot Pro est un achat intégré unique facultatif, facturé par Apple ou Google, qui supprime les publicités et débloque des fonctionnalités supplémentaires. Il ne s'agit pas d'un abonnement et il ne se renouvelle pas. Vous pouvez le restaurer sur les appareils connectés au même compte de boutique. Les remboursements sont traités par Apple ou Google conformément à leurs politiques. Les projets restent sur votre appareil ; nous ne pouvons pas les restaurer si vous désinstallez l'application ou changez d'appareil."
+      },
+      "section5": {
+        "title": "5. Utilisation acceptable",
+        "content": "Vous vous engagez à ne pas :",
+        "items": [
+          "Utiliser l'application à des fins illégales ou pour copier des œuvres que vous n'avez pas le droit de copier",
+          "Effectuer de rétro-ingénierie ni altérer l'application ou ses publicités",
+          "Interférer avec le fonctionnement normal de l'application ou avec les services qu'elle utilise (tels qu'Openverse)"
+        ]
+      },
+      "section6": {
+        "title": "6. Exclusion de garantie",
+        "content": "L'application est fournie « en l'état » et « selon la disponibilité ». Le calque dépend de votre appareil photo, de l'éclairage et de la manière dont vous tenez le téléphone. Dans toute la mesure permise par la loi applicable, Zuki Apps exclut toutes les garanties, expresses ou implicites.",
+        "content2": "Aucune disposition de ces conditions n'exclut ou ne limite une responsabilité qui ne peut légalement être exclue ou limitée par la loi applicable."
+      },
+      "section7": {
+        "title": "7. Limitation de responsabilité",
+        "content": "Dans toute la mesure permise par la loi applicable, Zuki Apps ne pourra être tenu responsable des dommages indirects ou consécutifs, ni de la perte de données résultant de votre utilisation de l'application."
+      },
+      "section8": {
+        "title": "8. Modifications",
+        "content": "Nous pouvons modifier ces conditions. L'utilisation continue de l'application après la date d'effet vaut acceptation de ces modifications."
+      },
+      "sectionContact": {
+        "title": "Contact",
+        "content": "Questions concernant ces conditions d'utilisation :"
+      }
+    },
+    "support": {
+      "title": "Support et aide",
+      "subtitle": "Nous sommes là pour vous aider ! Trouvez des réponses aux questions fréquentes ou contactez Zuki Apps au sujet de DrawingPilot.",
+      "metaTitle": "Support et aide — DrawingPilot | Zuki Apps",
+      "metaDescription": "Obtenez de l'aide sur DrawingPilot : calque avec la caméra, dessin au trait, images gratuites, partage de photos dans l'application, exportation en accéléré, version Pro, publicités et choix de confidentialité.",
+      "contact": {
+        "title": "Contactez-nous",
+        "description": "Vous avez une question ou besoin d'assistance ? Envoyez-nous un e-mail et nous vous répondrons dans les plus brefs délais."
+      },
+      "quickLinks": {
+        "title": "Liens rapides",
+        "privacy": {
+          "title": "Politique de confidentialité",
+          "description": "Comment DrawingPilot traite vos données"
+        },
+        "terms": {
+          "title": "Conditions d'utilisation",
+          "description": "Conditions d'utilisation de DrawingPilot"
+        }
+      },
+      "faq": {
+        "title": "Foire aux questions",
+        "q1": {
+          "question": "DrawingPilot est-il gratuit ?",
+          "answer": "Oui. L'application est gratuite au téléchargement et à l'utilisation, avec des publicités et quelques limites. DrawingPilot Pro est un achat unique (sans abonnement) qui supprime les publicités et débloque toutes les fonctionnalités."
+        },
+        "q2": {
+          "question": "La caméra télécharge-t-elle ce qu'elle voit ?",
+          "answer": "Non. La caméra sert de guide en temps réel pour le calque. Les photos et les projets restent sur votre appareil sauf si vous les enregistrez ou les partagez."
+        },
+        "q3": {
+          "question": "Comment envoyer une photo vers DrawingPilot depuis une autre application ?",
+          "answer": "Appuyez sur Partager dans Photos, Safari, Fichiers, Pinterest ou n'importe quelle application, puis sélectionnez DrawingPilot. L'image s'ouvre sous forme de nouveau projet. Vous pouvez aussi utiliser Fichiers ou Coller l'image sur l'écran Créer."
+        },
+        "q4": {
+          "question": "Comment modifier mes préférences de consentement publicitaire ?",
+          "answer": "Ouvrez Paramètres → Choix de confidentialité publicitaire."
+        }
+      },
+      "additionalHelp": {
+        "title": "Besoin d'aide supplémentaire ?",
+        "description": "Si vous n'avez pas trouvé de réponse, envoyez un e-mail à zuki.apps.dev@gmail.com. Nous répondons généralement sous 24 à 48 heures."
+      }
+    },
+    "howToUse": {
+      "title": "Comment utiliser",
+      "subtitle": "Choisissez une image, alignez-la, calquez.",
+      "steps": [
+        {
+          "number": "1",
+          "title": "Choisissez une référence",
+          "description": "Importez une photo depuis votre galerie, votre appareil photo ou Fichiers, partagez-en une depuis une autre application, ou trouvez une image gratuite. Transformez-la en dessin au trait si vous le souhaitez."
+        },
+        {
+          "number": "2",
+          "title": "Alignez-la",
+          "description": "Glissez, zoomez avec les doigts et faites pivoter l'image au-dessus du papier. Ajustez l'opacité, puis verrouillez-la."
+        },
+        {
+          "number": "3",
+          "title": "Calquez",
+          "description": "Suivez les lignes sur le papier. Utilisez la grille ou la lampe torche si la luminosité est insuffisante."
+        },
+        {
+          "number": "4",
+          "title": "Conservez-le",
+          "description": "Le projet reste sur votre appareil. Enregistrez la session et exportez une vidéo en accéléré pour Reels ou TikTok, ou partagez l'image."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "photoStamp": {
+    "back": "ホームに戻る",
+    "hero": {
+      "badge": "App Store & Google Playで配信中",
+      "title": "Photo Stamp: 日時・場所スタンプ",
+      "productName": "Photo Stamp: 日時・場所スタンプ",
+      "subtitle": "撮影済みの写真や動画に、日時と場所をスタンプできます。",
+      "description": "あなたの写真には、いつどこで撮影されたかというデータが既に記録されています。Photo Stampは、その情報を写真上に分かりやすくスタンプします。元の写真が上書きされることはありません。ライブラリから選択し、スタンプをデザインしてプレビューし、新しいコピーとして保存するだけ。所要時間は約10〜20秒。すべてデバイス内で完結します。",
+      "socialProof": "ギャラリー起点 · 写真・動画対応 · アカウント不要 · アップロードなし · AI不使用 · 所要時間約10〜20秒 · iOS & Androidで無料",
+      "structuredDataDescription": "Zuki AppsのPhoto Stampは、撮影済みの写真や動画に日時と場所のスタンプを追加します。デバイス内で処理するためアカウント作成は不要で、元のファイルが上書きされることもありません。App Store (id6804026637) と Google Playで無料配信中。Photo Stamp Proは$4.99の買い切り型アップグレードです (com.zuki.apps.photostamp.premium_lifetime)。パッケージID: com.zuki.apps.photostamp",
+      "seoTitle": "Photo Stamp — 日時・場所スタンプ | Zuki Apps",
+      "metaDescription": "既存の写真や動画に日時と場所をスタンプ。デバイス内で完結、元データはそのまま。App StoreとGoogle Playで無料公開中。"
+    },
+    "pageNav": {
+      "features": "機能",
+      "howTo": "使い方",
+      "screenshots": "スクリーンショット",
+      "manual": "マニュアル",
+      "tips": "ヒント",
+      "faq": "FAQ",
+      "download": "ダウンロード"
+    },
+    "features": {
+      "title": "既存の写真や動画にスタンプを追加",
+      "gallery": {
+        "title": "ギャラリー起点",
+        "description": "メイン機能はライブラリ内のメディア編集です。カメラ撮影はオプションです。",
+        "items": [
+          "撮影済みの写真や動画を選択",
+          "ファイルに記録されている「撮影日時」を読み込み",
+          "「最終更新日時」は明示的にラベル付けされ、「撮影日時」とは区別されます"
+        ]
+      },
+      "metadata": {
+        "title": "ファイル情報から日時・場所を抽出",
+        "description": "ファイルに含まれるメタデータを読み取ります。スタンプ目的でのGPS情報の要求はいたしません。",
+        "items": [
+          "場所情報はファイルに記録されている場合、または手入力した場合のみ表示",
+          "位置情報が記録されていない場合は非表示になります — 偽のGPSデータは一切使用しません",
+          "クラウド処理は一切なし"
+        ]
+      },
+      "export": {
+        "title": "書き出し時に新しいファイルを作成",
+        "description": "スタンプをデザインしてプレビューし、書き出し。所要時間は約10〜20秒です。",
+        "items": [
+          "元のファイルは一切上書きされません",
+          "メディアはデバイス内に留まります",
+          "アカウント作成やデータアップロードは不要"
+        ]
+      },
+      "pro": {
+        "title": "Photo Stamp Pro",
+        "description": "一度の購入で永久利用可能。書き出し無制限、プレミアムスタイル、フル解像度、広告なし。",
+        "items": [
+          "週ごとの無料書き出し制限と広告を解除",
+          "永久ライセンスID: com.zuki.apps.photostamp.premium_lifetime",
+          "再インストール後の購入復元に対応"
+        ]
+      }
+    },
+    "howToUse": {
+      "title": "使い方",
+      "subtitle": "選択 → メタデータ読み取り → デザイン → プレビュー → 書き出し。",
+      "steps": [
+        {
+          "title": "ライブラリから選択",
+          "description": "既にお持ちの写真や動画を選択します。カメラ撮影はオプションです。"
+        },
+        {
+          "title": "スタンプをデザイン",
+          "description": "ファイルから日時・場所情報を読み取ります。スタイルを調整してプレビューします。"
+        },
+        {
+          "title": "新しいコピーを書き出し",
+          "description": "新しいファイルとして保存します。元のデータはデバイス内でそのまま維持されます。"
+        }
+      ]
+    },
+    "manual": {
+      "title": "ユーザーマニュアル",
+      "subtitle": "選択、スタンプ、書き出し、そしてPro版の復元方法。",
+      "sections": [
+        {
+          "title": "1. メディアの選択",
+          "steps": [
+            "Photo Stampを開き、ライブラリから写真または動画を選択します。",
+            "カメラ撮影はオプションです。基本はギャラリー内の編集です。",
+            "静止画と動画の両方にスタンプ可能です。"
+          ]
+        },
+        {
+          "title": "2. スタンプのデザイン",
+          "steps": [
+            "ファイルに「撮影日時」がある場合はそれを読み取ります。「最終更新日時」が「撮影日時」として誤表示されることはありません。",
+            "場所はファイルに情報がある場合、または手入力した場合のみ表示されます。",
+            "書き出し前にプレビューを確認できます。仕上がりイメージをそのまま確認可能です。"
+          ]
+        },
+        {
+          "title": "3. 書き出しとPro版",
+          "steps": [
+            "書き出しを行うと新しいファイルが作成されます。元のファイルが上書きされることはありません。",
+            "無料版には週30枚の写真と3本の動画までの書き出し制限があり、編集画面外で広告が表示されます。",
+            "Photo Stamp Pro (com.zuki.apps.photostamp.premium_lifetime) は$4.99の買い切り型です。同じApple IDまたはGoogleアカウントであれば復元可能です。"
+          ]
+        }
+      ]
+    },
+    "tips": {
+      "title": "ヒントとコツ",
+      "subtitle": "正確なメタデータとクリーンなエクスポート。",
+      "items": [
+        {
+          "title": "ギャラリーから始める",
+          "description": "Photo Stampは、撮影済みの写真や動画のために設計されています。カメラは必須ではありません。"
+        },
+        {
+          "title": "撮影日時を信頼",
+          "description": "ファイルに撮影日時が含まれている場合、それをスタンプします。「最終更新日時」は明示的にラベル付けされます。"
+        },
+        {
+          "title": "偽のGPSは使いません",
+          "description": "場所を手動で入力しない限り、欠落している位置情報は非表示のままです。勝手に位置情報を捏造することはありません。"
+        },
+        {
+          "title": "オリジナルを保護",
+          "description": "すべてのエクスポートは新しいコピーを作成します。不要であればスタンプ済みのファイルを削除しても、オリジナルはそのまま残ります。"
+        },
+        {
+          "title": "編集画面には広告を表示しません",
+          "description": "無料版ではホーム画面のバナーと、エクスポート成功後のインタースティシャル広告が表示されますが、編集やエクスポートの作業中に表示されることはありません。"
+        },
+        {
+          "title": "再インストール後の復元",
+          "description": "Photo Stamp Proは、Apple IDやGoogleアカウントと紐付いています。Pro画面から「復元」を使用してください。"
+        }
+      ]
+    },
+    "screenshots": {
+      "title": "Photo Stampの操作",
+      "subtitle": "選択、デザイン、プレビュー、そしてエクスポート。オリジナルが変更されることはありません。",
+      "featuresTitle": "アプリ画面",
+      "moreTitle": "ライフスタイル",
+      "items": [
+        {
+          "id": "ss-home",
+          "title": "既存の写真にスタンプ",
+          "description": "ギャラリー優先。ライブラリから写真や動画を選びます。カメラは必須ではありません。",
+          "image": "/images/photo-stamp/01_home.webp",
+          "alt": "Photo Stampのホーム画面 — 撮影済みの写真にスタンプ",
+          "category": "features"
+        },
+        {
+          "id": "ss-editor",
+          "title": "保存前にスタンプを確認",
+          "description": "ファイルに情報がある場合は撮影日時を、位置情報はファイルに記録されているか、または入力した場所のみが表示されます。",
+          "image": "/images/photo-stamp/02_editor.webp",
+          "alt": "日付と位置情報のスタンプをプレビューするPhoto Stampの編集画面",
+          "category": "features"
+        },
+        {
+          "id": "ss-export",
+          "title": "オリジナルを保持",
+          "description": "エクスポート時は常に新しいファイルが作成されます。オリジナルの写真や動画が上書きされることはありません。",
+          "image": "/images/photo-stamp/03_export.webp",
+          "alt": "Photo Stampのエクスポート成功画面 — オリジナルは保護されます",
+          "category": "features"
+        },
+        {
+          "id": "ss-premium",
+          "title": "Photo Stamp Proをアンロック",
+          "description": "1回限りの購入で、無制限のエクスポート、プレミアムスタイル、フル解像度、広告非表示が利用可能になります。",
+          "image": "/images/photo-stamp/04_premium.webp",
+          "alt": "Photo Stamp Proの1回限りアンロック画面",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "デバイス内で完結。アカウント不要。",
+          "description": "Proの復元、プライバシー、デフォルト設定。メディアはデバイス内にのみ保存されます。",
+          "image": "/images/photo-stamp/05_settings.webp",
+          "alt": "Photo Stampの設定画面 — 購入の復元とプライバシー",
+          "category": "features"
+        },
+        {
+          "id": "ss-banner",
+          "title": "日付と場所のスタンプ",
+          "description": "撮影済みの写真や動画にスタンプを追加。すべてデバイス内で行われます。",
+          "image": "/images/photo-stamp/feature.webp",
+          "alt": "Photo Stampの機能紹介 — 日付と位置情報のスタンプ",
+          "category": "banner"
+        },
+        {
+          "id": "ss-life-stamped",
+          "title": "スタンプの仕上がり",
+          "description": "写真に日付、時刻、場所をスタンプ。オリジナルを加工することはありません。",
+          "image": "/images/photo-stamp/life-stamped.webp",
+          "alt": "Photo Stampの日付、時刻、位置情報オーバーレイを含むデモ写真",
+          "category": "lifestyle"
+        },
+        {
+          "id": "ss-life-scene",
+          "title": "ギャラリー優先",
+          "description": "ファイルに含まれる日付と場所を読み取ります。偽のGPSは使いません。",
+          "image": "/images/photo-stamp/life-scene.webp",
+          "alt": "Photo Stampの宣伝用アート — 写真、日付スタンプ、位置ピン",
+          "category": "lifestyle"
+        },
+        {
+          "id": "ss-life-wordmark",
+          "title": "Photo Stamp: 日付 & 位置情報",
+          "description": "Zuki Apps提供。App StoreとGoogle Playで無料で入手可能。",
+          "image": "/images/photo-stamp/life-wordmark.webp",
+          "alt": "Photo Stampのロゴ入り横長宣伝バナー",
+          "category": "lifestyle"
+        }
+      ]
+    },
+    "faq": {
+      "title": "よくある質問",
+      "subtitle": "プライバシー、メタデータ、Photo Stamp Proについて。",
+      "viewAllSupport": "サポートとFAQの全項目を表示",
+      "items": [
+        {
+          "question": "Photo Stampとは？",
+          "answer": "Photo Stampは、既存の写真や動画に日付、時刻、場所を追加するアプリです。処理はすべてデバイス内で行われます。パッケージID: com.zuki.apps.photostamp。"
+        },
+        {
+          "question": "写真はアップロードされますか？",
+          "answer": "いいえ。アカウント作成やアップロードは一切ありません。メディアはデバイスにのみ保存されます。"
+        },
+        {
+          "question": "オリジナルは上書きされますか？",
+          "answer": "いいえ。エクスポート時は常に新しいファイルが作成され、オリジナルが上書きされることはありません。"
+        },
+        {
+          "question": "位置情報の権限は必要ですか？",
+          "answer": "ギャラリーにスタンプを付けるためにGPS権限は必要ありません。位置情報はファイルにもともと含まれているか、手動で入力した場合のみ表示されます。"
+        },
+        {
+          "question": "これはGPSカメラやAIエディターですか？",
+          "answer": "いいえ。GPSカメラ、測量ツール、AIエディターではありません。ファイルに既存のEXIFメタデータを読み取るアプリです。"
+        },
+        {
+          "question": "無料版とPhoto Stamp Proの違いは？",
+          "answer": "無料版は週に写真30枚・動画3本までエクスポート可能で、編集画面外に広告が表示されます。Photo Stamp Proは$4.99の買い切り型（com.zuki.apps.photostamp.premium_lifetime）で、無制限のエクスポート、プレミアムスタイル、フル解像度、広告非表示が利用可能です。"
+        },
+        {
+          "question": "Photo Stamp Proを復元するにはどうすればよいですか？",
+          "answer": "Pro画面にある「復元」ボタンを、購入時に使用したのと同じApple IDまたはGoogleアカウントで実行してください。Product ID: com.zuki.apps.photostamp.premium_lifetime"
+        },
+        {
+          "question": "スタンプの追加にはどのくらい時間がかかりますか？",
+          "answer": "通常10〜20秒程度かかります。すべての処理はデバイス上で行われます。"
+        },
+        {
+          "question": "動画でも使えますか？",
+          "answer": "はい。ライブラリから動画を選択し、写真と同じ手順でスタンプを追加できます。"
+        },
+        {
+          "question": "Photo Stampはどこからダウンロードできますか？",
+          "answer": "Photo Stampは、App Store (id6804026637) および Google Play (com.zuki.apps.photostamp) から無料でダウンロードできます。"
+        },
+        {
+          "question": "サポートを受けるにはどうすればよいですか？",
+          "answer": "zuki.apps.dev@gmail.comまでメールを送るか、https://zukiapps.com/photo-stamp/support をご覧ください。"
+        }
+      ]
+    },
+    "status": {
+      "title": "対応状況",
+      "description": "Photo StampはApp StoreおよびGoogle Playで無料でご利用いただけます。",
+      "version": "バージョン",
+      "status": "プラットフォーム",
+      "statusValue": "App Store (iOS) · Google Play (Android)"
+    },
+    "download": {
+      "title": "Photo Stampをダウンロード",
+      "description": "お手持ちの写真や動画に日付、時刻、場所をスタンプできます。App StoreとGoogle Playで無料配信中。",
+      "soon": "",
+      "googlePlaySoon": "Google Playで近日公開予定",
+      "appIconAlt": "Photo Stamp アプリアイコン",
+      "appStoreAlt": "App Storeからダウンロード",
+      "googlePlayAlt": "Google Playで手に入れよう"
+    },
+    "footer": {
+      "copyright": "© 2026 Photo Stamp — All rights reserved",
+      "tagline": "Zuki Appsの一部です"
+    },
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "metaDescription": "Photo Stamp: Date & Locationのプライバシーポリシー — デバイス内でのスタンプ処理、メディアのアップロードなし。",
+      "lastUpdated": "最終更新日: 2026年8月",
+      "intro": "本プライバシーポリシーでは、Photo Stamp: Date & Locationおよび関連ページ（zukiapps.com/photo-stamp）の使用時におけるZuki Appsの情報取り扱いについて説明します。Photo Stampは、お手持ちの写真や動画に日付、時刻、場所をスタンプします。メディアはデバイス内で処理され、写真や動画をサーバーにアップロードすることはありません。",
+      "section1": {
+        "title": "1. 運営者情報",
+        "content": "データ管理者はZuki Appsです。連絡先は本ポリシーの末尾に記載されています。",
+        "content2": "本ポリシーは、Photo Stampアプリおよび当製品に関して公開されている法的ページに適用されます。"
+      },
+      "section2": {
+        "title": "2. 収集する情報",
+        "content": "Photo Stampは、選択したファイルに対して動作します。メディアを当社のサーバーへアップロードすることはありません。",
+        "items": [
+          "選択された写真および動画 — メタデータの読み取りとスタンプ生成のためローカルで処理されます",
+          "ファイルに保存済の日付、時刻、および場所（EXIF等のメタデータ）",
+          "場所にデータがない場合にユーザーが入力する任意の場所テキスト",
+          "スタンプスタイルなどのアプリ設定 — デバイス内に保存されます",
+          "サポート用メールアドレス — 直接お問い合わせいただいた場合のみ"
+        ]
+      },
+      "section3": {
+        "title": "3. 情報の利用目的",
+        "content": "当社は以下の目的で情報を利用します：",
+        "items": [
+          "ファイルに既存の日付、時刻、場所情報を読み取るため",
+          "スタンプを描画し、デバイス内に新しいコピーをエクスポートするため",
+          "デバイス内のスタンプ設定を保持するため",
+          "サポート依頼に対応するため"
+        ],
+        "content2": "当社は個人情報を販売しません。また、お客様のメディアを広告プロファイル作成やAI学習に利用することはありません。"
+      },
+      "section4": {
+        "title": "4. 写真、動画、および位置情報",
+        "content": "本アプリは、ライブラリから選択したメディアにアクセスします（カメラの使用は任意です）。スタンプ上の位置情報は、ファイルのメタデータまたは入力されたテキストに基づいており、ギャラリー用スタンプ作成時にGPSをリアルタイムで取得することはありません。",
+        "content2": "ファイルに位置情報メタデータが含まれていない場合、その項目は非表示になります。当社が勝手に位置情報を生成することはありません。システム設定からいつでも写真やカメラへのアクセス許可を取り消すことができます。"
+      },
+      "section5": {
+        "title": "5. 保存と保持",
+        "content": "メディアおよびエクスポートされたコピーは、削除またはアプリをアンインストールするまでデバイス内に保持されます。元のファイルが上書きされることはありません。",
+        "content2": "サポートメールは、お問い合わせへの対応に必要な期間のみ保持されます。"
+      },
+      "section6": {
+        "title": "6. 第三者サービス",
+        "content": "無料版をご利用の場合、広告が表示されることがあります。広告ネットワーク（Google AdMobなど）は、それぞれのポリシーに従ってデバイスの広告IDを収集する場合があります。Photo Stamp Pro（買い切り型）を購入することで、広告を非表示にできます。",
+        "content2": "購入処理はApple App StoreまたはGoogle Playが行います。当社がクレジットカードの全情報を受け取ることはありません。システムの共有シートおよびフォトライブラリの利用には、AppleまたはGoogleのポリシーが適用されます。"
+      },
+      "section7": {
+        "title": "7. ユーザーの権利と児童の保護",
+        "content": "お住まいの地域の法律に基づき、特定の処理に対するアクセス、訂正、削除、または異議申し立てを行う権利を有する場合があります。権利を行使する場合は当社までご連絡ください。",
+        "content2": "Photo Stampは4歳以上向けにレーティングされており、一般的な対象向けです。13歳未満（または居住国の法定年齢）の児童を対象としておらず、意図的に児童から個人情報を収集することはありません。"
+      },
+      "section8": {
+        "title": "8. 本ポリシーの変更",
+        "content": "当社は本ポリシーを随時更新する場合があります。改訂版は新しい「最終更新日」とともに掲載します。"
+      },
+      "sectionContact": {
+        "title": "お問い合わせ",
+        "content": "本プライバシーポリシーに関するご質問はこちらまで："
+      }
+    },
+    "terms": {
+      "title": "利用規約",
+      "metaDescription": "Photo Stamp: Date & Location の利用規約です。",
+      "lastUpdated": "最終更新日: 2026年8月",
+      "intro": "Photo Stamp: Date & Location をご利用いただく前に、本規約をよくお読みください。アプリをダウンロードまたは使用することにより、お客様は本規約およびプライバシーポリシーに同意したものとみなされます。",
+      "section1": {
+        "title": "1. 規約の同意",
+        "content": "本規約は、Zuki Appsが提供する Photo Stamp の利用に適用されます。同意されない場合は、本サービスをご利用いただけません。",
+        "content2": "組織を代表して本サービスを利用する場合、お客様にはその組織を拘束する権限があるものとみなされます。"
+      },
+      "section2": {
+        "title": "2. サービス内容",
+        "content": "Photo Stamp には以下の機能が含まれます:",
+        "items": [
+          "お手持ちの写真や動画への日付、時刻、位置情報のスタンプ機能",
+          "新しいエクスポートファイルを生成するデバイス内処理",
+          "オプションの Photo Stamp Pro 一回限りの購入による機能解除 (com.zuki.apps.photostamp.premium_lifetime)"
+        ]
+      },
+      "section3": {
+        "title": "3. ユーザーコンテンツ",
+        "content": "インポートしたメディアの権利はお客様に帰属します。スタンプを押す写真や動画を使用する権限はお客様ご自身の責任で確保してください。",
+        "content2": "使用権を持たないメディアの処理に本アプリを使用しないでください。"
+      },
+      "section4": {
+        "title": "4. 購入",
+        "content": "Photo Stamp Pro（購入した場合）は、Apple または Google を通じて処理されるアプリ内での一回限りの購入です。それぞれの利用規約および返金ポリシーが適用されます。",
+        "content2": "同じストアアカウントで再インストールした場合は、「購入の復元」をご利用ください。"
+      },
+      "section5": {
+        "title": "5. 禁止事項",
+        "content": "お客様は以下の行為を行わないことに同意するものとします:",
+        "items": [
+          "違法な目的で本サービスを使用すること",
+          "法律で認められている場合を除き、アプリを逆コンパイル、逆アセンブル、またはリバースエンジニアリングすること",
+          "セキュリティ機能や安定性機能に干渉すること",
+          "他者の権利を侵害するコンテンツを作成すること",
+          "スタンプされた日付や位置情報を、リアルタイムのGPSデータや公式な測量データであるかのように偽って表示すること"
+        ]
+      },
+      "section6": {
+        "title": "6. 免責事項",
+        "content": "本サービスは、いかなる保証も伴わない「現状有姿」で提供されます。スタンプの正確性は、ファイルに既に含まれているメタデータに依存します。",
+        "content2": "Photo Stamp はGPSカメラや測量機器ではなく、公式記録の代わりになるものでもありません。"
+      },
+      "section7": {
+        "title": "7. 責任の制限",
+        "content": "法律で認められる最大限の範囲において、Zuki Appsは、本サービスの利用から生じる間接的、付随的、または結果的損害について一切責任を負いません。"
+      },
+      "section8": {
+        "title": "8. 変更",
+        "content": "当社は本規約を変更することがあります。発効日以降に継続してサービスを利用した場合、変更に同意したものとみなされます。"
+      },
+      "sectionContact": {
+        "title": "お問い合わせ",
+        "content": "本規約に関するご質問:"
+      }
+    },
+    "support": {
+      "title": "サポート & ヘルプ",
+      "subtitle": "Photo Stamp に関するよくある質問をご覧いただけます。",
+      "metaTitle": "サポート & ヘルプ — Photo Stamp | Zuki Apps",
+      "metaDescription": "Photo Stamp のFAQ — デバイス内でのスタンプ処理、メタデータ、Photo Stamp Pro について。",
+      "contact": {
+        "title": "お問い合わせ",
+        "description": "メールでお問い合わせいただければ、できる限り早くご返信いたします。"
+      },
+      "quickLinks": {
+        "title": "クイックリンク",
+        "privacy": {
+          "title": "プライバシーポリシー",
+          "description": "Photo Stamp がメディアを扱う方法について"
+        },
+        "terms": {
+          "title": "利用規約",
+          "description": "Photo Stamp 利用規約"
+        }
+      },
+      "faq": {
+        "title": "よくある質問",
+        "q1": {
+          "question": "元の写真は上書きされますか？",
+          "answer": "いいえ。エクスポートにより新しいファイルが作成されます。元の写真はそのまま変更されません。"
+        },
+        "q2": {
+          "question": "位置情報が表示されないのはなぜですか？",
+          "answer": "位置情報は、ファイルにすでに情報が含まれている場合、または場所を入力した場合にのみ表示されます。当社が勝手にGPS情報を生成することはありません。"
+        },
+        "q3": {
+          "question": "Photo Stamp Pro はサブスクリプションですか？",
+          "answer": "いいえ。Photo Stamp Proは、App StoreまたはGoogle Playから4.99ドルで一度購入すれば無期限で利用可能です（com.zuki.apps.photostamp.premium_lifetime）。"
+        },
+        "q4": {
+          "question": "写真はアップロードされますか？",
+          "answer": "いいえ。アカウントの作成やアップロードはありません。処理はすべてお使いのデバイス内で行われます。"
+        }
+      },
+      "additionalHelp": {
+        "title": "さらにヘルプが必要ですか？",
+        "description": "答えが見つからない場合は、zuki.apps.dev@gmail.com までメールでお問い合わせください。通常24〜48時間以内にご返信いたします。"
+      }
+    }
+  }
+}

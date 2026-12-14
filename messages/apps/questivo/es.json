@@ -1,0 +1,437 @@
+{
+  "questivo": {
+    "back": "Volver a Inicio",
+    "hero": {
+      "badge": "Gratis · iOS y Android",
+      "title": "Questivo",
+      "productName": "Questivo — Cuestionarios, misiones y desafíos del mundo real",
+      "subtitle": "Convierta cualquier lugar en una aventura",
+      "description": "Cree búsquedas del tesoro, rutas de preguntas y misiones en el mundo real. Comparta un código de juego sencillo: los jugadores se unen al instante y avanzan misión por misión.",
+      "socialProof": "Códigos de juego · Misiones con fotos y GPS · Interior y exterior · 12 idiomas · No se requiere cuenta para jugar",
+      "structuredDataDescription": "Questivo es una aplicación de búsquedas del tesoro y misiones para iOS y Android. Cree aventuras con acertijos, fotos, puntos de control GPS y escaneos QR. Gratis en la App Store (id6789838700) y Google Play. com.zuki.apps.questivo.",
+      "seoTitle": "Questivo — Búsquedas del tesoro y misiones | Zuki Apps",
+      "metaDescription": "Cree y juegue aventuras en el mundo real con códigos, tareas fotográficas y puntos de control GPS. Gratis en la App Store y Google Play."
+    },
+    "pageNav": {
+      "features": "Funciones",
+      "howTo": "Cómo jugar",
+      "faq": "Preguntas frecuentes",
+      "download": "Descargar"
+    },
+    "features": {
+      "title": "Aventuras para el hogar, fiestas y la ciudad",
+      "play": {
+        "title": "Juegue con un código",
+        "description": "Introduzca un código de juego o escanee un código QR: sin configuraciones complicadas para sus invitados.",
+        "items": [
+          "Únase al instante tras la instalación",
+          "Pistas y opciones para saltar misiones",
+          "Puntuación y resumen del recorrido"
+        ]
+      },
+      "create": {
+        "title": "Cree en minutos",
+        "description": "Asistente guiado para la historia, misiones, visibilidad y precios opcionales.",
+        "items": [
+          "Acertijos, códigos, fotos, GPS y misiones QR",
+          "Modos para interior, exterior o híbridos",
+          "Plantillas con IA y Family Home Quest"
+        ]
+      },
+      "host": {
+        "title": "Organice en tiempo real",
+        "description": "Sala de espera en tiempo real opcional mientras los jugadores se unen; ideal para eventos y aulas.",
+        "items": [
+          "Comparta un código único",
+          "Aventuras Premium de pago opcionales",
+          "Mensajes sorpresa al finalizar"
+        ]
+      },
+      "privacy": {
+        "title": "Permisos bajo su control",
+        "description": "La cámara, las fotos y la ubicación solo se utilizan para los tipos de misión que los requieran.",
+        "items": [
+          "Contenido de la aventura almacenado en el dispositivo",
+          "Nube opcional cuando se configura",
+          "Diagnóstico de errores en versiones publicadas"
+        ]
+      }
+    },
+    "howTo": {
+      "title": "Cómo jugar",
+      "subtitle": "Del código al final en tres pasos.",
+      "steps": [
+        {
+          "title": "Obtenga el código",
+          "description": "Abra Questivo, toque Jugar e introduzca el código de juego del anfitrión o escanee un QR."
+        },
+        {
+          "title": "Complete misiones",
+          "description": "Resuelva acertijos, tome fotos, confirme llegadas por GPS o escanee puntos de control en orden."
+        },
+        {
+          "title": "Comparta resultados",
+          "description": "Vea su puntuación, el resumen de su recorrido y el mensaje sorpresa opcional al terminar."
+        }
+      ]
+    },
+    "screenshots": {
+      "title": "Questivo en acción",
+      "subtitle": "Cree aventuras, únase con un código y complete misiones en el mundo real.",
+      "items": [
+        {
+          "id": "ss-discover",
+          "title": "Descubra aventuras",
+          "description": "Explore aventuras destacadas y cercanas, o introduzca un código de juego para unirse al instante.",
+          "image": "/images/questivo/01-discover.png",
+          "alt": "Pantalla de descubrimiento de Questivo mostrando listas de aventuras",
+          "category": "features"
+        },
+        {
+          "id": "ss-detail",
+          "title": "Detalle de la aventura",
+          "description": "Previsualice la cantidad de misiones, la distancia y la dificultad antes de comenzar.",
+          "image": "/images/questivo/02-quest-detail.png",
+          "alt": "Pantalla de detalle de aventura de Questivo",
+          "category": "features"
+        },
+        {
+          "id": "ss-game",
+          "title": "Juegue misiones",
+          "description": "Resuelva acertijos, escanee códigos QR, tome fotos y confirme llegadas por GPS paso a paso.",
+          "image": "/images/questivo/03-game.png",
+          "alt": "Pantalla de juego de misión activa de Questivo",
+          "category": "features"
+        },
+        {
+          "id": "ss-play",
+          "title": "Vista de juego en tiempo real",
+          "description": "Vea el progreso, las pistas y la puntuación durante una sesión de juego en vivo.",
+          "image": "/images/questivo/04-play.png",
+          "alt": "Pantalla de progreso de juego en tiempo real de Questivo",
+          "category": "features"
+        },
+        {
+          "id": "ss-create",
+          "title": "Cree una aventura",
+          "description": "Construya acertijos, tareas fotográficas, puntos de control GPS y escaneos QR con un asistente guiado.",
+          "image": "/images/questivo/05-create.png",
+          "alt": "Pantalla de creación de aventura de Questivo",
+          "category": "features"
+        },
+        {
+          "id": "ss-wizard",
+          "title": "Asistente de misiones",
+          "description": "Configure la historia, el orden de las misiones, la visibilidad y el precio opcional en pocos toques.",
+          "image": "/images/questivo/06-wizard.png",
+          "alt": "Pantalla de configuración del asistente de misiones de Questivo",
+          "category": "features"
+        },
+        {
+          "id": "ss-profile",
+          "title": "Perfil de anfitrión",
+          "description": "Gestione sus misiones publicadas y realice un seguimiento de las finalizaciones de los jugadores desde el panel de control.",
+          "image": "/images/questivo/07-profile.png",
+          "alt": "Perfil de anfitrión de Questivo y pantalla de gestión de misiones",
+          "category": "features"
+        }
+      ]
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "subtitle": "Jugar, crear y privacidad.",
+      "viewAllSupport": "Ver el soporte completo y las preguntas frecuentes",
+      "items": [
+        {
+          "question": "¿Qué es Questivo?",
+          "answer": "Una app móvil para búsquedas del tesoro, rutas de preguntas y misiones en el mundo real. Los anfitriones crean misiones y comparten un código de juego. Paquete: com.zuki.apps.questivo."
+        },
+        {
+          "question": "¿Los jugadores necesitan una cuenta?",
+          "answer": "No se requiere cuenta para jugar; únase con un apodo y un código de juego. Los anfitriones pueden iniciar sesión con Google para guardar y sincronizar sus misiones."
+        },
+        {
+          "question": "¿Cómo me uno a una misión?",
+          "answer": "Abra Questivo, toque Jugar, ingrese el código de juego del anfitrión o escanee el código QR de la misión. No es necesario registrarse."
+        },
+        {
+          "question": "¿Qué permisos utiliza Questivo?",
+          "answer": "Cámara para misiones fotográficas, fotos para la selección de imágenes y ubicación únicamente para misiones con puntos de control GPS. Si deniega los permisos, los tipos de misión relacionados no funcionarán."
+        },
+        {
+          "question": "¿Es Questivo gratuito?",
+          "answer": "Su descarga es gratuita. Muchas misiones son gratuitas. Algunas misiones requieren un desbloqueo único. Host Pro es una suscripción para salas en tiempo real más grandes: 5 invitados gratis, 50 con Pro. No hay anuncios."
+        },
+        {
+          "question": "¿Rastrea mi ubicación?",
+          "answer": "Solo cuando una misión tiene un punto de control GPS y usted permite el acceso a la ubicación. El teléfono verifica que usted haya llegado al lugar. Las misiones en interiores no utilizan GPS."
+        },
+        {
+          "question": "¿Puedo crear mi propia misión?",
+          "answer": "Sí. Utilice el asistente guiado para añadir acertijos, misiones fotográficas, puntos de control GPS, escaneos QR y una historia. Comparta un código o código QR con los jugadores."
+        },
+        {
+          "question": "¿Puedo eliminar mi cuenta de anfitrión?",
+          "answer": "Sí. En la app: Ajustes → Eliminar cuenta. O visite https://zukiapps.com/questivo/delete-account."
+        },
+        {
+          "question": "¿Dónde puedo descargar Questivo?",
+          "answer": "Questivo es gratuito en la App Store (id6789838700) y Google Play (com.zuki.apps.questivo). Los jugadores se unen con un apodo y un código de juego. Los anfitriones pueden iniciar sesión para guardar misiones."
+        },
+        {
+          "question": "¿Cómo puedo obtener soporte?",
+          "answer": "Envíe un correo electrónico a zuki.apps.dev@gmail.com o visite https://zukiapps.com/questivo/support."
+        }
+      ]
+    },
+    "status": {
+      "title": "Disponibilidad",
+      "description": "Questivo es gratuito en la App Store y Google Play.",
+      "version": "Versión",
+      "status": "Plataforma",
+      "statusValue": "iOS & Android"
+    },
+    "download": {
+      "title": "Descargue Questivo",
+      "description": "Búsquedas del tesoro y misiones en el mundo real para familias, equipos y eventos. Gratis en la App Store y Google Play.",
+      "soon": "Próximamente en la App Store y Google Play",
+      "googlePlaySoon": "Próximamente en Google Play",
+      "appIconAlt": "Icono de la app Questivo",
+      "appStoreAlt": "Descargar en la App Store",
+      "googlePlayAlt": "Obtener en Google Play"
+    },
+    "footer": {
+      "copyright": "© 2026 Questivo — Todos los derechos reservados",
+      "tagline": "Parte de Zuki Apps · por Zuki.Apps"
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "metaDescription": "Política de privacidad de Questivo.",
+      "lastUpdated": "Última actualización: julio de 2026",
+      "intro": "Esta Política de privacidad explica cómo Zuki Apps gestiona la información cuando usted utiliza Questivo y las páginas relacionadas en zukiapps.com/questivo.",
+      "section1": {
+        "title": "1. Quiénes somos",
+        "content": "El responsable del tratamiento de los datos es Zuki Apps. Los datos de contacto se encuentran al final de esta Política.",
+        "content2": "Esta Política se aplica a la app Questivo y a las páginas legales que publicamos para el producto."
+      },
+      "section2": {
+        "title": "2. Información que recopilamos",
+        "content": "Questivo recopila datos limitados para hacer funcionar la app. El contenido de la misión que usted cree permanece principalmente en su dispositivo, a menos que utilice funciones en la nube.",
+        "items": [
+          "Comentarios y mensajes de soporte que usted envíe",
+          "Títulos de misiones, pistas y archivos multimedia que usted añada al crear misiones (almacenados en el dispositivo)",
+          "Diagnóstico de fallos (Firebase Crashlytics) en versiones de lanzamiento",
+          "Registros de compras gestionados por Apple o Google: solo tokens, no datos completos de tarjetas"
+        ]
+      },
+      "section3": {
+        "title": "3. Cómo utilizamos la información",
+        "content": "Utilizamos la información para:",
+        "items": [
+          "Operar y mejorar Questivo",
+          "Diagnosticar fallos y problemas de estabilidad",
+          "Responder a las solicitudes de asistencia",
+          "Validar las compras dentro de la app"
+        ],
+        "content2": "No vendemos su información personal."
+      },
+      "section4": {
+        "title": "4. Permisos del dispositivo",
+        "content": "Questivo puede solicitar permisos para acceder a la cámara, la biblioteca de fotos y la ubicación para tipos de misiones que los requieran.",
+        "content2": "Usted puede denegar los permisos; los tipos de misión relacionados no funcionarán. La ubicación se utiliza solo para misiones con puntos de control GPS, no para seguimiento continuo."
+      },
+      "section5": {
+        "title": "5. Almacenamiento y retención",
+        "content": "El progreso de las misiones y las misiones creadas permanecen en el dispositivo hasta que usted desinstale la app.",
+        "content2": "Los informes de fallos se conservan según las políticas de Firebase y Google."
+      },
+      "section6": {
+        "title": "6. Servicios de terceros",
+        "content": "Es posible que se almacenen datos de sesión en la nube opcionales cuando el alojamiento en tiempo real o la sincronización estén habilitados por el entorno del anfitrión.",
+        "content2": "Firebase, Apple y Google pueden procesar datos bajo sus propias políticas."
+      },
+      "section7": {
+        "title": "7. Sus derechos y los niños",
+        "content": "Dependiendo de su jurisdicción, usted puede tener derechos de acceso, rectificación, supresión u oposición a ciertos tratamientos. Contáctenos para ejercer sus derechos.",
+        "content2": "Questivo no está dirigido a niños menores de 13 años sin la supervisión de los padres para el juego en el mundo real."
+      },
+      "section8": {
+        "title": "8. Cambios",
+        "content": "Podemos actualizar esta Política ocasionalmente. Publicaremos la versión revisada con una nueva fecha de última actualización."
+      },
+      "sectionContact": {
+        "title": "Contacto",
+        "content": "Preguntas sobre esta Política de privacidad:"
+      }
+    },
+    "terms": {
+      "title": "Términos de uso",
+      "metaDescription": "Términos de uso de Questivo.",
+      "lastUpdated": "Última actualización: julio de 2026",
+      "intro": "Lea estos Términos atentamente antes de usar Questivo. Al descargar o utilizar la app, usted acepta estos Términos y nuestra Política de privacidad.",
+      "section1": {
+        "title": "1. Aceptación de los términos",
+        "content": "Estos Términos rigen su uso de Questivo, operado por Zuki Apps. Si usted no está de acuerdo, no utilice el Servicio.",
+        "content2": "Si usted utiliza el Servicio en nombre de una organización, declara que tiene la autoridad para vincular a dicha organización."
+      },
+      "section2": {
+        "title": "2. Descripción del Servicio",
+        "content": "Questivo incluye:",
+        "items": [
+          "Crear y jugar misiones, cuestionarios y desafíos basados en la ubicación",
+          "Compartir códigos de juego y alojamiento opcional en tiempo real",
+          "Desbloqueos de misiones de pago opcionales a través de las tiendas de aplicaciones"
+        ]
+      },
+      "section3": {
+        "title": "3. Seguridad y juego en el mundo real",
+        "content": "Questivo es un entretenimiento. Usted es responsable de su seguridad mientras juega misiones con GPS o al aire libre.",
+        "content2": "Obedezca las leyes locales, las normas de tráfico y los derechos de propiedad. No juegue mientras conduce. Supervise a los menores."
+      },
+      "section4": {
+        "title": "4. Compras",
+        "content": "Las misiones de pago y los desbloqueos son procesados por Apple o Google. Se aplican sus términos y políticas de reembolso.",
+        "content2": "Utilice la función Restaurar compras después de reinstalar cuando corresponda."
+      },
+      "section5": {
+        "title": "5. Uso aceptable",
+        "content": "Usted acepta no:",
+        "items": [
+          "Utilizar el Servicio para fines ilegales",
+          "Realizar ingeniería inversa de la app, excepto en lo permitido por la ley",
+          "Interferir con las funciones de seguridad o estabilidad",
+          "Crear contenido que infrinja los derechos de terceros"
+        ]
+      },
+      "section6": {
+        "title": "6. Exención de responsabilidad",
+        "content": "LA APP SE PROPORCIONA TAL CUAL, SIN GARANTÍAS DE COMERCIABILIDAD O IDONEIDAD PARA UN FIN DETERMINADO.",
+        "content2": "No garantizamos un servicio ininterrumpido o libre de errores."
+      },
+      "section7": {
+        "title": "7. Limitación de responsabilidad",
+        "content": "Hasta el máximo permitido por la ley, Zuki Apps no será responsable de daños indirectos, incidentales o consecuentes derivados del uso del Servicio."
+      },
+      "section8": {
+        "title": "8. Cambios",
+        "content": "Podemos modificar estos Términos. El uso continuado después de la fecha de entrada en vigor constituye la aceptación."
+      },
+      "sectionContact": {
+        "title": "Contacto",
+        "content": "Preguntas sobre estos Términos:"
+      }
+    },
+    "support": {
+      "title": "Soporte y ayuda",
+      "subtitle": "Encuentre respuestas sobre Questivo.",
+      "metaTitle": "Soporte y ayuda — Questivo | Zuki Apps",
+      "metaDescription": "Preguntas frecuentes sobre Questivo: jugar, alojar, compras y permisos.",
+      "contact": {
+        "title": "Contáctenos",
+        "description": "Envíenos un correo electrónico y le responderemos a la mayor brevedad posible."
+      },
+      "quickLinks": {
+        "title": "Enlaces rápidos",
+        "privacy": {
+          "title": "Política de privacidad",
+          "description": "Cómo gestiona Questivo sus datos"
+        },
+        "terms": {
+          "title": "Términos de uso",
+          "description": "Términos para el uso de Questivo"
+        },
+        "deleteAccount": {
+          "title": "Eliminar cuenta",
+          "description": "Cómo eliminar su cuenta de anfitrión de Questivo y los datos en la nube"
+        }
+      },
+      "faq": {
+        "title": "Preguntas frecuentes",
+        "q1": {
+          "question": "¿Cómo se unen los jugadores?",
+          "answer": "Abra Questivo, toque Jugar e introduzca el código de juego del anfitrión o escanee un código QR en un cartel o pantalla."
+        },
+        "q2": {
+          "question": "¿Puedo realizar una búsqueda en interiores?",
+          "answer": "Sí. Elija el modo interior: las misiones GPS se ocultarán automáticamente."
+        },
+        "q3": {
+          "question": "¿Cómo funcionan las búsquedas de pago?",
+          "answer": "Los precios se muestran antes de la compra. Los pagos son procesados por Apple o Google. Utilice Restaurar compras después de reinstalar."
+        },
+        "q4": {
+          "question": "¿Qué ocurre si una misión necesita la cámara?",
+          "answer": "Conceda el permiso de cámara cuando se le solicite. Si lo deniega, las misiones de fotografía no funcionarán."
+        }
+      },
+      "additionalHelp": {
+        "title": "¿Necesita más ayuda?",
+        "description": "Si no ha encontrado una respuesta, envíe un correo electrónico a zuki.apps.dev@gmail.com. Solemos responder en un plazo de 24 a 48 horas."
+      }
+    },
+    "deleteAccount": {
+      "title": "Elimine su cuenta de Questivo",
+      "metaDescription": "Cómo eliminar una cuenta de anfitrión de Questivo y los datos asociados en la nube. Pasos en la app, solicitud por correo electrónico y qué elimina o conserva Zuki Apps.",
+      "intro": "Questivo, de Zuki Apps, le permite eliminar su cuenta de anfitrión y los datos en la nube vinculados a ella. Siga los pasos a continuación, o envíenos un correo electrónico si no puede abrir la app.",
+      "warning": {
+        "title": "Esta acción no se puede deshacer",
+        "content": "Eliminar su cuenta eliminará su inicio de sesión de anfitrión, sus quests publicadas y sus salas en tiempo real. Confirme solo si desea que esos datos desaparezcan."
+      },
+      "steps": {
+        "title": "Elimine su cuenta en la app",
+        "step1": "Abra Questivo en su dispositivo.",
+        "step2": "Inicie sesión con la cuenta de Google o Apple que utiliza como anfitrión.",
+        "step3": "Abra Ajustes.",
+        "step4": "Toque Eliminar cuenta.",
+        "step5": "Confirme. Los datos de la cuenta en la nube se eliminan al confirmar."
+      },
+      "stepsEmail": {
+        "title": "Solicite la eliminación por correo electrónico",
+        "content": "Si no puede abrir la app, envíenos un correo electrónico con el asunto \"Delete Questivo account\" y el correo electrónico de Google o Apple asociado a la cuenta. Eliminaremos los datos de la cuenta en un plazo de 30 días."
+      },
+      "data": {
+        "title": "Datos que se eliminan",
+        "intro": "Cuando finaliza la eliminación, eliminamos:",
+        "item1": "Su inicio de sesión de anfitrión (Google o Apple) y su perfil",
+        "item2": "Historial en la nube, sesiones y usuarios bloqueados",
+        "item3": "Búsquedas publicadas y salas en tiempo real que usted organizó, incluidas las fotos de misiones almacenadas para esas búsquedas"
+      },
+      "kept": {
+        "title": "Datos que se conservan",
+        "intro": "Lo siguiente no se elimina al borrar la cuenta:",
+        "item1": "Búsquedas y progreso almacenados solo en un dispositivo, hasta que se desinstale la app",
+        "item2": "Copias que otros jugadores ya han guardado en sus propios dispositivos",
+        "item3": "Informes de fallos, hasta 90 días",
+        "item4": "Registros de compras, que permanecen en Google Play o el App Store"
+      },
+      "retention": {
+        "title": "Retención",
+        "content": "En la app, los datos de la cuenta en la nube se eliminan al confirmar. Las solicitudes por correo electrónico se completan en un plazo de 30 días. Los informes de fallos pueden permanecer hasta 90 días. Los jugadores que nunca iniciaron sesión no tienen cuenta de anfitrión. Desinstalar Questivo elimina los datos almacenados en ese dispositivo."
+      },
+      "contact": {
+        "title": "Contacte con Zuki Apps",
+        "content": "Preguntas sobre la eliminación de su cuenta de Questivo:",
+        "privacyLink": "Política de privacidad",
+        "termsLink": "Términos de uso"
+      }
+    },
+    "howToUse": {
+      "title": "Cómo jugar",
+      "subtitle": "Del código a la finalización en tres pasos.",
+      "steps": [
+        {
+          "title": "Obtenga el código",
+          "description": "Abra Questivo, toque Jugar e introduzca el código de juego del anfitrión o escanee un código QR."
+        },
+        {
+          "title": "Complete misiones",
+          "description": "Resuelva acertijos, tome fotos, confirme llegadas por GPS o escanee puntos de control en orden."
+        },
+        {
+          "title": "Comparta los resultados",
+          "description": "Vea su puntuación, el resumen del trayecto y el final sorpresa opcional al terminar."
+        }
+      ]
+    }
+  }
+}

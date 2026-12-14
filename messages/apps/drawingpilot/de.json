@@ -1,0 +1,382 @@
+{
+  "drawingPilot": {
+    "back": "Zurück zur Startseite",
+    "hero": {
+      "badge": "Kostenlos · App Store",
+      "title": "DrawingPilot — Photo Tracer",
+      "productName": "DrawingPilot: Photo Tracer",
+      "subtitle": "DrawingPilot",
+      "description": "Lassen Sie ein Foto über der Live-Kamera schweben und pausen Sie es auf Papier ab. Nutzen Sie Bilder aus Ihrer Galerie, der Kamera, Dateien oder einer beliebigen App, finden Sie ein kostenloses Bild und verwandeln Sie es direkt auf Ihrem Gerät in Strichzeichnungen.",
+      "socialProof": "Kameradurchzeichnung · Strichzeichnungen auf dem Gerät · Zeitraffer für Reels & TikTok · Einmaliges Pro, kein Abonnement · 12 Sprachen",
+      "structuredDataDescription": "DrawingPilot ist eine App zum Abpausen von Fotos für iOS und Android. Ein Referenzbild schwebt über der Live-Kamera, sodass es auf Papier abgepaust werden kann. Es ist kein Konto erforderlich; Fotos und Projekte verbleiben auf dem Gerät, und Strichzeichnungen werden auf dem Gerät erstellt. Pro ist ein einmaliger Kauf, kein Abonnement.",
+      "seoTitle": "DrawingPilot — Photo Tracer | Zuki Apps",
+      "metaDescription": "Pausen Sie ein Foto mit der Live-Kamera auf Papier ab. Kostenlos im App Store. Strichzeichnungen bleiben auf Ihrem Gerät. Android folgt in Kürze."
+    },
+    "pageNav": {
+      "features": "Funktionen",
+      "screenshots": "Screenshots",
+      "howTo": "Anleitung",
+      "tips": "Tipps",
+      "faq": "FAQ",
+      "download": "Herunterladen"
+    },
+    "features": {
+      "title": "Hauptfunktionen",
+      "modes": {
+        "title": "Über der Kamera abpausen",
+        "description": "Platzieren Sie die Referenz dort, wo Ihre Hand ihr folgen kann.",
+        "items": [
+          "Deckkraft, Größe, Drehung, Spiegelung und Sperren",
+          "Das Overlay mit zwei Fingern zoomen, verschieben und drehen",
+          "Raster, Taschenlampe und eine stabilere Ansicht bei Verwacklungen"
+        ]
+      },
+      "action": {
+        "title": "Strichzeichnungen auf Ihrem Gerät",
+        "description": "Verwandeln Sie ein Foto in Linien, ohne es irgendwohin zu senden.",
+        "items": [
+          "Kanten, Bleistift, Blaupause und Cartoon",
+          "Ein Detail-Regler",
+          "Die Konvertierung erfolgt direkt auf dem Telefon"
+        ]
+      },
+      "social": {
+        "title": "Ihre Zeichnungen bleiben Ihre",
+        "description": "Projekte werden auf dem Gerät gespeichert.",
+        "items": [
+          "Galerie, Kamera, Dateien, Einfügen, Teilen aus einer beliebigen App oder kostenlose Bilder",
+          "Eine Sitzung aufnehmen und einen Zeitraffer für Reels, TikTok oder Instagram exportieren",
+          "Ordner, Umbenennen, Duplizieren, Teilen und Löschen"
+        ]
+      }
+    },
+    "screenshots": {
+      "title": "DrawingPilot in Aktion",
+      "subtitle": "Pausen Sie über der Kamera ab, erstellen Sie Strichzeichnungen und behalten Sie Projekte auf dem Gerät.",
+      "items": [
+        {
+          "id": "ss-trace",
+          "title": "Über der Kamera abpausen",
+          "description": "Ein Referenzbild schwebt über der Live-Kamera, damit Sie es auf Papier nachziehen können.",
+          "image": "/images/drawingpilot/01-trace.png",
+          "alt": "DrawingPilot-Kameradurchzeichnungsbildschirm mit Foto-Overlay",
+          "category": "features"
+        },
+        {
+          "id": "ss-line-art",
+          "title": "Strichzeichnungen auf dem Gerät",
+          "description": "Verwandeln Sie ein Foto in Strichzeichnungen, Bleistift, Blaupause oder Cartoon, ohne es hochzuladen.",
+          "image": "/images/drawingpilot/02-line-art.png",
+          "alt": "DrawingPilot-Bildschirm zur Strichzeichnungskonvertierung",
+          "category": "features"
+        },
+        {
+          "id": "ss-import",
+          "title": "Jedes Bild verwenden",
+          "description": "Importieren Sie Bilder aus der Galerie, der Kamera, Dateien, der Zwischenablage oder teilen Sie sie aus einer anderen App.",
+          "image": "/images/drawingpilot/03-import.png",
+          "alt": "DrawingPilot-Bildschirm zum Importieren eines Referenzbildes",
+          "category": "features"
+        },
+        {
+          "id": "ss-projects",
+          "title": "Projekte auf dem Gerät",
+          "description": "Bewahren Sie Zeichnungen in Ordnern auf. Benennen Sie sie um, duplizieren, teilen oder löschen Sie sie direkt auf dem Telefon.",
+          "image": "/images/drawingpilot/04-projects.png",
+          "alt": "Auf dem Gerät gespeicherte DrawingPilot-Projektliste",
+          "category": "features"
+        },
+        {
+          "id": "ss-steady",
+          "title": "Das Overlay stabil halten",
+          "description": "Sperren Sie das Bild, fügen Sie ein Raster hinzu und nutzen Sie den Verwacklungsschutz, damit die Referenz an Ort und Stelle bleibt.",
+          "image": "/images/drawingpilot/05-steady.png",
+          "alt": "DrawingPilot-Overlay-Steuerung für Sperre, Raster und Stabilität",
+          "category": "features"
+        },
+        {
+          "id": "ss-start",
+          "title": "Eine Zeichnung starten",
+          "description": "Stützen Sie das Telefon ab, legen Sie Papier darunter und beginnen Sie mit dem Abpausen. Kein Projektor erforderlich.",
+          "image": "/images/drawingpilot/06-start.png",
+          "alt": "DrawingPilot-Startbildschirm für ein neues Durchzeichnungsprojekt",
+          "category": "features"
+        }
+      ]
+    },
+    "tips": {
+      "title": "Tipps",
+      "subtitle": "Für ein saubereres Ergebnis.",
+      "items": [
+        {
+          "title": "Deckkraft verringern",
+          "description": "Halten Sie das Foto blass genug, damit Sie Ihre Bleistiftstriche auf dem Papier gut sehen können."
+        },
+        {
+          "title": "Sperren Sie es",
+          "description": "Sperren Sie das Overlay, sobald es ausgerichtet ist, damit es nicht versehentlich verschoben wird."
+        },
+        {
+          "title": "Mit Strichzeichnungen beginnen",
+          "description": "Konvertieren Sie ein detailreiches Foto zunächst in Kanten, wenn Sie weniger Details nachzeichnen möchten."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Häufig gestellte Fragen",
+      "subtitle": "Schnelle Antworten zum Nachzeichnen, zu Fotos, kostenlosen Bildern, Pro und Werbung.",
+      "viewAllSupport": "Vollständigen Support und FAQs anzeigen",
+      "items": [
+        {
+          "question": "Ist DrawingPilot kostenlos?",
+          "answer": "Ja, der Download und die Nutzung sind kostenlos, mit Werbung und einigen Einschränkungen (10 Projekte, 60-Sekunden-Aufnahmen, Strichzeichnungen und Bleistift-Stile). DrawingPilot Pro ist ein einmaliger Kauf, der Werbung entfernt und unbegrenzte Projekte, HD-Konvertierungen, Blaupause- und Cartoon-Stile sowie Aufnahmen beliebcher Länge freischaltet. Es ist kein Abonnement."
+        },
+        {
+          "question": "Werden meine Kamera oder meine Zeichnungen hochgeladen?",
+          "answer": "Nein. Die Kamera wird als Live-Ansicht zum Nachzeichnen verwendet. Fotos, Projekte und Strichzeichnungen verbleiben auf Ihrem Gerät, es sei denn, Sie speichern, teilen oder exportieren sie selbst. DrawingPilot hat kein Konto und keinen eigenen Server."
+        },
+        {
+          "question": "Woher kommen die kostenlosen Bilder?",
+          "answer": "Von Openverse, einer Suchmaschine für Creative-Commons- und gemeinfreie Bilder. Urheber und Lizenz werden vor der Verwendung eines Bildes angezeigt, und die Quellseite wird beim Projekt gespeichert. Beachten Sie die Lizenz, nennen Sie beispielsweise den Urheber oder überspringen Sie nicht-kommerzielle Bilder für kommerzielle Aufträge."
+        },
+        {
+          "question": "Kann ich ein Foto aus einer anderen App senden?",
+          "answer": "Ja. Verwenden Sie Teilen → DrawingPilot in Fotos, Safari, Dateien, Pinterest, WhatsApp und anderen Apps. Sie können auch ein Bild aus Dateien oder Google Drive auswählen oder eines aus der Zwischenablage einfügen."
+        },
+        {
+          "question": "Kann ich ein Zeitraffervideo für Reels oder TikTok erstellen?",
+          "answer": "Ja. Nehmen Sie eine Zeichen-Session auf, tippen Sie auf Exportieren und wählen Sie Reels/TikTok (9:16), quadratisch (1:1) oder das Originalformat sowie eine Geschwindigkeit bis zu 16×. Das Video wird in Ihrer Mediathek gespeichert und das Teilen-Menü wird geöffnet."
+        },
+        {
+          "question": "Welche Sprachen unterstützt DrawingPilot?",
+          "answer": "Englisch, Hebräisch, Arabisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch, Russisch, Japanisch, Koreanisch und Chinesisch (vereinfacht)."
+        },
+        {
+          "question": "Kann ich personalisierte Werbung deaktivieren?",
+          "answer": "Ja. Öffnen Sie Einstellungen → Datenschutzoptionen für Werbung, um Ihre Werbeeinwilligung zu überprüfen oder zu ändern. Auf dem iPhone können Sie das Tracking auch über die Abfrage der App-Tracking-Transparenz ablehnen. DrawingPilot Pro entfernt Werbung."
+        },
+        {
+          "question": "Wo werden meine Projekte gespeichert?",
+          "answer": "Auf Ihrem Gerät. Sie können sie in Ordner verschieben, umbenennen, duplizieren, teilen oder löschen. Das Deinstallieren der App entfernt diese Kopie."
+        },
+        {
+          "question": "Verwendet die Strichzeichnung einen Server?",
+          "answer": "Nein. Die Konvertierungen für Strichzeichnungen, Bleistift, Blaupause und Cartoon werden auf dem Telefon ausgeführt."
+        }
+      ]
+    },
+    "status": {
+      "title": "Verfügbarkeit",
+      "description": "DrawingPilot ist kostenlos im App Store erhältlich. Google Play ist noch nicht gelistet.",
+      "version": "Version",
+      "status": "Plattform",
+      "statusValue": "iOS · App Store"
+    },
+    "download": {
+      "title": "DrawingPilot herunterladen",
+      "description": "Zeichnen Sie ein Foto mit der Live-Kamera auf Papier nach. Kostenlos im App Store.",
+      "soon": "Demnächst im App Store und bei Google Play",
+      "googlePlaySoon": "Demnächst bei Google Play",
+      "appIconAlt": "DrawingPilot App-Symbol",
+      "appStoreAlt": "Laden im App Store",
+      "googlePlayAlt": "Jetzt bei Google Play"
+    },
+    "footer": {
+      "copyright": "© 2026 DrawingPilot — Alle Rechte vorbehalten",
+      "tagline": "Teil von Zuki Apps · von Zuki.Apps"
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "metaDescription": "Datenschutzerklärung für DrawingPilot. Kein Konto, Fotos bleiben auf Ihrem Gerät, kostenlose Bildsuche über Openverse, Werbung durch Google AdMob mit Einwilligung.",
+      "lastUpdated": "Zuletzt aktualisiert: November 2026",
+      "intro": "Diese Datenschutzerklärung erläutert, wie Zuki Apps mit Informationen umgeht, wenn Sie DrawingPilot und die von uns dafür veröffentlichten Seiten nutzen.",
+      "section1": {
+        "title": "1. Wer wir sind",
+        "content": "Der Verantwortliche ist Zuki Apps. Die Kontaktdaten finden Sie am Ende dieser Erklärung.",
+        "content2": "Diese Erklärung gilt für die DrawingPilot App für iOS und Android sowie die von uns dafür veröffentlichten rechtlichen Seiten."
+      },
+      "section2": {
+        "title": "2. Informationen, die wir erfassen",
+        "content": "DrawingPilot hat kein Konto und keinen eigenen Server. Ihre Zeichnungen verbleiben auf Ihrem Gerät. Einige Funktionen nutzen Dienste anderer Unternehmen, die unten beschrieben werden.",
+        "items": [
+          "Kamera: Die Live-Kamera wird angezeigt, damit Sie ein Bild auf Papier nachzeichnen können, und Sie können diese Session aufnehmen. Wir laden die Kameravorschau nicht hoch. Eine Aufnahme oder ein exportierter Zeitraffer wird nur dann in Ihrer Mediathek gespeichert, wenn Sie ihn speichern.",
+          "Fotos und Projekte: Bilder, die Sie aus Ihrer Galerie, Kamera, Dateien, der Zwischenablage oder einer anderen App importieren (Teilen → DrawingPilot), Strichzeichnungen, Projektname und Ordner verbleiben auf Ihrem Gerät. Strichzeichnungen und Videoexporte werden auf dem Gerät erstellt. Wir erhalten diese Dateien nicht.",
+          "Suche nach kostenlosen Bildern (Openverse): Wenn Sie nach kostenlosen Bildern suchen, werden Ihre Suchbegriffe direkt aus der App an Openverse gesendet (api.openverse.org, betrieben von der WordPress Foundation), um Creative-Commons- und gemeinfreie Bilder zu finden. Vorschaubilder und Bilder werden von Openverse und den hostenden Websites geladen, die wie jede Website Ihre IP-Adresse sehen. Wir empfangen oder speichern Ihre Suchanfragen nicht. Die Quellseite eines von Ihnen verwendeten Bildes wird mit dem Projekt auf Ihrem Gerät gespeichert.",
+          "Käufe: DrawingPilot Pro ist ein einmaliger In-App-Kauf, der über Apple oder Google abgewickelt wird. Wir erhalten Ihre Zahlungsinformationen nicht. Die App überprüft Ihren Kauf direkt beim Store auf Ihrem Gerät.",
+          "Werbung: Google AdMob verarbeitet möglicherweise die Werbe-ID Ihres Geräts, Ihre IP-Adresse und Werbeinteraktionen, um Werbung anzuzeigen und zu messen. Unter iOS wird die Werbe-ID nur verwendet, wenn Sie dem Tracking zustimmen. Die App zeigt möglicherweise auch Werbung für andere Zuki Apps an. Pro-Nutzer sehen keine Werbung.",
+          "Absturzberichte und Diagnosen (Firebase Crashlytics): Gerätemodell, Betriebssystemversion, App-Version, die vor einem Absturz aufgerufenen Bildschirme sowie technische Details zum Absturz. Diese enthalten keine Fotos, Projektnamen oder Suchbegriffe.",
+          "Nutzungsanalysen (Firebase Analytics), nur nach Ihrer Einwilligung: aufgerufene Bildschirme und grobe Funktionsereignisse. Ereignisse enthalten niemals Projektnamen, Bildinhalte oder Suchbegriffe."
+        ]
+      },
+      "section3": {
+        "title": "3. Wie wir Informationen verwenden",
+        "content": "Wir verwenden Informationen, um:",
+        "items": [
+          "Die Tracing-Kamera anzuzeigen und zu speichern, was Sie behalten möchten",
+          "Auf Ihren Wunsch hin kostenlose Bilder zu suchen (Openverse)",
+          "Pro nach einem Kauf über Apple oder Google freizuschalten",
+          "Werbung anzuzeigen und zu messen (Google AdMob)",
+          "Abstürze zu finden und zu beheben",
+          "Zu verstehen, welche Funktionen genutzt werden, sofern Sie eingewilligt haben"
+        ],
+        "content2": "Wir verkaufen Ihre persönlichen Daten nicht."
+      },
+      "section4": {
+        "title": "4. Werbung und Einwilligung",
+        "content": "Sofern erforderlich, werden Sie vor der Anzeige personalisierter Werbung über das Einwilligungsformular von Google um Ihre Einwilligung gebeten. Unter iOS fragt Sie die App-Tracking-Transparenz-Meldung von Apple, bevor die Werbe-ID verwendet wird.",
+        "content2": "Sie können Ihre Werbeeinwilligung in der App unter Einstellungen → Datenschutz-Einstellungen für Werbung überprüfen oder ändern und das Werbe-Tracking in Ihren Geräteeinstellungen einschränken."
+      },
+      "section5": {
+        "title": "5. Speicherung und Sicherheit",
+        "content": "Fotos, Projekte, Strichzeichnungen und Videos verbleiben auf Ihrem Gerät, es sei denn, Sie speichern, teilen oder exportieren sie selbst. Wir betreiben keinen Server für DrawingPilot und speichern Ihre Daten nicht. Daten, die von den unten aufgeführten Diensten gesendet werden, werden während der Übertragung verschlüsselt.",
+        "content2": "Google speichert Werbe-, Absturz- und Analysedaten gemäß den eigenen Richtlinien. Openverse verarbeitet Suchanfragen gemäß den Datenschutzbestimmungen der WordPress Foundation. Apple und Google wickeln Käufe im Rahmen ihrer eigenen Richtlinien ab."
+      },
+      "section6": {
+        "title": "6. Dienste von Drittanbietern",
+        "content": "Google AdMob und Firebase (Crashlytics, Analytics) verarbeiten Daten gemäß den Datenschutzbestimmungen von Google. Openverse verarbeitet Bildsuchen gemäß den Datenschutzbestimmungen der WordPress Foundation, und von Ihnen geöffnete Bilder werden von ihren Ursprungs-Websites geladen. Apple (App Store) und Google (Google Play) verarbeiten In-App-Käufe.",
+        "content2": "Das Speichern einer Aufnahme verwendet Ihre Mediathek. Das Teilen eines Projekts oder Videos erfolgt über das Share-Sheet Ihres Geräts; wir sehen weder, was Sie teilen, noch mit wem. Bilder, die aus anderen Apps in DrawingPilot geteilt werden, werden nur auf Ihrem Gerät in die App kopiert."
+      },
+      "section7": {
+        "title": "7. Ihre Rechte und Kinder",
+        "content": "Je nach Region haben Sie möglicherweise das Recht auf Auskunft oder Löschung von Daten. Löschen Sie Projekte in der App oder deinstallieren Sie die App, um alle auf dem Gerät gespeicherten Daten zu entfernen. Wir speichern keine Konto- oder serverseitigen Daten über Sie. Informationen zu Daten, die von Google, Apple oder Openverse gespeichert werden, finden Sie in deren Datenschutzkontrollen oder schreiben Sie uns eine E-Mail, wir helfen Ihnen gerne weiter.",
+        "content2": "DrawingPilot richtet sich nicht an Kinder unter 13 Jahren und ist nicht Teil eines „Designed for Families“-Programms."
+      },
+      "section8": {
+        "title": "8. Änderungen",
+        "content": "Wir können diese Richtlinie von Zeit zu Zeit aktualisieren. Wir werden die überarbeitete Version mit einem neuen Datum der letzten Aktualisierung veröffentlichen."
+      },
+      "sectionContact": {
+        "title": "Kontakt",
+        "content": "Fragen zu dieser Datenschutzerklärung:"
+      }
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "metaDescription": "Nutzungsbedingungen für DrawingPilot, eine App zum Nachzeichnen von Fotos.",
+      "lastUpdated": "Letzte Aktualisierung: November 2026",
+      "intro": "Bitte lesen Sie diese Nutzungsbedingungen sorgfältig durch, bevor Sie DrawingPilot verwenden. Durch den Zugriff auf die App oder deren Nutzung erklären Sie sich mit diesen Bedingungen einverstanden.",
+      "section1": {
+        "title": "1. Annahme der Bedingungen",
+        "content": "Diese Bedingungen regeln Ihren Zugriff auf und Ihre Nutzung von DrawingPilot („Dienst“, „App“), betrieben von Zuki Apps.",
+        "content2": "Wenn Sie den Dienst im Namen eines Minderjährigen nutzen, erklären Sie, dass Sie der Elternteil oder Erziehungsberechtigte sind und diese Bedingungen in dessen Namen akzeptieren."
+      },
+      "section2": {
+        "title": "2. Beschreibung des Dienstes",
+        "content": "DrawingPilot hilft Ihnen dabei, ein Referenzbild auf Papier nachzuzeichnen. Der Dienst umfasst:",
+        "items": [
+          "Ein Referenzbild über der Echtzeit-Kamera, mit Größe, Drehung, Deckkraft und Sperre",
+          "Import aus Ihrer Galerie, Kamera, Dateien, der Zwischenablage oder anderen Apps sowie geräteinterne Strichzeichnungen",
+          "Suche nach kostenlosen Bildern über Openverse",
+          "Auf Ihrem Gerät gespeicherte Projekte, in Ihrer Mediathek gespeicherte Aufnahmen und Zeitraffer-Exporte für Reels, TikTok und Instagram",
+          "Von Google AdMob geschaltete Werbung und einen optionalen einmaligen Pro-Kauf"
+        ]
+      },
+      "section3": {
+        "title": "3. Ihre Inhalte und Bilder von Dritten",
+        "content": "Sie behalten die Rechte an den von Ihnen erstellten Fotos und Zeichnungen. Sie sind dafür verantwortlich, dass Sie das Recht haben, ein Bild nachzuzeichnen oder zu importieren, einschließlich Bildern, die Sie aus anderen Apps in die App teilen.",
+        "content2": "Kostenlose Bilder stammen von Openverse unter Creative-Commons- oder Public-Domain-Lizenzen, die von deren Erstellern ausgewählt wurden. Der Urheber und die Lizenz werden angezeigt, bevor Sie ein Bild verwenden; Sie müssen diese Lizenz einhalten (z. B. den Urheber nennen oder ein nicht-kommerzielles Bild nicht für kommerzielle Arbeiten verwenden). Wir besitzen oder lizenzieren diese Bilder nicht."
+      },
+      "section4": {
+        "title": "4. Lizenz und Käufe",
+        "content": "Zuki Apps gewährt Ihnen eine persönliche, nicht exklusive, nicht übertragbare Lizenz zur Nutzung der App auf Geräten, die in Ihrem Besitz oder unter Ihrer Kontrolle sind. Die App kann kostenlos heruntergeladen werden und zeigt Werbung an.",
+        "content2": "DrawingPilot Pro ist ein optionaler, einmaliger In-App-Kauf, der von Apple oder Google abgerechnet wird, Werbung entfernt und zusätzliche Funktionen freischaltet. Es handelt sich hierbei nicht um ein Abonnement und es verlängert sich nicht automatisch. Sie können ihn auf Geräten wiederherstellen, die mit demselben Store-Konto angemeldet sind. Rückerstattungen werden von Apple oder Google im Rahmen ihrer Richtlinien abgewickelt. Projekte verbleiben auf Ihrem Gerät; wir können sie nicht wiederherstellen, wenn Sie die App deinstallieren oder das Gerät wechseln."
+      },
+      "section5": {
+        "title": "5. Zulässige Nutzung",
+        "content": "Sie erklären sich damit einverstanden, Folgendes zu unterlassen:",
+        "items": [
+          "Die App für rechtswidrige Zwecke zu verwenden oder Werke zu kopieren, deren Kopieren Sie nicht berechtigt sind",
+          "Die App oder deren Werbung zurückzuentwickeln oder zu manipulieren",
+          "Den normalen Betrieb der App oder der von ihr genutzten Dienste (wie Openverse) zu beeinträchtigen"
+        ]
+      },
+      "section6": {
+        "title": "6. Haftungsausschluss",
+        "content": "Die App wird im „Ist-Zustand“ und nach Verfügbarkeit bereitgestellt. Das Nachzeichnen hängt von Ihrer Kamera, den Lichtverhältnissen und der Art und Weise ab, wie Sie das Telefon halten. Soweit gesetzlich zulässig, schließt Zuki Apps alle ausdrücklichen oder stillschweigenden Gewährleistungen aus.",
+        "content2": "Nichts in diesen Bedingungen schließt eine Haftung aus oder schränkt sie ein, deren Ausschluss oder Einschränkung nach geltendem Recht nicht zulässig ist."
+      },
+      "section7": {
+        "title": "7. Haftungsbeschränkung",
+        "content": "Soweit gesetzlich zulässig, haftet Zuki Apps nicht für indirekte Schäden oder Folgeschäden oder für Datenverlust, die sich aus Ihrer Nutzung der App ergeben."
+      },
+      "section8": {
+        "title": "8. Änderungen",
+        "content": "Wir können diese Bedingungen ändern. Die fortgesetzte Nutzung nach dem Inkrafttreten gilt als Annahme."
+      },
+      "sectionContact": {
+        "title": "Kontakt",
+        "content": "Fragen zu diesen Nutzungsbedingungen:"
+      }
+    },
+    "support": {
+      "title": "Support & Hilfe",
+      "subtitle": "Wir helfen Ihnen gerne! Hier finden Sie Antworten auf häufig gestellte Fragen oder können Zuki Apps bezüglich DrawingPilot kontaktieren.",
+      "metaTitle": "Support & Hilfe — DrawingPilot | Zuki Apps",
+      "metaDescription": "Erhalten Sie Hilfe zu DrawingPilot – Kamera-Nachzeichnen, Strichzeichnungen, kostenlose Bilder, Teilen von Fotos in der App, Zeitraffer-Export, Pro, Werbung und Datenschutzeinstellungen.",
+      "contact": {
+        "title": "Kontaktieren Sie uns",
+        "description": "Haben Sie eine Frage oder benötigen Sie Hilfe? Senden Sie uns eine E-Mail und wir werden uns so schnell wie möglich bei Ihnen melden."
+      },
+      "quickLinks": {
+        "title": "Schnellzugriff",
+        "privacy": {
+          "title": "Datenschutzerklärung",
+          "description": "Wie DrawingPilot mit Ihren Daten umgeht"
+        },
+        "terms": {
+          "title": "Nutzungsbedingungen",
+          "description": "Nutzungsbedingungen für DrawingPilot"
+        }
+      },
+      "faq": {
+        "title": "Häufig gestellte Fragen",
+        "q1": {
+          "question": "Ist DrawingPilot kostenlos?",
+          "answer": "Ja. Die App kann kostenlos heruntergeladen und genutzt werden, enthält jedoch Werbung und einige Einschränkungen. DrawingPilot Pro ist ein einmalig zu erwerbender Kauf (kein Abonnement), der Werbung entfernt und alle Funktionen freischaltet."
+        },
+        "q2": {
+          "question": "Lädt die Kamera die gesehenen Inhalte hoch?",
+          "answer": "Nein. Die Kamera dient als Echtzeit-Hilfe zum Pauschen. Fotos und Projekte verbleiben auf Ihrem Gerät, es sei denn, Sie speichern oder teilen sie."
+        },
+        "q3": {
+          "question": "Wie sende ich ein Foto aus einer anderen App an DrawingPilot?",
+          "answer": "Tippen Sie in Fotos, Safari, Dateien, Pinterest oder einer beliebigen App auf „Teilen“ und wählen Sie DrawingPilot aus. Das Bild wird als neues Projekt geöffnet. Sie können auf dem Erstellen-Bildschirm auch „Dateien“ oder „Bild einfügen“ verwenden."
+        },
+        "q4": {
+          "question": "Wie ändere ich meine Einwilligung zur Werbung?",
+          "answer": "Öffnen Sie die Einstellungen → Datenschutz- und Werbeeinstellungen."
+        }
+      },
+      "additionalHelp": {
+        "title": "Benötigen Sie weitere Hilfe?",
+        "description": "Wenn Sie keine Antwort finden konnten, schreiben Sie eine E-Mail an zuki.apps.dev@gmail.com. Wir antworten in der Regel innerhalb von 24 bis 48 Stunden."
+      }
+    },
+    "howToUse": {
+      "title": "So funktioniert es",
+      "subtitle": "Bild auswählen, ausrichten, nachziehen.",
+      "steps": [
+        {
+          "number": "1",
+          "title": "Referenzbild wählen",
+          "description": "Importieren Sie ein Foto aus Ihrer Galerie, der Kamera oder der Datei-App, teilen Sie eines aus einer anderen App oder finden Sie ein kostenloses Bild. Wandeln Sie es bei Bedarf in Strichgrafiken um."
+        },
+        {
+          "number": "2",
+          "title": "Ausrichten",
+          "description": "Verschieben, zoomen und drehen Sie das Bild über dem Papier. Stellen Sie die Deckkraft ein und sperren Sie es."
+        },
+        {
+          "number": "3",
+          "title": "Nachziehen",
+          "description": "Folgen Sie den Linien auf dem Papier. Nutzen Sie das Raster oder das Taschenlampenlicht bei schlechten Lichtverhältnissen."
+        },
+        {
+          "number": "4",
+          "title": "Behalten",
+          "description": "Das Projekt bleibt auf Ihrem Gerät. Zeichnen Sie die Sitzung auf und exportieren Sie ein Zeitraffervideo für Reels oder TikTok oder teilen Sie das Bild."
+        }
+      ]
+    }
+  }
+}

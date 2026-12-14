@@ -5,17 +5,17 @@
  * Keep in sync with the message folders (checked by scripts/verify-product-pages.mjs).
  */
 export const LIMITED_LOCALE_APPS: Record<string, readonly string[]> = {
-  '/blockiva': ['en'],
-  '/coloring-my-photo': ['en'],
-  '/contacts-toolbox': ['en'],
-  '/eventtick': ['en'],
-  '/photo-stamp': ['en'],
-  '/questivo': ['en'],
+  '/blockiva': ['de', 'en', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'ru', 'zh'],
+  '/coloring-my-photo': ['de', 'en', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'ru', 'zh'],
+  '/contacts-toolbox': ['de', 'en', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'ru', 'zh'],
+  '/drawingpilot': ['de', 'en', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'ru', 'zh'],
+  '/eventtick': ['de', 'en', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'ru', 'zh'],
+  '/photo-stamp': ['de', 'en', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'ru', 'zh'],
+  '/questivo': ['de', 'en', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'ru', 'zh'],
   '/roamguard': ['en'],
-  '/tally-nudge': ['en'],
-  '/trickyrooms': ['en'],
+  '/tally-nudge': ['de', 'en', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'ru', 'zh'],
+  '/trickyrooms': ['de', 'en', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'ru', 'zh'],
   '/triggerlab': ['en'],
-  '/drawingpilot': ['en'],
 };
 
 /** Locales that have real copy for `pathname` (e.g. "/blockiva/privacy"). */

@@ -1,0 +1,382 @@
+{
+  "drawingPilot": {
+    "back": "返回首页",
+    "hero": {
+      "badge": "免费 · App Store",
+      "title": "DrawingPilot — 照片描摹",
+      "productName": "DrawingPilot: Photo Tracer",
+      "subtitle": "DrawingPilot",
+      "description": "让照片浮于实时相机画面上方，在纸上轻松描摹。从图库、相机、文件或任意应用导入，或查找免费图片，直接在设备上将其转换为线条艺术。",
+      "socialProof": "相机描摹 · 设备端生成线条艺术 · 适用于 Reels 和 TikTok 的延时摄影 · Pro 版一次买断，无订阅 · 12 种语言",
+      "structuredDataDescription": "DrawingPilot 是一款适用于 iOS 和 Android 的照片描摹应用。参考图片浮于实时相机画面上方，方便用户在纸上描摹。无需账号；照片和项目保留在设备上，线条艺术在设备端创建。Pro 版为一次性买断，非订阅制。",
+      "seoTitle": "DrawingPilot — 照片描摹 | Zuki Apps",
+      "metaDescription": "使用实时相机将照片描摹到纸上。App Store 免费下载。线条艺术保留在您的设备上。Android 版本即将推出。"
+    },
+    "pageNav": {
+      "features": "功能",
+      "screenshots": "截图",
+      "howTo": "使用方法",
+      "tips": "提示",
+      "faq": "常见问题",
+      "download": "下载"
+    },
+    "features": {
+      "title": "核心功能",
+      "modes": {
+        "title": "通过相机进行描摹",
+        "description": "将参考图放置在你的手能跟随的地方。",
+        "items": [
+          "不透明度、大小、旋转、翻转和锁定",
+          "双指捏合、拖动和旋转叠层",
+          "网格、手电筒以及在手机抖动时提供更稳固的视野"
+        ]
+      },
+      "action": {
+        "title": "设备端生成线条艺术",
+        "description": "将照片转换为线条，无需上传到任何地方。",
+        "items": [
+          "边缘、铅笔、蓝图和卡通",
+          "细节滑块",
+          "转换过程直接在手机上运行"
+        ]
+      },
+      "social": {
+        "title": "您的画作始终属于您",
+        "description": "项目保存在设备上。",
+        "items": [
+          "图库、相机、文件、粘贴、从任意应用分享，或使用免费图片",
+          "录制创作过程并导出延时摄影，用于 Reels、TikTok 或 Instagram",
+          "文件夹、重命名、复制、分享和删除"
+        ]
+      }
+    },
+    "screenshots": {
+      "title": "DrawingPilot 实机演示",
+      "subtitle": "通过相机描摹，制作线条艺术，并将项目保存在设备上。",
+      "items": [
+        {
+          "id": "ss-trace",
+          "title": "通过相机描摹",
+          "description": "参考图片浮于实时相机画面上方，方便你在纸上跟随描摹。",
+          "image": "/images/drawingpilot/01-trace.png",
+          "alt": "DrawingPilot 带照片叠层的相机描摹界面",
+          "category": "features"
+        },
+        {
+          "id": "ss-line-art",
+          "title": "设备端线条艺术",
+          "description": "将照片转换为线条艺术、铅笔画、蓝图或卡通效果，无需上传。",
+          "image": "/images/drawingpilot/02-line-art.png",
+          "alt": "DrawingPilot 线条艺术转换界面",
+          "category": "features"
+        },
+        {
+          "id": "ss-import",
+          "title": "导入任意图像",
+          "description": "从图库、相机、文件、剪贴板导入，或从其他应用分享。",
+          "image": "/images/drawingpilot/03-import.png",
+          "alt": "DrawingPilot 导入参考图片界面",
+          "category": "features"
+        },
+        {
+          "id": "ss-projects",
+          "title": "设备端项目管理",
+          "description": "将画作保存在文件夹中。在手机上直接重命名、复制、分享或删除。",
+          "image": "/images/drawingpilot/04-projects.png",
+          "alt": "DrawingPilot 存储在设备上的项目列表",
+          "category": "features"
+        },
+        {
+          "id": "ss-steady",
+          "title": "保持叠层稳定",
+          "description": "锁定图像、添加网格并使用防抖功能，使参考图保持不动。",
+          "image": "/images/drawingpilot/05-steady.png",
+          "alt": "DrawingPilot 叠层控制（锁定、网格和稳定性）",
+          "category": "features"
+        },
+        {
+          "id": "ss-start",
+          "title": "开始作画",
+          "description": "架起手机，下方垫一张纸，即可开始描摹。无需投影仪。",
+          "image": "/images/drawingpilot/06-start.png",
+          "alt": "DrawingPilot 新建描摹项目开始界面",
+          "category": "features"
+        }
+      ]
+    },
+    "tips": {
+      "title": "提示",
+      "subtitle": "描摹更清晰。",
+      "items": [
+        {
+          "title": "降低不透明度",
+          "description": "将照片浓度调得淡一些，以便能看清纸上的铅笔痕迹。"
+        },
+        {
+          "title": "锁定画面",
+          "description": "调整好位置后锁定叠层，避免画线时手指误触移动位置。"
+        },
+        {
+          "title": "从线条艺术开始",
+          "description": "如果想减少需要描摹的细节，可先将复杂的照片转换为边缘线条。"
+        }
+      ]
+    },
+    "faq": {
+      "title": "常见问题",
+      "subtitle": "关于临摹、照片、免费图片、Pro 版和广告的快速解答。",
+      "viewAllSupport": "查看完整支持与常见问题",
+      "items": [
+        {
+          "question": "DrawingPilot 是免费的吗？",
+          "answer": "是的，该应用可以免费下载和使用，包含广告并有一些限制（10 个项目、60 秒录制、线稿和铅笔风格）。DrawingPilot Pro 是一次性买断制购买，可移除广告并解锁无限项目、HD 转换、蓝图与卡通风格以及任意长度的录制。它不是订阅制。"
+        },
+        {
+          "question": "你们会上传我的相机画面或画作吗？",
+          "answer": "不会。相机仅用作临摹的实时预览。照片、项目和线稿都会保留在您的设备上，除非您亲自保存、分享或导出。DrawingPilot 没有账号，也没有自己的服务器。"
+        },
+        {
+          "question": "免费图片来自哪里？",
+          "answer": "来自 Openverse，这是一个面向知识共享（Creative Commons）和公有领域图片的搜索引擎。在使用图片前会显示创作者和许可协议，并且源页面会随项目一同保留。请遵守许可协议，例如在商业作品中署名创作者或跳过非商业图片。"
+        },
+        {
+          "question": "我可以从其他应用发送照片吗？",
+          "answer": "可以。在照片、Safari、文件、Pinterest、WhatsApp 和其他应用中使用“分享 → DrawingPilot”。你也可以从“文件”或 Google Drive 中选择图片，或者从剪贴板粘贴。"
+        },
+        {
+          "question": "我可以制作适用于 Reels 或 TikTok 的延时视频吗？",
+          "answer": "可以。录制临摹过程，然后点击“导出”：选择 Reels/TikTok（9:16）、正方形（1:1）或原始画幅，以及最高 16 倍的加速。视频将保存到你的相册并打开分享面板。"
+        },
+        {
+          "question": "DrawingPilot 支持哪些语言？",
+          "answer": "英语、希伯来语、阿拉伯语、德语、西班牙语、法语、意大利语、葡萄牙语、俄语、日语、韩语和中文（简体）。"
+        },
+        {
+          "question": "我可以关闭个性化广告吗？",
+          "answer": "可以。打开“设置 → 广告隐私选项”来查看或更改广告同意设置。在 iPhone 上，你也可以在“App 跟踪透明度”提示中拒绝跟踪。DrawingPilot Pro 可移除广告。"
+        },
+        {
+          "question": "我的项目保存在哪里？",
+          "answer": "在你的设备上。你可以将它们放入文件夹、重命名、复制、分享或删除。卸载应用会删除该副本。"
+        },
+        {
+          "question": "线稿功能会使用服务器吗？",
+          "answer": "不会。线稿、铅笔、蓝图和卡通转换都在手机上本地运行。"
+        }
+      ]
+    },
+    "status": {
+      "title": "可用性",
+      "description": "DrawingPilot 在 App Store 上免费提供。Google Play 尚未上架。",
+      "version": "版本",
+      "status": "平台",
+      "statusValue": "iOS · App Store"
+    },
+    "download": {
+      "title": "下载 DrawingPilot",
+      "description": "通过实时相机将照片临摹到纸上。在 App Store 上免费下载。",
+      "soon": "即将登陆 App Store 和 Google Play",
+      "googlePlaySoon": "即将登陆 Google Play",
+      "appIconAlt": "DrawingPilot 应用图标",
+      "appStoreAlt": "在 App Store 下载",
+      "googlePlayAlt": "在 Google Play 获取"
+    },
+    "footer": {
+      "copyright": "© 2026 DrawingPilot — 保留所有权利",
+      "tagline": "Zuki Apps 旗下产品 · 由 Zuki.Apps 开发"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "metaDescription": "DrawingPilot 的隐私政策。无账号，照片保留在您的设备上，通过 Openverse 搜索免费图片，在征得同意的情况下通过 Google AdMob 展示广告。",
+      "lastUpdated": "最后更新时间：2026 年 11 月",
+      "intro": "本隐私政策说明了 Zuki Apps 在您使用 DrawingPilot 以及我们为其发布的页面时如何处理信息。",
+      "section1": {
+        "title": "1. 我们是谁",
+        "content": "数据控制者为 Zuki Apps。联系方式见本政策末尾。",
+        "content2": "本政策适用于 iOS 和 Android 版 DrawingPilot 应用以及我们为其发布的法律页面。"
+      },
+      "section2": {
+        "title": "2. 我们收集的信息",
+        "content": "DrawingPilot 没有账号，也没有自己的服务器。您的画作保留在您的设备上。某些功能会使用以下所述的其他公司的服务。",
+        "items": [
+          "相机：显示实时相机以便您将图像临摹到纸上，并且您可以录制该过程。我们不会上传相机预览画面。录像或您导出的延时视频仅在您主动保存时才会保存到您的相册中。",
+          "照片和项目：您从图库、相机、文件、剪贴板或另一个应用（分享 → DrawingPilot）导入的图片、线稿、项目名称和文件夹都保留在您的设备上。线稿和视频导出的创建均在设备上完成。我们不会接收这些文件。",
+          "免费图片搜索（Openverse）：当您搜索免费图片时，您键入的词语会直接从应用发送至 Openverse（api.openverse.org，由 WordPress 基金会运营）以查找知识共享和公有领域的图片。缩略图和图片从 Openverse 及其托管网站加载，这些网站会像任何网站一样获取您的 IP 地址。我们不会接收或存储您的搜索内容。您使用的图片的源页面会与您设备上的项目一同保存。",
+          "购买：DrawingPilot Pro 是由 Apple 或 Google 处理的一次性应用内购买。我们不会接收您的付款详情。应用会在您设备上的应用商店中检查您的购买状态。",
+          "广告：Google AdMob 可能会处理您设备的广告标识符、IP 地址和广告互动，以展示和衡量广告。在 iOS 上，广告标识符仅在您允许跟踪时使用。该应用还可能展示其他 Zuki Apps 的广告。Pro 用户不会看到任何广告。",
+          "崩溃报告与诊断（Firebase Crashlytics）：设备型号、操作系统版本、应用版本、崩溃前访问的屏幕以及崩溃的技术细节。这些内容不包含您的照片、项目名称或搜索词。",
+          "使用分析（Firebase Analytics），仅在您同意后：打开的屏幕和粗略的功能事件。事件绝不包含项目名称、图片内容或搜索词。"
+        ]
+      },
+      "section3": {
+        "title": "3. 我们如何使用信息",
+        "content": "我们使用信息用于：",
+        "items": [
+          "显示临摹相机并保存您选择保留的内容",
+          "搜索您需要的免费图像（Openverse）",
+          "在通过 Apple 或 Google 购买后解锁 Pro 版",
+          "展示和衡量广告（Google AdMob）",
+          "发现并修复崩溃问题",
+          "了解哪些功能被使用（如果您已同意）"
+        ],
+        "content2": "我们不出售您的个人信息。"
+      },
+      "section4": {
+        "title": "4. 广告与同意",
+        "content": "在适用情况下，系统会在展示个性化广告前征求您的同意，并使用 Google 的同意表单。在 iOS 上，Apple 的 App Tracking Transparency 提示会在使用广告标识符之前征求您的同意。",
+        "content2": "您可以在应用内的“设置”→“广告隐私选项”中查看或更改广告同意设置，也可以在设备设置中限制广告跟踪。"
+      },
+      "section5": {
+        "title": "5. 存储与安全",
+        "content": "照片、项目、线稿和视频将保留在您的设备上，除非您自行保存、分享或导出。DrawingPilot 不运营服务器，也不会存储您的数据。以下服务发送的数据在传输过程中均经过加密。",
+        "content2": "Google 根据其自身的政策保留广告、崩溃和分析数据。Openverse 根据 WordPress Foundation 的隐私政策处理搜索请求。Apple 和 Google 根据各自的政策处理购买业务。"
+      },
+      "section6": {
+        "title": "6. 第三方服务",
+        "content": "Google AdMob 和 Firebase（Crashlytics、Analytics）根据 Google 的隐私政策处理数据。Openverse 根据 WordPress Foundation 的隐私政策处理图片搜索，您打开的图片从其来源网站加载。Apple (App Store) 和 Google (Google Play) 处理应用内购买。",
+        "content2": "保存录制内容会使用您的相册。分享项目或视频会使用设备的分享表单；我们无法看到您分享的内容或分享给谁。从其他应用分享到 DrawingPilot 的图片仅会被复制到您设备上的应用中。"
+      },
+      "section7": {
+        "title": "7. 您的权利与儿童",
+        "content": "根据您所在的地区，您可能拥有访问或删除数据的权利。在应用中删除项目，或卸载应用以移除存储在设备上的所有内容。我们不持有关于您的任何账号或服务器端数据。对于由 Google、Apple 或 Openverse 持有的数据，请查阅其隐私控制项，或发电子邮件联系我们，我们将为您提供帮助。",
+        "content2": "DrawingPilot 不面向 13 岁以下的儿童，也不属于“面向家庭”计划的一部分。"
+      },
+      "section8": {
+        "title": "8. 条款变更",
+        "content": "我们可能会不时更新本政策。我们将发布修订后的版本并更新“最后更新”日期。"
+      },
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "有关本隐私政策的问题："
+      }
+    },
+    "terms": {
+      "title": "使用条款",
+      "metaDescription": "照片临摹应用 DrawingPilot 的使用条款。",
+      "lastUpdated": "最后更新：2026年11月",
+      "intro": "在使用 DrawingPilot 之前，请仔细阅读这些使用条款。访问或使用本应用即表示您同意这些条款。",
+      "section1": {
+        "title": "1. 接受条款",
+        "content": "这些条款管辖您对由 Zuki Apps 运营的 DrawingPilot（“服务”、“应用”）的访问和使用。",
+        "content2": "如果您代表未成年人使用本服务，即表示您是其父母或监护人，并代表他们接受这些条款。"
+      },
+      "section2": {
+        "title": "2. 服务说明",
+        "content": "DrawingPilot 帮助您将参考图片临摹到纸上。本服务包括：",
+        "items": [
+          "实时相机上方的参考图片，支持大小、旋转、不透明度和锁定功能",
+          "从您的图库、相机、文件、剪贴板或其他应用导入，以及设备端线稿",
+          "通过 Openverse 进行免费图片搜索",
+          "存储在设备上的项目、保存到相册的录制内容，以及用于 Reels、TikTok 和 Instagram 的延时摄影导出",
+          "由 Google AdMob 投放的广告，以及可选的一次性 Pro 购买"
+        ]
+      },
+      "section3": {
+        "title": "3. 您的内容与他人的图片",
+        "content": "您保留您所创建照片和图画的权利。您有责任确保拥有临摹或导入图像的权利，包括您从其他应用程序分享到 DrawingPilot 中的图像。",
+        "content2": "免费图片来自 Openverse，遵循其创作者选择的知识共享（Creative Commons）或公共领域许可。创作者和许可信息会在您使用图片前显示；您必须遵守该许可（例如，标明创作者署名，或者不得将非商业图片用于商业工作）。我们不拥有这些图片，也不对其进行授权。"
+      },
+      "section4": {
+        "title": "4. 许可与购买",
+        "content": "Zuki Apps 授予您一项个人的、非独占的、不可转让的许可，允许您在您拥有或控制的设备上使用本应用。本应用可免费下载并展示广告。",
+        "content2": "DrawingPilot Pro 是一项可选的应用内一次性购买项目，由 Apple 或 Google 计费，可移除广告并解锁额外功能。它不是订阅，也不会自动续费。您可以在登录了相同商店账号的设备上恢复购买。退款由 Apple 或 Google 根据其政策处理。项目保留在您的设备上；如果您卸载或更换设备，我们将无法恢复这些项目。"
+      },
+      "section5": {
+        "title": "5. 可接受的使用方式",
+        "content": "您同意不会：",
+        "items": [
+          "将本应用用于非法目的，或复制您无权复制的作品",
+          "对本应用或其广告进行逆向工程或篡改",
+          "干扰本应用的正常运行或其使用的服务（例如 Openverse）"
+        ]
+      },
+      "section6": {
+        "title": "6. 免责声明",
+        "content": "本应用按“现状”和“可用”基础提供。临摹效果取决于您的相机、光线以及您持手机的方式。在适用法律允许的最大范围内，Zuki Apps 不承担任何明示或暗示的保证。",
+        "content2": "本条款中的任何内容均不排除或限制适用法律不允许排除或限制的责任。"
+      },
+      "section7": {
+        "title": "7. 责任限制",
+        "content": "在适用法律允许的最大范围内，Zuki Apps 对因您使用本应用而产生的间接或结果性损害，或数据丢失不承担任何责任。"
+      },
+      "section8": {
+        "title": "8. 条款变更",
+        "content": "我们可能会修改这些条款。在生效日期之后继续使用即构成接受。"
+      },
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "有关这些条款的问题："
+      }
+    },
+    "support": {
+      "title": "支持与帮助",
+      "subtitle": "我们随时为您提供帮助！查找常见问题的解答，或就 DrawingPilot 联系 Zuki Apps。",
+      "metaTitle": "支持与帮助 — DrawingPilot | Zuki Apps",
+      "metaDescription": "获取有关 DrawingPilot 的帮助——相机临摹、线稿、免费图片、将照片分享到应用中、延时摄影导出、Pro、广告和隐私选项。",
+      "contact": {
+        "title": "联系我们",
+        "description": "有问题或需要协助？给我们发送电子邮件，我们将尽快回复您。"
+      },
+      "quickLinks": {
+        "title": "快速链接",
+        "privacy": {
+          "title": "隐私政策",
+          "description": "DrawingPilot 如何处理您的数据"
+        },
+        "terms": {
+          "title": "使用条款",
+          "description": "DrawingPilot 使用条款"
+        }
+      },
+      "faq": {
+        "title": "常见问题解答",
+        "q1": {
+          "question": "DrawingPilot 是免费的吗？",
+          "answer": "是的。您可以免费下载并使用，内含广告且有少量功能限制。DrawingPilot Pro 为一次性购买（无需订阅），购买后即可去除广告并解锁全部功能。"
+        },
+        "q2": {
+          "question": "摄像头会上传拍摄的内容吗？",
+          "answer": "不会。摄像头仅用作实时临摹引导。照片和项目文件仅保存在您的设备上，除非您主动保存或分享它们。"
+        },
+        "q3": {
+          "question": "如何从其他应用程序将照片发送到 DrawingPilot？",
+          "answer": "在“照片”、Safari、“文件”、Pinterest 或任何应用程序中点击“分享”，然后选择 DrawingPilot。图像将作为新项目打开。您也可以使用“文件”应用或在“创建”屏幕上粘贴图像。"
+        },
+        "q4": {
+          "question": "如何更改广告许可设置？",
+          "answer": "打开“设置” → “广告隐私选项”。"
+        }
+      },
+      "additionalHelp": {
+        "title": "需要更多帮助？",
+        "description": "如果您未找到答案，请发送电子邮件至 zuki.apps.dev@gmail.com。我们通常会在 24–48 小时内回复。"
+      }
+    },
+    "howToUse": {
+      "title": "使用方法",
+      "subtitle": "选择图像，调整对齐，开始临摹。",
+      "steps": [
+        {
+          "number": "1",
+          "title": "选择参考图",
+          "description": "从您的相册、摄像头或“文件”中导入照片，从其他应用分享照片，或搜索免费图像。如果需要，还可以将其转换为线稿。"
+        },
+        {
+          "number": "2",
+          "title": "调整对齐",
+          "description": "在纸张上方拖动、缩放或旋转图像。设置不透明度，然后锁定图像。"
+        },
+        {
+          "number": "3",
+          "title": "开始临摹",
+          "description": "沿着纸上的线条进行临摹。如果光线不足，可以使用网格功能或手电筒。"
+        },
+        {
+          "number": "4",
+          "title": "保存作品",
+          "description": "项目会保存在您的设备上。您可以录制绘画过程，导出缩时视频用于 Reels 或 TikTok，或分享图片。"
+        }
+      ]
+    }
+  }
+}

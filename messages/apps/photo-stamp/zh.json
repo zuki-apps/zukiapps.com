@@ -1,0 +1,456 @@
+{
+  "photoStamp": {
+    "back": "返回主页",
+    "hero": {
+      "badge": "现已登录 App Store & Google Play",
+      "title": "Photo Stamp: 日期与位置",
+      "productName": "Photo Stamp: 日期与位置",
+      "subtitle": "为已拍摄的照片和视频添加日期、时间和位置。",
+      "description": "你的照片已经记录了拍摄时间和地点。Photo Stamp 可以清晰地将其呈现在图片上，且绝不改动原片。从相册中选择，设计水印，预览，然后导出一份新副本。耗时约 10–20 秒。所有操作均在你的设备上完成。",
+      "socialProof": "以相册为主 · 支持照片和视频 · 无需账户 · 无需上传 · 无 AI · 耗时约 10–20 秒 · iOS & Android 免费",
+      "structuredDataDescription": "由 Zuki Apps 开发的 Photo Stamp 可为现有的照片和视频添加日期、时间和位置水印。本地设备处理，无需账户，绝不覆盖原文件。在 App Store (id6804026637) 和 Google Play 免费提供。Photo Stamp Pro 为 $4.99 一次性买断 (com.zuki.apps.photostamp.premium_lifetime)。包名 com.zuki.apps.photostamp。",
+      "seoTitle": "Photo Stamp — 日期与位置 | Zuki Apps",
+      "metaDescription": "在现有的照片和视频上添加日期、时间和位置水印。本地处理。原件保持不变。在 App Store 和 Google Play 免费提供。"
+    },
+    "pageNav": {
+      "features": "功能特性",
+      "howTo": "使用说明",
+      "screenshots": "截图",
+      "manual": "用户手册",
+      "tips": "小贴士",
+      "faq": "常见问题",
+      "download": "下载"
+    },
+    "features": {
+      "title": "为相册中现有的照片和视频添加水印",
+      "gallery": {
+        "title": "以相册为主",
+        "description": "核心路径是你的照片库，相机功能为可选。",
+        "items": [
+          "选择你已拍摄的照片和视频",
+          "若文件包含拍摄日期则直接读取",
+          "若显示“上次修改”则明确标注，绝不与拍摄日期混淆"
+        ]
+      },
+      "metadata": {
+        "title": "从文件中读取日期、时间和位置",
+        "description": "我们直接读取文件现有的元数据。不会为了添加水印而请求获取 GPS 定位权限。",
+        "items": [
+          "仅当文件已有位置信息或你手动输入地点时显示",
+          "缺失的位置字段保持隐藏 — 无虚假 GPS 信息",
+          "无需云端处理"
+        ]
+      },
+      "export": {
+        "title": "导出即生成新文件",
+        "description": "设计水印，预览，导出。耗时约 10–20 秒。",
+        "items": [
+          "原文件绝不会被覆盖",
+          "媒体文件保留在你的设备上",
+          "无需账户，无需上传"
+        ]
+      },
+      "pro": {
+        "title": "Photo Stamp Pro",
+        "description": "一次性买断。无限导出、高级样式、全分辨率、无广告。",
+        "items": [
+          "解除每周免费导出限制并移除广告",
+          "永久产品 ID: com.zuki.apps.photostamp.premium_lifetime",
+          "重装应用后可恢复购买"
+        ]
+      }
+    },
+    "howToUse": {
+      "title": "使用说明",
+      "subtitle": "选择 → 读取元数据 → 设计 → 预览 → 导出。",
+      "steps": [
+        {
+          "title": "从相册中选择",
+          "description": "选择你已有的照片或视频。相机功能可选。"
+        },
+        {
+          "title": "设计水印",
+          "description": "我们从文件中读取日期、时间和位置。设置水印样式并预览。"
+        },
+        {
+          "title": "导出新副本",
+          "description": "保存为新文件。原文件保持不变，安全保留在你的设备上。"
+        }
+      ]
+    },
+    "manual": {
+      "title": "用户手册",
+      "subtitle": "选择、添加水印、导出以及恢复 Pro 权限。",
+      "sections": [
+        {
+          "title": "1. 选择媒体",
+          "steps": [
+            "打开 Photo Stamp 并从你的相册中选择照片或视频。",
+            "相机功能为可选。相册是主要的导入方式。",
+            "你可以为静态图片和视频片段添加水印。"
+          ]
+        },
+        {
+          "title": "2. 设计水印",
+          "steps": [
+            "若文件包含拍摄日期，我们会进行读取。“上次修改”时间绝不会被标注为拍摄日期。",
+            "位置信息仅在文件本身自带或你手动输入时才会显示。",
+            "在导出前预览水印效果。所见即所得。"
+          ]
+        },
+        {
+          "title": "3. 导出与 Pro",
+          "steps": [
+            "导出操作会生成一个新文件，原文件绝不会被覆盖。",
+            "免费版包含每周 30 张照片和 3 个视频的导出额度，编辑器外包含广告。",
+            "Photo Stamp Pro (com.zuki.apps.photostamp.premium_lifetime) 为 $4.99 一次性买断。使用相同的 Apple ID 或 Google 账户即可恢复购买。"
+          ]
+        }
+      ]
+    },
+    "tips": {
+      "title": "使用技巧",
+      "subtitle": "真实的元数据，纯净的导出。",
+      "items": [
+        {
+          "title": "从相册开始",
+          "description": "Photo Stamp 专为处理您已拍摄的照片和视频而设计。无需相机功能。"
+        },
+        {
+          "title": "信任拍摄日期",
+          "description": "如果文件包含拍摄日期，我们就会使用该日期。文件的“最后修改日期”会被明确标注为“最后修改”。"
+        },
+        {
+          "title": "拒绝虚假 GPS",
+          "description": "除非您手动输入地点，否则缺失的位置信息将保持隐藏。我们不会凭空生成位置标记。"
+        },
+        {
+          "title": "原片安全无忧",
+          "description": "每次导出都会生成一个新副本。如果您不需要，可以删除带有日期戳的文件——原文件依然完好无损。"
+        },
+        {
+          "title": "编辑器内无广告",
+          "description": "免费版会在首页显示横幅广告，并在成功导出后显示插屏广告。编辑或导出过程中绝无广告干扰。"
+        },
+        {
+          "title": "重装后恢复购买",
+          "description": "Photo Stamp Pro 与您的 Apple ID 或 Google 账号绑定。请在 Pro 界面点击“恢复购买”。"
+        }
+      ]
+    },
+    "screenshots": {
+      "title": "Photo Stamp 操作展示",
+      "subtitle": "选择、设计、预览并导出——始终保留原始文件不动。",
+      "featuresTitle": "应用界面",
+      "moreTitle": "生活方式",
+      "items": [
+        {
+          "id": "ss-home",
+          "title": "为已有照片添加日期戳",
+          "description": "以相册为核心。直接从图库中选择照片或视频。无需相机。",
+          "image": "/images/photo-stamp/01_home.webp",
+          "alt": "Photo Stamp 主界面 — 为已有照片添加日期戳",
+          "category": "features"
+        },
+        {
+          "id": "ss-editor",
+          "title": "保存前即可预览日期戳",
+          "description": "若文件包含拍摄日期则显示日期。位置信息仅在文件自带或您手动输入时显示。",
+          "image": "/images/photo-stamp/02_editor.webp",
+          "alt": "Photo Stamp 编辑器预览日期和地点水印",
+          "category": "features"
+        },
+        {
+          "id": "ss-export",
+          "title": "原片绝不被覆盖",
+          "description": "导出始终会创建一个新文件。原始照片或视频永远不会被覆盖。",
+          "image": "/images/photo-stamp/03_export.webp",
+          "alt": "Photo Stamp 导出成功 — 原片保持不变",
+          "category": "features"
+        },
+        {
+          "id": "ss-premium",
+          "title": "解锁 Photo Stamp Pro",
+          "description": "一次性付费解锁，享受无限导出、高级样式、全分辨率及无广告体验。",
+          "image": "/images/photo-stamp/04_premium.webp",
+          "alt": "Photo Stamp Pro 一次性解锁界面",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "数据留存本地，无需账号",
+          "description": "恢复 Pro 权限、隐私设置及默认水印配置。媒体文件保留在设备上。",
+          "image": "/images/photo-stamp/05_settings.webp",
+          "alt": "Photo Stamp 设置 — 恢复购买及隐私选项",
+          "category": "features"
+        },
+        {
+          "id": "ss-banner",
+          "title": "日期与地点水印",
+          "description": "为您已拍摄的照片和视频添加水印。一切处理均在本地完成。",
+          "image": "/images/photo-stamp/feature.webp",
+          "alt": "Photo Stamp 功能演示图 — 日期和地点水印",
+          "category": "banner"
+        },
+        {
+          "id": "ss-life-stamped",
+          "title": "水印效果呈现",
+          "description": "在图片上显示日期、时间和地点——绝不损坏原件。",
+          "image": "/images/photo-stamp/life-stamped.webp",
+          "alt": "带有 Photo Stamp 日期、时间和地点水印的演示照片",
+          "category": "lifestyle"
+        },
+        {
+          "id": "ss-life-scene",
+          "title": "相册至上",
+          "description": "我们读取文件已有的日期和地点信息。杜绝虚假 GPS。",
+          "image": "/images/photo-stamp/life-scene.webp",
+          "alt": "Photo Stamp 宣传图 — 照片、日期戳和地点标记",
+          "category": "lifestyle"
+        },
+        {
+          "id": "ss-life-wordmark",
+          "title": "Photo Stamp: Date & Location",
+          "description": "来自 Zuki Apps。在 App Store 和 Google Play 免费提供。",
+          "image": "/images/photo-stamp/life-wordmark.webp",
+          "alt": "Photo Stamp 横版品牌标识宣传图",
+          "category": "lifestyle"
+        }
+      ]
+    },
+    "faq": {
+      "title": "常见问题解答",
+      "subtitle": "关于隐私、元数据及 Photo Stamp Pro。",
+      "viewAllSupport": "查看完整支持与 FAQ",
+      "items": [
+        {
+          "question": "什么是 Photo Stamp？",
+          "answer": "Photo Stamp 可为您的照片和视频添加日期、时间和地点信息。所有处理均在您的设备上本地完成。包名：com.zuki.apps.photostamp。"
+        },
+        {
+          "question": "我的照片会被上传吗？",
+          "answer": "不会。无需账号，不会上传任何数据。媒体文件仅保留在设备上。"
+        },
+        {
+          "question": "你们会覆盖原文件吗？",
+          "answer": "不会。导出过程会创建新文件，原文件永远不会被覆盖。"
+        },
+        {
+          "question": "你们需要位置权限吗？",
+          "answer": "不需要 GPS 权限即可为相册中的照片添加水印。位置信息仅在文件自带或您手动输入时显示。"
+        },
+        {
+          "question": "这是 GPS 相机或 AI 编辑器吗？",
+          "answer": "不是。Photo Stamp 不是 GPS 相机、测量工具或 AI 编辑器。它只是读取您文件中已有的 EXIF 元数据。"
+        },
+        {
+          "question": "免费版和 Photo Stamp Pro 有什么区别？",
+          "answer": "免费版每周包含 30 次照片和 3 次视频导出额度，并在编辑器外显示广告。Photo Stamp Pro 是一次性 $4.99 的内购解锁（com.zuki.apps.photostamp.premium_lifetime），可享受无限导出、高级样式、全分辨率以及无广告体验。"
+        },
+        {
+          "question": "如何恢复 Photo Stamp Pro？",
+          "answer": "请使用与之前购买时相同的 Apple ID 或 Google 账号，在 Pro 界面点击“恢复”。产品 ID：com.zuki.apps.photostamp.premium_lifetime。"
+        },
+        {
+          "question": "添加水印需要多长时间？",
+          "answer": "大多数水印添加过程仅需 10–20 秒。所有处理均在您的设备上本地完成。"
+        },
+        {
+          "question": "它支持视频吗？",
+          "answer": "支持。只需从图库中选择视频，即可像处理照片一样添加水印。"
+        },
+        {
+          "question": "在哪里可以下载 Photo Stamp？",
+          "answer": "您可以在 App Store (id6804026637) 和 Google Play (com.zuki.apps.photostamp) 免费下载 Photo Stamp。"
+        },
+        {
+          "question": "如何获得技术支持？",
+          "answer": "请发送电子邮件至 zuki.apps.dev@gmail.com 或访问 https://zukiapps.com/photo-stamp/support。"
+        }
+      ]
+    },
+    "status": {
+      "title": "可用性",
+      "description": "Photo Stamp 可在 App Store 和 Google Play 免费下载。",
+      "version": "版本",
+      "status": "平台",
+      "statusValue": "App Store (iOS) · Google Play (Android)"
+    },
+    "download": {
+      "title": "下载 Photo Stamp",
+      "description": "为已有照片和视频添加日期、时间和位置水印。在 App Store 和 Google Play 免费下载。",
+      "soon": "",
+      "googlePlaySoon": "Google Play 即将上线",
+      "appIconAlt": "Photo Stamp 应用图标",
+      "appStoreAlt": "在 App Store 下载",
+      "googlePlayAlt": "在 Google Play 获取"
+    },
+    "footer": {
+      "copyright": "© 2026 Photo Stamp — 保留所有权利",
+      "tagline": "Zuki Apps 旗下产品"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "metaDescription": "Photo Stamp: Date & Location 隐私政策 — 设备端处理，不上传任何媒体文件。",
+      "lastUpdated": "最后更新：2026年8月",
+      "intro": "本隐私政策说明了 Zuki Apps 在您使用 Photo Stamp: Date & Location 及相关网页 zukiapps.com/photo-stamp 时如何处理信息。Photo Stamp 可为您的现有照片和视频添加日期、时间和位置水印。所有媒体文件均在您的设备上处理，我们不会上传您的照片或视频。",
+      "section1": {
+        "title": "1. 我们是谁",
+        "content": "数据控制方为 Zuki Apps。联系方式请见本政策末尾。",
+        "content2": "本政策适用于 Photo Stamp 应用及我们为该产品发布的法律页面。"
+      },
+      "section2": {
+        "title": "2. 我们收集的信息",
+        "content": "Photo Stamp 仅在您选定的文件上运行。我们不会将媒体上传到我们的服务器。",
+        "items": [
+          "您选择的照片和视频 — 在本地处理以读取元数据并渲染水印",
+          "文件中已存储的日期、时间和位置（EXIF / 相关元数据）",
+          "如果文件没有位置信息，您可以选择手动输入地点文本",
+          "应用偏好设置（如水印样式） — 存储在设备上",
+          "支持服务邮箱 — 仅当您直接联系我们时"
+        ]
+      },
+      "section3": {
+        "title": "3. 我们如何使用信息",
+        "content": "我们使用信息是为了：",
+        "items": [
+          "读取文件中已有的日期、时间和位置",
+          "在您的设备上渲染水印并导出新副本",
+          "在您的设备上记住水印偏好设置",
+          "回复支持请求"
+        ],
+        "content2": "我们不会出售您的个人信息。我们不会将您的媒体用于广告画像或人工智能训练。"
+      },
+      "section4": {
+        "title": "4. 照片、视频和位置",
+        "content": "应用仅访问您从图库中选择的媒体文件（相机权限为可选项）。水印上的位置信息来源于文件元数据或您输入的文本，而非在添加水印时进行实时 GPS 定位。",
+        "content2": "如果文件没有位置元数据，该字段将被隐藏。我们不会伪造位置信息。您可以随时在系统设置中撤销照片或相机权限。"
+      },
+      "section5": {
+        "title": "5. 存储与保留",
+        "content": "媒体文件和导出副本将保留在您的设备上，直到您将其删除或卸载应用。原始文件绝不会被覆盖。",
+        "content2": "支持服务邮件仅在处理您的问题所需的时间内保留。"
+      },
+      "section6": {
+        "title": "6. 第三方服务",
+        "content": "免费用户可能会看到广告。广告网络（如 Google AdMob）可能会根据其政策收集设备的广告标识符。Photo Stamp Pro（一次性解锁）可移除广告。",
+        "content2": "购买流程由 Apple App Store 或 Google Play 处理。我们不会获取您的完整支付卡信息。系统分享表单和照片库功能受 Apple 或 Google 政策管辖。"
+      },
+      "section7": {
+        "title": "7. 您的权利与未成年人保护",
+        "content": "根据您所在司法管辖区的法律，您可能拥有访问、更正、删除或反对处理个人数据的权利。请联系我们以行使您的权利。",
+        "content2": "Photo Stamp 评级为 4+ / 全年龄段适用。它不面向 13 岁以下（或您所在国家规定的最低年龄）的儿童。我们不会故意收集儿童的个人数据。"
+      },
+      "section8": {
+        "title": "8. 条款变更",
+        "content": "我们可能会不时更新本政策。届时我们将发布修订版本并更新“最后更新”日期。"
+      },
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "关于本隐私政策的问题："
+      }
+    },
+    "terms": {
+      "title": "使用条款",
+      "metaDescription": "Photo Stamp: Date & Location 的使用条款。",
+      "lastUpdated": "最后更新时间：2026年8月",
+      "intro": "在使用 Photo Stamp: Date & Location 之前，请仔细阅读这些条款。下载或使用本 app 即表示您同意这些条款及我们的隐私政策。",
+      "section1": {
+        "title": "1. 条款接受",
+        "content": "这些条款约束您对由 Zuki Apps 运营的 Photo Stamp 的使用。如果您不同意，请勿使用本服务。",
+        "content2": "如果您代表某个组织使用本服务，则表示您有权约束该组织。"
+      },
+      "section2": {
+        "title": "2. 服务描述",
+        "content": "Photo Stamp 包括：",
+        "items": [
+          "为您现有的照片和视频添加日期、时间和位置水印",
+          "在设备端进行处理并生成新的导出文件",
+          "可选的 Photo Stamp Pro 一次性解锁 (com.zuki.apps.photostamp.premium_lifetime)"
+        ]
+      },
+      "section3": {
+        "title": "3. 您的内容",
+        "content": "您保留所导入媒体的所有权。您有责任确保有权使用您添加水印的任何照片或视频。",
+        "content2": "请勿使用本 app 处理您无权使用的媒体。"
+      },
+      "section4": {
+        "title": "4. 购买",
+        "content": "如果购买了 Photo Stamp Pro，这是一次性应用内购买，由 Apple 或 Google 处理。适用其各自的条款和退款政策。",
+        "content2": "在同一商店账号重新安装后，请使用“恢复购买”功能。"
+      },
+      "section5": {
+        "title": "5. 合理使用",
+        "content": "您同意不会：",
+        "items": [
+          "将本服务用于非法目的",
+          "在法律许可范围外对本 app 进行反向工程",
+          "干扰安全或稳定性功能",
+          "创建侵犯他人权利的内容",
+          "将加注的日期或位置歪曲为实时 GPS 或官方测量数据"
+        ]
+      },
+      "section6": {
+        "title": "6. 免责声明",
+        "content": "本服务“按原样”提供，不包含任何形式的保证。水印的准确性取决于文件本身原有的元数据。",
+        "content2": "Photo Stamp 不是 GPS 相机、测量仪器，也不能替代官方记录。"
+      },
+      "section7": {
+        "title": "7. 责任限制",
+        "content": "在法律允许的最大范围内，Zuki Apps 对因使用本服务而产生的任何间接、附带或后果性损害不承担责任。"
+      },
+      "section8": {
+        "title": "8. 条款变更",
+        "content": "我们可能会修改这些条款。在生效日期后继续使用本服务即视为接受。"
+      },
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "有关这些条款的问题："
+      }
+    },
+    "support": {
+      "title": "支持与帮助",
+      "subtitle": "查找关于 Photo Stamp 的答案。",
+      "metaTitle": "支持与帮助 — Photo Stamp | Zuki Apps",
+      "metaDescription": "Photo Stamp 常见问题解答 — 设备端加水印、元数据及 Photo Stamp Pro 相关信息。",
+      "contact": {
+        "title": "联系我们",
+        "description": "给我们发送电子邮件，我们将尽快给您答复。"
+      },
+      "quickLinks": {
+        "title": "快捷链接",
+        "privacy": {
+          "title": "隐私政策",
+          "description": "Photo Stamp 如何处理您的媒体"
+        },
+        "terms": {
+          "title": "使用条款",
+          "description": "使用 Photo Stamp 的相关条款"
+        }
+      },
+      "faq": {
+        "title": "常见问题解答",
+        "q1": {
+          "question": "原件会被覆盖吗？",
+          "answer": "不会。导出操作会创建一个新文件，原件保持不变。"
+        },
+        "q2": {
+          "question": "为什么位置信息缺失？",
+          "answer": "仅当文件本身已包含位置信息，或您手动输入地点时，才会显示位置。我们不会伪造 GPS 信息。"
+        },
+        "q3": {
+          "question": "Photo Stamp Pro 是订阅制吗？",
+          "answer": "不是。Photo Stamp Pro 是通过 App Store 或 Google Play 进行的 $4.99 一次性解锁 (com.zuki.apps.photostamp.premium_lifetime)。"
+        },
+        "q4": {
+          "question": "你们会上传我的照片吗？",
+          "answer": "不会。本 app 无需账号，也没有上传功能。处理过程完全在您的设备上完成。"
+        }
+      },
+      "additionalHelp": {
+        "title": "需要更多帮助？",
+        "description": "如果您没找到答案，请发送电子邮件至 zuki.apps.dev@gmail.com。我们通常会在 24–48 小时内回复。"
+      }
+    }
+  }
+}

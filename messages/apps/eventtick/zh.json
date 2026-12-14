@@ -1,0 +1,458 @@
+{
+  "eventTick": {
+    "back": "返回首页",
+    "hero": {
+      "badge": "现已登陆 App Store 和 Google Play",
+      "title": "EventTick — 事件倒计时",
+      "productName": "EventTick — 事件倒计时",
+      "subtitle": "为重要时刻开启倒计时。",
+      "description": "实时事件倒计时与主屏幕小组件，适用于旅行、生日、产品发布等各种场合。免费版包含 3 个事件（含广告）。Premium 为一次性买断，解锁无限事件、全部外观且无广告。无需创建账户。",
+      "socialProof": "12 种语言 · 生活方式 · 设备本地存储 · 可选 Premium · iOS 与 Android 免费下载",
+      "structuredDataDescription": "EventTick 是一款由 Zuki Apps 开发的 iOS 和 Android 生活方式类倒计时应用。App Store (id6813929052) 和 Google Play 免费下载。支持八种样式：Breaking Down, Total Days, Weeks & Days, Months & Days, The Big Number, Orbit, Momentum, Immersive。八种强调色。午夜或黎明模式。主屏幕小组件。免费版：3 个事件、三种样式、四种强调色、两种小组件外观、AdMob 横幅和插屏广告。Premium 产品 com.zuki.apps.eventtick.premium 售价 $3.99 一次性买断：解锁无限事件、所有外观、无广告。事件保存在设备本地。使用 Firebase Crashlytics 和 Analytics。包名 com.zuki.apps.eventtick。",
+      "seoTitle": "EventTick — 倒计时小组件 | Zuki Apps",
+      "metaDescription": "EventTick — 适用于旅行、生日和产品发布的实时倒计时小组件。App Store 和 Google Play 提供免费版及一次性 Premium 买断。"
+    },
+    "pageNav": {
+      "features": "功能",
+      "howTo": "使用指南",
+      "faq": "常见问题",
+      "download": "下载",
+      "screenshots": "截图",
+      "manual": "手册",
+      "tips": "提示"
+    },
+    "features": {
+      "title": "一眼尽览，静候时刻",
+      "play": {
+        "title": "实时倒计时",
+        "description": "命名一个时刻，选择一个日期，观看天数、周数、大数字或圆环每秒递减。",
+        "items": [
+          "免费版最多可创建 3 个事件",
+          "八种样式：Breaking Down, Total Days, Weeks & Days, Months & Days, The Big Number, Orbit, Momentum, Immersive",
+          "数字每秒更新"
+        ]
+      },
+      "create": {
+        "title": "主屏幕小组件",
+        "description": "固定倒计时，无需打开应用即可查看重要的日子。免费版包含 Minimal 和 Compact 外观。",
+        "items": [
+          "免费版提供 Minimal 和 Compact 小组件",
+          "Premium 解锁所有小组件外观",
+          "支持离线使用"
+        ]
+      },
+      "host": {
+        "title": "免费版与 Premium",
+        "description": "免费版包含广告（横幅广告 + 不定时插屏广告）。Premium 是一次性购买，而非订阅制。",
+        "items": [
+          "免费版：3 个事件、3 种样式、4 种强调色、2 种小组件外观、包含广告",
+          "Premium：无限事件、全部 8 种样式和 8 种强调色、所有小组件外观、无广告",
+          "产品 ID: com.zuki.apps.eventtick.premium · 可在设置中恢复"
+        ]
+      }
+    },
+    "faq": {
+      "title": "常见问题解答",
+      "subtitle": "关于事件、小组件、广告和 Premium。",
+      "viewAllSupport": "查看完整支持与 FAQ",
+      "items": [
+        {
+          "question": "什么是 EventTick？",
+          "answer": "EventTick 是一款 iOS 和 Android 平台的生活方式类倒计时应用。命名日期、选择样式，并将其固定在主屏幕上。可在 App Store (id6813929052) 和 Google Play 免费下载。包名：com.zuki.apps.eventtick。"
+        },
+        {
+          "question": "我需要注册账户吗？",
+          "answer": "不需要。事件保存在您的设备上。崩溃日志和使用数据会发送至 Firebase。"
+        },
+        {
+          "question": "免费版包含什么？",
+          "answer": "三个事件、三种倒计时样式、四种强调色、Minimal 和 Compact 小组件，以及可选广告（横幅广告和不定期插屏广告）。"
+        },
+        {
+          "question": "Premium 包含什么？",
+          "answer": "无限事件、全部八种倒计时样式和八种强调色、所有小组件外观，且无广告。产品 ID: com.zuki.apps.eventtick.premium。建议售价 $3.99，一次性买断，非订阅制。"
+        },
+        {
+          "question": "有哪些倒计时样式可选？",
+          "answer": "Breaking Down, Total Days, Weeks & Days, Months & Days, The Big Number, Orbit, Momentum 和 Immersive。免费版解锁前三种；Premium 解锁全部八种。"
+        },
+        {
+          "question": "EventTick 有主屏幕小组件吗？",
+          "answer": "iPhone 和 Android 均支持。将倒计时固定在主屏幕上。免费版包含 Minimal 和 Compact 外观；Premium 解锁其余外观。"
+        },
+        {
+          "question": "EventTick 会显示广告吗？",
+          "answer": "免费计划会显示：通过 Google AdMob 提供的横幅广告和偶尔出现的插屏广告。Premium 版移除所有广告。"
+        },
+        {
+          "question": "我的事件存储在哪里？",
+          "answer": "存储在您的设备上。卸载 EventTick 会删除本地存储的事件。"
+        },
+        {
+          "question": "如何恢复 Premium？",
+          "answer": "打开设置，使用相同的 Apple ID 或 Google 账户点击“恢复购买”。产品 ID: com.zuki.apps.eventtick.premium。"
+        },
+        {
+          "question": "如何获取支持？",
+          "answer": "发送电子邮件至 zuki.apps.dev@gmail.com 或访问 https://zukiapps.com/eventtick/support。"
+        }
+      ]
+    },
+    "status": {
+      "title": "可用性",
+      "description": "EventTick 在 App Store 和 Google Play 免费提供。",
+      "version": "版本",
+      "status": "平台",
+      "statusValue": "App Store (iOS) · Google Play (Android)"
+    },
+    "download": {
+      "title": "下载 EventTick",
+      "description": "活动倒计时及主屏幕小组件。在 App Store 和 Google Play 上免费提供。",
+      "soon": "",
+      "googlePlaySoon": "即将登陆 Google Play",
+      "appIconAlt": "EventTick 应用图标 — 活动倒计时",
+      "appStoreAlt": "在 App Store 下载",
+      "googlePlayAlt": "在 Google Play 获取"
+    },
+    "footer": {
+      "copyright": "© 2026 EventTick — Event Countdown — 保留所有权利",
+      "tagline": "Zuki Apps 出品 · by Zuki.Apps"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "metaDescription": "EventTick — Event Countdown 的隐私政策。",
+      "lastUpdated": "最后更新：2026 年 9 月",
+      "intro": "本隐私政策说明了当您使用 EventTick 以及 zukiapps.com/eventtick 上的相关页面时，Zuki Apps 如何处理信息。",
+      "section1": {
+        "title": "1. 我们是谁",
+        "content": "数据控制者为 Zuki Apps。联系方式请参阅本政策末尾。",
+        "content2": "本政策适用于 EventTick 应用以及我们为该产品发布的法律页面。"
+      },
+      "section2": {
+        "title": "2. 我们收集的信息",
+        "content": "EventTick 设计为在设备本地运行。我们仅收集运行应用及处理可选购买项目所需的有限数据。",
+        "items": [
+          "存储在设备上的活动名称、日期、样式、强调色及 Premium 状态",
+          "发送至 Firebase Crashlytics 和 Firebase Analytics 的崩溃及使用情况诊断数据",
+          "如果您允许跟踪（iOS 应用跟踪透明度），则包含广告标识符",
+          "您发送的反馈和支持消息",
+          "由 Apple 或 Google 处理的购买记录 — 仅限令牌，不含完整的卡片数据"
+        ]
+      },
+      "section3": {
+        "title": "3. 我们如何使用信息",
+        "content": "我们使用信息用于：",
+        "items": [
+          "运行并优化 EventTick",
+          "向免费用户展示广告 (Google AdMob)",
+          "回复支持请求",
+          "验证应用内购买"
+        ],
+        "content2": "我们不会出售您的个人信息。"
+      },
+      "section4": {
+        "title": "4. 广告与跟踪",
+        "content": "免费用户可能会看到 Google AdMob 横幅和插屏广告。在 iOS 上，我们在显示个性化广告前会请求跟踪许可。",
+        "content2": "您可以在系统设置中限制广告跟踪。Premium 会移除广告。"
+      },
+      "section5": {
+        "title": "5. 存储与保留",
+        "content": "活动数据将保留在设备上，直到您卸载应用。",
+        "content2": "广告和购买合作伙伴将根据其各自的政策保留数据。"
+      },
+      "section6": {
+        "title": "6. 第三方服务",
+        "content": "Google AdMob (广告)、Firebase (Crashlytics 和 Analytics)、Apple App Store 和 Google Play Billing 可能会根据其各自政策处理数据。",
+        "content2": "崩溃报告通过 Firebase Crashlytics 在正式版本中发送。我们不会出售您的个人信息。"
+      },
+      "section7": {
+        "title": "7. 您的权利与儿童保护",
+        "content": "根据您所在司法管辖区的法律，您可能享有访问、更正、删除或反对某些处理活动的权利。请联系我们以行使这些权利。",
+        "content2": "EventTick 是一款面向大众的工具应用，不针对 13 岁以下的儿童。"
+      },
+      "section8": {
+        "title": "8. 条款变更",
+        "content": "我们可能会不时更新本政策。修订后的版本将发布并标明最新的“最后更新”日期。"
+      },
+      "sectionContact": {
+        "title": "联系我们",
+        "content": "有关本隐私政策的问题，请联系："
+      }
+    },
+    "terms": {
+      "title": "使用条款",
+      "metaDescription": "EventTick — Event Countdown 的使用条款。",
+      "lastUpdated": "最后更新：2026 年 9 月",
+      "intro": "在使用 EventTick 前，请仔细阅读这些条款。下载或使用本应用即表示您同意这些条款及我们的隐私政策。",
+      "section1": {
+        "title": "1. 条款接受",
+        "content": "本条款规范您对由 Zuki Apps 运营的 EventTick 的使用。如果您不同意，请勿使用本服务。",
+        "content2": "如果您代表某个组织使用本服务，即表示您有权代表该组织签署协议。"
+      },
+      "section2": {
+        "title": "2. 服务描述",
+        "content": "EventTick 包括：",
+        "items": [
+          "设备本地倒计时活动及主屏幕小组件",
+          "针对免费用户的可选广告",
+          "通过应用商店购买的可选 Premium 服务 (com.zuki.apps.eventtick.premium)"
+        ]
+      },
+      "section3": {
+        "title": "3. 合理使用",
+        "content": "EventTick 是一款工具应用。活动数据存储在您的设备上，如果您卸载应用，数据可能会被删除。",
+        "content2": "除非法律允许，否则请勿尝试对本服务进行逆向工程或滥用本服务。"
+      },
+      "section4": {
+        "title": "4. 购买",
+        "content": "Premium 由 Apple 或 Google 处理。相关条款和退款政策适用。",
+        "content2": "重新安装后，请在适用时使用“恢复购买”。"
+      },
+      "section5": {
+        "title": "5. 可接受的使用",
+        "content": "您同意不会：",
+        "items": [
+          "将本服务用于非法目的",
+          "除非法律允许，否则对 app 进行逆向工程",
+          "干扰安全或购买功能"
+        ]
+      },
+      "section6": {
+        "title": "6. 免责声明",
+        "content": "本 app 按“原样”提供，不提供任何适销性或特定用途适用性的保证。",
+        "content2": "我们不保证服务不会中断或没有错误。"
+      },
+      "section7": {
+        "title": "7. 责任限制",
+        "content": "在法律允许的最大范围内，Zuki Apps 对因使用本服务而引起的间接、偶然或继发性损害不承担责任。"
+      },
+      "section8": {
+        "title": "8. 变更",
+        "content": "我们可能会修改这些条款。生效日期后继续使用即表示接受。"
+      },
+      "sectionContact": {
+        "title": "联系我们",
+        "content": "关于这些条款的问题："
+      }
+    },
+    "support": {
+      "title": "支持与帮助",
+      "subtitle": "查找关于 EventTick — Event Countdown 的答案。",
+      "metaTitle": "支持与帮助 — EventTick | Zuki Apps",
+      "metaDescription": "EventTick 常见问题解答 — 活动、主屏幕小组件、广告、Premium 以及恢复购买。",
+      "contact": {
+        "title": "联系我们",
+        "description": "给我们发电子邮件，我们会尽快回复您。"
+      },
+      "quickLinks": {
+        "title": "快速链接",
+        "privacy": {
+          "title": "隐私政策",
+          "description": "EventTick 如何处理您的数据"
+        },
+        "terms": {
+          "title": "使用条款",
+          "description": "使用 EventTick — Countdown & Widgets 的条款"
+        }
+      },
+      "faq": {
+        "title": "常见问题解答",
+        "q1": {
+          "question": "我可以添加多少个活动？",
+          "answer": "免费版包含 3 个活动。Premium 可解锁无限制活动。"
+        },
+        "q2": {
+          "question": "小组件需要连接互联网吗？",
+          "answer": "不需要。倒计时在您的设备上运行。"
+        },
+        "q3": {
+          "question": "如何恢复 Premium？",
+          "answer": "重新安装后，请在“设置”中使用“恢复购买”。付款由 Apple 或 Google 处理。产品 ID：com.zuki.apps.eventtick.premium。"
+        },
+        "q4": {
+          "question": "我的活动存储在哪里？",
+          "answer": "在您的设备上。卸载 app 会删除本地活动。"
+        },
+        "q5": {
+          "question": "EventTick 会显示广告吗？",
+          "answer": "免费版会通过 Google AdMob 显示广告（横幅和偶尔出现的插页式广告）。Premium 可移除广告。"
+        },
+        "q6": {
+          "question": "哪些样式是免费的？",
+          "answer": "免费版包含 Breaking Down、Total Days 和 Weeks & Days。Premium 可解锁 Months & Days、The Big Number、Orbit、Momentum 和 Immersive。"
+        },
+        "q7": {
+          "question": "Premium 是订阅制吗？",
+          "answer": "不是。EventTick Premium 是一次性购买。建议价格为 USD $3.99。"
+        },
+        "q8": {
+          "question": "如何联系支持团队？",
+          "answer": "发送电子邮件至 zuki.apps.dev@gmail.com。我们通常会在 24–48 小时内回复。"
+        }
+      },
+      "additionalHelp": {
+        "title": "需要更多帮助？",
+        "description": "如果您找不到答案，请发送电子邮件至 zuki.apps.dev@gmail.com。我们通常会在 24–48 小时内回复。"
+      }
+    },
+    "howToUse": {
+      "title": "如何使用",
+      "subtitle": "添加日期。观看倒计时。",
+      "steps": [
+        {
+          "title": "添加活动",
+          "description": "为重要时刻命名并选择日期和时间。免费版最多可包含 3 个活动。"
+        },
+        {
+          "title": "选择外观",
+          "description": "选择一种倒计时样式和强调色。Midnight 或 Dawn。免费版包含三种基础样式和四种强调色。"
+        },
+        {
+          "title": "添加小组件",
+          "description": "将倒计时放在主屏幕上，无需打开 app 即可查看。"
+        }
+      ]
+    },
+    "screenshots": {
+      "title": "截图",
+      "subtitle": "活动列表、Orbit 环、小组件工作室和设置。",
+      "featuresTitle": "App 界面",
+      "items": [
+        {
+          "id": "home",
+          "title": "所有重要时刻，尽在一份列表",
+          "description": "置顶、搜索并重新排序您正在倒计时的日期。",
+          "image": "/images/eventtick/01-home.png",
+          "alt": "eventTick 主页倒计时列表",
+          "category": "features"
+        },
+        {
+          "id": "orbit",
+          "title": "向零填充的圆环",
+          "description": "Orbit 是八种实时倒计时样式之一。数字每秒更新。",
+          "image": "/images/eventtick/02-orbit.png",
+          "alt": "eventTick Orbit 倒计时圆环",
+          "category": "features"
+        },
+        {
+          "id": "widgets",
+          "title": "在主屏幕上",
+          "description": "免费版提供极简和紧凑组件。Premium 可解锁所有组件外观。",
+          "image": "/images/eventtick/03-widgets.png",
+          "alt": "eventTick 主屏幕组件工作室",
+          "category": "features"
+        },
+        {
+          "id": "settings",
+          "title": "适配您的界面风格",
+          "description": "八种强调色、Midnight 或 Dawn 主题、多语言支持及一次性购买的 Premium。",
+          "image": "/images/eventtick/04-settings.png",
+          "alt": "eventTick 设置与 Premium",
+          "category": "features"
+        },
+        {
+          "id": "banner",
+          "title": "为重要日子倒计时",
+          "description": "实时组件。八种样式。Midnight 外观。",
+          "image": "/images/eventtick/feature.webp",
+          "alt": "eventTick 场景展示 — 书桌上的倒计时",
+          "category": "banner"
+        },
+        {
+          "id": "life-calendar",
+          "title": "标记日子",
+          "description": "在同一张桌上同时显示日历日期和实时倒计时。",
+          "image": "/images/eventtick/life-calendar.webp",
+          "alt": "eventTick 生活方式 — 圈出的日历日期和手机倒计时",
+          "category": "lifestyle"
+        },
+        {
+          "id": "life-orbit",
+          "title": "向零填充的圆环",
+          "description": "Orbit 样式 — 将等待过程化为一个发光的圆环。",
+          "image": "/images/eventtick/life-orbit-ring.webp",
+          "alt": "eventTick 生活方式 — 手机上的 Orbit 倒计时圆环",
+          "category": "lifestyle"
+        },
+        {
+          "id": "life-tokyo",
+          "title": "为旅行打包",
+          "description": "床头柜上放着机票、行李和倒计时。",
+          "image": "/images/eventtick/life-tokyo-bag.webp",
+          "alt": "eventTick 生活方式 — 东京旅行倒计时与打包好的行李",
+          "category": "lifestyle"
+        }
+      ],
+      "moreTitle": "生活方式"
+    },
+    "manual": {
+      "title": "用户手册",
+      "subtitle": "事件、样式、组件和 Premium。",
+      "sections": [
+        {
+          "title": "1. 事件",
+          "steps": [
+            "点击添加，为重要时刻命名，并设置日期和时间。",
+            "免费版可创建 3 个事件。Premium 可解除限制。",
+            "在主页列表中置顶、搜索和重新排序事件。"
+          ]
+        },
+        {
+          "title": "2. 样式与强调色",
+          "steps": [
+            "免费样式：Breaking Down, Total Days, Weeks & Days。",
+            "Premium 增加：Months & Days, The Big Number, Orbit, Momentum, Immersive。",
+            "免费强调色：Coral, Violet, Mint, Amber。Premium 解锁全部八种颜色。",
+            "在设置中选择 Midnight 或 Dawn 主题。"
+          ]
+        },
+        {
+          "title": "3. 组件",
+          "steps": [
+            "打开组件工作室，免费版可选极简或紧凑样式。",
+            "通过 iPhone 主屏幕编辑器添加 EventTick 组件。",
+            "Premium 解锁其余组件外观。"
+          ]
+        },
+        {
+          "title": "4. Premium 与广告",
+          "steps": [
+            "免费版会显示 AdMob 横幅和偶尔的插页式广告。",
+            "在设置中购买 EventTick Premium (com.zuki.apps.eventtick.premium)。",
+            "重新安装后，使用相同的应用商店账号即可恢复购买。"
+          ]
+        }
+      ]
+    },
+    "tips": {
+      "title": "技巧与诀窍",
+      "subtitle": "获取更多 EventTick 使用技巧。",
+      "items": [
+        {
+          "title": "置顶重要的大日子",
+          "description": "将最常查看的事件置顶，使其始终显示在列表顶部。"
+        },
+        {
+          "title": "使用 Orbit 直观查看",
+          "description": "当您想用圆环填充代替数字堆叠时，请使用 Orbit 样式。"
+        },
+        {
+          "title": "优先使用组件",
+          "description": "添加主屏幕组件，无需打开应用即可查看日期。"
+        },
+        {
+          "title": "Midnight 与 Dawn",
+          "description": "Midnight 是默认的深色外观。如果您的桌面背景较亮，Dawn 可以调亮界面配色。"
+        },
+        {
+          "title": "重装后恢复购买",
+          "description": "Premium 与您的 Apple ID 或 Google 账号绑定 — 在设置中点击“恢复购买”即可。"
+        },
+        {
+          "title": "事件为本地存储",
+          "description": "本应用无需账号，无云端备份。卸载应用将删除所有事件。"
+        }
+      ]
+    }
+  }
+}

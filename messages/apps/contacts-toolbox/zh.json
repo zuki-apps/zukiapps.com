@@ -1,0 +1,357 @@
+{
+  "contactsToolbox": {
+    "back": "返回首页",
+    "hero": {
+      "badge": "已在 App Store & Google Play 上线",
+      "title": "Contacts Toolbox — 联系人管理工具",
+      "productName": "Contacts Toolbox — 联系人管理工具",
+      "subtitle": "联系人管理工具",
+      "description": "在设备上整理、去重并批量编辑通讯录。匹配、合并和批量编辑均在本地运行，支持预览和撤销。",
+      "socialProof": "端侧运行 · 预览 + 撤销 · 可选 Premium · 在 iOS 和 Android 上免费",
+      "structuredDataDescription": "Contacts Toolbox 是由 Zuki Apps 开发的一款适用于 iOS 和 Android 的联系人管理应用。在设备上对通讯录进行去重和批量编辑，支持预览和撤销。在 App Store (id6813645876) 和 Google Play 上免费下载。Premium 为一次性买断制。应用包名为 com.zuki.apps.contactstoolbox。",
+      "seoTitle": "Contacts Toolbox — 联系人管理工具 | Zuki Apps",
+      "metaDescription": "Contacts Toolbox — 在设备上对通讯录进行去重和批量编辑，支持预览和撤销。由 Zuki Apps 开发，在 App Store 和 Google Play 上免费下载。"
+    },
+    "pageNav": {
+      "features": "功能特点",
+      "howTo": "使用指南",
+      "faq": "常见问题",
+      "download": "下载"
+    },
+    "features": {
+      "title": "清理杂乱的通讯录",
+      "play": {
+        "title": "查找重复项",
+        "description": "匹配相似联系人，并在应用合并前进行检查。",
+        "items": [
+          "端侧匹配",
+          "合并前预览",
+          "编辑后撤销"
+        ]
+      },
+      "create": {
+        "title": "批量编辑",
+        "description": "一次性更新多组联系人，无需逐张卡片修改。",
+        "items": [
+          "群组与洞察",
+          "修改历史记录",
+          "无需上传通讯录"
+        ]
+      },
+      "host": {
+        "title": "免费与 Premium",
+        "description": "Premium 为一次性买断解锁（contacts_toolbox_premium）。在 App Store 和 Google Play 上免费下载。",
+        "items": [
+          "Product ID: contacts_toolbox_premium",
+          "重新安装后可恢复购买",
+          "支持邮箱：zuki.apps.dev@gmail.com"
+        ]
+      }
+    },
+    "screenshots": {
+      "title": "Contacts Toolbox 实际运行效果",
+      "subtitle": "整理、去重并批量编辑您的联系人 — 全部在设备上完成。",
+      "items": [
+        {
+          "id": "ss-home",
+          "title": "主屏幕",
+          "description": "联系人概览、发现的重复项以及快捷操作方式。",
+          "image": "/images/contacts-toolbox/01-home.png",
+          "alt": "Contacts Toolbox 带有联系人摘要的主屏幕",
+          "category": "features"
+        },
+        {
+          "id": "ss-contacts",
+          "title": "联系人列表",
+          "description": "通过搜索浏览所有联系人。不会上传任何内容 — 直接读取您设备上的“通讯录”应用。",
+          "image": "/images/contacts-toolbox/02-contacts.png",
+          "alt": "Contacts Toolbox 联系人列表屏幕",
+          "category": "features"
+        },
+        {
+          "id": "ss-duplicates",
+          "title": "重复项查找",
+          "description": "合并前并排查看建议的重复联系人组合。",
+          "image": "/images/contacts-toolbox/03-duplicates.png",
+          "alt": "Contacts Toolbox 重复项检测屏幕",
+          "category": "features"
+        },
+        {
+          "id": "ss-insights",
+          "title": "洞察",
+          "description": "查看缺少电话、电子邮件或其他字段的联系人 — 并进行批量修复。",
+          "image": "/images/contacts-toolbox/04-insights.png",
+          "alt": "Contacts Toolbox 显示不完整联系人的洞察屏幕",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "设置与 Premium",
+          "description": "升级到 Premium 以享受无限合并、CSV 导出且无广告。",
+          "image": "/images/contacts-toolbox/05-settings.png",
+          "alt": "Contacts Toolbox 设置和 Premium 升级屏幕",
+          "category": "features"
+        },
+        {
+          "id": "ss-groups",
+          "title": "群组",
+          "description": "从一个屏幕管理联系人群组并批量编辑成员。",
+          "image": "/images/contacts-toolbox/06-groups.png",
+          "alt": "Contacts Toolbox 群组管理屏幕",
+          "category": "features"
+        }
+      ]
+    },
+    "faq": {
+      "title": "常见问题",
+      "subtitle": "关于重复项、批量编辑和 Premium。",
+      "viewAllSupport": "查看完整支持与常见问题",
+      "items": [
+        {
+          "question": "什么是 Contacts Toolbox？",
+          "answer": "Contacts Toolbox 是一款适用于 iOS 和 Android 的联系人管理应用。它能查找重复项、支持批量编辑并显示关于不完整联系人的洞察 — 完全在您的设备上运行。在 App Store (id6813645876) 和 Google Play 上免费下载。包名：com.zuki.apps.contactstoolbox。"
+        },
+        {
+          "question": "它会读取我手机里的联系人吗？",
+          "answer": "是的。在您授予权限后，它会读取并更新本设备上的系统“通讯录”应用。匹配和编辑操作均保留在设备上 — 不会上传任何内容。"
+        },
+        {
+          "question": "它会上传我的联系人吗？",
+          "answer": "不会。匹配、合并和批量编辑完全在您的设备上运行。"
+        },
+        {
+          "question": "我需要注册账号吗？",
+          "answer": "不会。Contacts Toolbox 无需登录或注册任何账号即可使用。"
+        },
+        {
+          "question": "免费版与 Premium 有什么区别？",
+          "answer": "免费版包含浏览、扫描和重复项预览功能。Premium（产品 ID：contacts_toolbox_premium）解锁合并应用、批量编辑、数据分析、CSV 导出并去除广告。"
+        },
+        {
+          "question": "我可以撤销合并或批量编辑吗？",
+          "answer": "可以。历史快照功能可让您撤销已执行的操作。"
+        },
+        {
+          "question": "我可以导出什么格式？",
+          "answer": "CSV 导出是 Premium 功能。免费用户无需导出即可预览建议。"
+        },
+        {
+          "question": "在哪里可以下载 Contacts Toolbox？",
+          "answer": "您可以在 App Store (id6813645876) 和 Google Play (com.zuki.apps.contactstoolbox) 免费下载 Contacts Toolbox。"
+        },
+        {
+          "question": "如何获取支持？",
+          "answer": "请发送电子邮件至 zuki.apps.dev@gmail.com 或访问 https://zukiapps.com/contacts-toolbox/support。"
+        }
+      ]
+    },
+    "status": {
+      "title": "可用性",
+      "description": "Contacts Toolbox 在 App Store 和 Google Play 上免费提供。",
+      "version": "版本",
+      "status": "平台",
+      "statusValue": "App Store (iOS) · Google Play (Android)"
+    },
+    "download": {
+      "title": "下载 Contacts Toolbox — Contacts Organizer",
+      "description": "在设备端整理、去重并批量编辑您的通讯录。在 App Store 和 Google Play 上免费提供。",
+      "soon": "",
+      "googlePlaySoon": "Google Play 即将上线",
+      "appIconAlt": "Contacts Toolbox — Contacts Organizer 应用图标",
+      "appStoreAlt": "在 App Store 下载",
+      "googlePlayAlt": "在 Google Play 获取"
+    },
+    "footer": {
+      "copyright": "© 2026 Contacts Toolbox — Contacts Organizer — 保留所有权利",
+      "tagline": "Zuki Apps 旗下产品 · 由 Zuki.Apps 开发"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "metaDescription": "Contacts Toolbox — Contacts Organizer 的隐私政策。",
+      "lastUpdated": "最后更新时间：2026年12月",
+      "intro": "本隐私政策阐述了 Zuki Apps 如何在您使用 Contacts Toolbox 以及 zukiapps.com/contacts-toolbox 相关页面时处理信息。",
+      "section1": {
+        "title": "1. 我们是谁",
+        "content": "数据控制者为 Zuki Apps。联系方式见本政策末尾。",
+        "content2": "本政策适用于 Contacts Toolbox 应用及我们为该产品发布的法律页面。"
+      },
+      "section2": {
+        "title": "2. 我们收集的信息",
+        "content": "Contacts Toolbox 旨在端侧（on-device）运行。联系人数据在本地处理。",
+        "items": [
+          "您选择整理的联系人记录，在设备上处理（不会上传至 Zuki Apps）",
+          "存储在设备上的群组、匹配建议、编辑历史以及 Premium 状态",
+          "通过 Google AdMob 获取的设备标识符和广告表现数据（在 iOS 上，我们不请求或使用广告标识符 IDFA）",
+          "通过 Firebase Crashlytics 收集的崩溃和诊断数据",
+          "来自 Firebase Authentication 的随机匿名用户 ID，仅用于验证 Premium 购买——不包含姓名、电子邮件或账号",
+          "来自 Apple 或 Google 的购买收据或令牌，发送至我们的服务器以验证 Premium——绝不包含卡片数据",
+          "您发送的反馈和支持消息"
+        ]
+      },
+      "section3": {
+        "title": "3. 我们如何使用信息",
+        "content": "我们使用信息用于：",
+        "items": [
+          "在您的设备上整理和去重联系人",
+          "运营和改进 Contacts Toolbox",
+          "响应支持请求",
+          "在我们的服务器上验证应用内购买并检测退款"
+        ],
+        "content2": "我们不会出售您的个人信息。"
+      },
+      "section4": {
+        "title": "4. 广告与追踪",
+        "content": "免费版展示 Google AdMob 广告。我们不会跨其他公司的应用或网站追踪您。在 iOS 上，我们不请求应用App Tracking Transparency（App 追踪透明度）权限，也不使用广告标识符 (IDFA)。在有要求的地区（欧洲经济区、英国、瑞士），Google 的同意表单允许您选择如何个性化广告。",
+        "content2": "我们不会将您的通讯录上传到 Zuki Apps 服务器。Premium 可去除广告。"
+      },
+      "section5": {
+        "title": "5. 存储与保留",
+        "content": "联系人修改和历史记录将保留在设备上，直到您卸载或清除它们。",
+        "content2": "为了验证 Premium，我们的服务器（Firebase Cloud Functions）会向 Apple 或 Google 验证您的购买，且不会存储收据。匿名用户 ID 保留在 Firebase Authentication 中，服务器日志保留约 30 天。广告和购买合作伙伴根据其自身的政策保留数据。"
+      },
+      "section6": {
+        "title": "6. 第三方服务",
+        "content": "Apple App Store、Google Play 计费、Google AdMob 以及 Firebase（Analytics、Crashlytics、Authentication 和 Cloud Functions）根据其自身的政策处理数据。",
+        "content2": "我们不会出售您的个人信息或通讯录。"
+      },
+      "section7": {
+        "title": "7. 您的权利与儿童",
+        "content": "根据您所在司法管辖区，您可能享有访问、更正、删除或反对某些处理的权利。请联系我们以行使权利。",
+        "content2": "Contacts Toolbox 是一款面向大众的实用工具，不面向 13 岁以下的儿童。"
+      },
+      "section8": {
+        "title": "8. 变更",
+        "content": "我们可能会不时更新本政策。我们将发布修订后的版本，并更新“最后更新”日期。"
+      },
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "关于本隐私政策的疑问："
+      }
+    },
+    "terms": {
+      "title": "使用条款",
+      "metaDescription": "Contacts Toolbox — Contacts Organizer 的使用条款。",
+      "lastUpdated": "最后更新：2026年9月",
+      "intro": "在使用 Contacts Toolbox 之前，请仔细阅读这些条款。下载或使用本应用即表示您同意这些条款以及我们的隐私政策。",
+      "section1": {
+        "title": "1. 条款的接受",
+        "content": "这些条款管辖您对由 Zuki Apps 运营的 Contacts Toolbox 的使用。如果您不同意，请勿使用本服务。",
+        "content2": "如果您代表某个组织使用本服务，则您声明您有权约束该组织。"
+      },
+      "section2": {
+        "title": "2. 服务说明",
+        "content": "Contacts Toolbox 包括：",
+        "items": [
+          "设备端联系人整理、重复项匹配和批量编辑",
+          "通过应用商店提供的可选 Premium"
+        ]
+      },
+      "section3": {
+        "title": "3. 合理使用",
+        "content": "Contacts Toolbox 是一款实用工具。在应用合并和批量编辑之前，请务必查看预览。我们不对您删除的联系人数据负责。",
+        "content2": "除法律允许外，不得试图对本服务进行反向工程或滥用。"
+      },
+      "section4": {
+        "title": "4. 购买",
+        "content": "Premium 由 Apple 或 Google 处理。适用其各自的条款和退款政策。",
+        "content2": "适用时，请在重新安装后使用“恢复购买”。"
+      },
+      "section5": {
+        "title": "5. 可接受的使用方式",
+        "content": "您同意不会：",
+        "items": [
+          "将本服务用于非法目的",
+          "除法律允许外，对应用进行反向工程",
+          "干扰安全性或购买功能"
+        ]
+      },
+      "section6": {
+        "title": "6. 免责声明",
+        "content": "本应用按“现状”提供，不提供任何明示或暗示的适销性或特定用途适用性担保。",
+        "content2": "我们不保证服务不中断或没有错误。"
+      },
+      "section7": {
+        "title": "7. 责任限制",
+        "content": "在法律允许的最大范围内，Zuki Apps 对因使用本服务而产生的间接、偶然或后果性损害不承担责任。"
+      },
+      "section8": {
+        "title": "8. 变更",
+        "content": "我们可能会修改这些条款。在生效日期之后继续使用即构成接受。"
+      },
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "关于这些条款的疑问："
+      }
+    },
+    "support": {
+      "title": "支持与帮助",
+      "subtitle": "查找有关 Contacts Toolbox — Contacts Organizer 的解答。",
+      "metaTitle": "支持与帮助 — Contacts Toolbox — Contacts Organizer | Zuki Apps",
+      "metaDescription": "Contacts Toolbox 常见问题解答 — 重复项、批量编辑、Premium 以及恢复购买。",
+      "contact": {
+        "title": "联系我们",
+        "description": "给我们发送电子邮件，我们将尽快回复您。"
+      },
+      "quickLinks": {
+        "title": "快速链接",
+        "privacy": {
+          "title": "隐私政策",
+          "description": "Contacts Toolbox 如何处理您的数据"
+        },
+        "terms": {
+          "title": "使用条款",
+          "description": "使用 Contacts Toolbox — Contacts Organizer 的条款"
+        }
+      },
+      "faq": {
+        "title": "常见问题",
+        "q1": {
+          "question": "我的联系人被上传了吗？",
+          "answer": "没有。匹配和编辑均在设备上运行。"
+        },
+        "q2": {
+          "question": "我可以撤消合并吗？",
+          "answer": "可以。请先查看预览；历史记录支持撤消。"
+        },
+        "q3": {
+          "question": "如何恢复 Premium？",
+          "answer": "重新安装后使用“恢复购买”。产品 ID：contacts_toolbox_premium。"
+        },
+        "q4": {
+          "question": "我需要账号吗？",
+          "answer": "不需要。"
+        }
+      },
+      "additionalHelp": {
+        "title": "需要更多帮助？",
+        "description": "如果您找不到答案，请发送电子邮件至 zuki.apps.dev@gmail.com。我们通常会在 24–48 小时内回复。"
+      }
+    },
+    "howToUse": {
+      "title": "使用方法",
+      "subtitle": "查看。合并。需要时可撤消。",
+      "steps": [
+        {
+          "title": "打开应用",
+          "description": "启动 Contacts Toolbox。跳过引导 — iOS 上可能会出现 ATT 同意提示。"
+        },
+        {
+          "title": "扫描重复联系人",
+          "description": "点击“扫描重复”。打开任意一对联系人，在确认合并前预览合并效果。"
+        },
+        {
+          "title": "批量编辑与预览",
+          "description": "应用批量编辑（添加字段、清理格式），如需撤销可使用“历史记录”。"
+        },
+        {
+          "title": "查看统计洞察",
+          "description": "查看缺少电话、邮箱或姓名的联系人。在应用前预览建议。"
+        },
+        {
+          "title": "Premium 与导出",
+          "description": "升级到 Premium 以应用更改、导出 CSV 并移除广告。"
+        }
+      ]
+    }
+  }
+}

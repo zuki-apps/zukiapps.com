@@ -1,0 +1,357 @@
+{
+  "contactsToolbox": {
+    "back": "ホームに戻る",
+    "hero": {
+      "badge": "App Store & Google Playで配信中",
+      "title": "Contacts Toolbox — 連絡先オーガナイザー",
+      "productName": "Contacts Toolbox — 連絡先オーガナイザー",
+      "subtitle": "連絡先オーガナイザー",
+      "description": "デバイス上のアドレス帳の整理、重複削除、一括編集を行います。照合、統合、一括編集は、プレビューと取り消し機能付きですべてローカルで実行されます。",
+      "socialProof": "オンデバイス · プレビュー＋取り消し · オプションのPremium · iOS & Androidで無料",
+      "structuredDataDescription": "Contacts Toolboxは、Zuki AppsによるiOSおよびAndroid向けの連絡先オーガナイザーです。プレビューと取り消し機能を使って、デバイス上でアドレス帳の重複削除や一括編集を行えます。App Store (id6813645876)およびGoogle Playで無料配信中。Premiumは一回限りの購入です。パッケージ: com.zuki.apps.contactstoolbox。",
+      "seoTitle": "Contacts Toolbox — 連絡先オーガナイザー | Zuki Apps",
+      "metaDescription": "Contacts Toolbox — プレビューと取り消し機能を使って、デバイス上でアドレス帳の重複削除や一括編集を行えます。Zuki AppsがApp StoreとGoogle Playで無料提供。"
+    },
+    "pageNav": {
+      "features": "機能",
+      "howTo": "使い方",
+      "faq": "よくある質問",
+      "download": "ダウンロード"
+    },
+    "features": {
+      "title": "散らかったアドレス帳を綺麗に整理",
+      "play": {
+        "title": "重複の検出",
+        "description": "類似した連絡先を検出し、統合する前に内容を確認できます。",
+        "items": [
+          "オンデバイスでの照合",
+          "統合前のプレビュー",
+          "編集後の取り消し"
+        ]
+      },
+      "create": {
+        "title": "一括編集",
+        "description": "1件ずつではなく、連絡先のグループをまとめて一括更新します。",
+        "items": [
+          "グループと詳細情報",
+          "変更履歴",
+          "アドレス帳のアップロードなし"
+        ]
+      },
+      "host": {
+        "title": "無料版とPremium",
+        "description": "Premiumは一回限りの購入です（contacts_toolbox_premium）。App StoreおよびGoogle Playで無料ダウンロードできます。",
+        "items": [
+          "Product ID: contacts_toolbox_premium",
+          "再インストール後の購入復元",
+          "サポート: zuki.apps.dev@gmail.com"
+        ]
+      }
+    },
+    "screenshots": {
+      "title": "Contacts Toolboxの使い方",
+      "subtitle": "連絡先の整理、重複削除、一括編集をすべてデバイス上で実行できます。",
+      "items": [
+        {
+          "id": "ss-home",
+          "title": "ホーム画面",
+          "description": "連絡先の概要、見つかった重複、クイックアクションのショートカットを表示します。",
+          "image": "/images/contacts-toolbox/01-home.png",
+          "alt": "連絡先の概要が表示されたContacts Toolboxのホーム画面",
+          "category": "features"
+        },
+        {
+          "id": "ss-contacts",
+          "title": "連絡先リスト",
+          "description": "検索機能を使ってすべての連絡先を閲覧できます。データはアップロードされず、デバイス上の連絡先アプリを読み取ります。",
+          "image": "/images/contacts-toolbox/02-contacts.png",
+          "alt": "Contacts Toolboxの連絡先リスト画面",
+          "category": "features"
+        },
+        {
+          "id": "ss-duplicates",
+          "title": "重複ファインダー",
+          "description": "統合する前に、提案された重複のペアを並べて確認できます。",
+          "image": "/images/contacts-toolbox/03-duplicates.png",
+          "alt": "Contacts Toolboxの重複検出画面",
+          "category": "features"
+        },
+        {
+          "id": "ss-insights",
+          "title": "インサイト",
+          "description": "電話番号、メールアドレス、その他の項目が不足している連絡先を確認し、一括で修正できます。",
+          "image": "/images/contacts-toolbox/04-insights.png",
+          "alt": "不完全な連絡先を表示するContacts Toolboxのインサイト画面",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "設定 & Premium",
+          "description": "Premiumにアップグレードすると、無制限の統合、CSVエクスポート、広告なしの機能を利用できます。",
+          "image": "/images/contacts-toolbox/05-settings.png",
+          "alt": "Contacts Toolboxの設定とPremiumアップグレード画面",
+          "category": "features"
+        },
+        {
+          "id": "ss-groups",
+          "title": "グループ",
+          "description": "連絡先グループの管理や、メンバーの一括編集を1つの画面で行えます。",
+          "image": "/images/contacts-toolbox/06-groups.png",
+          "alt": "Contacts Toolboxのグループ管理画面",
+          "category": "features"
+        }
+      ]
+    },
+    "faq": {
+      "title": "よくある質問",
+      "subtitle": "重複、一括編集、Premiumについて。",
+      "viewAllSupport": "サポートとよくある質問の全リストを見る",
+      "items": [
+        {
+          "question": "Contacts Toolboxとは何ですか？",
+          "answer": "Contacts Toolboxは、iOSおよびAndroid向けの連絡先オーガナイザーです。重複の検出、一括編集、不完全な連絡先のインサイト表示をすべてデバイス上で実行します。App Store (id6813645876)およびGoogle Playで無料配信中。パッケージ: com.zuki.apps.contactstoolbox。"
+        },
+        {
+          "question": "端末の連絡先を読み取りますか？",
+          "answer": "はい。権限を付与すると、このデバイス上のシステム連絡先アプリの読み取りと更新を行います。照合や編集はデバイス内で行われ、アップロードされることはありません。"
+        },
+        {
+          "question": "連絡先がアップロードされることはありますか？",
+          "answer": "いいえ。照合、統合、一括編集はすべてお使いのデバイス上で実行されます。"
+        },
+        {
+          "question": "アカウント作成は必要ですか？",
+          "answer": "いいえ。Contacts Toolboxは、サインインやアカウント作成なしでご利用いただけます。"
+        },
+        {
+          "question": "無料版とPremiumの違いは何ですか？",
+          "answer": "無料版では、閲覧、スキャン、重複のプレビューをご利用いただけます。Premium（プロダクトID: contacts_toolbox_premium）にアップグレードすると、統合の適用、一括編集、インサイト、CSVエクスポート機能が解放され、広告が非表示になります。"
+        },
+        {
+          "question": "統合や一括編集を元に戻すことはできますか？",
+          "answer": "はい。履歴のスナップショット機能を使用して、実行した操作を元に戻すことができます。"
+        },
+        {
+          "question": "どのようなフォーマットでエクスポートできますか？",
+          "answer": "CSVエクスポートはPremiumの機能です。無料版のユーザーは、エクスポートせずに提案内容をプレビューできます。"
+        },
+        {
+          "question": "Contacts Toolboxはどこからダウンロードできますか？",
+          "answer": "Contacts Toolboxは、App Store（id6813645876）およびGoogle Play（com.zuki.apps.contactstoolbox）から無料でダウンロードできます。"
+        },
+        {
+          "question": "サポートを受けるにはどうすればよいですか？",
+          "answer": "zuki.apps.dev@gmail.com までメールをいただくか、https://zukiapps.com/contacts-toolbox/support をご覧ください。"
+        }
+      ]
+    },
+    "status": {
+      "title": "提供状況",
+      "description": "Contacts ToolboxはApp StoreおよびGoogle Playで無料でダウンロードできます。",
+      "version": "バージョン",
+      "status": "プラットフォーム",
+      "statusValue": "App Store (iOS) · Google Play (Android)"
+    },
+    "download": {
+      "title": "Contacts Toolbox — Contacts Organizerをダウンロード",
+      "description": "デバイス上でアドレス帳の整理、重複の統合、一括編集を行えます。App StoreとGoogle Playで無料配信中。",
+      "soon": "",
+      "googlePlaySoon": "Google Playで近日公開",
+      "appIconAlt": "Contacts Toolbox — Contacts Organizer アプリアイコン",
+      "appStoreAlt": "App Storeからダウンロード",
+      "googlePlayAlt": "Google Playで手に入れよう"
+    },
+    "footer": {
+      "copyright": "© 2026 Contacts Toolbox — Contacts Organizer — All rights reserved",
+      "tagline": "Part of Zuki Apps · by Zuki.Apps"
+    },
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "metaDescription": "Contacts Toolbox — Contacts Organizerのプライバシーポリシー。",
+      "lastUpdated": "最終更新日: 2026年12月",
+      "intro": "このプライバシーポリシーでは、Contacts Toolboxおよび zukiapps.com/contacts-toolbox の関連ページをご利用いただく際、Zuki Appsがどのように情報を取扱うかについて説明します。",
+      "section1": {
+        "title": "1. 当社について",
+        "content": "データ管理者名は Zuki Apps です。連絡先詳細は本ポリシーの末尾に記載されています。",
+        "content2": "本ポリシーは、Contacts Toolboxアプリおよび本製品向けに公開している法的なページに適用されます。"
+      },
+      "section2": {
+        "title": "2. 収集する情報",
+        "content": "Contacts Toolboxは、デバイス上で動作するように設計されています。連絡先データはローカルで処理されます。",
+        "items": [
+          "整理するために選択した連絡先レコード（デバイス上で処理され、Zuki Appsにはアップロードされません）",
+          "デバイス上に保存されるグループ、一致の提案、編集履歴、およびPremiumステータス",
+          "Google AdMobを通じたデバイス識別子および広告パフォーマンスデータ（iOSでは広告識別子IDFAの取得や使用は行いません）",
+          "Firebase Crashlyticsを通じたクラッシュおよび診断データ",
+          "Premium購入の確認のみを目的として作成される、Firebase Authenticationからのランダムな匿名ユーザーID（氏名、メールアドレス、アカウントは含まれません）",
+          "AppleまたはGoogleからの購入レシートまたはトークン（Premium確認のために当社のサーバーに送信されますが、カード情報は送信されません）",
+          "お客様から送信されたフィードバックおよびサポートメッセージ"
+        ]
+      },
+      "section3": {
+        "title": "3. 情報の利用方法",
+        "content": "当社は情報を以下の目的で使用します：",
+        "items": [
+          "デバイス上での連絡先の整理および重複の統合",
+          "Contacts Toolboxの運営および改善",
+          "サポートのリクエストへの対応",
+          "サーバー上でのアプリ内購入の確認および返金の検知"
+        ],
+        "content2": "当社はお客様の個人情報を販売しません。"
+      },
+      "section4": {
+        "title": "4. 広告とトラッキング",
+        "content": "無料版にはGoogle AdMobの広告が表示されます。当社は、他社のアプリやウェブサイトをまたいでユーザーを追跡することはありません。iOSでは、App Tracking Transparency（ATT）の許可を求めることはなく、広告識別子（IDFA）も使用しません。必要な地域（EEA、英国、スイスなど）においては、Googleの同意フォームを通じて広告のパーソナライズ方法を選択いただけます。",
+        "content2": "当社はアドレス帳をZuki Appsのサーバーにアップロードしません。Premiumにアップグレードすると広告が非表示になります。"
+      },
+      "section5": {
+        "title": "5. 保存と保持期間",
+        "content": "連絡先の編集内容や履歴は、アプリをアンインストールするか削除するまでデバイス上に保持されます。",
+        "content2": "Premiumの確認のため、当社のサーバー（Firebase Cloud Functions）がAppleまたはGoogleとの購入状況を確認しますが、レシートは保存されません。匿名ユーザーIDはFirebase Authenticationに保持され、サーバーログは約30日間保持されます。広告および購入のパートナーは、それぞれのプライバシーポリシーに従ってデータを保持します。"
+      },
+      "section6": {
+        "title": "6. サードパーティサービス",
+        "content": "Apple App Store、Google Play Billing、Google AdMob、およびFirebase（Analytics、Crashlytics、Authentication、Cloud Functions）は、それぞれのポリシーに従ってデータを処理します。",
+        "content2": "当社は、お客様の個人情報やアドレス帳を販売することはありません。"
+      },
+      "section7": {
+        "title": "7. お客様の権利と児童のプライバシー",
+        "content": "管轄区域によっては、特定の処理に対するアクセス、訂正、削除、または異議申し立ての権利を有する場合があります。権利を行使される場合はお問い合わせください。",
+        "content2": "Contacts Toolboxは一般向けのユーティリティです。13歳未満の児童を対象としたものではありません。"
+      },
+      "section8": {
+        "title": "8. 変更",
+        "content": "当社は本ポリシーを随時更新することがあります。改訂版を掲載し、最終更新日を更新します。"
+      },
+      "sectionContact": {
+        "title": "お問い合わせ",
+        "content": "プライバシーポリシーに関するご質問："
+      }
+    },
+    "terms": {
+      "title": "利用規約",
+      "metaDescription": "Contacts Toolbox — Contacts Organizerの利用規約。",
+      "lastUpdated": "最終更新日: 2026年9月",
+      "intro": "Contacts Toolboxをご利用いただく前に、本規約をよくお読みください。アプリをダウンロードまたは使用することにより、お客様は本規約および当社のプライバシーポリシーに同意したことになります。",
+      "section1": {
+        "title": "1. 規約への同意",
+        "content": "本規約は、Zuki Appsが運営するContacts Toolboxのご利用に適用されます。同意されない場合は、本サービスをご利用にならないでください。",
+        "content2": "組織を代表して本サービスを利用する場合、お客様にはその組織を拘束する権限があることを表明するものとします。"
+      },
+      "section2": {
+        "title": "2. サービスの説明",
+        "content": "Contacts Toolboxには以下が含まれます：",
+        "items": [
+          "デバイス上の連絡先整理、重複検出、一括編集",
+          "アプリストアを通じたオプションのPremium"
+        ]
+      },
+      "section3": {
+        "title": "3. 公正な利用",
+        "content": "Contacts Toolboxはユーティリティアプリです。統合や一括編集を適用する前に、必ずプレビューを確認してください。削除された連絡先データについて、当社は責任を負いません。",
+        "content2": "法律で認められている場合を除き、本サービスの逆コンパイル、リバースエンジニアリング、または不正利用を行わないでください。"
+      },
+      "section4": {
+        "title": "4. 購入",
+        "content": "Premiumの処理はAppleまたはGoogleによって行われます。それぞれの規約および返金ポリシーが適用されます。",
+        "content2": "必要に応じて、再インストール時に「購入の復元」を使用してください。"
+      },
+      "section5": {
+        "title": "5. 許容される利用",
+        "content": "お客様は以下の行為を行わないことに同意するものとします：",
+        "items": [
+          "違法な目的での本サービスの利用",
+          "法律で認められている場合を除き、アプリのリバースエンジニアリングを行うこと",
+          "セキュリティや購入機能への干渉"
+        ]
+      },
+      "section6": {
+        "title": "6. 免責事項",
+        "content": "本アプリは、商品性または特定目的への適合性に関するいかなる保証もなく、現状有姿のまま提供されます。",
+        "content2": "当社は、サービスが中断しないこと、またはエラーが発生しないことを保証するものではありません。"
+      },
+      "section7": {
+        "title": "7. 責任の制限",
+        "content": "法律で認められる最大限の範囲において、Zuki Appsは、本サービスの利用から生じる間接的、付随的、または結果的損害について責任を負わないものとします。"
+      },
+      "section8": {
+        "title": "8. 変更",
+        "content": "当社は本規約を変更することがあります。発効日以降もサービスの利用を継続した場合、変更に同意したとみなされます。"
+      },
+      "sectionContact": {
+        "title": "お問い合わせ",
+        "content": "本規約に関するご質問："
+      }
+    },
+    "support": {
+      "title": "サポート＆ヘルプ",
+      "subtitle": "Contacts Toolbox — Contacts Organizerに関するよくある質問をご確認ください。",
+      "metaTitle": "サポート＆ヘルプ — Contacts Toolbox — Contacts Organizer | Zuki Apps",
+      "metaDescription": "Contacts ToolboxのFAQ — 重複、一括編集、Premium、購入の復元について。",
+      "contact": {
+        "title": "お問い合わせ",
+        "description": "メールでお問い合わせいただければ、できるだけ早くご対応いたします。"
+      },
+      "quickLinks": {
+        "title": "クイックリンク",
+        "privacy": {
+          "title": "プライバシーポリシー",
+          "description": "Contacts Toolboxがお客様のデータを処理する方法"
+        },
+        "terms": {
+          "title": "利用規約",
+          "description": "Contacts Toolbox — Contacts Organizerの利用規約"
+        }
+      },
+      "faq": {
+        "title": "よくある質問",
+        "q1": {
+          "question": "連絡先がアップロードされますか？",
+          "answer": "いいえ。照合や編集はデバイス上で実行されます。"
+        },
+        "q2": {
+          "question": "統合を元に戻すことはできますか？",
+          "answer": "はい。事前にプレビューを確認でき、履歴機能から元に戻すことができます。"
+        },
+        "q3": {
+          "question": "Premiumを復元するにはどうすればよいですか？",
+          "answer": "再インストール後に「購入の復元」を使用してください。プロダクトID: contacts_toolbox_premium"
+        },
+        "q4": {
+          "question": "アカウントは必要ですか？",
+          "answer": "いいえ。"
+        }
+      },
+      "additionalHelp": {
+        "title": "さらにヘルプが必要ですか？",
+        "description": "答えが見つからない場合は、zuki.apps.dev@gmail.comまでメールでお問い合わせください。通常24〜48時間以内にご返信いたします。"
+      }
+    },
+    "howToUse": {
+      "title": "使い方",
+      "subtitle": "確認。統合。必要に応じてやり直し。",
+      "steps": [
+        {
+          "title": "アプリを開く",
+          "description": "Contacts Toolboxを起動します。オンボーディングをスキップすると、iOSではATT（App Tracking Transparency）の同意画面が表示される場合があります。"
+        },
+        {
+          "title": "重複のスキャン",
+          "description": "「重複のスキャン」をタップします。任意のペアを開き、統合結果をプレビューしてから確定します。"
+        },
+        {
+          "title": "プレビュー付き一括編集",
+          "description": "フィールドの追加やフォーマットの整理などの一括編集を行い、必要に応じて「履歴」から元に戻します。"
+        },
+        {
+          "title": "インサイトの確認",
+          "description": "電話番号、メールアドレス、名前が不足している連絡先を確認します。適用前に提案をプレビューできます。"
+        },
+        {
+          "title": "Premiumとエクスポート",
+          "description": "Premiumにアップグレードすると、変更の適用、CSVへのエクスポート、広告の非表示が可能になります。"
+        }
+      ]
+    }
+  }
+}

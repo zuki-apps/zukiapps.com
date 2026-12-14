@@ -1,0 +1,455 @@
+{
+  "tallyNudge": {
+    "back": "返回首页",
+    "hero": {
+      "badge": "App Store 与 Google Play 实时上线",
+      "title": "TallyNudge — 计数器与点击器",
+      "productName": "TallyNudge — 计数器与点击器",
+      "subtitle": "通过触觉点击，记录一切",
+      "description": "一款深色系的触觉计数器，适用于记录次数、饮水量、圈数和库存。拥有超大按钮、可选目标及设备端历史记录功能。免费版支持 4 个计数器（含广告）。0.9.1 版本中的 Widget 布局仅为 App 内预览，并非主屏幕 Widget。",
+      "socialProof": "支持 12 种语言 · 效率工具 · 设备端运行 · 可选 Premium · iOS 与 Android 免费下载",
+      "structuredDataDescription": "TallyNudge 是由 Zuki Apps 开发的 iOS 与 Android 效率型计数器及点击器。可在 App Store (id6814104401) 和 Google Play 免费下载。支持超大 +/- 按钮、触觉反馈、可选点击音、目标设置及设备端历史记录。免费版：4 个计数器，含 AdMob 横幅及插页广告（4 分钟冷却期）。Premium 产品 tallynudge_premium 是一次性买断制，售价 $2.99：解锁无限计数器、历史记录、音量键计数、更多 Widget 布局并去广告。0.9.1 版本中的 Widget 布局为 App 内预览，非 OS 主屏幕 Widget。计数器数据储存在设备上。使用 Firebase Crashlytics 和 Analytics 服务。包名 com.zuki.apps.tallynudge。",
+      "seoTitle": "TallyNudge — 计数器与点击器 | Zuki Apps",
+      "metaDescription": "适用于次数、饮水、圈数和库存记录的深色触觉计数器。可在 App Store 和 Google Play 免费下载。无需账号。可选一次性购买 Premium。"
+    },
+    "pageNav": {
+      "features": "核心功能",
+      "howTo": "使用指南",
+      "faq": "常见问题",
+      "download": "下载",
+      "screenshots": "截图",
+      "manual": "手册",
+      "tips": "使用建议"
+    },
+    "features": {
+      "title": "按您的需求，记录一切",
+      "play": {
+        "title": "超大按钮",
+        "description": "点击进行增减计数。包含大尺寸 +/- 控件、触觉反馈及可选的点击音效。",
+        "items": [
+          "带色彩标记的个性化计数器名称",
+          "可选目标设定及达成庆祝",
+          "支持离线使用"
+        ]
+      },
+      "create": {
+        "title": "目标、历史记录与布局",
+        "description": "为计数器设定目标，例如 50 次训练、8 杯水或 10 圈。历史记录与音量键计数功能需 Premium 支持。0.9.1 版本中的 Widget 布局仅为 App 内预览。",
+        "items": [
+          "四种 App 内 Widget 预览布局",
+          "Premium 专属：历史记录",
+          "Premium 专属：音量加/减计数"
+        ]
+      },
+      "host": {
+        "title": "免费与 Premium",
+        "description": "免费版包含广告（横幅 + 不定期插页广告，4 分钟冷却期）。Premium 为一次性买断，非订阅制。",
+        "items": [
+          "免费版：4 个计数器及广告",
+          "Premium：无限计数器、历史记录、音量键计数、额外布局、无广告",
+          "产品 ID: tallynudge_premium · 在设置中恢复购买"
+        ]
+      }
+    },
+    "faq": {
+      "title": "常见问题",
+      "subtitle": "关于计数器、广告、Widget 及 Premium。",
+      "viewAllSupport": "查看完整支持与 FAQ",
+      "items": [
+        {
+          "question": "什么是 TallyNudge？",
+          "answer": "TallyNudge 是一款适用于 iOS 和 Android 的深色系触觉计数器及点击器。可在 App Store (id6814104401) 和 Google Play 免费下载。包名：com.zuki.apps.tallynudge。"
+        },
+        {
+          "question": "需要注册账号吗？",
+          "answer": "不需要。计数器储存在您的设备本地。崩溃日志和使用数据会发送至 Firebase。"
+        },
+        {
+          "question": "免费版包含哪些内容？",
+          "answer": "支持最多 4 个计数器、基础计数功能及可选广告（横幅和不定期插页广告）。Premium 可解锁无限计数器、历史记录、音量键计数、额外 Widget 布局并去除广告。"
+        },
+        {
+          "question": "TallyNudge 有主屏幕 Widget 吗？",
+          "answer": "0.9.1 版本暂不支持。Widget 选项卡展示的是四种 App 内预览布局，方便您选择计数器外观，并非 iOS 或 Android 的主屏幕 Widget。"
+        },
+        {
+          "question": "Premium 产品 ID 是什么？",
+          "answer": "tallynudge_premium。建议零售价 USD $2.99，一次性买断，非订阅。支付由 Apple 或 Google Play 处理。"
+        },
+        {
+          "question": "TallyNudge 会显示广告吗？",
+          "answer": "免费版会有：Google AdMob 横幅和 4 分钟冷却期的插页广告。Premium 将移除广告。"
+        },
+        {
+          "question": "可以使用音量键计数吗？",
+          "answer": "Premium 用户可以使用。音量加进行计数，音量减减少数值，让您在运动或工作中无需查看屏幕。"
+        },
+        {
+          "question": "计数器数据存在哪里？",
+          "answer": "储存在您的设备上。卸载 App 将删除本地计数器及历史记录。"
+        },
+        {
+          "question": "如何恢复 Premium？",
+          "answer": "打开设置，使用与原购买一致的 Apple ID 或 Google 账号点击“恢复购买”。产品 ID: tallynudge_premium。"
+        },
+        {
+          "question": "如何获取支持？",
+          "answer": "发送电子邮件至 zuki.apps.dev@gmail.com 或访问 https://zukiapps.com/tally-nudge/support。"
+        }
+      ]
+    },
+    "status": {
+      "title": "可用性",
+      "description": "TallyNudge 在 App Store 和 Google Play 免费提供。",
+      "version": "版本",
+      "status": "平台",
+      "statusValue": "App Store (iOS) · Google Play (Android)"
+    },
+    "download": {
+      "title": "下载 TallyNudge",
+      "description": "触感计数器与点击器应用。App Store 和 Google Play 免费下载。",
+      "soon": "",
+      "googlePlaySoon": "即将登陆 Google Play",
+      "appIconAlt": "TallyNudge — Tally Counter & Clicker 应用图标",
+      "appStoreAlt": "在 App Store 下载",
+      "googlePlayAlt": "在 Google Play 获取"
+    },
+    "footer": {
+      "copyright": "© 2026 TallyNudge — Tally Counter & Clicker — 保留所有权利",
+      "tagline": "Zuki Apps 旗下产品 · 由 Zuki.Apps 开发"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "metaDescription": "TallyNudge — Tally Counter & Clicker 的隐私政策。",
+      "lastUpdated": "最后更新：2026年9月",
+      "intro": "本隐私政策说明了当您使用 TallyNudge 及 zukiapps.com/tally-nudge 相关页面时，Zuki Apps 如何处理您的信息。",
+      "section1": {
+        "title": "1. 关于我们",
+        "content": "数据控制方为 Zuki Apps。联系方式见本政策末尾。",
+        "content2": "本政策适用于 TallyNudge 应用及我们为该产品发布的法律页面。"
+      },
+      "section2": {
+        "title": "2. 我们收集的信息",
+        "content": "TallyNudge 设计为设备端运行。我们仅收集有限的数据以支持应用运行和可选的购买功能。",
+        "items": [
+          "存储在设备上的计数器名称、数值、历史记录及 Premium 状态",
+          "发送至 Firebase Crashlytics 和 Firebase Analytics 的崩溃及使用诊断数据",
+          "如果您允许跟踪（iOS App Tracking Transparency），则包含广告标识符",
+          "您发送的反馈和支持消息",
+          "由 Apple 或 Google 处理的购买记录——仅限令牌，不包含完整的银行卡数据"
+        ]
+      },
+      "section3": {
+        "title": "3. 我们如何使用信息",
+        "content": "我们使用信息用于：",
+        "items": [
+          "运营并改进 TallyNudge",
+          "为免费用户展示广告 (Google AdMob)",
+          "回复支持请求",
+          "验证应用内购买"
+        ],
+        "content2": "我们不会出售您的个人信息。"
+      },
+      "section4": {
+        "title": "4. 广告与跟踪",
+        "content": "免费用户可能会看到 Google AdMob 横幅广告和插屏广告（约 4 分钟冷却时间）。在 iOS 上，我们在显示个性化广告前会请求跟踪许可。",
+        "content2": "您可以在系统设置中限制广告跟踪。Premium 会移除广告。"
+      },
+      "section5": {
+        "title": "5. 存储与保留",
+        "content": "计数器数据保留在设备上，直到您卸载应用。",
+        "content2": "广告和购买渠道合作伙伴根据其各自的政策保留数据。"
+      },
+      "section6": {
+        "title": "6. 第三方服务",
+        "content": "Google AdMob (广告)、Firebase (Crashlytics 和 Analytics)、Apple App Store 及 Google Play Billing 可能根据其政策处理数据。",
+        "content2": "崩溃报告会通过 Firebase Crashlytics 在发布版本中发送。我们不会出售您的个人信息。"
+      },
+      "section7": {
+        "title": "7. 您的权利与未成年人",
+        "content": "根据您所在的司法管辖区，您可能拥有访问、更正、删除或反对某些数据处理的权利。请联系我们以行使这些权利。",
+        "content2": "TallyNudge 是面向大众的实用工具，不针对 13 岁以下的儿童。"
+      },
+      "section8": {
+        "title": "8. 变更",
+        "content": "我们可能会不时更新本政策。我们将发布修订版本并更新“最后更新”日期。"
+      },
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "关于本隐私政策的疑问，请联系："
+      }
+    },
+    "terms": {
+      "title": "使用条款",
+      "metaDescription": "TallyNudge — Tally Counter & Clicker 的使用条款。",
+      "lastUpdated": "最后更新：2026年9月",
+      "intro": "在使用 TallyNudge 前，请仔细阅读这些条款。下载或使用本应用即表示您同意这些条款及我们的隐私政策。",
+      "section1": {
+        "title": "1. 条款接受",
+        "content": "本条款规范您对 Zuki Apps 运营的 TallyNudge 的使用。如果您不同意，请勿使用本服务。",
+        "content2": "如果您代表某个组织使用本服务，则表明您有权代表该组织并使其受本条款约束。"
+      },
+      "section2": {
+        "title": "2. 服务描述",
+        "content": "TallyNudge 包括：",
+        "items": [
+          "设备端计数器、目标及应用内小部件布局预览",
+          "免费用户的广告",
+          "通过应用商店提供可选 Premium 服务 (tallynudge_premium)"
+        ]
+      },
+      "section3": {
+        "title": "3. 合理使用",
+        "content": "TallyNudge 是一款实用工具。计数器数据存储在您的设备上，若您卸载应用，数据可能会被删除。",
+        "content2": "除法律允许外，请勿尝试对服务进行反向工程或滥用。"
+      },
+      "section4": {
+        "title": "4. 购买",
+        "content": "Premium 由 Apple 或 Google 处理。适用其各自的条款和退款政策。",
+        "content2": "重装后如适用，请使用“恢复购买”。"
+      },
+      "section5": {
+        "title": "5. 可接受的使用",
+        "content": "您同意不进行以下行为：",
+        "items": [
+          "将本服务用于非法目的",
+          "除法律允许外，对 app 进行反向工程",
+          "干扰安全或购买功能"
+        ]
+      },
+      "section6": {
+        "title": "6. 免责声明",
+        "content": "本 APP 按“原样”提供，不提供任何适销性或特定用途适用性的保证。",
+        "content2": "我们不保证服务不中断或无错误。"
+      },
+      "section7": {
+        "title": "7. 责任限制",
+        "content": "在法律允许的最大范围内，对于因使用本服务而引起的间接、附带或后果性损害，Zuki Apps 概不负责。"
+      },
+      "section8": {
+        "title": "8. 条款变更",
+        "content": "我们可能会修改这些条款。在生效日期后继续使用即表示您接受修改后的条款。"
+      },
+      "sectionContact": {
+        "title": "联系我们",
+        "content": "有关这些条款的问题，请联系："
+      }
+    },
+    "support": {
+      "title": "支持与帮助",
+      "subtitle": "查找关于 TallyNudge — Tally Counter & Clicker 的解答。",
+      "metaTitle": "支持与帮助 — TallyNudge — Tally Counter & Clicker | Zuki Apps",
+      "metaDescription": "TallyNudge 常见问题解答 — 计数器、广告、应用内小部件预览、Premium 和恢复购买。",
+      "contact": {
+        "title": "联系我们",
+        "description": "发送电子邮件给我们，我们将尽快回复。"
+      },
+      "quickLinks": {
+        "title": "快速链接",
+        "privacy": {
+          "title": "隐私政策",
+          "description": "TallyNudge 如何处理您的数据"
+        },
+        "terms": {
+          "title": "使用条款",
+          "description": "使用 TallyNudge — Tally Counter & Clicker 的条款"
+        }
+      },
+      "faq": {
+        "title": "常见问题解答",
+        "q1": {
+          "question": "我可以添加多少个计数器？",
+          "answer": "免费版包含 4 个计数器。Premium 版可解锁无限数量计数器。"
+        },
+        "q2": {
+          "question": "有主屏幕小部件吗？",
+          "answer": "0.9.1 版本中还没有。小部件选项卡仅显示应用内预览布局。"
+        },
+        "q3": {
+          "question": "如何恢复 Premium？",
+          "answer": "重装后请在“设置”中使用“恢复购买”。产品 ID: tallynudge_premium。"
+        },
+        "q4": {
+          "question": "我的计数器存储在哪里？",
+          "answer": "存储在您的设备上。卸载 app 会删除本地计数器和历史记录。"
+        },
+        "q5": {
+          "question": "TallyNudge 显示广告吗？",
+          "answer": "免费版通过 Google AdMob 显示广告（横幅和插页式广告，4 分钟冷却时间）。Premium 版可移除广告。"
+        },
+        "q6": {
+          "question": "音量键计数功能有什么用？",
+          "answer": "仅限 Premium 版。调高音量可增加当前计数器的数值，调低音量则减小数值。"
+        },
+        "q7": {
+          "question": "Premium 是订阅制吗？",
+          "answer": "不是。TallyNudge Premium 是一次性购买。建议价格为 USD $2.99。"
+        },
+        "q8": {
+          "question": "如何联系支持团队？",
+          "answer": "发送电子邮件至 zuki.apps.dev@gmail.com。我们通常会在 24–48 小时内回复。"
+        }
+      },
+      "additionalHelp": {
+        "title": "需要更多帮助？",
+        "description": "如果找不到答案，请发送电子邮件至 zuki.apps.dev@gmail.com。我们通常会在 24–48 小时内回复。"
+      }
+    },
+    "howToUse": {
+      "title": "如何使用",
+      "subtitle": "点击即可计数。也可选择设置目标值。",
+      "steps": [
+        {
+          "title": "创建一个计数器",
+          "description": "为其命名、选择强调色并设置步长。免费版包含 4 个计数器。"
+        },
+        {
+          "title": "点击增加或减少",
+          "description": "每次点击都会改变数值。可选择设置最小值、最大值和目标值，达到目标时会有庆祝效果。"
+        },
+        {
+          "title": "预览布局",
+          "description": "打开“小部件”选项卡以预览四种应用内布局。这些在 0.9.1 版本中并非主屏幕小部件。"
+        }
+      ]
+    },
+    "screenshots": {
+      "title": "屏幕截图",
+      "subtitle": "计数器列表、大按钮、应用内布局和设置。",
+      "featuresTitle": "App 界面",
+      "items": [
+        {
+          "id": "home",
+          "title": "点击即可计数一切",
+          "description": "深色背景的命名计数器列表——用于记录次数、喝水量、圈数、库存等。",
+          "image": "/images/tally-nudge/01-home.png",
+          "alt": "TallyNudge 主页计数器列表",
+          "category": "features"
+        },
+        {
+          "id": "detail",
+          "title": "超大按钮",
+          "description": "大型 +/− 控制按钮、触觉反馈及可选的滴答声。",
+          "image": "/images/tally-nudge/02-detail.png",
+          "alt": "带有超大按钮的 TallyNudge 计数器详情页",
+          "category": "features"
+        },
+        {
+          "id": "widgets",
+          "title": "适用于各种计数的布局",
+          "description": "0.9.1 版本内置四种应用内布局预览——非主屏幕小组件。",
+          "image": "/images/tally-nudge/03-widgets.png",
+          "alt": "TallyNudge 应用内布局预览",
+          "category": "features"
+        },
+        {
+          "id": "settings",
+          "title": "一次付费 · 无广告",
+          "description": "TallyNudge Premium 为一次性买断。可在“设置”中恢复购买。",
+          "image": "/images/tally-nudge/04-settings.png",
+          "alt": "TallyNudge 设置与 Premium 页面",
+          "category": "features"
+        },
+        {
+          "id": "banner",
+          "title": "用触感记录一切",
+          "description": "深色计数器。一个超大按钮。",
+          "image": "/images/tally-nudge/feature.webp",
+          "alt": "TallyNudge 功能演示图",
+          "category": "banner"
+        },
+        {
+          "id": "life-gym",
+          "title": "地板上的动作计数",
+          "description": "壶铃旁的巨大“+”号——无需分心，专注训练。",
+          "image": "/images/tally-nudge/life-gym.webp",
+          "alt": "TallyNudge 生活方式演示——壶铃旁的手机计数器",
+          "category": "lifestyle"
+        },
+        {
+          "id": "life-water",
+          "title": "告别猜测，按杯计算",
+          "description": "本地存储的喝水目标计数。",
+          "image": "/images/tally-nudge/life-water.webp",
+          "alt": "TallyNudge 生活方式演示——手机上的饮水杯计数",
+          "category": "lifestyle"
+        },
+        {
+          "id": "life-door",
+          "title": "门口流量统计",
+          "description": "无需打开电子表格即可记录库存或人数。",
+          "image": "/images/tally-nudge/life-door.webp",
+          "alt": "TallyNudge 生活方式演示——门口的计数器",
+          "category": "lifestyle"
+        }
+      ],
+      "moreTitle": "生活方式"
+    },
+    "manual": {
+      "title": "用户手册",
+      "subtitle": "计数器、目标、布局与 Premium 相关说明。",
+      "sections": [
+        {
+          "title": "1. 计数器",
+          "steps": [
+            "创建一个带有强调色和步长的命名计数器。",
+            "免费版支持 4 个计数器。Premium 版可移除数量限制。",
+            "在详情页点击 + 或 −。可选择设置最小值和最大值。"
+          ]
+        },
+        {
+          "title": "2. 目标与历史记录",
+          "steps": [
+            "设定一个目标（50 次、8 杯水、10 圈），达成时庆祝胜利。",
+            "查看近期更改历史是 Premium 的专属功能。"
+          ]
+        },
+        {
+          "title": "3. 小组件布局",
+          "steps": [
+            "打开“小组件”标签页预览四种布局。",
+            "0.9.1 版本仅为应用内预览——它们不是主屏幕小组件。"
+          ]
+        },
+        {
+          "title": "4. Premium 与广告",
+          "steps": [
+            "免费版包含 AdMob 横幅和插屏广告（4 分钟冷却时间）。",
+            "在“设置”中购买 tallynudge_premium，即可解锁无限制计数器、历史记录、音量键计数、额外布局并移除广告。",
+            "若重新安装，请使用同一应用商店账号在“设置”中恢复购买。"
+          ]
+        }
+      ]
+    },
+    "tips": {
+      "title": "使用技巧",
+      "subtitle": "如何更好地使用 TallyNudge。",
+      "items": [
+        {
+          "title": "为习惯命名",
+          "description": "使用具体名称（如“俯卧撑”、“喝水”），以便列表清晰易读。"
+        },
+        {
+          "title": "设定目标",
+          "description": "设定目标能将简单的计数转变为可以完成的任务。"
+        },
+        {
+          "title": "音量键计数 (Premium)",
+          "description": "无需盯着屏幕即可计数——适用于健身组数和门口计数。"
+        },
+        {
+          "title": "本地存储历史记录 (Premium)",
+          "description": "近期更改仅保存在本地设备上。不提供云备份。"
+        },
+        {
+          "title": "布局仅供预览",
+          "description": "0.9.1 版本不含系统主屏幕小组件。"
+        },
+        {
+          "title": "重装后恢复",
+          "description": "Premium 绑定在您的 Apple ID 或 Google 账号上——请在“设置”中点击“恢复购买”。"
+        }
+      ]
+    }
+  }
+}

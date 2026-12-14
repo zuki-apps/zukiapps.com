@@ -1,0 +1,398 @@
+{
+  "trickyRooms": {
+    "back": "返回主页",
+    "hero": {
+      "badge": "免费 · App Store",
+      "title": "Tricky Rooms — 有什么不对劲？",
+      "productName": "Tricky Rooms — 有什么不对劲？",
+      "subtitle": "Tricky Rooms",
+      "description": "一款温馨的解谜游戏，包含30个手绘房间。每个房间都隐藏着一个错误之处——轻点几下找到它，修复房间，开启下一扇门。",
+      "socialProof": "30个手绘房间 · 6大主题厅 · 可离线游玩 · 无需账户 · App Store免费下载",
+      "structuredDataDescription": "Tricky Rooms 是一款适用于 iOS 和 Android 的找茬类解谜游戏。共有6个主题厅，30个手绘房间，每个房间有一个错误。支持离线游玩，无需账户。com.zuki.apps.trickyrooms。",
+      "seoTitle": "Tricky Rooms — 找出错误之处 | Zuki Apps",
+      "metaDescription": "30个手绘房间，每个房间都有一个错误。温馨的找茬解谜游戏。App Store免费下载。Android版即将推出。"
+    },
+    "pageNav": {
+      "features": "游戏特色",
+      "screenshots": "游戏截图",
+      "howTo": "如何游玩",
+      "tips": "游玩技巧",
+      "faq": "常见问题",
+      "download": "下载"
+    },
+    "features": {
+      "title": "游戏特色",
+      "modes": {
+        "title": "每个房间一个错误",
+        "description": "每个房间里都有且仅有一处不合逻辑的地方。",
+        "items": [
+          "30个手绘房间",
+          "点击错误之处即可修复",
+          "每个房间有若干次尝试机会：从5次逐渐减少到2次"
+        ]
+      },
+      "action": {
+        "title": "六大主题厅",
+        "description": "从清新的走廊到室内篮球场，应有尽有。",
+        "items": [
+          "每个厅有五扇门，按顺序开启",
+          "房间选择器，可重回已到达的房间",
+          "原创背景音乐和音效"
+        ]
+      },
+      "social": {
+        "title": "公平又友好",
+        "description": "生命值会自动恢复，随时提供帮助。",
+        "items": [
+          "5点生命值，每30分钟恢复1点",
+          "分享房间向朋友寻求帮助",
+          "可离线游玩，无需账户"
+        ]
+      }
+    },
+    "screenshots": {
+      "title": "游戏截图",
+      "subtitle": "来自 Tricky Rooms 的实机画面。",
+      "featuresTitle": "游戏画面",
+      "items": [
+        {
+          "id": "spot-it",
+          "title": "找出错误",
+          "description": "每个房间都藏着一处错误。",
+          "image": "/images/trickyrooms/screenshot-spot-it.jpg",
+          "alt": "一个有卡通昆虫的教室，其中一个细节不对劲",
+          "category": "features"
+        },
+        {
+          "id": "fix-it",
+          "title": "点击修复",
+          "description": "正确点击即可让房间恢复正常。",
+          "image": "/images/trickyrooms/screenshot-fix-it.jpg",
+          "alt": "房间1的门牌被修复，带有蓝色轮廓",
+          "category": "features"
+        },
+        {
+          "id": "halls",
+          "title": "六大主题厅",
+          "description": "每个厅五扇门，按顺序开启。",
+          "image": "/images/trickyrooms/screenshot-halls.jpg",
+          "alt": "带有数字门牌的水下大厅",
+          "category": "features"
+        },
+        {
+          "id": "explore",
+          "title": "房间选择器",
+          "description": "带有已解锁关卡颜色的房间选择界面",
+          "image": "/images/trickyrooms/screenshot-explore.jpg",
+          "alt": "可在已解锁的大厅间随意切换。",
+          "category": "features"
+        },
+        {
+          "id": "solved",
+          "title": "关卡完成",
+          "description": "吉祥物为你喝彩，带你开启下一道门。",
+          "image": "/images/trickyrooms/screenshot-solved.jpg",
+          "alt": "带有吉祥物的“关卡完成”卡片",
+          "category": "features"
+        },
+        {
+          "id": "lobby",
+          "title": "大厅",
+          "description": "进入 Tricky Rooms 的入口。",
+          "image": "/images/trickyrooms/screenshot-lobby.jpg",
+          "alt": "带有“打开”门锁的绿色大厅",
+          "category": "features"
+        }
+      ]
+    },
+    "tips": {
+      "title": "游玩技巧",
+      "subtitle": "无剧透的闯关小贴士。",
+      "items": [
+        {
+          "title": "新手上路",
+          "description": "1. 问问自己“这合理吗？”——错误的地方通常在现实生活中无法存在，比如门把手上面的锁眼。2. 点击前看仔细：每次误触都会消耗尝试次数。3. 在第1关尝试免费提示，看看修复后的样子。"
+        },
+        {
+          "title": "进阶技巧",
+          "description": "4. 采用网格扫描法，一次检查一个区域。5. 重点检查成对或成排出现的物品。6. 多思考事物运作的方式——门、灯光、家具、衣物。"
+        },
+        {
+          "title": "关于生命值",
+          "description": "7. 离开房间会消耗一条生命，所以请在还有机会时努力寻找。8. 每30分钟会恢复一条生命，即使在关闭app的状态下也会恢复。9. 卡住了？将房间分享给好友或观看一段短视频即可获得提示。点击次数用完了？观看视频可额外获得两次点击机会。"
+        }
+      ]
+    },
+    "faq": {
+      "title": "常见问题解答",
+      "subtitle": "关于游戏、隐私和购买的快速解答。",
+      "viewAllSupport": "查看完整支持与FAQ",
+      "items": [
+        {
+          "question": "Tricky Rooms是免费的吗？",
+          "answer": "是的。游戏下载和游玩均免费，并提供可选的App内购买项目：补充生命、购买5个提示包，或解锁Premium（无限生命，无横幅或全屏广告）。"
+        },
+        {
+          "question": "Tricky Rooms有Android版本吗？",
+          "answer": "目前还没有。游戏现已在App Store免费提供给iPhone和iPad用户；Google Play版本即将推出。"
+        },
+        {
+          "question": "这款游戏适合什么年龄段？",
+          "answer": "适合所有人。卡通风格，无暴力内容，无聊天功能，无用户生成内容。"
+        },
+        {
+          "question": "可以离线游玩吗？",
+          "answer": "可以。全部30个房间均支持离线游玩。但广告、购买和分享功能需要网络连接。"
+        },
+        {
+          "question": "需要注册账号吗？",
+          "answer": "不需要。您的进度会直接保存在设备上。"
+        },
+        {
+          "question": "游戏一共有多少个房间？",
+          "answer": "共有30个房间，分布在6个大厅中，每个大厅有5扇门。门需要按顺序开启。"
+        },
+        {
+          "question": "我有多少次点击机会？",
+          "answer": "第一个大厅每关5次点击，随后依次减少为4次、3次，最后一个大厅为2次。点击错误会留下红色的划痕并消耗一次点击。"
+        },
+        {
+          "question": "生命值是如何运作的？",
+          "answer": "您拥有5条生命。闯关失败、重试，或在点击后离开房间都会消耗一条生命；在进行首次点击前退出则不扣除。每30分钟恢复一条新生命，即便关闭app也会自动恢复。"
+        },
+        {
+          "question": "卡关了，有帮助吗？",
+          "answer": "您可以在失败界面将房间图片分享给好友，或观看短视频查看寻找方向。点击次数用完了？观看视频可额外获得两次点击机会。"
+        },
+        {
+          "question": "这是以前那个Tricky Rooms吗？",
+          "answer": "这是2014年原版的重制版：保留了相同的房间、美术和音乐，并针对当下的手机和平板电脑进行了重建。旧版app的进度无法继承。"
+        },
+        {
+          "question": "未来会有更多房间吗？",
+          "answer": "是的，我们计划增加更多大厅，并通过免费更新发布。您的进度可以直接衔接到新关卡中。"
+        },
+        {
+          "question": "游戏里有什么广告？",
+          "answer": "在获胜和失败界面有横幅广告，房间之间偶尔会出现全屏广告（首次进入游戏的前五个房间内不会出现），此外还有通过观看视频来获取生命或提示的可选广告。"
+        },
+        {
+          "question": "如何恢复Premium购买？",
+          "answer": "前往“设置”→“恢复购买”，并确保登录了购买时所用的Apple ID或Google账号。"
+        },
+        {
+          "question": "如何联系你们？",
+          "answer": "在app内：点击“设置”→“发送反馈”。或发送邮件至 zuki.apps.dev@gmail.com。"
+        }
+      ]
+    },
+    "status": {
+      "title": "可用性",
+      "description": "Tricky Rooms已在App Store免费上架。Google Play版本尚未列出。",
+      "version": "版本",
+      "status": "平台",
+      "statusValue": "iOS · App Store"
+    },
+    "download": {
+      "title": "下载 Tricky Rooms",
+      "description": "一款找茬益智游戏。可在App Store免费下载。",
+      "soon": "即将登陆 App Store 和 Google Play",
+      "googlePlaySoon": "即将登陆 Google Play",
+      "appIconAlt": "Tricky Rooms app图标",
+      "appStoreAlt": "在 App Store 下载",
+      "googlePlayAlt": "在 Google Play 获取"
+    },
+    "footer": {
+      "copyright": "© 2026 Tricky Rooms — 保留所有权利",
+      "tagline": "Zuki Apps 出品 · 由 Zuki.Apps 开发"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "metaDescription": "Tricky Rooms益智游戏隐私政策。无需账号；进度存储在您的设备上；说明了AdMob广告和Firebase诊断如何使用数据。",
+      "lastUpdated": "最后更新：2026年10月",
+      "intro": "本隐私政策说明了Zuki Apps在您使用Tricky Rooms及相关页面 (zukiapps.com/trickyrooms) 时如何处理信息。",
+      "section1": {
+        "title": "1. 我们是谁",
+        "content": "数据控制方为Zuki Apps。联系方式见本政策末尾。",
+        "content2": "本政策适用于Tricky Rooms游戏及我们为该游戏发布的法律页面。"
+      },
+      "section2": {
+        "title": "2. 我们收集的信息",
+        "content": "Tricky Rooms无需账号，我们也不会为此运行任何服务器。",
+        "items": [
+          "游戏进度（房间、生命值、设置）仅存储在您的设备上，卸载时会随之删除",
+          "Google AdMob收集的广告标识符、通过您的IP地址推导的大致位置以及广告互动数据",
+          "Firebase Crashlytics和Analytics收集的崩溃报告及匿名使用统计信息",
+          "由Apple或Google处理的购买记录——我们绝不会获取您的支付详情",
+          "您发送给我们的反馈和支持信息"
+        ]
+      },
+      "section3": {
+        "title": "3. 我们如何使用信息",
+        "content": "我们使用信息用于：",
+        "items": [
+          "展示及衡量广告 (Google AdMob)",
+          "修复崩溃并改进游戏",
+          "验证应用内购买",
+          "回复您的消息"
+        ],
+        "content2": "我们不会出售您的个人信息。"
+      },
+      "section4": {
+        "title": "4. 广告与同意",
+        "content": "在需要时，我们会在展示个性化广告前征求您的同意：包括 EEA、英国、瑞士和部分美国州的 Google 同意表单，以及 iOS 上的 Apple App Tracking Transparency 提示。",
+        "content2": "您可以在应用的设置中更改广告同意选项，并在设备设置中限制广告跟踪（iOS：Settings → Privacy & Security → Tracking；Android：Settings → Google → Ads）。"
+      },
+      "section5": {
+        "title": "5. 存储与安全",
+        "content": "游戏进度永远不会离开您的设备。SDK 发送的数据在传输过程中已加密。",
+        "content2": "广告、分析和购买合作伙伴根据其各自的政策保留数据。"
+      },
+      "section6": {
+        "title": "6. 第三方服务",
+        "content": "Google AdMob 和 Firebase 根据 Google 的隐私政策处理数据。应用内购买由 Apple App Store 或 Google Play Billing 根据其各自政策处理。",
+        "content2": "分享房间图片使用您设备的分享功能；我们无法查看您分享的内容或分享对象。"
+      },
+      "section7": {
+        "title": "7. 您的权利与儿童相关事项",
+        "content": "根据您所在的地区，您可能拥有访问或删除数据的权利。如需删除所有游戏数据，请卸载应用，或发送电子邮件至 zuki.apps.dev@gmail.com，我们将为您提供协助。",
+        "content2": "Tricky Rooms 不面向 13 岁以下的儿童。"
+      },
+      "section8": {
+        "title": "8. 条款变更",
+        "content": "我们可能会不时更新本政策。我们将发布修订版本并更新“最后更新”日期。"
+      },
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "有关本隐私政策的问题："
+      }
+    },
+    "terms": {
+      "title": "使用条款",
+      "metaDescription": "Tricky Rooms 使用条款 — 找茬益智游戏。",
+      "lastUpdated": "最后更新：October 2026",
+      "intro": "在使用 Tricky Rooms 前，请仔细阅读这些使用条款。访问或使用本游戏即表示您同意受这些条款约束。如果您不同意，请勿使用本游戏。",
+      "section1": {
+        "title": "1. 条款接受",
+        "content": "本条款管辖您对由 Zuki Apps 运营的 Tricky Rooms（以下简称“服务”、“游戏”）的访问和使用。下载、安装、访问或使用本服务，即表示您同意这些条款及我们的隐私政策。",
+        "content2": "如果您代表未成年人使用本服务，即表示您是已获授权代表其同意本条款的父母或监护人（如适用）。"
+      },
+      "section2": {
+        "title": "2. 服务描述",
+        "content": "Tricky Rooms 是一款单人益智游戏。服务包含：",
+        "items": [
+          "30 个谜题房间，生命值和进度保存于您的设备上",
+          "广告，包括可选的激励视频",
+          "可选的应用内购买（消耗性生命值补充和提示包，以及一次性购买的 Unlimited 解锁），由 Apple 或 Google 处理",
+          "通过您设备的分享功能分享房间图片"
+        ]
+      },
+      "section3": {
+        "title": "3. 许可",
+        "content": "Zuki Apps 授予您个人、非排他性、不可转让的许可，允许您在自己拥有或控制的设备上使用本游戏。房间、艺术设计、音乐和代码的版权归 Zuki Apps 所有。",
+        "content2": "进度存储在您的设备上；如果您卸载或更换设备，我们无法恢复进度。"
+      },
+      "section4": {
+        "title": "4. 购买",
+        "content": "应用内购买由 Apple 或 Google 处理。适用其各自的条款和退款政策。价格由商店显示。",
+        "content2": "重装应用后，使用 Settings → Restore purchases 来恢复 Unlimited 解锁。消耗性购买（生命值补充、提示包）无法恢复。"
+      },
+      "section5": {
+        "title": "5. 可接受的使用",
+        "content": "您同意不会：",
+        "items": [
+          "将游戏用于非法目的",
+          "除法律允许外，对本应用进行反向工程",
+          "干扰广告、安全或购买功能"
+        ]
+      },
+      "section6": {
+        "title": "6. 免责声明",
+        "content": "本游戏按“现状”和“可用”基础提供。在适用法律允许的最大范围内，Zuki Apps 不提供有关适销性和特定用途适用性的担保。",
+        "content2": "本条款中的任何内容均不排除或限制适用法律不允许排除或限制的责任，也不排除消费者无法放弃的权利。"
+      },
+      "section7": {
+        "title": "7. 责任限制",
+        "content": "在适用法律允许的最大范围内，Zuki Apps 不对因使用本游戏而产生的间接或后续损失承担责任，包括进度丢失。"
+      },
+      "section8": {
+        "title": "8. 条款变更",
+        "content": "我们可能会修改这些条款。在生效日期后继续使用即视为接受。"
+      },
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "有关这些条款的问题："
+      }
+    },
+    "support": {
+      "title": "支持与帮助",
+      "subtitle": "我们随时为您提供帮助！查找常见问题的答案，或就 Tricky Rooms 相关事宜联系 Zuki Apps。",
+      "metaTitle": "支持与帮助 — Tricky Rooms | Zuki Apps",
+      "metaDescription": "获取 Tricky Rooms 的帮助 — 涉及房间、尝试次数、生命值、提示、购买及恢复 Unlimited 解锁等问题。",
+      "contact": {
+        "title": "联系我们",
+        "description": "有问题或需要帮助？请给我们发送电子邮件，我们会尽快回复您。"
+      },
+      "quickLinks": {
+        "title": "快速链接",
+        "privacy": {
+          "title": "隐私政策",
+          "description": "Tricky Rooms 如何处理您的数据"
+        },
+        "terms": {
+          "title": "使用条款",
+          "description": "游玩 Tricky Rooms 的相关条款"
+        }
+      },
+      "faq": {
+        "title": "常见问题解答",
+        "q1": {
+          "question": "Tricky Rooms 是免费的吗？",
+          "answer": "是的。游戏可免费下载和游玩，并提供可选的内购项目：补充生命值、购买 5 个提示包，或解锁 Unlimited（无限生命值并移除横幅或全屏广告）。"
+        },
+        "q2": {
+          "question": "我需要注册账号吗？",
+          "answer": "不需要。您的进度会保存在您的设备上。"
+        },
+        "q3": {
+          "question": "生命值机制是怎样的？",
+          "answer": "您拥有 5 点生命值。闯关失败、重试或在点击后离开房间都会消耗一点；在首次点击前退出则不消耗。即使关闭 app，每 30 分钟也会自动恢复一点生命值。"
+        },
+        "q4": {
+          "question": "如何恢复 Unlimited？",
+          "answer": "在设置中点击“恢复购买”，并确保已登录相同的 Apple ID 或 Google 账号。"
+        }
+      },
+      "additionalHelp": {
+        "title": "需要更多帮助？",
+        "description": "如果您没能找到答案，请发送电子邮件至 zuki.apps.dev@gmail.com。我们通常会在 24–48 小时内回复。"
+      }
+    },
+    "howToUse": {
+      "title": "如何游玩",
+      "subtitle": "打开门，找出房间里的错误之处，点击即可修复。",
+      "steps": [
+        {
+          "number": "1",
+          "title": "打开门",
+          "description": "进入大厅并选择带有箭头的门。"
+        },
+        {
+          "number": "2",
+          "title": "仔细观察",
+          "description": "每个房间里都有一处错误。"
+        },
+        {
+          "number": "3",
+          "title": "点击修复",
+          "description": "正确点击即可修复；如果点错会消耗一次尝试机会。"
+        },
+        {
+          "number": "4",
+          "title": "继续挑战",
+          "description": "共有 6 个大厅，包含 30 个房间。生命值每 30 分钟恢复一次。"
+        }
+      ]
+    }
+  }
+}
