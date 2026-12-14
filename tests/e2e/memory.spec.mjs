@@ -30,7 +30,6 @@ test('language menu', async ({ page }) => {
   await expectNoLeak(page, async () => {
     await button.click();
     await expect(page.getByRole('listbox')).toBeVisible();
-    await page.waitForTimeout(20);
     await page.keyboard.press('Escape');
     await expect(page.getByRole('listbox')).toHaveCount(0);
   });

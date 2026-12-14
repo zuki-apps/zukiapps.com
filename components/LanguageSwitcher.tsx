@@ -77,9 +77,10 @@ export default function LanguageSwitcher() {
       }
     }
 
+    document.addEventListener('keydown', handleKeyDown);
+    // Delayed so the click that opened the menu does not close it.
     const timeoutId = setTimeout(() => {
       document.addEventListener('click', handleClickOutside);
-      document.addEventListener('keydown', handleKeyDown);
     }, 0);
 
     return () => {
