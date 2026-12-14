@@ -65,7 +65,7 @@ export default function HushGalleryPage() {
             href={localePath(locale)}
             className="inline-flex items-center gap-2 text-purple-400 hover:text-purple-300 font-medium transition-colors"
           >
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
             {t('back')}
           </Link>
           <Link href={localePath(locale)} className="flex items-center">
@@ -425,7 +425,7 @@ export default function HushGalleryPage() {
                 >
                   <summary className="cursor-pointer p-5 font-semibold text-white list-none flex justify-between items-center">
                     {item.question}
-                    <span className="text-purple-400 ml-2 group-open:rotate-45 transition-transform">+</span>
+                    <span className="text-purple-400 ms-2 group-open:rotate-45 transition-transform">+</span>
                   </summary>
                   <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{item.answer}</p>
                 </details>
@@ -648,7 +648,7 @@ export default function HushGalleryPage() {
             <div className="grid md:grid-cols-2 gap-6">
               <Link
                 href={`${localePrefix(locale)}/hush-gallery/support`}
-                className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-purple-500/50 transition-all flex items-center gap-4 group border-2 border-purple-600/30 backdrop-blur-sm bg-opacity-90 ${rtl ? 'flex-row-reverse' : ''}`}
+                className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-purple-500/50 transition-all flex items-center gap-4 group border-2 border-purple-600/30 backdrop-blur-sm bg-opacity-90"
               >
                 <div className="bg-purple-600/30 p-3 rounded-lg group-hover:bg-purple-600/50 border border-purple-500/50 transition-colors">
                   <Mail className="w-6 h-6 text-purple-400" />
@@ -679,7 +679,7 @@ export default function HushGalleryPage() {
             <p className="text-sm text-gray-400">
               {t('footer.tagline')}
             </p>
-            <div className="flex justify-center gap-4 mt-4 text-sm">
+            <div className="flex flex-wrap justify-center gap-4 mt-4 text-sm">
               <Link
                 href={`${localePrefix(locale)}/hush-gallery/support`}
                 className="text-gray-400 hover:text-purple-400 transition-colors"

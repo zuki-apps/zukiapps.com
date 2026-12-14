@@ -35,7 +35,7 @@ export default async function HomeFaq({ locale }: { locale: string }) {
       />
       <section className="card-twilight mt-12" aria-labelledby="home-faq-heading">
         <div
-          className={`flex items-center gap-3 mb-6 ${rtl ? 'flex-row-reverse' : 'flex-row'} justify-center`}
+          className="flex items-center gap-3 mb-6 justify-center"
         >
           <CircleHelp className="w-10 h-10 text-sky-400 shrink-0" aria-hidden="true" />
           <h2 id="home-faq-heading" className="text-3xl font-extrabold text-white text-center">
@@ -49,7 +49,7 @@ export default async function HomeFaq({ locale }: { locale: string }) {
               className="group rounded-xl border border-slate-600/50 bg-slate-900/45 px-4 py-3 open:bg-slate-900/65 transition-colors"
             >
               <summary
-                className={`cursor-pointer font-semibold text-gray-100 list-none flex items-start gap-2 [&::-webkit-details-marker]:hidden ${rtl ? 'flex-row-reverse' : ''}`}
+                className="cursor-pointer font-semibold text-gray-100 list-none flex items-start gap-2 [&::-webkit-details-marker]:hidden"
               >
                 <span
                   className="text-sky-400/90 shrink-0 mt-0.5 transition-transform group-open:rotate-90"

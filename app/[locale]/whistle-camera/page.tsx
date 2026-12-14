@@ -93,7 +93,7 @@ export default function WhistleCameraPage() {
             href={localePath(locale)}
             className="inline-flex items-center gap-2 text-amber-400 hover:text-amber-300 font-medium transition-colors"
           >
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
             {t('back')}
           </Link>
           <Link href={localePath(locale)} className="flex items-center">
@@ -357,7 +357,7 @@ export default function WhistleCameraPage() {
                 <details key={i} className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl border border-amber-600/30 group">
                   <summary className="cursor-pointer p-5 font-semibold text-white list-none flex justify-between items-center">
                     {item.question}
-                    <span className="text-amber-400 ml-2 group-open:rotate-45 transition-transform">+</span>
+                    <span className="text-amber-400 ms-2 group-open:rotate-45 transition-transform">+</span>
                   </summary>
                   <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{item.answer}</p>
                 </details>
@@ -406,12 +406,12 @@ export default function WhistleCameraPage() {
             <div className="grid md:grid-cols-1 gap-6 max-w-md mx-auto">
               <Link
                 href={`${localePrefix(locale)}/whistle-camera/support`}
-                className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 border-2 border-amber-600/30 flex items-center gap-4 group ${locale === 'he' ? 'flex-row-reverse' : ''}`}
+                className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 border-2 border-amber-600/30 flex items-center gap-4 group"
               >
                 <div className="bg-amber-600/30 p-3 rounded-lg border border-amber-500/50">
                   <Mail className="w-6 h-6 text-amber-400" />
                 </div>
-                <div className={`flex-grow ${locale === 'he' ? 'text-right' : 'text-left'}`}>
+                <div className="flex-grow text-start">
                   <h3 className="text-xl font-semibold text-white mb-1">{t('links.support.title')}</h3>
                   <p className="text-gray-300 text-sm">{t('links.support.email')}</p>
                 </div>
@@ -430,7 +430,7 @@ export default function WhistleCameraPage() {
             </div>
             <p className="text-gray-400 mb-2">{t('footer.copyright')}</p>
             <p className="text-sm text-gray-400">{t('footer.tagline')}</p>
-            <div className="flex justify-center gap-4 mt-4 text-sm">
+            <div className="flex flex-wrap justify-center gap-4 mt-4 text-sm">
               <Link href={`${localePrefix(locale)}/whistle-camera/support`} className="text-gray-400 hover:text-amber-400">
                 {tCommon('support')}
               </Link>

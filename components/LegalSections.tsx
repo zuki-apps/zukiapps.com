@@ -76,7 +76,7 @@ export default function LegalSections({
         const contactPhone = optionalMessage(`${contactSectionKey}.phone`);
         const contactAddress = optionalMessage(`${contactSectionKey}.address`);
         return (
-        <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-emerald-600">
+        <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-emerald-600">
           <h3 className={`text-2xl font-bold mb-4 ${headingClassName}`}>{t(`${contactSectionKey}.title`)}</h3>
           <p className="text-gray-700 mb-4">{t(`${contactSectionKey}.content`)}</p>
           {contactContent2 && (

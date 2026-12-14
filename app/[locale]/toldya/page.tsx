@@ -32,7 +32,7 @@ export default function ToldyaPage() {
             href={localePath(locale)}
             className="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 font-medium transition-colors"
           >
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
             {t('back')}
           </Link>
           <Link href={localePath(locale)} className="flex items-center">
@@ -64,7 +64,7 @@ export default function ToldyaPage() {
             <p className="text-gray-400 mb-8 leading-relaxed">{t('hero.description')}</p>
             <PromoMascotStill slug="toldya" alt={t('hero.title')} />
 
-            <div className="card-twilight text-left mb-8">
+            <div className="card-twilight text-start mb-8">
               <h2 className="text-2xl font-extrabold text-white mb-3 text-center">{t('pilot.title')}</h2>
               <p className="text-gray-300 text-center leading-relaxed mb-4">{t('pilot.message')}</p>
               <p className="text-sm text-emerald-300/90 text-center font-semibold mb-6">{t('pilot.inviteNote')}</p>

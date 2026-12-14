@@ -148,14 +148,12 @@ export default function CookieConsent() {
           {t('body')}
         </p>
         <div
-          className={`flex flex-wrap items-center justify-between gap-2 ${
-            isRtl ? 'flex-row-reverse' : ''
-          }`}
+          className="flex flex-wrap items-center justify-between gap-2"
         >
           <h2 id="cookie-consent-title" className="text-sm font-semibold text-white">
             {t('title')}
           </h2>
-          <div className={`flex flex-wrap gap-2 ${isRtl ? 'flex-row-reverse' : ''}`}>
+          <div className="flex flex-wrap gap-2">
             <button
               type="button"
               onClick={accept}

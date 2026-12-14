@@ -213,7 +213,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                   </p>
                 </section>
 
-                <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-orange-600 mt-8">
+                <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-orange-600 mt-8">
                   <h2 className="text-2xl font-bold text-orange-600 mb-4">
                     {t('section8.title')}
                   </h2>

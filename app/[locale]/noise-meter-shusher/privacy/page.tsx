@@ -116,7 +116,7 @@ export default async function NoiseMeterShusherPrivacyPage({
                   <p className="text-gray-700 leading-relaxed">{t('section5.content')}</p>
                 </section>
 
-                <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-violet-600 mt-8">
+                <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-violet-600 mt-8">
                   <h3 className="text-2xl font-bold text-violet-600 mb-4">{t('section8.title')}</h3>
                   <p className="text-gray-700 mb-4">{t('section8.content')}</p>
                   <p className="text-gray-700 mb-2">

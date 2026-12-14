@@ -63,7 +63,7 @@ export default async function FootballTriviaPrivacyPage({ params }: { params: Pr
                     <p className="text-gray-700 leading-relaxed">{t(`section${n}.content`)}</p>
                   </section>
                 ))}
-                <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-blue-700 mt-8">
+                <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-blue-700 mt-8">
                   <h2 className="text-2xl font-bold text-blue-700 mb-4">{t('section8.title')}</h2>
                   <p className="text-gray-700 mb-4">{t('section8.content')}</p>
                   <p className="text-gray-700 mb-2"><strong>{tCommon('email')}:</strong> <a href={`mailto:${t('section8.email')}`} className="text-blue-700 hover:underline">{t('section8.email')}</a></p>

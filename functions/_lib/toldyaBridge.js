@@ -2,6 +2,8 @@
  * ToldYa! deep-link bridge (arena / join / rooms).
  * Opens toldya://open<path> or Android intent:// fallback.
  */
+import { BRIDGE_SECURITY_HEADERS } from './securityHeaders.js';
+
 const ANDROID_PACKAGE = 'com.zuki.apps.toldya';
 const HOST = 'zukiapps.com';
 const IOS_STORE = 'https://apps.apple.com/app/id6756342206';
@@ -93,6 +95,7 @@ export function toldyaBridgeResponse(context, opts) {
   return new Response(toldyaBridgeHtml(opts), {
     status: 200,
     headers: {
+      ...BRIDGE_SECURITY_HEADERS,
       'content-type': 'text/html; charset=utf-8',
       'cache-control': 'public, max-age=0, must-revalidate',
       'x-robots-tag': 'noindex, follow',

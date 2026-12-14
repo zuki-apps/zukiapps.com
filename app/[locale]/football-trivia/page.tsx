@@ -33,7 +33,7 @@ export default function FootballTriviaPage() {
             href={localePath(locale)}
             className="inline-flex items-center gap-2 text-sky-300 hover:text-slate-200 font-medium transition-colors"
           >
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
             {t('back')}
           </Link>
           <Link href={localePath(locale)} className="flex items-center">
@@ -75,7 +75,7 @@ export default function FootballTriviaPage() {
                 ))}
               </div>
             )}
-            <div className="flex justify-center gap-4 text-sm">
+            <div className="flex flex-wrap justify-center gap-4 text-sm">
               <Link href={`${localePrefix(locale)}/football-trivia/privacy`} className="text-sky-300 hover:text-slate-200 underline transition-colors">
                 {tCommon('privacyPolicy')}
               </Link>
@@ -150,7 +150,7 @@ export default function FootballTriviaPage() {
             </div>
             <p className="text-gray-400 mb-2">{t('footer.copyright')}</p>
             <p className="text-sm text-gray-400">{t('footer.tagline')}</p>
-            <div className="flex justify-center gap-4 mt-4 text-sm">
+            <div className="flex flex-wrap justify-center gap-4 mt-4 text-sm">
               <Link href={`${localePrefix(locale)}/football-trivia/support`} className="text-gray-400 hover:text-sky-300 transition-colors">{tCommon('support')}</Link>
               <span className="text-gray-400">|</span>
               <Link href={`${localePrefix(locale)}/football-trivia/privacy`} className="text-gray-400 hover:text-sky-300 transition-colors">{tCommon('privacyPolicy')}</Link>

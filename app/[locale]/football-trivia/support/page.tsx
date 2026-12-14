@@ -68,7 +68,7 @@ export default async function FootballTriviaSupportPage({ params }: { params: Pr
             <div className={locale === 'he' || locale === 'ar' ? 'text-right' : 'text-left'}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
               <p className="text-gray-400 mb-8">{t('subtitle')}</p>
-              <section className="bg-white rounded-lg p-6 mb-8 border-l-4 border-blue-700">
+              <section className="bg-white rounded-lg p-6 mb-8 border-s-4 border-blue-700">
                 <div className="flex items-start gap-4">
                   <Mail className="w-6 h-6 text-blue-700 flex-shrink-0 mt-1" />
                   <div>
@@ -120,7 +120,7 @@ export default async function FootballTriviaSupportPage({ params }: { params: Pr
                   ))}
                 </div>
               </section>
-              <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-blue-700 mt-8">
+              <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-blue-700 mt-8">
                 <div className="flex items-start gap-3">
                   <Mail className="w-6 h-6 text-blue-700 flex-shrink-0 mt-1" />
                   <div>

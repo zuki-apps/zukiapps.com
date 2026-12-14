@@ -54,6 +54,9 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Unit tests with coverage
+        run: npm run test:unit
+
       - name: Verify i18n legal keys
         run: npm run verify:i18n
 
@@ -84,6 +87,11 @@ jobs:
 
       - name: Static export smoke (all sitemap routes)
         run: npm run smoke:static
+
+      - name: Browser tests (overflow, RTL, memory, security)
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
 
       - name: Routing summary
         if: success()

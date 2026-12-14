@@ -6,6 +6,7 @@ import { useTranslations } from 'next-intl';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { Globe, ChevronDown } from 'lucide-react';
+import { dismissLanguageSuggestion } from '@/lib/languageSuggestion';
 import { routing } from '@/routing';
 
 const languageNames: Record<string, string> = {
@@ -136,6 +137,7 @@ export default function LanguageSwitcher() {
                   prefetch={false}
                   onClick={(e) => {
                     e.stopPropagation();
+                    dismissLanguageSuggestion();
                     setIsOpen(false);
                   }}
                   className={`flex items-center gap-3 px-4 py-2 text-sm transition-colors cursor-pointer ${

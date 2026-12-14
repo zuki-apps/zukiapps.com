@@ -133,6 +133,8 @@ function contentType(filePath) {
     '.json': 'application/json',
     '.js': 'application/javascript',
     '.css': 'text/css',
+    '.svg': 'image/svg+xml',
+    '.woff2': 'font/woff2',
     '.webp': 'image/webp',
     '.png': 'image/png',
     '.ico': 'image/x-icon',
@@ -141,6 +143,8 @@ function contentType(filePath) {
 }
 
 function resolveFile(root, pathname) {
+  const asset = join(root, pathname);
+  if (extname(pathname) && existsSync(asset) && statSync(asset).isFile()) return asset;
   let rel = resolveExportRel(pathname);
   if (rel !== 'index.html' && !existsSync(join(root, rel))) {
     const alt = pathname.replace(/^\/+/, '');
@@ -149,7 +153,7 @@ function resolveFile(root, pathname) {
   return join(root, rel);
 }
 
-export function startStaticServer(outDir, port = 0) {
+export function startStaticServer(outDir, port = 0, headers = {}) {
   const server = createServer((req, res) => {
     const pathname = decodeURIComponent(new URL(req.url ?? '/', 'http://127.0.0.1').pathname);
     const filePath = resolveFile(outDir, pathname);
@@ -158,7 +162,7 @@ export function startStaticServer(outDir, port = 0) {
       res.end();
       return;
     }
-    res.writeHead(200, { 'Content-Type': contentType(filePath) });
+    res.writeHead(200, { ...headers, 'Content-Type': contentType(filePath) });
     res.end(readFileSync(filePath));
   });
 

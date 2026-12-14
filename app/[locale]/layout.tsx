@@ -5,6 +5,7 @@ import { routing } from '@/routing';
 import LocaleHtmlSync from '@/components/LocaleHtmlSync';
 import CookieConsent from '@/components/CookieConsent';
 import SkipToContent from '@/components/SkipToContent';
+import LanguageSuggestion from '@/components/LanguageSuggestion';
 import SiteLegalStrip from '@/components/SiteLegalStrip';
 import AccessibilityFab from '@/components/AccessibilityFab';
 import { pickSharedClientMessages } from '@/lib/loadAppMessages';
@@ -251,6 +252,7 @@ export default async function LocaleLayout({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraphLd) }}
       />
+      <LanguageSuggestion />
       <main id="main-content" tabIndex={-1} className="outline-none">
         {children}
       </main>

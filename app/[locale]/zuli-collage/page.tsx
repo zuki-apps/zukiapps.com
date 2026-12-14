@@ -58,7 +58,7 @@ export default function ZuliCollagePage() {
             href={localePath(locale)}
             className="inline-flex items-center gap-2 text-rose-400 hover:text-rose-300 font-medium transition-colors"
           >
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
             {t('back')}
           </Link>
           <Link href={localePath(locale)} className="flex items-center">
@@ -95,7 +95,7 @@ export default function ZuliCollagePage() {
             </p>
             <p className={`text-lg text-gray-400 mb-4 max-w-3xl ${rtl ? 'mr-0 ml-auto' : 'mx-auto'}`}>{t('hero.description')}</p>
             <p className={`text-sm text-rose-300/90 mb-8 max-w-3xl ${rtl ? 'mr-0 ml-auto' : 'mx-auto'}`}>{t('hero.socialProof')}</p>
-            <div className={`flex gap-4 text-sm flex-wrap mb-6 ${rtl ? 'justify-end' : 'justify-center'}`}>
+            <div className={`flex gap-4 text-sm flex-wrap mb-6 ${rtl ? 'justify-start' : 'justify-center'}`}>
               <Link href={`${localePrefix(locale)}/zuli-collage/privacy`} className="text-rose-400 hover:text-rose-300 underline">
                 {tCommon('privacyPolicy')}
               </Link>
@@ -270,7 +270,7 @@ export default function ZuliCollagePage() {
             <div className="grid md:grid-cols-2 gap-6">
               <Link
                 href={`${localePrefix(locale)}/zuli-collage/support`}
-                className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-rose-500/50 transition-all flex items-center gap-4 group border-2 border-rose-600/30 backdrop-blur-sm bg-opacity-90 ${locale === 'he' || locale === 'ar' ? 'flex-row-reverse' : ''}`}
+                className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-rose-500/50 transition-all flex items-center gap-4 group border-2 border-rose-600/30 backdrop-blur-sm bg-opacity-90"
               >
                 <div className="bg-rose-600/30 p-3 rounded-lg group-hover:bg-rose-600/50 border border-rose-500/50 transition-colors">
                   <Mail className="w-6 h-6 text-rose-400" />
@@ -286,7 +286,7 @@ export default function ZuliCollagePage() {
                   href={t('download.googlePlayUrl')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-rose-500/50 transition-all flex items-center gap-4 group border-2 border-rose-600/30 backdrop-blur-sm bg-opacity-90 ${locale === 'he' || locale === 'ar' ? 'flex-row-reverse' : ''}`}
+                  className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-rose-500/50 transition-all flex items-center gap-4 group border-2 border-rose-600/30 backdrop-blur-sm bg-opacity-90"
                 >
                   <div className="bg-green-600/30 p-3 rounded-lg group-hover:bg-green-600/50 border border-green-500/50 transition-colors">
                     <Download className="w-6 h-6 text-green-400" />

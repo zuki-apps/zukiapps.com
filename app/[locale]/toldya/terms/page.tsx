@@ -105,7 +105,7 @@ export default async function ToldyaTermsPage({
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
               <p className="text-gray-400 mb-6">{t('lastUpdated')}</p>
 
-              <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-6 rounded">
+              <div className="bg-yellow-50 border-s-4 border-yellow-400 p-4 mb-6 rounded">
                 <p className="text-gray-700 font-semibold">{t('intro')}</p>
               </div>
 

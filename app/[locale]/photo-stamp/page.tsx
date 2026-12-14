@@ -31,7 +31,7 @@ export default function PhotoStampPage() {
           href={localePath(locale)}
           className="inline-flex items-center gap-2 text-teal-400 hover:text-teal-300 font-medium transition-colors"
         >
-          <ArrowLeft className="w-5 h-5" />
+          <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
           {t('back')}
         </Link>
         <Link href={localePath(locale)} className="flex items-center">

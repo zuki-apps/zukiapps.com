@@ -2,6 +2,8 @@
  * Minimal ZuList invite bridge (no ASSETS dependency).
  * Opens zulist://invite?id=… then shows store fallbacks.
  */
+import { BRIDGE_SECURITY_HEADERS } from './securityHeaders.js';
+
 function escapeHtml(value) {
   return String(value ?? '')
     .replace(/&/g, '&amp;')
@@ -72,6 +74,7 @@ export function inviteResponse(context) {
   return new Response(inviteHtml(id, listName), {
     status: 200,
     headers: {
+      ...BRIDGE_SECURITY_HEADERS,
       'content-type': 'text/html; charset=utf-8',
       'cache-control': 'public, max-age=0, must-revalidate',
       'x-robots-tag': 'noindex, follow',

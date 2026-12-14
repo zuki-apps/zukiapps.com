@@ -51,7 +51,7 @@ export default function TermsOfServicePage() {
             </p>
 
             {/* Intro */}
-            <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-8 rounded">
+            <div className="bg-yellow-50 border-s-4 border-yellow-400 p-4 mb-8 rounded">
               <p className="text-gray-700 font-semibold">
                 {t('intro')}
               </p>
@@ -478,7 +478,7 @@ export default function TermsOfServicePage() {
               </section>
 
               {/* Section 19 */}
-              <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-blue-600 mt-8">
+              <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-blue-600 mt-8">
                 <h2 className="text-2xl font-bold text-blue-600 mb-4">
                   {t('section19.title')}
                 </h2>

@@ -82,7 +82,7 @@ export default async function QuestivoDeleteAccountPage({
               <p className="text-gray-700 mb-8 leading-relaxed">{t('intro')}</p>
 
               <div className="bg-yellow-50 border-2 border-yellow-400 rounded-lg p-6 mb-8">
-                <div className={`flex items-start gap-3 ${rtl ? 'flex-row-reverse' : ''}`}>
+                <div className="flex items-start gap-3">
                   <AlertTriangle className="w-6 h-6 text-yellow-600 flex-shrink-0 mt-1" aria-hidden />
                   <div>
                     <strong className="text-yellow-800 block mb-2">{t('warning.title')}</strong>
@@ -141,7 +141,7 @@ export default async function QuestivoDeleteAccountPage({
                 <p className="text-gray-700 leading-relaxed">{t('retention.content')}</p>
               </section>
 
-              <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-violet-600">
+              <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-violet-600">
                 <h2 className="text-2xl font-bold text-violet-700 mb-4">{t('contact.title')}</h2>
                 <p className="text-gray-700 mb-4">{t('contact.content')}</p>
                 <p className="text-gray-700 mb-4">

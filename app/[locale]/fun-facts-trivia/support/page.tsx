@@ -99,7 +99,7 @@ export default async function FunFactsTriviaSupportPage({
                 <p className="mt-2 text-gray-700">{t('product.description')}</p>
               </Link>
 
-              <section className="bg-white rounded-lg p-6 mb-8 border-l-4 border-amber-600">
+              <section className="bg-white rounded-lg p-6 mb-8 border-s-4 border-amber-600">
                 <div className="flex items-start gap-4">
                   <Mail className="w-6 h-6 text-amber-600 flex-shrink-0 mt-1" />
                   <div>
@@ -167,7 +167,7 @@ export default async function FunFactsTriviaSupportPage({
                 </div>
               </section>
 
-              <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-amber-600 mt-8">
+              <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-amber-600 mt-8">
                 <div className="flex items-start gap-3">
                   <MessageCircle className="w-6 h-6 text-amber-600 flex-shrink-0 mt-1" />
                   <div>

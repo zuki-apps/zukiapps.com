@@ -18,9 +18,7 @@ export default async function SiteLegalStrip({ locale }: { locale: string }) {
       className="relative z-20 border-t border-indigo-500/25 bg-indigo-950/90 px-4 py-3 text-center text-sm"
     >
       <ul
-        className={`flex flex-wrap items-center justify-center gap-x-3 gap-y-2 ${
-          isRtl ? 'flex-row-reverse' : ''
-        }`}
+        className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2"
       >
         <li>
           <Link href={`${localePrefix(locale)}/about`} prefetch={false} className={linkClass}>

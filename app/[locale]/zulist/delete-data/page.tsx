@@ -46,7 +46,7 @@ export default function DeleteDataPage() {
               {t('title')}
             </h1>
 
-            <div className="bg-blue-50 rounded-lg p-6 mb-8 border-r-4 border-blue-600">
+            <div className="bg-blue-50 rounded-lg p-6 mb-8 border-s-4 border-blue-600">
               <p className="font-semibold text-gray-900 mb-2">{t('intro.title')}</p>
               <p className="text-gray-700">{t('intro.content')}</p>
             </div>
@@ -74,7 +74,7 @@ export default function DeleteDataPage() {
                     <li>{t('types.profilePhotos.keptItem3')}</li>
                   </ul>
                 </div>
-                <div className="bg-white rounded-lg p-4 border-r-3 border-blue-600">
+                <div className="bg-white rounded-lg p-4 border-s-4 border-blue-600">
                   <p className="font-semibold text-gray-900 mb-2">{t('types.profilePhotos.howTo')}</p>
                   <ol className={`space-y-2 text-gray-700 ${locale === 'he' || locale === 'ar' ? 'list-decimal list-inside' : 'list-decimal list-inside'}`}>
                     <li>{t('types.profilePhotos.step1')}</li>
@@ -106,7 +106,7 @@ export default function DeleteDataPage() {
                     <li>{t('types.shoppingLists.keptItem3')}</li>
                   </ul>
                 </div>
-                <div className="bg-white rounded-lg p-4 border-r-3 border-blue-600">
+                <div className="bg-white rounded-lg p-4 border-s-4 border-blue-600">
                   <p className="font-semibold text-gray-900 mb-2">{t('types.shoppingLists.howTo')}</p>
                   <ol className={`space-y-2 text-gray-700 ${locale === 'he' || locale === 'ar' ? 'list-decimal list-inside' : 'list-decimal list-inside'}`}>
                     <li>{t('types.shoppingLists.step1')}</li>
@@ -138,7 +138,7 @@ export default function DeleteDataPage() {
                     <li>{t('types.items.keptItem3')}</li>
                   </ul>
                 </div>
-                <div className="bg-white rounded-lg p-4 border-r-3 border-blue-600">
+                <div className="bg-white rounded-lg p-4 border-s-4 border-blue-600">
                   <p className="font-semibold text-gray-900 mb-2">{t('types.items.howTo')}</p>
                   <ol className={`space-y-2 text-gray-700 ${locale === 'he' || locale === 'ar' ? 'list-decimal list-inside' : 'list-decimal list-inside'}`}>
                     <li>{t('types.items.step1')}</li>
@@ -169,7 +169,7 @@ export default function DeleteDataPage() {
                     <li>{t('types.images.keptItem3')}</li>
                   </ul>
                 </div>
-                <div className="bg-white rounded-lg p-4 border-r-3 border-blue-600">
+                <div className="bg-white rounded-lg p-4 border-s-4 border-blue-600">
                   <p className="font-semibold text-gray-900 mb-2">{t('types.images.howTo')}</p>
                   <ol className={`space-y-2 text-gray-700 ${locale === 'he' || locale === 'ar' ? 'list-decimal list-inside' : 'list-decimal list-inside'}`}>
                     <li>{t('types.images.step1')}</li>

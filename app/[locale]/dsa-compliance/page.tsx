@@ -211,7 +211,7 @@ export default async function DSACompliancePage({
                   </p>
                 </section>
 
-                <section className="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded">
+                <section className="bg-yellow-50 border-s-4 border-yellow-400 p-4 rounded">
                   <p className="text-gray-700 text-sm mb-2">
                     <strong>{locale === 'he' || locale === 'ar' ? 'אפליקציות:' : 'Applications:'}</strong>
                   </p>

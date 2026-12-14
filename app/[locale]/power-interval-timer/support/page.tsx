@@ -99,7 +99,7 @@ export default async function SupportPage({
             </p>
 
             {/* Contact Section */}
-            <section className="bg-white rounded-lg p-6 mb-8 border-l-4 border-orange-600">
+            <section className="bg-white rounded-lg p-6 mb-8 border-s-4 border-orange-600">
               <div className="flex items-start gap-4">
                 <Mail className="w-6 h-6 text-orange-600 flex-shrink-0 mt-1" />
                 <div>
@@ -186,7 +186,7 @@ export default async function SupportPage({
             </section>
 
             {/* Additional Help */}
-            <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-orange-600 mt-8">
+            <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-orange-600 mt-8">
               <div className="flex items-start gap-3">
                 <MessageCircle className="w-6 h-6 text-orange-600 flex-shrink-0 mt-1" />
                 <div>

@@ -55,6 +55,11 @@ interface AppData {
   monsters?: string[];
 }
 
+/** Right-to-left containers scroll from 0 into negative values. */
+function scrollOffset(container: HTMLElement, distance: number): number {
+  return getComputedStyle(container).direction === 'rtl' ? -distance : distance;
+}
+
 export default function AppsCarousel() {
   const t = useTranslations('home');
   const tCommon = useTranslations('common');
@@ -417,7 +422,7 @@ export default function AppsCarousel() {
     const randomIndex = Math.floor(Math.random() * apps.length);
     setCurrentIndex(randomIndex);
     const w = containerRef.current.clientWidth;
-    carouselRef.current.scrollTo({ left: w * randomIndex, behavior: 'auto' });
+    carouselRef.current.scrollTo({ left: scrollOffset(carouselRef.current, w * randomIndex), behavior: 'auto' });
   }, [apps.length]);
 
   const scrollToIndex = useCallback((index: number) => {
@@ -426,7 +431,7 @@ export default function AppsCarousel() {
     programmaticTargetRef.current = index;
     const width = containerRef.current.clientWidth;
     carouselRef.current.scrollTo({
-      left: width * index,
+      left: scrollOffset(carouselRef.current, width * index),
       behavior: 'smooth',
     });
     setTimeout(() => {
@@ -509,7 +514,7 @@ export default function AppsCarousel() {
     if (!container || !containerWrapper) return;
 
     const handleScroll = () => {
-      const scrollLeft = container.scrollLeft;
+      const scrollLeft = Math.abs(container.scrollLeft);
       const slideWidth = containerWrapper.clientWidth;
       const newIndex = Math.round(scrollLeft / slideWidth);
 

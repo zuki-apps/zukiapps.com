@@ -106,7 +106,7 @@ export default function DreambitLegacyPage() {
             href={localePath(locale)}
             className="inline-flex items-center gap-2 text-amber-300/90 hover:text-amber-200 font-semibold transition-colors"
           >
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
             {t('nav.backHome')}
           </Link>
           <Link href={localePath(locale)} className="flex items-center">
@@ -247,7 +247,7 @@ export default function DreambitLegacyPage() {
                       })()}
                     </div>
                   </div>
-                  <div className="flex-1 min-w-0 text-left">
+                  <div className="flex-1 min-w-0 text-start">
                     <h3 className="text-xl font-extrabold text-white mb-2">{t(`apps.${key}.title`)}</h3>
                     <p className="text-slate-300 leading-relaxed">{t(`apps.${key}.description`)}</p>
                   </div>

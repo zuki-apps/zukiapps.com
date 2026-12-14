@@ -66,9 +66,9 @@ export default async function SitePrivacyPage({
           <div className="mb-6 flex items-center justify-between gap-4">
             <Link
               href={localePath(locale)}
-              className={`inline-flex items-center gap-2 text-indigo-300 hover:text-indigo-200 font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 ${isRtl ? 'flex-row-reverse' : ''}`}
+              className="inline-flex items-center gap-2 text-indigo-300 hover:text-indigo-200 font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
             >
-              <ArrowLeft className="w-5 h-5" aria-hidden />
+              <ArrowLeft className="w-5 h-5 rtl:rotate-180" aria-hidden />
               {tHome('backToHome')}
             </Link>
             <LanguageSwitcher />

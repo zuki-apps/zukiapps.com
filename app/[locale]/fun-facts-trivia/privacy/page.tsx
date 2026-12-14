@@ -98,7 +98,7 @@ export default async function FunFactsTriviaPrivacyPage({
                   </section>
                 ))}
 
-                <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-amber-600 mt-8">
+                <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-amber-600 mt-8">
                   <h2 className="text-2xl font-bold text-amber-700 mb-4">{t('section7.title')}</h2>
                   <p className="text-gray-700 mb-4">{t('section7.content')}</p>
                   <p className="text-gray-700 mb-2">

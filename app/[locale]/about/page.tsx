@@ -86,9 +86,9 @@ export default async function AboutPage({
           <div className="mb-6 flex items-center justify-between gap-4">
             <Link
               href={localePath(locale)}
-              className={`inline-flex items-center gap-2 text-indigo-300 hover:text-indigo-200 font-medium transition-colors ${isRtl ? 'flex-row-reverse' : ''}`}
+              className="inline-flex items-center gap-2 text-indigo-300 hover:text-indigo-200 font-medium transition-colors"
             >
-              <ArrowLeft className="w-5 h-5" />
+              <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
               {tHome('backToHome')}
             </Link>
             <LanguageSwitcher />
@@ -102,7 +102,7 @@ export default async function AboutPage({
             <p className="text-gray-300 mb-10 leading-relaxed">{t('p3')}</p>
 
             <section className="card-twilight mb-8" aria-labelledby="about-story-heading">
-              <div className={`flex items-center gap-3 mb-6 ${isRtl ? 'flex-row-reverse' : ''}`}>
+              <div className="flex items-center gap-3 mb-6">
                 <Code className="w-8 h-8 text-blue-400 shrink-0" aria-hidden="true" />
                 <h2 id="about-story-heading" className="text-3xl font-extrabold text-white">
                   {tHome('story.title')}
@@ -178,10 +178,10 @@ export default async function AboutPage({
 
             <h2 className="text-2xl font-semibold text-indigo-200 mb-3">{t('contactTitle')}</h2>
             <p className="text-gray-300 mb-2">{t('contactBody')}</p>
-            <div className={`flex flex-col gap-2 mb-2 ${isRtl ? 'items-end' : 'items-start'}`}>
+            <div className="flex flex-col gap-2 mb-2 items-start">
               <a
                 href={`mailto:${t('email')}`}
-                className={`inline-flex items-center gap-2 text-indigo-300 hover:underline ${isRtl ? 'flex-row-reverse' : ''}`}
+                className="inline-flex items-center gap-2 text-indigo-300 hover:underline"
               >
                 <Mail className="w-4 h-4" aria-hidden="true" />
                 {t('email')}
@@ -190,7 +190,7 @@ export default async function AboutPage({
                 <a
                   key={phone.e164}
                   href={`tel:${phone.e164}`}
-                  className={`inline-flex items-center gap-2 text-indigo-300 hover:underline ${isRtl ? 'flex-row-reverse' : ''}`}
+                  className="inline-flex items-center gap-2 text-indigo-300 hover:underline"
                 >
                   <Phone className="w-4 h-4" aria-hidden="true" />
                   <span dir="ltr">{phone.display}</span>

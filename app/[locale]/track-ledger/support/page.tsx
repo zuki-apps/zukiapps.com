@@ -90,7 +90,7 @@ export default async function TrackLedgerSupportPage({
               <h2 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h2>
               <p className="text-gray-400 mb-8">{t('subtitle')}</p>
 
-              <section className="bg-white rounded-lg p-6 mb-8 border-l-4 border-cyan-600">
+              <section className="bg-white rounded-lg p-6 mb-8 border-s-4 border-cyan-600">
                 <div className="flex items-start gap-4">
                   <Mail className="w-6 h-6 text-cyan-600 flex-shrink-0 mt-1" />
                   <div>
@@ -158,7 +158,7 @@ export default async function TrackLedgerSupportPage({
                 </div>
               </section>
 
-              <section className="bg-gray-100 p-6 rounded-lg border-l-4 border-cyan-600 mt-8">
+              <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-cyan-600 mt-8">
                 <div className="flex items-start gap-3">
                   <MessageCircle className="w-6 h-6 text-cyan-600 flex-shrink-0 mt-1" />
                   <div>

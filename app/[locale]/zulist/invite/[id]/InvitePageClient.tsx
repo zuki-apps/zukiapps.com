@@ -13,6 +13,7 @@ function InviteContent() {
   const [listName, setListName] = useState<string>(searchParams.get('listName') || 'רשימה');
 
   useEffect(() => {
+    const timers: number[] = [];
     // Try to open the app immediately
     const openApp = () => {
       const appUrl = `zulist://invite?id=${invitationId}`;
@@ -30,21 +31,18 @@ function InviteContent() {
         iframe.style.display = 'none';
         iframe.src = appUrl;
         document.body.appendChild(iframe);
-        setTimeout(() => {
-          document.body.removeChild(iframe);
-        }, 2000);
+        timers.push(window.setTimeout(() => iframe.remove(), 2000));
       } catch (e) {
         console.log('Method 2 failed:', e);
       }
 
       // If app doesn't open within 3 seconds, show fallback
-      setTimeout(() => {
-        setLoading(false);
-      }, 3000);
+      timers.push(window.setTimeout(() => setLoading(false), 3000));
     };
 
     // Auto-try to open app when page loads
-    setTimeout(openApp, 1000);
+    timers.push(window.setTimeout(openApp, 1000));
+    return () => timers.forEach((id) => window.clearTimeout(id));
   }, [invitationId]);
 
   const handleOpenApp = () => {

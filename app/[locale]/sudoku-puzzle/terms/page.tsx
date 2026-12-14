@@ -85,7 +85,7 @@ export default async function SudokuPuzzleTermsPage({
                 {t('lastUpdated')}
               </p>
 
-              <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-8 rounded">
+              <div className="bg-yellow-50 border-s-4 border-yellow-400 p-4 mb-8 rounded">
                 <p className="text-gray-700 font-semibold">
                   {t('intro')}
                 </p>

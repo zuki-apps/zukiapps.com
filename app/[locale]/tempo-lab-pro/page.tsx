@@ -32,7 +32,7 @@ export default function TempoLabProPage() {
             href={localePath(locale)}
             className="inline-flex items-center gap-2 text-violet-400 hover:text-violet-300 font-medium transition-colors"
           >
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
             {t('back')}
           </Link>
           <Link href={localePath(locale)} className="flex items-center">
@@ -69,7 +69,7 @@ export default function TempoLabProPage() {
             <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">
               {t('hero.description')}
             </p>
-            <div className="flex justify-center gap-4 text-sm">
+            <div className="flex flex-wrap justify-center gap-4 text-sm">
               <Link
                 href={`${localePrefix(locale)}/tempo-lab-pro/privacy`}
                 className="text-violet-400 hover:text-violet-300 underline transition-colors"
@@ -202,12 +202,12 @@ export default function TempoLabProPage() {
             <div className="grid md:grid-cols-2 gap-6">
               <Link
                 href={`${localePrefix(locale)}/tempo-lab-pro/support`}
-                className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-violet-500/50 transition-all flex items-center gap-4 group border-2 border-violet-600/30 backdrop-blur-sm bg-opacity-90 ${locale === 'he' ? 'flex-row-reverse' : ''}`}
+                className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-violet-500/50 transition-all flex items-center gap-4 group border-2 border-violet-600/30 backdrop-blur-sm bg-opacity-90"
               >
                 <div className="bg-violet-600/30 p-3 rounded-lg group-hover:bg-violet-600/50 border border-violet-500/50 transition-colors">
                   <Mail className="w-6 h-6 text-violet-400" />
                 </div>
-                <div className={`flex-grow ${locale === 'he' ? 'text-right' : 'text-left'}`}>
+                <div className="flex-grow text-start">
                   <h3 className="text-xl font-semibold text-white mb-1">
                     {t('links.support.title')}
                   </h3>
@@ -231,7 +231,7 @@ export default function TempoLabProPage() {
             <p className="text-sm text-gray-400">
               {t('footer.tagline')}
             </p>
-            <div className="flex justify-center gap-4 mt-4 text-sm">
+            <div className="flex flex-wrap justify-center gap-4 mt-4 text-sm">
               <Link
                 href={`${localePrefix(locale)}/tempo-lab-pro/support`}
                 className="text-gray-400 hover:text-violet-400 transition-colors"

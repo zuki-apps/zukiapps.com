@@ -2,6 +2,8 @@
  * Questivo join bridge for App Links / Universal Links.
  * Opens questivo://join?code=… with Play Store fallback.
  */
+import { BRIDGE_SECURITY_HEADERS } from './securityHeaders.js';
+
 const ANDROID_PACKAGE = 'com.zuki.apps.questivo';
 const HOST = 'zukiapps.com';
 const PLAY_STORE =
@@ -128,6 +130,7 @@ export function joinResponse(context) {
   return new Response(joinHtml(code), {
     status: 200,
     headers: {
+      ...BRIDGE_SECURITY_HEADERS,
       'content-type': 'text/html; charset=utf-8',
       'cache-control': 'public, max-age=0, must-revalidate',
       'x-robots-tag': 'noindex, follow',

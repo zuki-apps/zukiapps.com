@@ -33,7 +33,7 @@ export default function NoiseMeterShusherPage() {
             href={localePath(locale)}
             className="inline-flex items-center gap-2 text-violet-400 hover:text-violet-300 font-medium transition-colors"
           >
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
             {t('back')}
           </Link>
           <Link href={localePath(locale)} className="flex items-center">
@@ -184,7 +184,7 @@ export default function NoiseMeterShusherPage() {
             <div className="grid md:grid-cols-1 gap-6 max-w-xl mx-auto">
               <Link
                 href={`${localePrefix(locale)}/noise-meter-shusher/support`}
-                className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-violet-500/50 transition-all flex items-center gap-4 group border-2 border-violet-600/30 backdrop-blur-sm bg-opacity-90 ${locale === 'he' || locale === 'ar' ? 'flex-row-reverse' : ''}`}
+                className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-violet-500/50 transition-all flex items-center gap-4 group border-2 border-violet-600/30 backdrop-blur-sm bg-opacity-90"
               >
                 <div className="bg-violet-600/30 p-3 rounded-lg group-hover:bg-violet-600/50 border border-violet-500/50 transition-colors">
                   <Mail className="w-6 h-6 text-violet-400" />

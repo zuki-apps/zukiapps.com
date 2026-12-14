@@ -1,0 +1,141 @@
+import assert from 'node:assert/strict';
+import { afterEach, describe, it } from 'node:test';
+import { LIMITED_LOCALE_APPS, getPathLocales } from '@/lib/appLocales';
+import { deepMergeMessages } from '@/lib/deepMergeMessages';
+import { buildCanonical, buildLanguageAlternates, openGraphLocale } from '@/lib/hreflang';
+import { dismissLanguageSuggestion, languageSuggestionDismissed } from '@/lib/languageSuggestion';
+import { localePath, localePrefix } from '@/lib/localePath';
+import { classifyOutboundHref, installOutboundClickTracking } from '@/lib/outboundAnalytics';
+import { readAnalyticsConsent, writeAnalyticsConsent } from '@/lib/analyticsConsent';
+import { routing } from '@/routing';
+
+const all = routing.locales;
+
+describe('appLocales', () => {
+  it('gives every locale to apps that are not limited', () => {
+    assert.deepEqual(getPathLocales('/ztl-guard/privacy', all), all);
+    assert.deepEqual(getPathLocales('', all), all);
+  });
+  it('limits every page of a limited app', () => {
+    for (const [app, locales] of Object.entries(LIMITED_LOCALE_APPS)) {
+      for (const page of [app, `${app}/privacy`]) {
+        assert.deepEqual([...getPathLocales(page, all)].sort(), [...locales].sort(), page);
+      }
+      assert.ok(locales.includes('en'), `${app} must keep English`);
+    }
+  });
+  it('does not match apps by partial name', () => {
+    assert.deepEqual(getPathLocales('/roamguard-two', all), all);
+  });
+});
+
+describe('deepMergeMessages', () => {
+  it('keeps English where the translation is missing or blank', () => {
+    const merged = deepMergeMessages({ a: 'A', b: { c: 'C', d: 'D' } }, { a: ' ', b: { c: 'X', d: null } });
+    assert.deepEqual(merged, { a: 'A', b: { c: 'X', d: 'D' } });
+  });
+  it('replaces whole lists and keeps extra keys', () => {
+    assert.deepEqual(deepMergeMessages({ l: [1, 2] }, { l: [3], n: 1 }), { l: [3], n: 1 });
+  });
+  it('handles missing sides', () => {
+    assert.equal(deepMergeMessages('x', undefined), 'x');
+    assert.equal(deepMergeMessages(undefined, 'y'), 'y');
+    assert.equal(deepMergeMessages(null, ''), '');
+  });
+});
+
+describe('locale URLs', () => {
+  it('leaves English unprefixed', () => {
+    assert.equal(localePrefix('en'), '');
+    assert.equal(localePath('en'), '/');
+    assert.equal(localePath('he'), '/he');
+  });
+  it('builds canonicals, and points untranslated pages at English', () => {
+    assert.equal(buildCanonical('en', ''), 'https://zukiapps.com');
+    assert.equal(buildCanonical('he', 'ztl-guard'), 'https://zukiapps.com/he/ztl-guard');
+    assert.equal(buildCanonical('he', '/roamguard'), 'https://zukiapps.com/roamguard');
+  });
+  it('lists only real translations in hreflang', () => {
+    assert.deepEqual(Object.keys(buildLanguageAlternates('/roamguard')).sort(), ['en', 'x-default']);
+    const full = buildLanguageAlternates('ztl-guard');
+    assert.equal(Object.keys(full).length, all.length + 1);
+    assert.equal(full.ar, 'https://zukiapps.com/ar/ztl-guard');
+    assert.equal(full['x-default'], full.en);
+  });
+  it('maps Open Graph locales', () => {
+    assert.equal(openGraphLocale('pt'), 'pt_BR');
+    assert.equal(openGraphLocale('xx'), 'xx');
+  });
+});
+
+describe('classifyOutboundHref', () => {
+  const cases = {
+    'https://apps.apple.com/app/id1': 'store_click',
+    'https://play.google.com/store/apps/details?id=x': 'store_click',
+    'https://wa.me/123': 'whatsapp_click',
+    'tel:+1': 'phone_click',
+    'mailto:a@b.c': null,
+    '#faq': null,
+    '': null,
+    'https://example.com': null,
+  };
+  for (const [href, want] of Object.entries(cases)) {
+    it(`${href || '(empty)'} → ${want}`, () => assert.equal(classifyOutboundHref(href), want));
+  }
+});
+
+describe('browser storage helpers', () => {
+  afterEach(() => {
+    delete globalThis.localStorage;
+    delete globalThis.document;
+    delete globalThis.window;
+  });
+  function fakeBrowser(store = new Map()) {
+    const set = (name, value) => Object.defineProperty(globalThis, name, { value, configurable: true, writable: true });
+    set('localStorage', { getItem: (k) => store.get(k) ?? null, setItem: (k, v) => store.set(k, v) });
+    const listeners = new Set();
+    set('document', {
+      cookie: '',
+      addEventListener: (_, fn) => listeners.add(fn),
+      removeEventListener: (_, fn) => listeners.delete(fn),
+    });
+    set('window', { location: { hostname: 'zukiapps.com', protocol: 'https:' }, localStorage: globalThis.localStorage });
+    return { store, listeners };
+  }
+
+  it('remembers that the language bar was dismissed', () => {
+    fakeBrowser();
+    assert.equal(languageSuggestionDismissed(), false);
+    dismissLanguageSuggestion();
+    assert.equal(languageSuggestionDismissed(), true);
+  });
+  it('survives blocked storage', () => {
+    Object.defineProperty(globalThis, 'localStorage', {
+      configurable: true,
+      get() {
+        throw new Error('blocked');
+      },
+    });
+    assert.doesNotThrow(dismissLanguageSuggestion);
+    assert.equal(languageSuggestionDismissed(), false);
+  });
+  it('writes the consent cookie as Secure and SameSite', () => {
+    fakeBrowser();
+    assert.equal(readAnalyticsConsent(), null);
+    writeAnalyticsConsent('rejected');
+    assert.match(document.cookie, /=rejected;.*SameSite=Lax; Secure; Domain=\.zukiapps\.com/);
+    assert.equal(readAnalyticsConsent(), 'rejected');
+  });
+  it('ignores a tampered consent value', () => {
+    const { store } = fakeBrowser();
+    store.set('zuki-analytics-consent', '<script>');
+    assert.equal(readAnalyticsConsent(), null);
+  });
+  it('removes its click listener on cleanup', () => {
+    const { listeners } = fakeBrowser();
+    const stop = installOutboundClickTracking();
+    assert.equal(listeners.size, 1);
+    stop();
+    assert.equal(listeners.size, 0);
+  });
+});

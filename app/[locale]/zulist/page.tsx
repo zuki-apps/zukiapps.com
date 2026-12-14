@@ -34,7 +34,7 @@ export default function ZuListPage() {
           href={localePath(locale)}
           className="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 font-medium transition-colors"
         >
-          <ArrowLeft className="w-5 h-5" />
+          <ArrowLeft className="w-5 h-5 rtl:rotate-180" />
           {t('back')}
         </Link>
         <Link href={localePath(locale)} className="flex items-center">
@@ -72,7 +72,7 @@ export default function ZuListPage() {
           <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">
             {t('hero.description')}
           </p>
-          <div className="flex justify-center gap-4 text-sm">
+          <div className="flex flex-wrap justify-center gap-4 text-sm">
             <Link
               href={`${localePrefix(locale)}/zulist/privacy`}
               className="text-blue-400 hover:text-blue-300 underline transition-colors"
@@ -331,7 +331,7 @@ export default function ZuListPage() {
               {t('premium.description')}
             </p>
             
-            <div className={`grid md:grid-cols-2 gap-6 mb-8 ${locale === 'he' ? 'text-right' : 'text-left'}`}>
+            <div className="grid md:grid-cols-2 gap-6 mb-8 text-start">
               <div className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl p-6 border-2 border-blue-600/30">
                 <h3 className="text-xl font-bold mb-4 text-white">{t('premium.free.title')}</h3>
                 <ul className="space-y-2 text-gray-300">
@@ -360,7 +360,7 @@ export default function ZuListPage() {
             </div>
 
             {/* Rewarded Ads */}
-            <div className={`bg-yellow-900/30 border border-yellow-500/30 rounded-xl p-6 mt-6 ${locale === 'he' ? 'text-right' : 'text-left'}`}>
+            <div className="bg-yellow-900/30 border border-yellow-500/30 rounded-xl p-6 mt-6 text-start">
               <div className="flex items-center justify-center gap-2 mb-3">
                 <Video className="w-6 h-6 text-yellow-400" />
                 <h3 className="text-xl font-bold text-white">{t('premium.rewarded.title')}</h3>
@@ -509,12 +509,12 @@ export default function ZuListPage() {
           <div className="grid md:grid-cols-2 gap-6">
             <Link
               href={`${localePrefix(locale)}/zulist/support`}
-              className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-blue-500/50 transition-all flex items-center gap-4 group border-2 border-blue-600/30 backdrop-blur-sm bg-opacity-90 ${locale === 'he' ? 'flex-row-reverse' : ''}`}
+              className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-blue-500/50 transition-all flex items-center gap-4 group border-2 border-blue-600/30 backdrop-blur-sm bg-opacity-90"
             >
               <div className="bg-blue-600/30 p-3 rounded-lg group-hover:bg-blue-600/50 border border-blue-500/50 transition-colors">
                 <Mail className="w-6 h-6 text-blue-400" />
               </div>
-              <div className={`flex-grow ${locale === 'he' ? 'text-right' : 'text-left'}`}>
+              <div className="flex-grow text-start">
                 <h3 className="text-xl font-semibold text-white mb-1">
                   {t('links.support.title')}
                 </h3>
@@ -528,12 +528,12 @@ export default function ZuListPage() {
               href="https://zulist.app"
               target="_blank"
               rel="noopener noreferrer"
-              className={`bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-green-500/50 transition-all flex items-center gap-4 group border-2 border-green-600/30 backdrop-blur-sm bg-opacity-90 ${locale === 'he' ? 'flex-row-reverse' : ''}`}
+              className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-green-500/50 transition-all flex items-center gap-4 group border-2 border-green-600/30 backdrop-blur-sm bg-opacity-90"
             >
               <div className="bg-green-600/30 p-3 rounded-lg group-hover:bg-green-600/50 border border-green-500/50 transition-colors">
                 <Globe className="w-6 h-6 text-green-400" />
               </div>
-              <div className={`flex-grow ${locale === 'he' ? 'text-right' : 'text-left'}`}>
+              <div className="flex-grow text-start">
                 <h3 className="text-xl font-semibold text-white mb-1">
                   {t('links.website.title')}
                 </h3>
@@ -560,7 +560,7 @@ export default function ZuListPage() {
           <p className="text-xs text-gray-400 mt-2">
             {t('footer.bundle')}
           </p>
-            <div className="flex justify-center gap-4 mt-4 text-sm">
+            <div className="flex flex-wrap justify-center gap-4 mt-4 text-sm">
               <Link
                 href={`${localePrefix(locale)}/zulist/support`}
                 className="text-gray-400 hover:text-blue-400 transition-colors"

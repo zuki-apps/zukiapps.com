@@ -60,6 +60,23 @@
     scroll-behavior: smooth;
   }
 
+  /* Long words and emails must not push the page wider than a small phone. */
+  h1, h2, h3, h4, p, li, a[href^='mailto:'] {
+    overflow-wrap: anywhere;
+  }
+
+  /* The card already shows a mail icon; on phones the address needs the room. */
+  @media (max-width: 26rem) {
+    main p + a[href^='mailto:'] > svg {
+      display: none;
+    }
+  }
+
+  h1, h2, h3 {
+    hyphens: auto;
+    hyphenate-limit-chars: 12 5 5;
+  }
+
   /* Keyboard focus — visible ring for interactive controls */
   a:focus-visible,
   button:focus-visible,
