@@ -11,7 +11,7 @@ import { appShortName } from '@/lib/appShortName';
 
 const STEPS = ['step1', 'step2', 'step3', 'step4', 'step5'] as const;
 const DELETED = ['deleted1', 'deleted2', 'deleted3'] as const;
-const KEPT = ['kept1', 'kept2', 'kept3', 'kept4'] as const;
+const KEPT = ['kept1', 'kept2', 'kept3', 'kept4', 'kept5'] as const;
 
 export async function generateMetadata({
   params,

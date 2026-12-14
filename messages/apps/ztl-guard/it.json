@@ -1,58 +1,235 @@
 {
   "ztlGuard": {
+    "back": "Torna alla home",
+    "hero": {
+      "badge": "Gratis su App Store e Google Play",
+      "title": "ZTLGuard — Avvisi ZTL in Italia",
+      "productName": "ZTLGuard — Avvisi ZTL in Italia",
+      "subtitle": "Avvisi per le zone a traffico limitato",
+      "description": "Avvisi per le ZTL (zone a traffico limitato) italiane. Esplora le zone delle città sulla mappa e misura la distanza dai confini direttamente sul dispositivo. La posizione è usata solo sul dispositivo: non viene memorizzata né inviata.",
+      "socialProof": "Posizione sul dispositivo · Mappa con zone dimostrative · Premium facoltativo · Gratis su iPhone e Android",
+      "structuredDataDescription": "ZTLGuard è un’app di Zuki Apps per iPhone e Android con avvisi sulle ZTL italiane. Mostra le zone a traffico limitato e misura la distanza sul dispositivo. La posizione non viene inviata. Gratis su App Store e Google Play. Pacchetto com.zuki.apps.ztlguard.",
+      "seoTitle": "ZTLGuard — Avvisi ZTL in Italia | Zuki Apps",
+      "metaDescription": "ZTLGuard: app con avvisi ZTL (zone a traffico limitato) e mappa delle zone in Italia. La posizione resta sul telefono. Gratis su iPhone e Android."
+    },
+    "pageNav": {
+      "features": "Funzioni",
+      "howTo": "Come si usa",
+      "faq": "FAQ",
+      "download": "Scarica"
+    },
     "features": {
+      "title": "Scopri quando sei vicino a una ZTL",
+      "play": {
+        "title": "Zone delle città",
+        "description": "Apri una città, guarda le zone a traffico limitato sulla mappa e controlla la distanza dalla tua posizione.",
+        "items": [
+          "Mappa in stile scuro",
+          "Le zone si consultano anche senza GPS",
+          "Distanza dai confini calcolata sul dispositivo"
+        ]
+      },
+      "create": {
+        "title": "Posizione sul dispositivo",
+        "description": "La posizione è usata solo sul dispositivo per misurare la distanza dai confini delle zone. Non viene memorizzata né inviata.",
+        "items": [
+          "Permesso richiesto dopo l’introduzione",
+          "Città consultabili senza GPS",
+          "Nessun account obbligatorio"
+        ]
+      },
       "host": {
         "description": "Premium è un abbonamento mensile facoltativo (ztlguard_premium). Il prezzo lo mostra lo store.",
         "items": [
           "ID prodotto: ztlguard_premium",
           "Ripristino nella schermata Premium",
           "Supporto: zuki.apps.dev@gmail.com"
-        ]
+        ],
+        "title": "Gratis e Premium"
       }
     },
-    "faq": {
+    "screenshots": {
+      "title": "ZTLGuard in azione",
+      "subtitle": "Esplora le zone delle città, controlla le distanze e guida informato.",
       "items": [
         {
-          "question": "What is ZTLGuard?",
-          "answer": "An Italy ZTL (limited-traffic zone) alert app for iOS and Android. Package: com.zuki.apps.ztlguard."
+          "id": "ss-driving",
+          "title": "Modalità guida",
+          "description": "Lo stato in grande formato ti aiuta a tenere gli occhi sulla strada mentre ti avvicini a una zona limitata.",
+          "image": "/images/ztl-guard/01-driving.png",
+          "alt": "Modalità guida di ZTLGuard con lo stato della zona",
+          "category": "features"
         },
         {
-          "question": "Does it upload my location?",
-          "answer": "No. Position is used only on-device to measure distance to zone boundaries. It is not stored or uploaded."
+          "id": "ss-map",
+          "title": "Mappa della città",
+          "description": "Esplora i poligoni ZTL su una mappa scura. Il GPS non serve per consultarla.",
+          "image": "/images/ztl-guard/02-map.png",
+          "alt": "Mappa di ZTLGuard con le zone ZTL evidenziate",
+          "category": "features"
         },
         {
-          "question": "Do I need GPS?",
-          "answer": "No. You can browse cities and zones without GPS. Location is optional for distance alerts."
+          "id": "ss-cities",
+          "title": "Elenco delle città",
+          "description": "Scegli tra le città italiane con dati disponibili sulle zone.",
+          "image": "/images/ztl-guard/03-cities.png",
+          "alt": "Schermata di ZTLGuard per la scelta della città",
+          "category": "features"
         },
         {
-          "question": "Is the zone data official live municipal data?",
+          "id": "ss-privacy",
+          "title": "Privacy in sintesi",
+          "description": "Riepilogo del permesso di posizione: solo sul dispositivo, senza invio né memorizzazione.",
+          "image": "/images/ztl-guard/04-privacy.png",
+          "alt": "Schermata privacy di ZTLGuard sulla posizione usata solo sul dispositivo",
+          "category": "features"
+        },
+        {
+          "id": "ss-premium",
+          "title": "Funzioni Premium",
+          "description": "Sblocca tutte le città, gli avvisi vocali e un preavviso più lungo con ztlguard_premium.",
+          "image": "/images/ztl-guard/05-premium.png",
+          "alt": "Schermata di ZTLGuard per passare a Premium",
+          "category": "features"
+        }
+      ]
+    },
+    "faq": {
+      "title": "Domande frequenti",
+      "subtitle": "Zone ZTL in Italia, posizione e Premium.",
+      "viewAllSupport": "Vedi assistenza e FAQ complete",
+      "items": [
+        {
+          "question": "Che cos’è ZTLGuard?",
+          "answer": "Un’app per iPhone e Android con avvisi sulle ZTL (zone a traffico limitato) italiane. Gratis su App Store e Google Play. Pacchetto: com.zuki.apps.ztlguard."
+        },
+        {
+          "question": "L’app invia la mia posizione?",
+          "answer": "No. La posizione è usata solo sul dispositivo per misurare la distanza dai confini delle zone. Non viene memorizzata né inviata."
+        },
+        {
+          "question": "Serve il GPS?",
+          "answer": "No. Puoi consultare città e zone senza GPS. La posizione è facoltativa e serve per gli avvisi sulla distanza."
+        },
+        {
+          "question": "I dati delle zone sono dati comunali ufficiali in tempo reale?",
           "answer": "ZTLGuard non rappresenta un ente pubblico e non è affiliata al governo italiano o ad alcun comune. I poligoni pubblicati sono adattati da open data comunali: Firenze, Bologna, Bergamo, Pavia, Genova, Lecce, Trento e Torino (CC BY 4.0) e Napoli (IODL 2.0). Orari ed esenzioni non si ricavano dai poligoni. Milano, Roma, Verona, Venezia e Pisa sono etichettati Dimostrazione e non sono verità municipale. Fonti: https://opendata.comune.fi.it/ · https://opendata.comune.bologna.it/explore/dataset/zona-a-traffico-limitato/ · https://www.dati.lombardia.it/Mobilit-e-trasporti/Comune-Bergamo-Zone-a-Traffico-Limitato-ZTL-/tkwz-spd9 · https://www.dati.lombardia.it/Mobilit-e-trasporti/MappaZTL_Pavia_WGS84/axvu-yx4b · https://dati.comune.genova.it/dataset/zone-a-traffico-limitato · https://dati.comune.lecce.it/ · https://www.comune.trento.it/ · https://trasparenza.comune.napoli.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/46176 · https://www.comune.torino.it/ — file: http://geoportale.comune.torino.it/geodati/zip/ztl_geo.zip"
         },
         {
-          "question": "Does this stop me from getting a fine?",
-          "answer": "No. ZTLGuard is an informational navigation aid. It does not grant permission or confirm a fine. Local signs and the comune always win."
+          "question": "L’app mi evita le multe?",
+          "answer": "No. ZTLGuard è un aiuto informativo alla navigazione. Non concede permessi e non conferma una multa. Prevalgono sempre i segnali sul posto e le regole del comune."
         },
         {
-          "question": "What is free vs Premium?",
+          "question": "Che differenza c’è tra la versione gratuita e Premium?",
           "answer": "Gratis: mappa, Roma e Firenze, avvisi in primo piano fino a 500 m e pubblicità fuori dalla guida. Premium è un abbonamento mensile facoltativo (ztlguard_premium): tutte le città, voce, dati offline, preavviso 1–2 km, schermo sempre acceso, avvisi in background dove il telefono lo consente, senza pubblicità. L’avviso in sé non è a pagamento. Il prezzo lo mostra lo store."
         },
         {
-          "question": "Why isn't my city available?",
-          "answer": "Zone data depends on official municipal open-data feeds. Some cities are missing licensed GeoJSON. Demo data is labelled in-app."
+          "question": "Perché la mia città non è disponibile?",
+          "answer": "I dati delle zone dipendono dagli open data ufficiali dei comuni. Per alcune città mancano dati GeoJSON con licenza. I dati dimostrativi sono indicati nell’app."
         },
         {
-          "question": "Can I report a wrong zone while driving?",
-          "answer": "No. Driving Mode blocks reports to prevent distraction. Submit a zone report after you stop."
+          "question": "Posso segnalare una zona errata mentre guido?",
+          "answer": "No. La Modalità guida blocca le segnalazioni per evitare distrazioni. Invia la segnalazione dopo esserti fermato."
         },
         {
-          "question": "How do I restore Premium?",
+          "question": "Come ripristino Premium?",
           "answer": "Premium è un abbonamento mensile (ztlguard_premium). Il ripristino è nella schermata Premium. La disdetta si fa nelle impostazioni abbonamenti di App Store o Google Play."
         },
         {
-          "question": "How do I get support?",
-          "answer": "Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/ztl-guard/support."
+          "question": "Come ricevo assistenza?",
+          "answer": "Scrivi a zuki.apps.dev@gmail.com o visita https://zukiapps.com/it/ztl-guard/support."
         }
       ]
+    },
+    "status": {
+      "title": "Disponibilità",
+      "description": "ZTLGuard è gratis su App Store e Google Play.",
+      "version": "Versione",
+      "status": "Piattaforma",
+      "versionValue": "0.9.0",
+      "statusValue": "App Store (iPhone) · Google Play (Android)"
+    },
+    "download": {
+      "title": "Scarica ZTLGuard — Avvisi ZTL in Italia",
+      "description": "Avvisi ZTL in Italia. Gratis su App Store e Google Play.",
+      "appIconAlt": "Icona dell’app ZTLGuard — Avvisi ZTL in Italia",
+      "appStoreAlt": "Scarica su App Store",
+      "googlePlayAlt": "Disponibile su Google Play"
+    },
+    "footer": {
+      "copyright": "© 2026 ZTLGuard — Avvisi ZTL in Italia — Tutti i diritti riservati",
+      "tagline": "Parte di Zuki Apps · di Zuki.Apps"
+    },
+    "privacy": {
+      "title": "Informativa sulla privacy",
+      "metaDescription": "Informativa sulla privacy di ZTLGuard — avvisi ZTL in Italia.",
+      "lastUpdated": "Ultimo aggiornamento: 14 dicembre 2026",
+      "intro": "La presente Informativa spiega come Zuki Apps tratta le informazioni quando usi ZTLGuard e le relative pagine su zukiapps.com/ztl-guard.",
+      "section1": {
+        "title": "1. Chi siamo",
+        "content": "Il titolare del trattamento è Zuki Apps. I contatti sono alla fine di questa Informativa.",
+        "content2": "L’Informativa si applica all’app ZTLGuard e alle pagine legali che pubblichiamo per il prodotto."
+      },
+      "section2": {
+        "title": "2. Informazioni raccolte",
+        "content": "Puoi usare ZTLGuard senza accedere. La distanza dai confini delle zone è misurata sul dispositivo e la tua posizione GPS non ci viene inviata. L’app tratta le seguenti informazioni:",
+        "items": [
+          "Posizione: usata sul dispositivo mentre l’app è aperta, dopo il tuo permesso (facoltativa). Non viene memorizzata né inviata",
+          "ID ospite: un identificativo casuale creato da Firebase Authentication quando usi l’app senza accedere. Non contiene nome né email",
+          "Dati dell’account, se scegli di accedere con Google o Apple: ID utente, nome, indirizzo email e immagine del profilo forniti da Google o Apple",
+          "Profilo e impostazioni salvati con l’account, compresi i punti ottenuti con le segnalazioni",
+          "Segnalazioni sulle zone che invii: la zona, il tipo di problema e l’eventuale testo che scrivi. Le coordinate GPS non sono allegate",
+          "Eventi di utilizzo, per esempio quali funzioni vengono aperte. Non contengono coordinate. Gli eventi inviati al nostro server possono riportare il tuo ID account o ID ospite",
+          "Registri degli arresti anomali e dati sulle prestazioni, come i tempi di avvio e caricamento, con dettagli su dispositivo e versione dell’app",
+          "Identificativo pubblicitario, se non hai Premium e lo consenti",
+          "Registrazioni degli acquisti Premium, gestite da Apple o Google. Non riceviamo i dati della tua carta",
+          "Messaggi che invii all’assistenza",
+          "Dati di città e zone e stato Premium, salvati sul dispositivo"
+        ]
+      },
+      "section3": {
+        "title": "3. Come usiamo le informazioni",
+        "content": "Usiamo le informazioni per:",
+        "items": [
+          "Mostrare sul dispositivo le ZTL vicine e le distanze",
+          "Fornire l’accesso, il profilo e lo stato delle tue segnalazioni",
+          "Esaminare le segnalazioni e correggere i dati delle zone",
+          "Risolvere gli arresti anomali, misurare le prestazioni e migliorare ZTLGuard",
+          "Mostrare annunci agli utenti senza Premium",
+          "Rispondere alle richieste di assistenza",
+          "Convalidare gli acquisti in-app"
+        ],
+        "content2": "Non vendiamo le tue informazioni personali."
+      },
+      "section4": {
+        "title": "4. Pubblicità e tracciamento",
+        "content": "Gli utenti senza Premium vedono annunci di Google AdMob. AdMob può usare l’identificativo pubblicitario del dispositivo, anche a fini di tracciamento. Su iPhone l’app chiede prima il permesso di tracciamento. Nel SEE e nel Regno Unito un modulo di consenso di Google compare prima degli annunci e puoi cambiare la scelta nelle Impostazioni, alla voce «Scelte sulla privacy degli annunci».",
+        "content2": "Gli annunci non compaiono nella Modalità guida. La tua posizione GPS non è usata per gli annunci. Puoi negare il permesso di posizione e consultare comunque città e zone."
+      },
+      "section5": {
+        "title": "5. Conservazione",
+        "content": "I dati delle zone e le impostazioni sul dispositivo restano finché non disinstalli l’app. La posizione non è conservata dopo la fine della sessione. I dati dell’account sono conservati finché non elimini l’account.",
+        "content2": "Dopo l’eliminazione di un account, le sue segnalazioni e i suoi eventi di utilizzo possono essere conservati senza il tuo ID account. Google, Apple e gli altri fornitori conservano i dati secondo le proprie informative."
+      },
+      "section6": {
+        "title": "6. Servizi di terzi",
+        "content": "Usiamo Google Firebase (accesso, database, analisi, segnalazione degli arresti anomali e prestazioni), Google AdMob (annunci), l’accesso con Google e Apple e i sistemi di pagamento di App Store e Google Play. Le immagini della mappa provengono da Esri (ArcGIS). Per inviarle, Esri riceve il tuo indirizzo IP e l’area della mappa che stai guardando. Ogni fornitore tratta i dati secondo la propria informativa.",
+        "content2": "Non vendiamo le tue informazioni personali. Non inviamo il tuo tracciato GPS."
+      },
+      "section7": {
+        "title": "7. I tuoi diritti e i minori",
+        "content": "In base alla legge applicabile puoi avere il diritto di accedere ai tuoi dati, correggerli, eliminarli od opporti a determinati trattamenti. Per eliminare l’account ZTLGuard apri Impostazioni → Account → Elimina account nell’app, segui i passaggi su zukiapps.com/it/ztl-guard/delete-account oppure scrivi a zuki.apps.dev@gmail.com.",
+        "content2": "ZTLGuard è un’app di viaggio per il pubblico generale. Non è rivolta ai minori di 13 anni. Non sostituisce i segnali ufficiali né le regole locali."
+      },
+      "section8": {
+        "title": "8. Modifiche",
+        "content": "Possiamo aggiornare questa Informativa. Pubblicheremo la versione modificata con una nuova data di aggiornamento."
+      },
+      "deleteAccountLink": "Elimina account",
+      "sectionContact": {
+        "title": "Contatti",
+        "content": "Per domande su questa Informativa:"
+      }
     },
     "terms": {
       "title": "Condizioni di utilizzo",
@@ -111,6 +288,111 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       }
+    },
+    "support": {
+      "title": "Assistenza",
+      "subtitle": "Trova risposte su ZTLGuard — Avvisi ZTL in Italia.",
+      "metaTitle": "Assistenza — ZTLGuard — Avvisi ZTL in Italia | Zuki Apps",
+      "metaDescription": "FAQ di ZTLGuard: zone ZTL in Italia, posizione, Premium e ripristino dell’abbonamento.",
+      "contact": {
+        "title": "Contattaci",
+        "description": "Scrivici e ti risponderemo il prima possibile."
+      },
+      "quickLinks": {
+        "title": "Link rapidi",
+        "privacy": {
+          "title": "Informativa sulla privacy",
+          "description": "Come ZTLGuard tratta i tuoi dati"
+        },
+        "terms": {
+          "title": "Condizioni di utilizzo",
+          "description": "Condizioni per l’uso di ZTLGuard — Avvisi ZTL in Italia"
+        },
+        "deleteAccount": {
+          "title": "Elimina account",
+          "description": "Elimina il tuo account ZTLGuard e i dati associati"
+        }
+      },
+      "faq": {
+        "title": "Domande frequenti",
+        "q1": {
+          "question": "Si tratta di consulenza legale?",
+          "answer": "No. ZTLGuard è uno strumento informativo. Prevalgono sempre i segnali ufficiali e le regole locali."
+        },
+        "q2": {
+          "question": "La mia posizione viene inviata?",
+          "answer": "No. La distanza è misurata sul dispositivo."
+        },
+        "q3": {
+          "question": "Come ripristino Premium?",
+          "answer": "Premium è un abbonamento mensile (ztlguard_premium). Dopo una reinstallazione usa il ripristino nella schermata Premium. La disdetta si fa nelle impostazioni abbonamenti di App Store o Google Play."
+        },
+        "q4": {
+          "question": "Funziona senza GPS?",
+          "answer": "Sì. Puoi consultare città e zone senza attivare la posizione."
+        }
+      },
+      "additionalHelp": {
+        "title": "Serve altro aiuto?",
+        "description": "Se non hai trovato una risposta, scrivi a zuki.apps.dev@gmail.com. Di solito rispondiamo entro 24–48 ore."
+      }
+    },
+    "deleteAccount": {
+      "title": "Elimina il tuo account ZTLGuard",
+      "metaDescription": "Elimina il tuo account ZTLGuard nell’app o via email. Passaggi, dati eliminati, dati conservati e tempi di conservazione.",
+      "intro": "ZTLGuard di Zuki Apps permette di accedere con Google o Apple. Puoi eliminare l’account nell’app oppure chiedere a Zuki Apps di eliminarlo via email.",
+      "warningTitle": "L’operazione è irreversibile",
+      "warningBody": "Dopo l’eliminazione perdi l’accesso, il profilo, i punti e le impostazioni salvate. L’eliminazione dell’account non annulla un abbonamento Premium. Disdicilo nelle impostazioni abbonamenti di App Store o Google Play.",
+      "stepsTitle": "Come eliminare l’account",
+      "step1": "In ZTLGuard apri Impostazioni → Account → Elimina account. Se non vedi questa voce, aggiorna l’app o usa i passaggi via email qui sotto.",
+      "step2": "Conferma. Se hai effettuato l’accesso con Apple, Apple chiede di autorizzare ancora una volta.",
+      "step3": "Non puoi usare l’app? Scrivi a zuki.apps.dev@gmail.com dall’indirizzo Google o Apple usato in ZTLGuard, con l’oggetto: Delete ZTLGuard account.",
+      "step4": "Nell’email indica se hai effettuato l’accesso con Google o Apple. Rispondiamo per confermare, poi eliminiamo l’account e i dati elencati sotto.",
+      "step5": "Per rimuovere i dati salvati sul telefono, disinstalla ZTLGuard.",
+      "deletedTitle": "Dati eliminati",
+      "deletedIntro": "Quando elimini l’account nell’app, o entro 30 giorni da una richiesta email confermata, eliminiamo:",
+      "deleted1": "L’account di accesso a ZTLGuard (ID utente Firebase Auth e nome, email e immagine del profilo forniti da Google o Apple).",
+      "deleted2": "Il profilo, i punti e le impostazioni salvati con l’account.",
+      "deleted3": "Le eventuali foto salvate con le tue segnalazioni e il collegamento tra il tuo account e le segnalazioni.",
+      "keptTitle": "Dati conservati",
+      "keptIntro": "Non eliminiamo:",
+      "kept1": "Posizione. ZTLGuard non invia la tua posizione GPS né la cronologia degli spostamenti, quindi non esiste alcun dato di posizione da eliminare.",
+      "kept2": "Le registrazioni degli acquisti di ztlguard_premium conservate da Apple o Google. Rimborsi e ripristino seguono le regole dello store, non questa richiesta.",
+      "kept3": "Le segnalazioni sulle zone, senza il tuo ID account, così gli altri automobilisti conservano le correzioni. Il testo che hai scritto in una segnalazione resta con essa. Per farlo rimuovere, scrivici.",
+      "kept4": "I registri degli arresti anomali e gli eventi di utilizzo senza il tuo ID account.",
+      "kept5": "I dati delle zone e le fonti comunali. Non sono tuoi dati personali.",
+      "retentionTitle": "Tempi di conservazione",
+      "retentionBody": "I dati dell’account sono eliminati dai nostri sistemi attivi quando elimini l’account nell’app, o entro 30 giorni dalla conferma di una richiesta email. Le copie nei backup sono rimosse al ciclo di backup successivo e comunque entro 30 giorni dall’eliminazione dell’account. Non conserviamo l’account più a lungo, salvo che la legge richieda una registrazione specifica.",
+      "guestTitle": "Se non hai mai effettuato l’accesso",
+      "guestBody": "Senza accesso, ZTLGuard usa un ID ospite casuale che non contiene nome né email. Non c’è un account nominativo da eliminare. Disinstallando ZTLGuard rimuovi i dati salvati sul telefono.",
+      "contactTitle": "Contatta Zuki Apps",
+      "linkLabel": "Elimina account"
+    },
+    "howToUse": {
+      "title": "Come si usa",
+      "subtitle": "Consulta una città. Se vuoi, attiva la posizione per gli avvisi in tempo reale.",
+      "steps": [
+        {
+          "title": "Scegli una città",
+          "description": "Apri l’elenco e scegli la città in cui guiderai. I dati delle zone si caricano subito."
+        },
+        {
+          "title": "Guarda le zone sulla mappa",
+          "description": "Vedi le zone a traffico limitato sulla mappa scura. Puoi consultarla senza GPS."
+        },
+        {
+          "title": "Consenti la posizione (facoltativo)",
+          "description": "Concedi il permesso «Mentre usi l’app» per misurare sul dispositivo la distanza dai confini delle zone."
+        },
+        {
+          "title": "Avvia la Modalità guida",
+          "description": "Tocca Modalità guida per vedere lo stato in grande. Suoni e vibrazioni aumentano mentre ti avvicini."
+        },
+        {
+          "title": "Controlla i dettagli della zona",
+          "description": "Apri una zona per vedere fonte, aggiornamento e affidabilità. I dati dimostrativi sono chiaramente indicati."
+        }
+      ]
     }
   }
 }

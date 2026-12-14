@@ -1,0 +1,396 @@
+{
+  "ztlGuard": {
+    "back": "返回首页",
+    "hero": {
+      "badge": "App Store 与 Google Play 免费下载",
+      "title": "ZTLGuard — 意大利 ZTL 提醒",
+      "productName": "ZTLGuard — 意大利 ZTL 提醒",
+      "subtitle": "意大利 ZTL 提醒",
+      "description": "提醒您注意意大利的 ZTL（zona a traffico limitato，限制通行区）。在地图上查看各城市的区域，并直接在设备上测量到边界的距离。位置仅在设备上使用，不会保存或上传。",
+      "socialProof": "位置仅在设备上使用 · 含演示区域的地图 · Premium 可选 · iPhone 与 Android 免费",
+      "structuredDataDescription": "ZTLGuard 是 Zuki Apps 推出的 iPhone 与 Android 应用，用于提醒意大利的 ZTL。它显示限制通行区，并在设备上测量距离。位置不会上传。App Store 与 Google Play 免费下载。软件包 com.zuki.apps.ztlguard。",
+      "seoTitle": "ZTLGuard — 意大利 ZTL 提醒 | Zuki Apps",
+      "metaDescription": "ZTLGuard 通过地图和提醒，帮助您留意意大利的 ZTL（限制通行区）。位置信息只留在手机上。iPhone 与 Android 免费。"
+    },
+    "pageNav": {
+      "features": "功能",
+      "howTo": "使用方法",
+      "faq": "常见问题",
+      "download": "下载"
+    },
+    "features": {
+      "title": "及时知道附近有 ZTL",
+      "play": {
+        "title": "各城市区域",
+        "description": "打开一个城市，在地图上查看限制通行区，并了解与您所在位置的距离。",
+        "items": [
+          "深色地图界面",
+          "无需 GPS 即可浏览区域",
+          "在设备上计算到边界的距离"
+        ]
+      },
+      "create": {
+        "title": "设备端位置",
+        "description": "位置仅在设备上用于测量到区域边界的距离，不会保存或上传。",
+        "items": [
+          "介绍页面之后才请求权限",
+          "无需 GPS 即可浏览城市",
+          "无需账户"
+        ]
+      },
+      "host": {
+        "title": "免费版与 Premium",
+        "description": "Premium 是可选的月度订阅（ztlguard_premium）。价格以商店显示为准。",
+        "items": [
+          "产品 ID：ztlguard_premium",
+          "在 Premium 页面恢复订阅",
+          "支持：zuki.apps.dev@gmail.com"
+        ]
+      }
+    },
+    "screenshots": {
+      "title": "ZTLGuard 界面展示",
+      "subtitle": "查看区域、了解距离，心中有数地驾驶。",
+      "items": [
+        {
+          "id": "ss-driving",
+          "title": "驾驶模式",
+          "description": "大号状态显示，让您在接近限制区域时更容易将视线保持在道路上。",
+          "image": "/images/ztl-guard/01-driving.png",
+          "alt": "显示区域状态的 ZTLGuard 驾驶模式",
+          "category": "features"
+        },
+        {
+          "id": "ss-map",
+          "title": "城市地图",
+          "description": "在深色地图上查看 ZTL 范围。浏览无需 GPS。",
+          "image": "/images/ztl-guard/02-map.png",
+          "alt": "突出显示 ZTL 区域的 ZTLGuard 地图",
+          "category": "features"
+        },
+        {
+          "id": "ss-cities",
+          "title": "城市列表",
+          "description": "从已有区域数据的意大利城市中选择。",
+          "image": "/images/ztl-guard/03-cities.png",
+          "alt": "ZTLGuard 的城市选择页面",
+          "category": "features"
+        },
+        {
+          "id": "ss-privacy",
+          "title": "隐私一览",
+          "description": "位置权限摘要：仅在设备上使用，不上传也不保存。",
+          "image": "/images/ztl-guard/04-privacy.png",
+          "alt": "说明位置仅在设备上使用的 ZTLGuard 隐私页面",
+          "category": "features"
+        },
+        {
+          "id": "ss-premium",
+          "title": "Premium 功能",
+          "description": "通过 ztlguard_premium 解锁全部城市、语音提醒和更早的预警。",
+          "image": "/images/ztl-guard/05-premium.png",
+          "alt": "ZTLGuard 的 Premium 页面",
+          "category": "features"
+        }
+      ]
+    },
+    "faq": {
+      "title": "常见问题",
+      "subtitle": "关于意大利 ZTL、位置和 Premium。",
+      "viewAllSupport": "查看支持与全部问题",
+      "items": [
+        {
+          "question": "ZTLGuard 是什么？",
+          "answer": "一款提醒意大利 ZTL（限制通行区）的 iPhone 与 Android 应用。App Store 与 Google Play 免费下载。软件包：com.zuki.apps.ztlguard。"
+        },
+        {
+          "question": "应用会上传我的位置吗？",
+          "answer": "不会。位置仅在设备上用于测量到区域边界的距离，不会保存或上传。"
+        },
+        {
+          "question": "需要 GPS 吗？",
+          "answer": "不需要。没有 GPS 也可以浏览城市和区域。位置为可选项，用于距离提醒。"
+        },
+        {
+          "question": "区域数据是市政当局的官方实时数据吗？",
+          "answer": "ZTLGuard 不代表任何政府机构，与意大利政府或任何市政当局均无关联。已发布的区域范围改编自市政开放数据：佛罗伦萨、博洛尼亚、贝加莫、帕维亚、热那亚、莱切、特伦托和都灵（CC BY 4.0），以及那不勒斯（IODL 2.0）。限行时间并非由区域范围推断得出。米兰、罗马、维罗纳、威尼斯和比萨标注为“演示”，不是市政官方数据。来源： https://opendata.comune.fi.it/ · https://opendata.comune.bologna.it/explore/dataset/zona-a-traffico-limitato/ · https://www.dati.lombardia.it/Mobilit-e-trasporti/Comune-Bergamo-Zone-a-Traffico-Limitato-ZTL-/tkwz-spd9 · https://www.dati.lombardia.it/Mobilit-e-trasporti/MappaZTL_Pavia_WGS84/axvu-yx4b · https://dati.comune.genova.it/dataset/zone-a-traffico-limitato · https://dati.comune.lecce.it/ · https://www.comune.trento.it/ · https://trasparenza.comune.napoli.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/46176 · https://www.comune.torino.it/ — file: http://geoportale.comune.torino.it/geodati/zip/ztl_geo.zip"
+        },
+        {
+          "question": "它能让我免于罚款吗？",
+          "answer": "不能。ZTLGuard 是信息性的导航辅助工具，不授予通行许可，也不确认罚款。始终以现场标志和市政规定为准。"
+        },
+        {
+          "question": "免费版与 Premium 有什么区别？",
+          "answer": "免费版：地图、罗马和佛罗伦萨、应用打开时最远 500 米的提醒，以及非驾驶页面的广告。Premium 是可选的月度订阅（ztlguard_premium）：全部城市、语音提醒、离线数据、提前 1–2 公里预警、驾驶模式下屏幕常亮、手机允许时的后台提醒，并且没有广告。警告本身不收费。价格以商店显示为准。"
+        },
+        {
+          "question": "为什么没有我的城市？",
+          "answer": "区域数据依赖市政当局的官方开放数据。部分城市缺少获得许可的 GeoJSON 数据。演示数据会在应用内标明。"
+        },
+        {
+          "question": "驾驶时可以报告错误的区域吗？",
+          "answer": "不可以。驾驶模式会停用报告功能，以免分散注意力。请在停车后提交报告。"
+        },
+        {
+          "question": "如何恢复 Premium？",
+          "answer": "Premium 是月度订阅（ztlguard_premium）。请在 Premium 页面使用“恢复订阅”。可在 App Store 或 Google Play 的订阅设置中取消。"
+        },
+        {
+          "question": "如何获得支持？",
+          "answer": "请发送邮件至 zuki.apps.dev@gmail.com 或访问 https://zukiapps.com/zh/ztl-guard/support 。"
+        }
+      ]
+    },
+    "status": {
+      "title": "可用平台",
+      "description": "ZTLGuard 可在 App Store 与 Google Play 免费下载。",
+      "version": "版本",
+      "status": "平台",
+      "versionValue": "0.9.0",
+      "statusValue": "App Store（iPhone）· Google Play（Android）"
+    },
+    "download": {
+      "title": "下载 ZTLGuard — 意大利 ZTL 提醒",
+      "description": "意大利 ZTL 提醒。App Store 与 Google Play 免费下载。",
+      "appIconAlt": "ZTLGuard — 意大利 ZTL 提醒的应用图标",
+      "appStoreAlt": "在 App Store 下载",
+      "googlePlayAlt": "在 Google Play 下载"
+    },
+    "footer": {
+      "copyright": "© 2026 ZTLGuard — 意大利 ZTL 提醒 — 保留所有权利",
+      "tagline": "Zuki Apps 旗下应用 · 由 Zuki.Apps 制作"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "metaDescription": "ZTLGuard — 意大利 ZTL 提醒的隐私政策。",
+      "lastUpdated": "最后更新：2026年12月14日",
+      "intro": "本隐私政策说明您使用 ZTLGuard 以及 zukiapps.com/ztl-guard 的相关页面时，Zuki Apps 如何处理信息。",
+      "section1": {
+        "title": "1. 我们是谁",
+        "content": "数据控制者是 Zuki Apps。联系方式见本政策末尾。",
+        "content2": "本政策适用于 ZTLGuard 应用以及我们为该产品发布的法律页面。"
+      },
+      "section2": {
+        "title": "2. 我们收集的信息",
+        "content": "您无需登录即可使用 ZTLGuard。到区域边界的距离在您的设备上测量，您的 GPS 位置不会发送给我们。应用会处理以下信息：",
+        "items": [
+          "位置：经您许可后，在应用打开期间于设备上使用（可选）。不会保存或上传",
+          "访客 ID：您未登录使用应用时，由 Firebase Authentication 创建的随机标识符。不包含姓名或电子邮件",
+          "账户信息（如果您选择通过 Google 或 Apple 登录）：用户 ID，以及 Google 或 Apple 提供的姓名、电子邮件地址和头像",
+          "与您的账户一起保存的个人资料和设置，包括通过区域报告获得的积分",
+          "您提交的区域报告：区域、问题类型以及您填写的文字。不附带 GPS 坐标",
+          "使用事件，例如打开了哪些功能。不包含坐标。发送到我们自有服务器的事件可能带有您的账户 ID 或访客 ID",
+          "崩溃日志和性能数据，例如启动和加载时间，并包含设备和应用版本信息",
+          "广告标识符（如果您没有 Premium 且予以允许）",
+          "由 Apple 或 Google 处理的 Premium 购买记录。我们不会收到您的银行卡信息",
+          "您发送给支持团队的消息",
+          "保存在您设备上的城市与区域数据以及 Premium 状态"
+        ]
+      },
+      "section3": {
+        "title": "3. 我们如何使用信息",
+        "content": "我们使用信息是为了：",
+        "items": [
+          "在您的设备上显示附近的 ZTL 和距离",
+          "提供登录、个人资料以及区域报告的状态",
+          "审核区域报告并更正区域数据",
+          "修复崩溃、衡量性能并改进 ZTLGuard",
+          "向没有 Premium 的用户展示广告",
+          "回复支持请求",
+          "验证应用内购买"
+        ],
+        "content2": "我们不会出售您的个人信息。"
+      },
+      "section4": {
+        "title": "4. 广告与跟踪",
+        "content": "没有 Premium 的用户会看到 Google AdMob 的广告。AdMob 可能会使用您设备的广告标识符，包括用于跟踪。在 iPhone 上，应用会先请求跟踪权限。在欧洲经济区和英国，广告开始前会显示 Google 的同意表单。您可以在“设置”的“广告隐私选项”中更改选择。",
+        "content2": "驾驶模式下不显示广告。您的 GPS 位置不会用于广告。您可以拒绝位置权限，并仍可浏览城市和区域。"
+      },
+      "section5": {
+        "title": "5. 存储与保留",
+        "content": "区域数据和设置会保留在您的设备上，直到您卸载应用。会话结束后不会保留位置。账户数据会保留到您删除账户为止。",
+        "content2": "账户删除后，其区域报告和使用事件可能会在去除账户 ID 后保留。Google、Apple 和我们的其他服务提供商按照各自的政策保留数据。"
+      },
+      "section6": {
+        "title": "6. 第三方服务",
+        "content": "我们使用 Google Firebase（登录、数据库、分析、崩溃报告和性能）、Google AdMob（广告）、Google 与 Apple 登录，以及 App Store 与 Google Play 的结算服务。地图图像由 Esri（ArcGIS）提供。为了发送图像，Esri 会收到您的 IP 地址和您正在查看的地图区域。各服务提供商按照自己的隐私政策处理数据。",
+        "content2": "我们不会出售您的个人信息，也不会上传您的 GPS 轨迹。"
+      },
+      "section7": {
+        "title": "7. 您的权利与儿童",
+        "content": "根据适用法律，您可能有权访问、更正或删除您的数据，或反对某些处理。要删除您的 ZTLGuard 账户，请在应用中打开“设置”→“账户”→“删除账户”，按照 zukiapps.com/zh/ztl-guard/delete-account 上的步骤操作，或发送邮件至 zuki.apps.dev@gmail.com 。",
+        "content2": "ZTLGuard 是面向大众的旅行工具，不面向 13 岁以下儿童。它不能替代官方标志或当地规定。"
+      },
+      "section8": {
+        "title": "8. 变更",
+        "content": "我们可能会不时更新本政策。修订后的版本会连同新的更新日期一起发布。"
+      },
+      "deleteAccountLink": "删除账户",
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "有关本隐私政策的问题："
+      }
+    },
+    "terms": {
+      "title": "使用条款",
+      "metaDescription": "ZTLGuard — 意大利 ZTL 提醒的使用条款。",
+      "lastUpdated": "最后更新：2026年9月28日",
+      "intro": "使用 ZTLGuard 之前，请仔细阅读本使用条款。下载、安装或使用本应用，即表示您同意本条款和隐私政策。如果您不同意，请勿使用本应用。",
+      "section1": {
+        "title": "1. 接受条款",
+        "content": "本条款适用于您对 Zuki Apps 所运营的 ZTLGuard 的使用。如果您不同意，请勿使用本服务。",
+        "content2": "如果您代表某个组织使用本服务，即表示您声明自己有权使该组织受本条款约束。"
+      },
+      "section2": {
+        "title": "2. 服务说明",
+        "content": "ZTLGuard 是有关意大利部分城市限制通行区（zone a traffico limitato）的信息辅助工具。其内容包括：",
+        "items": [
+          "作为辅助绘制的地图。它不是完整的地籍图，也不是任何市政当局的官方测绘。",
+          "可选的位置信息，仅在设备上用于估算距离。位置读数不代表允许进入某一区域。",
+          "由 Apple 或 Google 销售并收费的可选 Premium 订阅。"
+        ]
+      },
+      "section3": {
+        "title": "3. 不得依赖；用户责任",
+        "content": "您不得将本服务视为最终决定、通行许可，或市政当局或其他公共机构的认定。出行前和出行途中，您必须查看道路标志，并遵守主管市政当局的规定和意大利《道路交通法》（Codice della strada）。避开限制通行区以及进入该区域的任何后果，均由您自行负责。",
+        "content2": "车辆行驶时，您不得操作本应用。除适用法律允许外，您不得对本服务进行逆向工程或滥用。"
+      },
+      "section4": {
+        "title": "4. 购买",
+        "content": "Premium 由 Apple 或 Google 处理，适用其条款和退款政策。",
+        "content2": "重新安装后，如适用，请使用恢复订阅功能。"
+      },
+      "section5": {
+        "title": "5. 可接受的使用",
+        "content": "您同意不会：",
+        "items": [
+          "将本服务用于非法目的",
+          "对应用进行逆向工程，法律允许的除外",
+          "干扰安全或购买功能"
+        ]
+      },
+      "section6": {
+        "title": "6. 免责声明",
+        "content": "ZTLGuard 不代表任何政府机构，与意大利政府或任何市政当局均无关联，也未获得其认可。本服务按“现状”和“可用”基础提供。在适用法律允许的范围内，Zuki Apps 不对准确性、完整性、及时性、适销性和特定用途适用性作出保证。区域信息可能缺失、不完整、过时或不正确。米兰、罗马、维罗纳、威尼斯和比萨以演示数据显示，不是市政记录。使用市政开放数据时，名称和几何形状可能经过改编。此类使用并不表示市政当局认可本服务。",
+        "content2": "本条款的任何内容均不排除或限制适用法律不允许排除或限制的责任，包括故意不当行为或重大过失的责任，也不影响消费者不可放弃的权利。"
+      },
+      "section7": {
+        "title": "7. 责任限制",
+        "content": "在适用法律允许的最大范围内，对于因依赖本服务、进入或避开某一区域，或因信息缺失、错误或过时而产生的罚款、行政处罚、拖车、费用、损失或其他损害，Zuki Apps 不承担责任。本条款不影响适用法律不允许限制的责任。"
+      },
+      "section8": {
+        "title": "8. 变更",
+        "content": "我们可能会修改本条款。生效日期之后继续使用即表示接受。"
+      },
+      "sectionContact": {
+        "title": "联系方式",
+        "content": "有关本条款的问题："
+      }
+    },
+    "support": {
+      "title": "支持与帮助",
+      "subtitle": "查找有关 ZTLGuard — 意大利 ZTL 提醒的解答。",
+      "metaTitle": "支持与帮助 — ZTLGuard — 意大利 ZTL 提醒 | Zuki Apps",
+      "metaDescription": "ZTLGuard 常见问题：意大利 ZTL、位置、Premium 和恢复订阅。",
+      "contact": {
+        "title": "联系我们",
+        "description": "请给我们发送邮件，我们会尽快回复。"
+      },
+      "quickLinks": {
+        "title": "快速链接",
+        "privacy": {
+          "title": "隐私政策",
+          "description": "ZTLGuard 如何处理您的数据"
+        },
+        "terms": {
+          "title": "使用条款",
+          "description": "ZTLGuard — 意大利 ZTL 提醒的使用条件"
+        },
+        "deleteAccount": {
+          "title": "删除账户",
+          "description": "删除您的 ZTLGuard 账户及相关数据"
+        }
+      },
+      "faq": {
+        "title": "常见问题",
+        "q1": {
+          "question": "这是法律建议吗？",
+          "answer": "不是。ZTLGuard 是参考工具。始终以官方标志和当地规定为准。"
+        },
+        "q2": {
+          "question": "我的位置会上传吗？",
+          "answer": "不会。距离在设备上测量。"
+        },
+        "q3": {
+          "question": "如何恢复 Premium？",
+          "answer": "Premium 是月度订阅（ztlguard_premium）。重新安装后，请使用“恢复订阅”。可在 App Store 或 Google Play 的订阅设置中取消。"
+        },
+        "q4": {
+          "question": "没有 GPS 也能用吗？",
+          "answer": "可以。无需开启位置即可浏览城市和区域。"
+        }
+      },
+      "additionalHelp": {
+        "title": "需要更多帮助？",
+        "description": "如果没有找到答案，请发送邮件至 zuki.apps.dev@gmail.com 。我们通常会在 24–48 小时内回复。"
+      }
+    },
+    "deleteAccount": {
+      "title": "删除您的 ZTLGuard 账户",
+      "metaDescription": "在应用内或通过邮件删除您的 ZTLGuard 账户。了解步骤、会删除和保留的数据以及保留期限。",
+      "intro": "Zuki Apps 的 ZTLGuard 支持通过 Google 或 Apple 登录。您可以在应用内删除该账户，也可以发送邮件请 Zuki Apps 删除。",
+      "warningTitle": "此操作无法撤销",
+      "warningBody": "账户删除后，您的登录信息、个人资料、积分和已保存的设置都将消失。删除账户不会取消 Premium 订阅。请在 App Store 或 Google Play 的订阅设置中取消。",
+      "stepsTitle": "如何删除账户",
+      "step1": "在 ZTLGuard 中打开“设置”→“账户”→“删除账户”。如果没有看到此选项，请更新应用，或使用下方的邮件步骤。",
+      "step2": "确认删除。如果您通过 Apple 登录，Apple 会要求您再授权一次。",
+      "step3": "无法使用应用？请用您在 ZTLGuard 中使用的 Google 或 Apple 邮箱地址发送邮件至 zuki.apps.dev@gmail.com ，主题为：Delete ZTLGuard account。",
+      "step4": "请在邮件中说明您是通过 Google 还是 Apple 登录。我们会回复确认，然后删除账户和下列数据。",
+      "step5": "要清除保存在手机上的数据，请卸载 ZTLGuard。",
+      "deletedTitle": "我们删除的数据",
+      "deletedIntro": "当您在应用内删除账户时，或在邮件请求确认后的 30 天内，我们会删除：",
+      "deleted1": "ZTLGuard 登录账户（Firebase Auth 用户 ID，以及 Google 或 Apple 提供的姓名、电子邮件和头像）。",
+      "deleted2": "与该账户一起保存的个人资料、积分和设置。",
+      "deleted3": "与您的区域报告一起保存的照片（如有），以及您的账户与这些报告之间的关联。",
+      "keptTitle": "我们保留的数据",
+      "keptIntro": "我们不会删除：",
+      "kept1": "位置。ZTLGuard 不会上传您的 GPS 位置或行程记录，因此没有可删除的位置记录。",
+      "kept2": "Apple 或 Google 保存的 ztlguard_premium 购买记录。退款和恢复遵循商店规定，而非本请求。",
+      "kept3": "去除账户 ID 后的区域报告，以便其他驾驶者继续使用更正内容。您在报告中填写的文字会保留。如需删除该文字，请给我们发送邮件。",
+      "kept4": "崩溃日志，以及去除账户 ID 后的使用事件。",
+      "retentionTitle": "保留期限",
+      "retentionBody": "当您在应用内删除账户时，或在确认邮件请求后的 30 天内，账户数据会从我们的现用系统中删除。备份中的副本会在下一个备份周期删除，最迟不超过账户删除后 30 天。除非法律要求保留特定记录，否则我们不会更长时间地保留账户。",
+      "guestTitle": "如果您从未登录",
+      "guestBody": "未登录时，ZTLGuard 使用不含姓名或电子邮件的随机访客 ID，没有需要删除的实名账户。卸载 ZTLGuard 会清除保存在手机上的数据。",
+      "contactTitle": "联系 Zuki Apps",
+      "linkLabel": "删除账户",
+      "kept5": "区域数据和市政数据来源。这些不是您的个人数据。"
+    },
+    "howToUse": {
+      "title": "使用方法",
+      "subtitle": "浏览一个城市。也可以开启位置，接收实时提醒。",
+      "steps": [
+        {
+          "title": "选择城市",
+          "description": "打开城市列表，选择您要驾车前往的城市。区域数据会立即加载。"
+        },
+        {
+          "title": "在地图上查看区域",
+          "description": "限制通行区会显示在深色地图上。无需 GPS 即可浏览。"
+        },
+        {
+          "title": "允许位置（可选）",
+          "description": "授予“使用 App 期间”权限，以便在设备上测量到区域边界的距离。"
+        },
+        {
+          "title": "启动驾驶模式",
+          "description": "点按“驾驶模式”即可看到大号状态显示。距离越近，声音和振动越强。"
+        },
+        {
+          "title": "查看区域详情",
+          "description": "打开一个区域，查看来源、更新情况和可信度。演示数据会清楚标明。"
+        }
+      ]
+    }
+  }
+}

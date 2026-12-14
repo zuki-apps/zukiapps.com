@@ -51,9 +51,9 @@
       "subtitle": "スマートカメラアプリ",
       "description": "Whistle Cameraは、モバイル写真に新しい機能と機能をもたらす革新的なカメラアプリケーションです。高度な編集ツールとスマートフィルターにより、これまでにない方法で瞬間をキャプチャして強化します。",
       "features": {
-        "handsFree": "Whistle to capture",
-        "calibration": "Tuned to your whistle",
-        "widgets": "Widgets & shortcuts",
+        "handsFree": "口笛で撮影",
+        "calibration": "あなたの口笛に合わせて調整",
+        "widgets": "ウィジェットとショートカット",
         "smart": "スマート機能",
         "editing": "高度な編集",
         "filters": "クリエイティブフィルター"
@@ -137,23 +137,23 @@
     },
     "trackLedger": {
       "title": "Track Ledger",
-      "subtitle": "Log GPS data",
-      "description": "Offline-first GPS logger: raw GNSS points, configurable sampling, export (CSV, GPX, GeoJSON), and map overlays on OpenStreetMap.",
+      "subtitle": "GPS データを記録",
+      "description": "オフライン優先の GPS ロガー。GNSS の生データ、調整できる記録間隔、書き出し（CSV、GPX、GeoJSON）、OpenStreetMap の地図表示に対応。",
       "features": {
-        "gnss": "Raw GNSS logging",
-        "export": "Export & share",
-        "map": "Map & OpenStreetMap"
+        "gnss": "GNSS 生データの記録",
+        "export": "書き出しと共有",
+        "map": "地図と OpenStreetMap"
       },
-      "learnMore": "Learn more about Track Ledger →"
+      "learnMore": "Track Ledger の詳細 →"
     },
     "tempoLabPro": {
       "title": "TempoLab Pro - テンポ＆ピッチ",
       "subtitle": "テンポ・ピッチ音声練習",
       "description": "テンポ・ピッチ音声練習用Flutterアプリ。タップテンポ、BPM検出、ピッチシフト、ループ、エクスポート。",
       "features": {
-        "tempoPitch": "Tempo & Pitch",
-        "tapTempo": "Tap Tempo",
-        "export": "Export & Loop"
+        "tempoPitch": "テンポとピッチ",
+        "tapTempo": "タップテンポ",
+        "export": "書き出しとループ"
       },
       "learnMore": "TempoLab Proの詳細 →",
       "back": "ホームに戻る",
@@ -163,38 +163,42 @@
       "backToHome": "ホームに戻る"
     },
     "dreambitLegacy": {
-      "gridTitle": "Legacy Dreambit (Android)",
+      "gridTitle": "Dreambit アーカイブ（Android）",
       "gridBadge": "Archive"
     },
     "appsGrid": {
       "title": "Our Apps"
     },
     "faq": {
-      "title": "Common questions",
+      "title": "よくある質問",
       "items": [
         {
-          "question": "Who is Zuki Apps?",
-          "answer": "Zuki Apps is an independent mobile software publisher. The developer is based in Israel, previously developed Android and iOS apps as part of DreamBit Apps (2012–2016), and now ships consumer apps built with Flutter for iOS and Android."
+          "question": "Zuki Apps とは？",
+          "answer": "Zuki Apps は独立系のモバイルソフトウェア発行元です。開発者はイスラエルを拠点とし、以前は DreamBit Apps（2012–2016）で Android と iOS のアプリを開発していました。現在は Flutter で開発した iOS・Android 向けアプリを公開しています。"
         },
         {
-          "question": "What is zukiapps.com?",
-          "answer": "This site is the public marketing presence for Zuki Apps: short descriptions of each app, links to the App Store and Google Play when available, support email, and links to each app’s Privacy Policy and Terms of Use. There is no user login on the website itself."
+          "question": "zukiapps.com とは？",
+          "answer": "Zuki Apps の公開サイトです。各アプリの簡単な説明、App Store と Google Play へのリンク（公開中の場合）、サポート用メールアドレス、各アプリのプライバシーポリシーと利用規約へのリンクを掲載しています。サイト自体にログイン機能はありません。"
         },
         {
-          "question": "How do I contact Zuki Apps?",
-          "answer": "For support and general inquiries, email zuki.apps.dev@gmail.com. The same address appears on app pages and in store listings where applicable."
+          "question": "Zuki Apps への連絡方法は？",
+          "answer": "サポートや一般的なお問い合わせは、zuki.apps.dev@gmail.com へのメール、または電話 +972-50-6566393、+972-50-6823501 で受け付けています。同じ連絡先を、サイト概要ページ、DSA ページ、および該当するストアの掲載情報にも記載しています。"
         },
         {
-          "question": "Where can I read privacy policies and terms?",
-          "answer": "Each app has its own pages: open the app’s section on this site and follow Privacy Policy and Terms of Use. EU Digital Services Act (DSA) trader information is on the DSA Compliance page. A legacy DreamBit archive is also linked from the footer."
+          "question": "プライバシーポリシーと規約はどこで読めますか？",
+          "answer": "アプリごとに専用のページがあります。このサイトで該当アプリのページを開き、プライバシーポリシーと利用規約のリンクをご覧ください。EU デジタルサービス法（DSA）に基づく事業者情報は DSA ページにあります。フッターには DreamBit のアーカイブへのリンクもあります。"
         },
         {
-          "question": "Which apps are listed on this site?",
-          "answer": "The home page showcases multiple titles (for example ZuList, Hush Gallery, games, utilities, Track Ledger, Noise Meter — Shusher, Paratrooper Blitz, and others). Use the app tiles to open each product page for details and policies."
+          "question": "このサイトに掲載しているアプリは？",
+          "answer": "ホームページでは複数のアプリを紹介しています（ZuList、Hush Gallery、ゲーム、ユーティリティ、Track Ledger、Noise Meter — Shusher、Paratrooper Blitz など）。タイルから各製品ページを開くと、詳細とポリシーを確認できます。"
         },
         {
-          "question": "Is there a public API documented here?",
-          "answer": "No. This website does not document a public REST or GraphQL API for end users. Apps use their own clients on the device and normal app-store distribution."
+          "question": "公開 API の説明はありますか？",
+          "answer": "いいえ。このサイトには、エンドユーザー向けの公開 REST API や GraphQL API の説明はありません。アプリは端末上の独自クライアントと、通常のアプリストア配信を利用しています。"
+        },
+        {
+          "question": "Zuki のアカウントを削除するには？",
+          "answer": "サイト共通の Zuki Apps アカウントはありません。アカウントを作成したアプリで削除してください。ZuList： https://zukiapps.com/zulist/delete-account 、ToldYa： https://zukiapps.com/toldya/delete-account 、Hush Gallery： https://zukiapps.com/hush-gallery/delete-account 、Questivo： https://zukiapps.com/questivo/delete-account 、ZTLGuard： https://zukiapps.com/ztl-guard/delete-account 。zuki.apps.dev@gmail.com へのメールでも受け付けています。"
         }
       ]
     },
@@ -211,12 +215,12 @@
       "description": "ニュースやアプリの最新情報、そして気軽につながるために、ぜひソーシャルメディアもフォローしてください。フィードバックやご要望もそちらでどうぞ。メールとソーシャルの両方で、できる限りお返事するよう努めています。",
       "instagram": "Instagramでフォロー",
       "facebook": "Facebookでフォロー",
-      "tiktok": "Follow us on TikTok",
-      "youtube": "Subscribe on YouTube",
-      "whatsapp": "Follow our WhatsApp channel"
+      "tiktok": "TikTok でフォロー",
+      "youtube": "YouTube でチャンネル登録",
+      "whatsapp": "WhatsApp チャンネルをフォロー"
     },
     "footer": {
-      "copyright": "© 2025 Zuki Apps - 全著作権所有. Zuki Apps is a brand of <pulse>Pulse Studio</pulse>.",
+      "copyright": "© 2025 Zuki Apps - All rights reserved. Zuki Apps は <pulse>Pulse Studio</pulse> のブランドです。",
       "tagline": "イスラエルで開発 • 趣味として • 情熱を持って",
       "support": "私の仕事をサポート",
       "about": "Zuki Appsについて",
@@ -224,25 +228,25 @@
     },
     "noiseMeterShusher": {
       "title": "Noise Meter — Shusher",
-      "subtitle": "Real-time dB & noise scoring",
-      "description": "Measure ambient noise with timed sessions, category scoring, local history, CSV export, and charts. Ad-supported with optional Premium unlock.",
+      "subtitle": "リアルタイムの dB と騒音スコア",
+      "description": "時間を決めた測定、カテゴリ別スコア、端末内の履歴、CSV 書き出し、グラフで周囲の騒音を測定。広告付きで、Premium は任意です。",
       "features": {
-        "meter": "Live meter & scoring",
-        "history": "History & export",
-        "premium": "Premium & charts"
+        "meter": "リアルタイム測定とスコア",
+        "history": "履歴と書き出し",
+        "premium": "Premium とグラフ"
       },
-      "learnMore": "Learn more about Noise Meter — Shusher →"
+      "learnMore": "Noise Meter — Shusher の詳細 →"
     },
     "paratrooperBlitz": {
       "title": "Paratrooper Blitz",
-      "subtitle": "Classic arcade action",
-      "description": "Destroy aircraft and paratroopers before they reach your turret. Arcade and Classic DOS modes, scores, career ranks, leaderboards and achievements on mobile.",
+      "subtitle": "懐かしのアーケードアクション",
+      "description": "航空機と空挺兵が砲塔に届く前に撃破しましょう。Arcade モードと Classic DOS モード、スコア、階級、ランキング、実績をモバイルで楽しめます。",
       "features": {
-        "modes": "Arcade & Classic DOS",
-        "action": "Scores & ranks",
-        "social": "Leaderboards & achievements"
+        "modes": "Arcade と Classic DOS",
+        "action": "スコアと階級",
+        "social": "ランキングと実績"
       },
-      "learnMore": "Learn more about Paratrooper Blitz →"
+      "learnMore": "Paratrooper Blitz の詳細 →"
     },
     "seoTitle": "Zuki Apps — iOS & Android モバイルアプリ",
     "metaDescription": "イスラエル発のプライバシー優先モバイル アプリ: Hush Gallery、ZuList、Whistle Camera、HIIT タイマーなど。 iOS と Android は無料です。",
@@ -294,6 +298,121 @@
         "arena": "アリーナ投票",
         "share": "結果カード"
       }
+    },
+    "eventTick": {
+      "title": "EventTick — Event Countdown",
+      "subtitle": "大切な日までをカウントダウン",
+      "description": "旅行、誕生日、発売日のリアルタイムカウントダウンとホーム画面ウィジェット。App Store と Google Play で無料。アカウント不要。",
+      "learnMore": "EventTick の詳細 →",
+      "features": {
+        "countdown": "リアルタイム表示",
+        "widgets": "ホーム画面ウィジェット",
+        "styles": "8 種類のスタイル"
+      }
+    },
+    "tallyNudge": {
+      "title": "TallyNudge — Tally Counter",
+      "subtitle": "手応えのあるタップで何でもカウント",
+      "description": "回数、水分、周回、在庫を数える、暗い配色で手応えのあるカウンター。App Store と Google Play で無料。0.9.1 のウィジェットレイアウトはアプリ内プレビューで、ホーム画面ウィジェットではありません。",
+      "learnMore": "TallyNudge の詳細 →",
+      "features": {
+        "tap": "巨大ボタン",
+        "targets": "目標設定",
+        "premium": "音量ボタン対応"
+      }
+    },
+    "blockiva": {
+      "title": "Blockiva – Block Puzzle",
+      "subtitle": "置く。消す。ルールを乗り切る。",
+      "description": "ブロックを置いてラインを消し、ルールの変化に対応しましょう。入れ替わる 5 つのルールと 4 段階の難易度。App Store と Google Play で無料。",
+      "learnMore": "Blockiva の詳細 →",
+      "features": {
+        "rules": "5 つのルール",
+        "difficulty": "4 段階の難易度",
+        "combo": "コンボ得点"
+      }
+    },
+    "photoStamp": {
+      "title": "Photo Stamp: Date & Location",
+      "subtitle": "撮影済みの写真に日付、時刻、場所を追加",
+      "description": "手持ちの写真や動画に日付、時刻、場所を入れられます。処理は端末上で行い、元のファイルは変更しません。App Store と Google Play で無料。",
+      "learnMore": "Photo Stamp の詳細 →",
+      "features": {
+        "gallery": "ギャラリー中心",
+        "metadata": "正確なメタデータ",
+        "export": "新規ファイルで書き出し"
+      }
+    },
+    "contactsToolbox": {
+      "title": "Contacts Toolbox — Contacts Organizer",
+      "subtitle": "連絡先を端末上で整理",
+      "description": "重複を探し、統合前に確認し、元に戻せる一括編集と CSV 書き出しができます。App Store と Google Play で無料。",
+      "learnMore": "Contacts Toolbox の詳細 →",
+      "features": {
+        "scan": "重複スキャン",
+        "preview": "プレビューと取り消し",
+        "private": "端末上で処理"
+      }
+    },
+    "coloringMyPhoto": {
+      "title": "Coloring My Photo",
+      "subtitle": "思い出を、あなたの塗り絵に。",
+      "description": "写真を端末上で数字塗り絵に変換します。App Store と Google Play で無料。",
+      "learnMore": "Coloring My Photo の詳細 →",
+      "features": {
+        "onDevice": "端末上で処理",
+        "detail": "簡単から上級まで",
+        "share": "保存と共有"
+      }
+    },
+    "questivo": {
+      "title": "Questivo — Scavenger Hunts",
+      "subtitle": "どんな場所も冒険に",
+      "description": "宝探しやクイズラリーを作り、ゲームコードを共有できます。App Store と Google Play で無料。",
+      "learnMore": "Questivo の詳細 →",
+      "features": {
+        "codes": "コードで参加",
+        "missions": "写真と GPS のミッション",
+        "host": "ライブで進行"
+      }
+    },
+    "drawingPilot": {
+      "title": "DrawingPilot — Photo Tracer",
+      "subtitle": "写真を紙になぞり描き",
+      "description": "カメラ映像に写真を重ねて、手でなぞれます。App Store で無料。線画は端末内に残ります。",
+      "learnMore": "DrawingPilot の詳細 →",
+      "features": {
+        "trace": "カメラでトレース",
+        "lineArt": "線画",
+        "private": "端末上で処理"
+      }
+    },
+    "trickyRooms": {
+      "title": "Tricky Rooms — What is wrong?",
+      "subtitle": "各部屋の間違いを見つけよう",
+      "description": "手描きの 30 部屋に、間違いが 1 つずつ。数回のタップで見つけて部屋を直しましょう。App Store で無料。",
+      "learnMore": "Tricky Rooms の詳細 →",
+      "features": {
+        "spot": "間違い探し",
+        "halls": "6 つのテーマホール",
+        "offline": "オフラインで遊べる"
+      }
+    },
+    "ztlGuard": {
+      "title": "ZTLGuard — Italy ZTL Alerts",
+      "subtitle": "イタリアの交通制限区域アラート",
+      "description": "イタリアの ZTL を閲覧し、距離を端末上で測定できます。App Store と Google Play で無料。",
+      "learnMore": "ZTLGuard の詳細 →",
+      "features": {
+        "map": "都市の地図",
+        "alerts": "距離アラート",
+        "private": "端末上で処理"
+      }
+    },
+    "heroCta": {
+      "browseApps": "アプリ一覧を見る",
+      "googlePlay": "Google Play の開発者ページ",
+      "appStore": "App Store の開発者ページ"
     }
   },
   "common": {
@@ -308,7 +427,7 @@
     "contact": "お問い合わせ",
     "contactUs": "お問い合わせ",
     "dsaCompliance": "DSA準拠",
-    "deleteAccount": "Delete Account",
+    "deleteAccount": "アカウントを削除",
     "changeLanguage": "言語を変更",
     "siteLegalNav": "法務・アクセシビリティ",
     "accessibilityFab": "アクセシビリティに関する声明",
@@ -322,7 +441,8 @@
       "reject": "拒否",
       "learnMore": "DSA / 法務",
       "learnMoreA11y": "アクセシビリティ",
-      "learnMorePrivacy": "サイトのプライバシー"
+      "learnMorePrivacy": "サイトのプライバシー",
+      "settings": "Cookie 設定"
     },
     "carousel": {
       "previous": "前のアプリ",
@@ -392,7 +512,9 @@
     "catalogTitle": "アプリカタログ",
     "catalogBody": "ホームページまたは /api/site-facts にある機械可読カタログからすべての製品ページ、サポート、ポリシーを参照してください。",
     "email": "zuki.apps.dev@gmail.com",
-    "phone": "+972-50-6566393, +972-50-6823501"
+    "phone": "+972-50-6566393, +972-50-6823501",
+    "inDevTitle": "開発中",
+    "inDevBody": "これらのアプリは、まだホームの一覧に掲載していません。それぞれに製品ページと、ストア審査用のプライバシー、利用規約、サポートのページがあります。"
   },
   "accessibility": {
     "metaTitle": "アクセシビリティ声明 | Zuki Apps",
@@ -423,6 +545,33 @@
     "contact": {
       "title": "障壁の報告",
       "body": "zukiapps.com で障壁に遭った場合はメールまたはお電話ください。ページ URL とやりたかった操作を書いてください。できる限り対応します。"
+    }
+  },
+  "sitePrivacy": {
+    "subtitle": "zukiapps.com",
+    "metaTitle": "サイトのプライバシー | Zuki Apps",
+    "metaDescription": "zukiapps.com での分析 Cookie と連絡先データの取り扱い、および各アプリのプライバシーポリシーへのリンク。",
+    "title": "サイトのプライバシー",
+    "lastUpdated": "最終更新：2026年8月",
+    "s1": {
+      "title": "適用範囲",
+      "body": "この通知は、公開サイト zukiapps.com（各言語版を含む）に適用されます。各アプリには固有のプライバシーポリシーがあり、製品ページからリンクしています。"
+    },
+    "s2": {
+      "title": "サイトで収集する情報",
+      "body": "• このサイトにはアカウントもログインもありません\n• Google Analytics は任意で、Cookie に同意した後にのみ動作します（拒否できます）\n• メールや電話をいただいた場合、返信のために連絡先情報を処理します\n• サーバーや CDN のログには、安全性と信頼性のため、一般的な技術データ（IP、ユーザーエージェント）が含まれることがあります"
+    },
+    "s3": {
+      "title": "Cookie と分析",
+      "body": "必須ではない分析 Cookie は、Cookie バナーで同意した後にのみ読み込まれます。拒否してもサイトはすべて利用できます。選択はページ下部の「Cookie 設定」リンクで変更できます。選択はこの端末に約 1 年間記憶されます。"
+    },
+    "s4": {
+      "title": "アプリのプライバシーポリシー",
+      "body": "各アプリでのデータの取り扱い（カメラ、リスト、位置情報、広告 SDK など）については、このサイトの該当アプリのページからプライバシーポリシーをご覧ください。"
+    },
+    "s5": {
+      "title": "お問い合わせ",
+      "body": "このサイトのプライバシーに関するご質問：zuki.apps.dev@gmail.com または +972-50-6566393、+972-50-6823501。"
     }
   }
 }

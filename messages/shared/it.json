@@ -51,9 +51,9 @@
       "subtitle": "App fotocamera intelligente",
       "description": "Whistle Camera è un'applicazione fotocamera innovativa che porta nuove funzionalità e capacità alla fotografia mobile. Con strumenti di modifica avanzati e filtri intelligenti, cattura e migliora i tuoi momenti come mai prima.",
       "features": {
-        "handsFree": "Whistle to capture",
-        "calibration": "Tuned to your whistle",
-        "widgets": "Widgets & shortcuts",
+        "handsFree": "Fischia per scattare",
+        "calibration": "Tarata sul tuo fischio",
+        "widgets": "Widget e scorciatoie",
         "smart": "Funzionalità intelligenti",
         "editing": "Modifica avanzata",
         "filters": "Filtri creativi"
@@ -68,18 +68,18 @@
     "powerIntervalTimer": {
       "title": "Power Interval Timer - Tabata & HIIT",
       "subtitle": "Tabata, HIIT e timer per allenamenti",
-      "description": "A minimal, fast, offline interval workout timer for Tabata, HIIT, and short workouts. Features configurable workouts, multiple display modes, sound alerts, and screen casting support.",
+      "description": "Un timer a intervalli essenziale, veloce e offline per Tabata, HIIT e allenamenti brevi. Allenamenti configurabili, più modalità di visualizzazione, avvisi sonori e trasmissione dello schermo.",
       "features": {
-        "configurable": "Configurable Workouts",
-        "display": "Multiple Display Modes",
-        "offline": "Works Offline"
+        "configurable": "Allenamenti configurabili",
+        "display": "Più modalità di visualizzazione",
+        "offline": "Funziona offline"
       },
-      "learnMore": "Learn more about Power Interval Timer →",
-      "back": "Back to Home",
-      "comingSoon": "Coming Soon",
-      "underConstruction": "Under Construction",
-      "underConstructionMessage": "We're working hard to bring you something amazing. Check back soon!",
-      "backToHome": "Back to Home"
+      "learnMore": "Scopri di più su Power Interval Timer →",
+      "back": "Torna alla home",
+      "comingSoon": "Prossimamente",
+      "underConstruction": "In costruzione",
+      "underConstructionMessage": "Stiamo lavorando sodo per portarti qualcosa di straordinario. Torna presto!",
+      "backToHome": "Torna alla home"
     },
     "bitScope": {
       "title": "Bit Scope - Bit & Number Calculator",
@@ -137,14 +137,14 @@
     },
     "trackLedger": {
       "title": "Track Ledger",
-      "subtitle": "Log GPS data",
-      "description": "Offline-first GPS logger: raw GNSS points, configurable sampling, export (CSV, GPX, GeoJSON), and map overlays on OpenStreetMap.",
+      "subtitle": "Registra i dati GPS",
+      "description": "Logger GPS pensato per l’uso offline: punti GNSS grezzi, campionamento configurabile, esportazione (CSV, GPX, GeoJSON) e mappe OpenStreetMap.",
       "features": {
-        "gnss": "Raw GNSS logging",
-        "export": "Export & share",
-        "map": "Map & OpenStreetMap"
+        "gnss": "Registrazione GNSS grezza",
+        "export": "Esporta e condividi",
+        "map": "Mappa e OpenStreetMap"
       },
-      "learnMore": "Learn more about Track Ledger →"
+      "learnMore": "Scopri di più su Track Ledger →"
     },
     "tempoLabPro": {
       "title": "TempoLab Pro - Tempo e Pitch",
@@ -152,7 +152,7 @@
       "description": "App Flutter per pratica audio con tempo e pitch. Tap tempo, rilevamento BPM, pitch shift, loop ed export.",
       "features": {
         "tempoPitch": "Tempo e Pitch",
-        "tapTempo": "Tap Tempo",
+        "tapTempo": "Tap tempo",
         "export": "Export e Loop"
       },
       "learnMore": "Scopri di più su TempoLab Pro →",
@@ -163,38 +163,42 @@
       "backToHome": "Torna alla home"
     },
     "dreambitLegacy": {
-      "gridTitle": "Legacy Dreambit (Android)",
+      "gridTitle": "Archivio Dreambit (Android)",
       "gridBadge": "Archive"
     },
     "appsGrid": {
       "title": "Our Apps"
     },
     "faq": {
-      "title": "Common questions",
+      "title": "Domande frequenti",
       "items": [
         {
-          "question": "Who is Zuki Apps?",
-          "answer": "Zuki Apps is an independent mobile software publisher. The developer is based in Israel, previously developed Android and iOS apps as part of DreamBit Apps (2012–2016), and now ships consumer apps built with Flutter for iOS and Android."
+          "question": "Chi è Zuki Apps?",
+          "answer": "Zuki Apps è un editore indipendente di software per dispositivi mobili. Lo sviluppatore ha sede in Israele, ha realizzato app Android e iOS con DreamBit Apps (2012–2016) e oggi pubblica app per tutti create con Flutter per iOS e Android."
         },
         {
-          "question": "What is zukiapps.com?",
-          "answer": "This site is the public marketing presence for Zuki Apps: short descriptions of each app, links to the App Store and Google Play when available, support email, and links to each app’s Privacy Policy and Terms of Use. There is no user login on the website itself."
+          "question": "Che cos’è zukiapps.com?",
+          "answer": "È il sito pubblico di Zuki Apps: brevi descrizioni di ogni app, link ad App Store e Google Play quando disponibili, email di assistenza e link all’Informativa sulla privacy e alle Condizioni di ogni app. Il sito non prevede alcun accesso utente."
         },
         {
-          "question": "How do I contact Zuki Apps?",
-          "answer": "For support and general inquiries, email zuki.apps.dev@gmail.com. The same address appears on app pages and in store listings where applicable."
+          "question": "Come contatto Zuki Apps?",
+          "answer": "Per assistenza e domande generali scrivi a zuki.apps.dev@gmail.com o chiama +972-50-6566393, +972-50-6823501. Gli stessi contatti sono nelle pagine Informazioni e Conformità DSA e, dove previsto, nelle schede degli store."
         },
         {
-          "question": "Where can I read privacy policies and terms?",
-          "answer": "Each app has its own pages: open the app’s section on this site and follow Privacy Policy and Terms of Use. EU Digital Services Act (DSA) trader information is on the DSA Compliance page. A legacy DreamBit archive is also linked from the footer."
+          "question": "Dove trovo informative sulla privacy e condizioni?",
+          "answer": "Ogni app ha le proprie pagine: apri la sezione dell’app su questo sito e segui i link a Informativa sulla privacy e Condizioni. Le informazioni sull’operatore ai sensi del Digital Services Act (DSA) dell’UE sono nella pagina Conformità DSA. Nel piè di pagina c’è anche un archivio di DreamBit."
         },
         {
-          "question": "Which apps are listed on this site?",
-          "answer": "The home page showcases multiple titles (for example ZuList, Hush Gallery, games, utilities, Track Ledger, Noise Meter — Shusher, Paratrooper Blitz, and others). Use the app tiles to open each product page for details and policies."
+          "question": "Quali app sono presenti sul sito?",
+          "answer": "La pagina iniziale presenta vari titoli (per esempio ZuList, Hush Gallery, giochi, utilità, Track Ledger, Noise Meter — Shusher, Paratrooper Blitz e altri). Apri il riquadro di un’app per vedere dettagli e condizioni."
         },
         {
-          "question": "Is there a public API documented here?",
-          "answer": "No. This website does not document a public REST or GraphQL API for end users. Apps use their own clients on the device and normal app-store distribution."
+          "question": "Qui è documentata un’API pubblica?",
+          "answer": "No. Questo sito non documenta alcuna API REST o GraphQL pubblica per gli utenti finali. Le app usano i propri client sul dispositivo e la normale distribuzione tramite gli store."
+        },
+        {
+          "question": "Come elimino un account Zuki?",
+          "answer": "Non esiste un account unico di Zuki Apps per il sito. Elimina l’account nell’app in cui è stato creato: ZuList su https://zukiapps.com/zulist/delete-account, ToldYa su https://zukiapps.com/toldya/delete-account, Hush Gallery su https://zukiapps.com/hush-gallery/delete-account, Questivo su https://zukiapps.com/questivo/delete-account o ZTLGuard su https://zukiapps.com/ztl-guard/delete-account. Puoi anche scrivere a zuki.apps.dev@gmail.com."
         }
       ]
     },
@@ -211,12 +215,12 @@
       "description": "Tutti possono seguirci sui social per novità, aggiornamenti delle app e un modo semplice per restare in contatto. Scrivi pure feedback o richieste anche lì — faccio del mio meglio per rispondere su email e social.",
       "instagram": "Seguici su Instagram",
       "facebook": "Seguici su Facebook",
-      "tiktok": "Follow us on TikTok",
-      "youtube": "Subscribe on YouTube",
-      "whatsapp": "Follow our WhatsApp channel"
+      "tiktok": "Seguici su TikTok",
+      "youtube": "Iscriviti su YouTube",
+      "whatsapp": "Segui il nostro canale WhatsApp"
     },
     "footer": {
-      "copyright": "© 2025 Zuki Apps - Tutti i diritti riservati. Zuki Apps is a brand of <pulse>Pulse Studio</pulse>.",
+      "copyright": "© 2025 Zuki Apps - Tutti i diritti riservati. Zuki Apps è un marchio di <pulse>Pulse Studio</pulse>.",
       "tagline": "Sviluppato in Israele • Come hobby • Con passione",
       "support": "Supporta Il Mio Lavoro",
       "about": "Circa Zuki Apps",
@@ -224,25 +228,25 @@
     },
     "noiseMeterShusher": {
       "title": "Noise Meter — Shusher",
-      "subtitle": "Real-time dB & noise scoring",
-      "description": "Measure ambient noise with timed sessions, category scoring, local history, CSV export, and charts. Ad-supported with optional Premium unlock.",
+      "subtitle": "dB in tempo reale e punteggio del rumore",
+      "description": "Misura il rumore ambientale con sessioni a tempo, punteggi per categoria, cronologia locale, esportazione CSV e grafici. Con pubblicità e sblocco Premium facoltativo.",
       "features": {
-        "meter": "Live meter & scoring",
-        "history": "History & export",
-        "premium": "Premium & charts"
+        "meter": "Misuratore e punteggio dal vivo",
+        "history": "Cronologia ed esportazione",
+        "premium": "Premium e grafici"
       },
-      "learnMore": "Learn more about Noise Meter — Shusher →"
+      "learnMore": "Scopri di più su Noise Meter — Shusher →"
     },
     "paratrooperBlitz": {
       "title": "Paratrooper Blitz",
-      "subtitle": "Classic arcade action",
-      "description": "Destroy aircraft and paratroopers before they reach your turret. Arcade and Classic DOS modes, scores, career ranks, leaderboards and achievements on mobile.",
+      "subtitle": "Azione arcade classica",
+      "description": "Distruggi aerei e paracadutisti prima che raggiungano la tua torretta. Modalità Arcade e Classic DOS, punteggi, gradi di carriera, classifiche e obiettivi su mobile.",
       "features": {
-        "modes": "Arcade & Classic DOS",
-        "action": "Scores & ranks",
-        "social": "Leaderboards & achievements"
+        "modes": "Arcade e Classic DOS",
+        "action": "Punteggi e gradi",
+        "social": "Classifiche e obiettivi"
       },
-      "learnMore": "Learn more about Paratrooper Blitz →"
+      "learnMore": "Scopri di più su Paratrooper Blitz →"
     },
     "seoTitle": "Zuki Apps — iOS e Android App mobili",
     "metaDescription": "App mobili che mettono al primo posto la privacy da Israele: Hush Gallery, ZuList, Whistle Camera, timer HIIT e altro. Gratis su iOS e Android.",
@@ -294,6 +298,121 @@
         "arena": "Voto in Arena",
         "share": "Card risultato"
       }
+    },
+    "eventTick": {
+      "title": "EventTick — Event Countdown",
+      "subtitle": "Il conto alla rovescia per i giorni che contano",
+      "description": "Conti alla rovescia in tempo reale e widget nella schermata Home per viaggi, compleanni e lanci. Gratis su App Store e Google Play. Nessun account richiesto.",
+      "learnMore": "Scopri di più su EventTick →",
+      "features": {
+        "countdown": "Conti alla rovescia",
+        "widgets": "Widget per la Home",
+        "styles": "Otto stili"
+      }
+    },
+    "tallyNudge": {
+      "title": "TallyNudge — Tally Counter",
+      "subtitle": "Conta qualsiasi cosa con un tocco che si sente",
+      "description": "Un contatore scuro e tattile per ripetizioni, acqua, giri e inventario. Gratis su App Store e Google Play. I layout dei widget nella versione 0.9.1 sono anteprime nell’app, non widget della schermata Home.",
+      "learnMore": "Scopri di più su TallyNudge →",
+      "features": {
+        "tap": "Pulsante gigante",
+        "targets": "Obiettivi",
+        "premium": "Tasti del volume"
+      }
+    },
+    "blockiva": {
+      "title": "Blockiva – Block Puzzle",
+      "subtitle": "Posiziona. Libera. Sopravvivi alla regola.",
+      "description": "Posiziona le forme, libera le righe e adattati quando la regola cambia. Cinque regole a rotazione, quattro difficoltà. Gratis su App Store e Google Play.",
+      "learnMore": "Scopri di più su Blockiva →",
+      "features": {
+        "rules": "Cinque regole",
+        "difficulty": "Quattro difficoltà",
+        "combo": "Punti combo"
+      }
+    },
+    "photoStamp": {
+      "title": "Photo Stamp: Date & Location",
+      "subtitle": "Aggiungi data, ora e luogo alle foto già scattate",
+      "description": "Imprimi data, ora e luogo su foto e video che hai già. Sul dispositivo. Gli originali restano intatti. Gratis su App Store e Google Play.",
+      "learnMore": "Scopri di più su Photo Stamp →",
+      "features": {
+        "gallery": "Prima la galleria",
+        "metadata": "Metadati fedeli",
+        "export": "Esporta un nuovo file"
+      }
+    },
+    "contactsToolbox": {
+      "title": "Contacts Toolbox — Contacts Organizer",
+      "subtitle": "Riordina la rubrica sul dispositivo",
+      "description": "Trova i duplicati, guarda l’anteprima delle unioni, modifica in blocco con possibilità di annullare ed esporta in CSV. Gratis su App Store e Google Play.",
+      "learnMore": "Scopri di più su Contacts Toolbox →",
+      "features": {
+        "scan": "Ricerca duplicati",
+        "preview": "Anteprima e annulla",
+        "private": "Sul dispositivo"
+      }
+    },
+    "coloringMyPhoto": {
+      "title": "Coloring My Photo",
+      "subtitle": "I tuoi ricordi. Le tue pagine da colorare.",
+      "description": "Trasforma le foto in pagine da colorare con i numeri sul tuo dispositivo. Gratis su App Store e Google Play.",
+      "learnMore": "Scopri di più su Coloring My Photo →",
+      "features": {
+        "onDevice": "Sul dispositivo",
+        "detail": "Da facile ad avanzato",
+        "share": "Salva e condividi"
+      }
+    },
+    "questivo": {
+      "title": "Questivo — Scavenger Hunts",
+      "subtitle": "Trasforma ogni luogo in un’avventura",
+      "description": "Crea cacce al tesoro e percorsi a quiz, poi condividi un codice di gioco. Gratis su App Store e Google Play.",
+      "learnMore": "Scopri di più su Questivo →",
+      "features": {
+        "codes": "Partecipa con un codice",
+        "missions": "Missioni foto e GPS",
+        "host": "Conduci dal vivo"
+      }
+    },
+    "drawingPilot": {
+      "title": "DrawingPilot — Photo Tracer",
+      "subtitle": "Ricalca una foto su carta",
+      "description": "Sovrapponi una foto alla fotocamera dal vivo e ricalcala a mano. Gratis su App Store. Il disegno al tratto resta sul tuo dispositivo.",
+      "learnMore": "Scopri di più su DrawingPilot →",
+      "features": {
+        "trace": "Ricalco con fotocamera",
+        "lineArt": "Disegno al tratto",
+        "private": "Sul dispositivo"
+      }
+    },
+    "trickyRooms": {
+      "title": "Tricky Rooms — What is wrong?",
+      "subtitle": "Trova l’errore in ogni stanza",
+      "description": "30 stanze disegnate a mano, un errore in ognuna. Trovalo in pochi tocchi e sistema la stanza. Gratis su App Store.",
+      "learnMore": "Scopri di più su Tricky Rooms →",
+      "features": {
+        "spot": "Trova l’errore",
+        "halls": "6 sale a tema",
+        "offline": "Si gioca offline"
+      }
+    },
+    "ztlGuard": {
+      "title": "ZTLGuard — Italy ZTL Alerts",
+      "subtitle": "Avvisi per le zone a traffico limitato in Italia",
+      "description": "Consulta le ZTL italiane e misura la distanza sul dispositivo. Gratis su App Store e Google Play.",
+      "learnMore": "Scopri di più su ZTLGuard →",
+      "features": {
+        "map": "Mappa della città",
+        "alerts": "Avvisi di distanza",
+        "private": "Sul dispositivo"
+      }
+    },
+    "heroCta": {
+      "browseApps": "Scopri le nostre app",
+      "googlePlay": "Sviluppatore su Google Play",
+      "appStore": "Sviluppatore su App Store"
     }
   },
   "common": {
@@ -308,7 +427,7 @@
     "contact": "Contatto",
     "contactUs": "Contattaci",
     "dsaCompliance": "Conformità DSA",
-    "deleteAccount": "Delete Account",
+    "deleteAccount": "Elimina account",
     "changeLanguage": "Cambia lingua",
     "siteLegalNav": "Legale e accessibilità",
     "accessibilityFab": "Dichiarazione di accessibilità",
@@ -322,7 +441,8 @@
       "reject": "Rifiuta",
       "learnMore": "DSA / legale",
       "learnMoreA11y": "Accessibilità",
-      "learnMorePrivacy": "Privacy del sito"
+      "learnMorePrivacy": "Privacy del sito",
+      "settings": "Impostazioni dei cookie"
     },
     "carousel": {
       "previous": "App precedente",
@@ -392,7 +512,9 @@
     "catalogTitle": "Catalogo delle app",
     "catalogBody": "Sfoglia tutte le pagine dei prodotti, il supporto e le politiche dalla home page o dal nostro catalogo leggibile dalla macchina all'indirizzo /api/site-facts.",
     "email": "zuki.apps.dev@gmail.com",
-    "phone": "+972-50-6566393, +972-50-6823501"
+    "phone": "+972-50-6566393, +972-50-6823501",
+    "inDevTitle": "In sviluppo",
+    "inDevBody": "Questi titoli non sono ancora nella pagina iniziale. Ognuno ha una pagina prodotto, oltre a Privacy, Condizioni e Assistenza per la revisione degli store."
   },
   "accessibility": {
     "metaTitle": "Dichiarazione di accessibilità | Zuki Apps",
@@ -423,6 +545,33 @@
     "contact": {
       "title": "Segnala una barriera",
       "body": "Se trovi una barriera su zukiapps.com, scrivi o chiama. Indica URL e cosa volevi fare — faremo del nostro meglio."
+    }
+  },
+  "sitePrivacy": {
+    "subtitle": "zukiapps.com",
+    "metaTitle": "Privacy del sito | Zuki Apps",
+    "metaDescription": "Come zukiapps.com tratta i cookie di analisi e i dati di contatto, con link all’informativa sulla privacy di ogni app.",
+    "title": "Privacy del sito",
+    "lastUpdated": "Ultimo aggiornamento: agosto 2026",
+    "s1": {
+      "title": "Ambito",
+      "body": "Questa informativa riguarda il sito pubblico zukiapps.com (comprese le versioni in altre lingue). Ogni app ha la propria Informativa sulla privacy, collegata dalla pagina del prodotto."
+    },
+    "s2": {
+      "title": "Cosa raccogliamo sul sito",
+      "body": "• Nessun account o accesso su questo sito\n• Google Analytics è facoltativo e si attiva solo dopo che accetti i cookie (puoi rifiutare)\n• Se ci scrivi o ci chiami, trattiamo i dati di contatto che invii per risponderti\n• I log del server o della CDN possono includere dati tecnici comuni (IP, user agent) per sicurezza e affidabilità"
+    },
+    "s3": {
+      "title": "Cookie e analisi",
+      "body": "I cookie di analisi non essenziali si caricano solo dopo che accetti nel banner. Se rifiuti, il sito resta pienamente utilizzabile. Il link «Impostazioni dei cookie» a piè di pagina permette di cambiare la scelta. Viene ricordata su questo dispositivo per circa un anno."
+    },
+    "s4": {
+      "title": "Informative sulla privacy delle app",
+      "body": "Per sapere come ogni app tratta i dati (fotocamera, elenchi, posizione, SDK pubblicitari e così via), apri la pagina dell’app su questo sito e leggi la sua Informativa sulla privacy."
+    },
+    "s5": {
+      "title": "Contatti",
+      "body": "Domande sulla privacy di questo sito: zuki.apps.dev@gmail.com o +972-50-6566393, +972-50-6823501."
     }
   }
 }

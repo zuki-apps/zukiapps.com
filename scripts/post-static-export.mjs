@@ -147,7 +147,6 @@ const LIMITED_LOCALE_SUBPAGES = {
   trickyrooms: ['privacy', 'support', 'terms'],
   triggerlab: ['privacy', 'support', 'terms'],
   drawingpilot: ['privacy', 'support', 'terms'],
-  'ztl-guard': ['delete-account', 'privacy', 'support', 'terms'],
 };
 
 function limitedLocaleRedirectLines() {

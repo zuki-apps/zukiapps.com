@@ -51,9 +51,9 @@
       "subtitle": "스마트 카메라 앱",
       "description": "Whistle Camera는 모바일 사진에 새로운 기능과 기능을 제공하는 혁신적인 카메라 애플리케이션입니다. 고급 편집 도구와 스마트 필터로 이전과는 다른 방식으로 순간을 캡처하고 향상시킵니다.",
       "features": {
-        "handsFree": "Whistle to capture",
-        "calibration": "Tuned to your whistle",
-        "widgets": "Widgets & shortcuts",
+        "handsFree": "휘파람으로 촬영",
+        "calibration": "내 휘파람에 맞춤 조정",
+        "widgets": "위젯 및 단축어",
         "smart": "스마트 기능",
         "editing": "고급 편집",
         "filters": "창의적인 필터"
@@ -137,23 +137,23 @@
     },
     "trackLedger": {
       "title": "Track Ledger",
-      "subtitle": "Log GPS data",
-      "description": "Offline-first GPS logger: raw GNSS points, configurable sampling, export (CSV, GPX, GeoJSON), and map overlays on OpenStreetMap.",
+      "subtitle": "GPS 데이터 기록",
+      "description": "오프라인 우선 GPS 기록 앱: GNSS 원시 데이터, 설정 가능한 샘플링, 내보내기(CSV, GPX, GeoJSON), OpenStreetMap 지도 표시.",
       "features": {
-        "gnss": "Raw GNSS logging",
-        "export": "Export & share",
-        "map": "Map & OpenStreetMap"
+        "gnss": "GNSS 원시 데이터 기록",
+        "export": "내보내기 및 공유",
+        "map": "지도 및 OpenStreetMap"
       },
-      "learnMore": "Learn more about Track Ledger →"
+      "learnMore": "Track Ledger 자세히 →"
     },
     "tempoLabPro": {
       "title": "TempoLab Pro - 템포 및 피치",
       "subtitle": "템포 및 피치 오디오 연습",
       "description": "템포 및 피치 오디오 연습용 Flutter 앱. 탭 템포, BPM 감지, 피치 시프트, 루프, 내보내기.",
       "features": {
-        "tempoPitch": "Tempo & Pitch",
-        "tapTempo": "Tap Tempo",
-        "export": "Export & Loop"
+        "tempoPitch": "템포 및 피치",
+        "tapTempo": "탭 템포",
+        "export": "내보내기 및 반복"
       },
       "learnMore": "TempoLab Pro 자세히 알아보기 →",
       "back": "홈으로 돌아가기",
@@ -163,38 +163,42 @@
       "backToHome": "홈으로 돌아가기"
     },
     "dreambitLegacy": {
-      "gridTitle": "Legacy Dreambit (Android)",
+      "gridTitle": "Dreambit 아카이브(Android)",
       "gridBadge": "Archive"
     },
     "appsGrid": {
       "title": "Our Apps"
     },
     "faq": {
-      "title": "Common questions",
+      "title": "자주 묻는 질문",
       "items": [
         {
-          "question": "Who is Zuki Apps?",
-          "answer": "Zuki Apps is an independent mobile software publisher. The developer is based in Israel, previously developed Android and iOS apps as part of DreamBit Apps (2012–2016), and now ships consumer apps built with Flutter for iOS and Android."
+          "question": "Zuki Apps는 누구인가요?",
+          "answer": "Zuki Apps는 독립 모바일 소프트웨어 배급사입니다. 개발자는 이스라엘에 있으며, 이전에 DreamBit Apps(2012–2016)에서 Android 및 iOS 앱을 개발했고 지금은 Flutter로 만든 iOS 및 Android 앱을 출시합니다."
         },
         {
-          "question": "What is zukiapps.com?",
-          "answer": "This site is the public marketing presence for Zuki Apps: short descriptions of each app, links to the App Store and Google Play when available, support email, and links to each app’s Privacy Policy and Terms of Use. There is no user login on the website itself."
+          "question": "zukiapps.com은 무엇인가요?",
+          "answer": "Zuki Apps의 공개 웹사이트입니다. 각 앱의 간단한 설명, 제공되는 경우 App Store와 Google Play 링크, 지원 이메일, 앱별 개인정보 처리방침과 이용약관 링크가 있습니다. 웹사이트 자체에는 로그인 기능이 없습니다."
         },
         {
-          "question": "How do I contact Zuki Apps?",
-          "answer": "For support and general inquiries, email zuki.apps.dev@gmail.com. The same address appears on app pages and in store listings where applicable."
+          "question": "Zuki Apps에 어떻게 연락하나요?",
+          "answer": "지원 및 일반 문의는 zuki.apps.dev@gmail.com 으로 이메일을 보내거나 +972-50-6566393, +972-50-6823501로 전화하세요. 같은 연락처가 소개 페이지와 DSA 준수 페이지, 해당하는 경우 스토어 정보에도 있습니다."
         },
         {
-          "question": "Where can I read privacy policies and terms?",
-          "answer": "Each app has its own pages: open the app’s section on this site and follow Privacy Policy and Terms of Use. EU Digital Services Act (DSA) trader information is on the DSA Compliance page. A legacy DreamBit archive is also linked from the footer."
+          "question": "개인정보 처리방침과 약관은 어디에서 볼 수 있나요?",
+          "answer": "앱마다 별도의 페이지가 있습니다. 이 사이트에서 해당 앱 섹션을 열고 개인정보 처리방침과 이용약관 링크를 따라가세요. EU 디지털 서비스법(DSA)에 따른 사업자 정보는 DSA 준수 페이지에 있습니다. 하단에는 DreamBit 아카이브 링크도 있습니다."
         },
         {
-          "question": "Which apps are listed on this site?",
-          "answer": "The home page showcases multiple titles (for example ZuList, Hush Gallery, games, utilities, Track Ledger, Noise Meter — Shusher, Paratrooper Blitz, and others). Use the app tiles to open each product page for details and policies."
+          "question": "이 사이트에는 어떤 앱이 있나요?",
+          "answer": "홈 페이지에서 여러 앱을 소개합니다(예: ZuList, Hush Gallery, 게임, 유틸리티, Track Ledger, Noise Meter — Shusher, Paratrooper Blitz 등). 앱 타일을 눌러 제품 페이지에서 자세한 내용과 정책을 확인하세요."
         },
         {
-          "question": "Is there a public API documented here?",
-          "answer": "No. This website does not document a public REST or GraphQL API for end users. Apps use their own clients on the device and normal app-store distribution."
+          "question": "공개 API 문서가 있나요?",
+          "answer": "아니요. 이 웹사이트는 최종 사용자를 위한 공개 REST 또는 GraphQL API를 문서화하지 않습니다. 앱은 기기의 자체 클라이언트와 일반적인 앱 스토어 배포를 사용합니다."
+        },
+        {
+          "question": "Zuki 계정은 어떻게 삭제하나요?",
+          "answer": "웹사이트 공통의 Zuki Apps 계정은 없습니다. 계정을 만든 앱에서 삭제하세요. ZuList: https://zukiapps.com/zulist/delete-account, ToldYa: https://zukiapps.com/toldya/delete-account, Hush Gallery: https://zukiapps.com/hush-gallery/delete-account, Questivo: https://zukiapps.com/questivo/delete-account, ZTLGuard: https://zukiapps.com/ztl-guard/delete-account. zuki.apps.dev@gmail.com 으로 이메일을 보내셔도 됩니다."
         }
       ]
     },
@@ -211,12 +215,12 @@
       "description": "뉴스와 앱 업데이트, 그리고 소통을 위해 누구나 소셜 미디어를 팔로우하셔도 좋아요. 피드백이나 요청도 소셜로 남겨 주세요. 이메일과 소셜 모두 최대한 답하려고 노력합니다.",
       "instagram": "Instagram에서 팔로우",
       "facebook": "Facebook에서 팔로우",
-      "tiktok": "Follow us on TikTok",
-      "youtube": "Subscribe on YouTube",
-      "whatsapp": "Follow our WhatsApp channel"
+      "tiktok": "TikTok에서 팔로우하기",
+      "youtube": "YouTube 구독하기",
+      "whatsapp": "WhatsApp 채널 팔로우하기"
     },
     "footer": {
-      "copyright": "© 2025 Zuki Apps - 모든 권리 보유. Zuki Apps is a brand of <pulse>Pulse Studio</pulse>.",
+      "copyright": "© 2025 Zuki Apps - 모든 권리 보유. Zuki Apps는 <pulse>Pulse Studio</pulse>의 브랜드입니다.",
       "tagline": "이스라엘에서 개발 • 취미로 • 열정을 가지고",
       "support": "내 작업 지원하기",
       "about": "Zuki Apps 소개",
@@ -224,25 +228,25 @@
     },
     "noiseMeterShusher": {
       "title": "Noise Meter — Shusher",
-      "subtitle": "Real-time dB & noise scoring",
-      "description": "Measure ambient noise with timed sessions, category scoring, local history, CSV export, and charts. Ad-supported with optional Premium unlock.",
+      "subtitle": "실시간 dB 및 소음 점수",
+      "description": "시간 설정 측정, 범주별 점수, 기기 내 기록, CSV 내보내기, 차트로 주변 소음을 측정하세요. 광고가 있으며 Premium은 선택 사항입니다.",
       "features": {
-        "meter": "Live meter & scoring",
-        "history": "History & export",
-        "premium": "Premium & charts"
+        "meter": "실시간 측정 및 점수",
+        "history": "기록 및 내보내기",
+        "premium": "Premium 및 차트"
       },
-      "learnMore": "Learn more about Noise Meter — Shusher →"
+      "learnMore": "Noise Meter — Shusher 자세히 →"
     },
     "paratrooperBlitz": {
       "title": "Paratrooper Blitz",
-      "subtitle": "Classic arcade action",
-      "description": "Destroy aircraft and paratroopers before they reach your turret. Arcade and Classic DOS modes, scores, career ranks, leaderboards and achievements on mobile.",
+      "subtitle": "클래식 아케이드 액션",
+      "description": "항공기와 낙하산병이 포탑에 닿기 전에 격추하세요. Arcade 및 Classic DOS 모드, 점수, 계급, 순위표와 업적을 모바일에서 즐기세요.",
       "features": {
-        "modes": "Arcade & Classic DOS",
-        "action": "Scores & ranks",
-        "social": "Leaderboards & achievements"
+        "modes": "Arcade 및 Classic DOS",
+        "action": "점수 및 계급",
+        "social": "순위표 및 업적"
       },
-      "learnMore": "Learn more about Paratrooper Blitz →"
+      "learnMore": "Paratrooper Blitz 자세히 →"
     },
     "seoTitle": "Zuki Apps — iOS & Android 모바일 앱",
     "metaDescription": "Zuki Apps의 무료 iOS·Android 앱: 축구 퀴즈 Football Trivia, Hush Gallery 비밀 사진 보관함, Whistle Camera 핸즈프리 셀카, ZuList 공유 장보기 목록 등.",
@@ -294,6 +298,121 @@
         "arena": "아레나 투표",
         "share": "결과 카드 공유"
       }
+    },
+    "eventTick": {
+      "title": "EventTick — Event Countdown",
+      "subtitle": "소중한 날까지 카운트다운",
+      "description": "여행, 생일, 출시일을 위한 실시간 카운트다운과 홈 화면 위젯. App Store와 Google Play에서 무료입니다. 계정이 필요 없습니다.",
+      "learnMore": "EventTick 자세히 →",
+      "features": {
+        "countdown": "실시간 카운트다운",
+        "widgets": "홈 화면 위젯",
+        "styles": "8가지 스타일"
+      }
+    },
+    "tallyNudge": {
+      "title": "TallyNudge — Tally Counter",
+      "subtitle": "손끝에 느껴지는 탭으로 무엇이든 세기",
+      "description": "반복 횟수, 물, 바퀴 수, 재고를 세는 어두운 테마의 촉각 카운터. App Store와 Google Play에서 무료입니다. 0.9.1의 위젯 레이아웃은 앱 내 미리보기이며 홈 화면 위젯이 아닙니다.",
+      "learnMore": "TallyNudge 자세히 →",
+      "features": {
+        "tap": "거대한 버튼",
+        "targets": "목표 설정",
+        "premium": "음량 버튼"
+      }
+    },
+    "blockiva": {
+      "title": "Blockiva – Block Puzzle",
+      "subtitle": "놓고, 지우고, 규칙에서 살아남으세요.",
+      "description": "블록을 놓고 줄을 지우며 바뀌는 규칙에 적응하세요. 번갈아 나오는 5가지 규칙과 4단계 난이도. App Store와 Google Play에서 무료입니다.",
+      "learnMore": "Blockiva 자세히 →",
+      "features": {
+        "rules": "5가지 규칙",
+        "difficulty": "4단계 난이도",
+        "combo": "콤보 점수"
+      }
+    },
+    "photoStamp": {
+      "title": "Photo Stamp: Date & Location",
+      "subtitle": "이미 찍은 사진에 날짜, 시간, 위치 추가",
+      "description": "가지고 있는 사진과 동영상에 날짜, 시간, 위치를 넣으세요. 기기에서 처리되며 원본은 그대로 유지됩니다. App Store와 Google Play에서 무료입니다.",
+      "learnMore": "Photo Stamp 자세히 →",
+      "features": {
+        "gallery": "갤러리 중심",
+        "metadata": "정확한 메타데이터",
+        "export": "새 파일로 내보내기"
+      }
+    },
+    "contactsToolbox": {
+      "title": "Contacts Toolbox — Contacts Organizer",
+      "subtitle": "기기에서 주소록 정리",
+      "description": "중복을 찾고, 병합을 미리 보고, 실행 취소가 가능한 일괄 편집과 CSV 내보내기를 이용하세요. App Store와 Google Play에서 무료입니다.",
+      "learnMore": "Contacts Toolbox 자세히 →",
+      "features": {
+        "scan": "중복 검사",
+        "preview": "미리보기 및 실행 취소",
+        "private": "기기에서 처리"
+      }
+    },
+    "coloringMyPhoto": {
+      "title": "Coloring My Photo",
+      "subtitle": "당신의 추억이 컬러링 페이지로.",
+      "description": "기기에서 사진을 번호 색칠 페이지로 바꾸세요. App Store와 Google Play에서 무료입니다.",
+      "learnMore": "Coloring My Photo 자세히 →",
+      "features": {
+        "onDevice": "기기에서 처리",
+        "detail": "쉬움부터 고급까지",
+        "share": "저장 및 공유"
+      }
+    },
+    "questivo": {
+      "title": "Questivo — Scavenger Hunts",
+      "subtitle": "어떤 장소든 모험으로",
+      "description": "보물찾기와 퀴즈 코스를 만들고 게임 코드를 공유하세요. App Store와 Google Play에서 무료입니다.",
+      "learnMore": "Questivo 자세히 →",
+      "features": {
+        "codes": "코드로 참여",
+        "missions": "사진 및 GPS 미션",
+        "host": "실시간 진행"
+      }
+    },
+    "drawingPilot": {
+      "title": "DrawingPilot — Photo Tracer",
+      "subtitle": "사진을 종이에 따라 그리기",
+      "description": "실시간 카메라 화면에 사진을 겹쳐 손으로 따라 그리세요. App Store에서 무료입니다. 선화는 기기에만 남습니다.",
+      "learnMore": "DrawingPilot 자세히 →",
+      "features": {
+        "trace": "카메라 트레이싱",
+        "lineArt": "선화",
+        "private": "기기에서 처리"
+      }
+    },
+    "trickyRooms": {
+      "title": "Tricky Rooms — What is wrong?",
+      "subtitle": "방마다 잘못된 점을 찾으세요",
+      "description": "손으로 그린 방 30개, 방마다 실수 하나. 몇 번의 탭으로 찾아 방을 고치세요. App Store에서 무료입니다.",
+      "learnMore": "Tricky Rooms 자세히 →",
+      "features": {
+        "spot": "실수 찾기",
+        "halls": "6개의 테마 홀",
+        "offline": "오프라인 플레이"
+      }
+    },
+    "ztlGuard": {
+      "title": "ZTLGuard — Italy ZTL Alerts",
+      "subtitle": "이탈리아 교통 제한 구역 알림",
+      "description": "이탈리아 ZTL을 보고 거리를 기기에서 측정하세요. App Store와 Google Play에서 무료입니다.",
+      "learnMore": "ZTLGuard 자세히 →",
+      "features": {
+        "map": "도시 지도",
+        "alerts": "거리 알림",
+        "private": "기기에서 처리"
+      }
+    },
+    "heroCta": {
+      "browseApps": "앱 둘러보기",
+      "googlePlay": "Google Play 개발자 페이지",
+      "appStore": "App Store 개발자 페이지"
     }
   },
   "common": {
@@ -308,7 +427,7 @@
     "contact": "연락처",
     "contactUs": "문의하기",
     "dsaCompliance": "DSA 준수",
-    "deleteAccount": "Delete Account",
+    "deleteAccount": "계정 삭제",
     "changeLanguage": "언어 변경",
     "siteLegalNav": "법률 및 접근성",
     "accessibilityFab": "접근성 성명",
@@ -322,7 +441,8 @@
       "reject": "거부",
       "learnMore": "DSA / 법률",
       "learnMoreA11y": "접근성",
-      "learnMorePrivacy": "웹사이트 개인정보"
+      "learnMorePrivacy": "웹사이트 개인정보",
+      "settings": "쿠키 설정"
     },
     "carousel": {
       "previous": "이전 앱",
@@ -372,7 +492,7 @@
     },
     "contact": {
       "title": "Contact Us",
-      "content": "For inquiries, complaints, or to exercise your consumer rights, please contact us:",
+      "content": "문의, 불만 제기 또는 소비자 권리 행사를 원하시면 다음으로 연락해 주세요:",
       "email": "zuki.apps.dev@gmail.com",
       "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL",
       "phone": "+972-50-6566393, +972-50-6823501"
@@ -392,7 +512,9 @@
     "catalogTitle": "앱 카탈로그",
     "catalogBody": "홈 페이지나 /api/site-facts의 기계 판독 가능 카탈로그에서 모든 제품 페이지, 지원 및 정책을 찾아보세요.",
     "email": "zuki.apps.dev@gmail.com",
-    "phone": "+972-50-6566393, +972-50-6823501"
+    "phone": "+972-50-6566393, +972-50-6823501",
+    "inDevTitle": "개발 중",
+    "inDevBody": "이 앱들은 아직 홈 목록에 없습니다. 각 앱에는 제품 페이지와 스토어 심사를 위한 개인정보, 약관, 지원 페이지가 있습니다."
   },
   "accessibility": {
     "metaTitle": "접근성 성명 | Zuki Apps",
@@ -423,6 +545,33 @@
     "contact": {
       "title": "장벽 신고",
       "body": "zukiapps.com에서 장벽을 만나면 이메일 또는 전화로 알려 주세요. 페이지 URL과 하려던 작업을 적어 주시면 최선을 다해 도와드리겠습니다."
+    }
+  },
+  "sitePrivacy": {
+    "subtitle": "zukiapps.com",
+    "metaTitle": "웹사이트 개인정보 보호 | Zuki Apps",
+    "metaDescription": "zukiapps.com이 분석 쿠키와 연락처 데이터를 다루는 방법 및 앱별 개인정보 처리방침 링크.",
+    "title": "웹사이트 개인정보 보호",
+    "lastUpdated": "최종 업데이트: 2026년 8월",
+    "s1": {
+      "title": "적용 범위",
+      "body": "이 안내는 공개 웹사이트 zukiapps.com(언어별 버전 포함)에 적용됩니다. 각 앱에는 별도의 개인정보 처리방침이 있으며 해당 앱의 제품 페이지에 링크되어 있습니다."
+    },
+    "s2": {
+      "title": "웹사이트에서 수집하는 정보",
+      "body": "• 이 웹사이트에는 계정이나 로그인이 없습니다\n• Google Analytics는 선택 사항이며 쿠키를 수락한 후에만 작동합니다(거부할 수 있습니다)\n• 이메일이나 전화로 연락하시면 답변을 위해 보내 주신 연락처 정보를 처리합니다\n• 서버 또는 CDN 로그에는 보안과 안정성을 위해 일반적인 기술 데이터(IP, 사용자 에이전트)가 포함될 수 있습니다"
+    },
+    "s3": {
+      "title": "쿠키 및 분석",
+      "body": "필수가 아닌 분석 쿠키는 쿠키 배너에서 수락한 후에만 로드됩니다. 거부해도 사이트를 모두 이용할 수 있습니다. 페이지 하단의 ‘쿠키 설정’ 링크에서 선택을 변경할 수 있습니다. 선택은 이 기기에 약 1년 동안 저장됩니다."
+    },
+    "s4": {
+      "title": "앱 개인정보 처리방침",
+      "body": "각 앱의 데이터 처리 방식(카메라, 목록, 위치, 광고 SDK 등)은 이 사이트의 해당 앱 페이지에서 개인정보 처리방침을 확인하세요."
+    },
+    "s5": {
+      "title": "문의",
+      "body": "이 웹사이트의 개인정보 보호에 대한 문의: zuki.apps.dev@gmail.com 또는 +972-50-6566393, +972-50-6823501."
     }
   }
 }

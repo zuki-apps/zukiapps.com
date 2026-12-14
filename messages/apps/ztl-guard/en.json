@@ -146,14 +146,12 @@
       "description": "ZTLGuard is free on the App Store and Google Play.",
       "version": "Version",
       "status": "Platform",
-      "versionValue": "0.9.0+3",
+      "versionValue": "0.9.0",
       "statusValue": "App Store (iPhone) · Google Play (Android)"
     },
     "download": {
       "title": "Download ZTLGuard — Italy ZTL Alerts",
       "description": "Italy ZTL alerts. Free on the App Store and Google Play.",
-      "soon": "Coming soon on the App Store",
-      "googlePlaySoon": "Coming soon on Google Play",
       "appStoreUrl": "https://apps.apple.com/il/app/ztlguard-italy/id6816073300",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.ztlguard",
       "appIconAlt": "ZTLGuard — Italy ZTL Alerts app icon",
@@ -167,7 +165,7 @@
     "privacy": {
       "title": "Privacy Policy",
       "metaDescription": "Privacy Policy for ZTLGuard — Italy ZTL Alerts.",
-      "lastUpdated": "Last updated: September 2026",
+      "lastUpdated": "Last updated: 14 December 2026",
       "intro": "This Privacy Policy explains how Zuki Apps handles information when you use ZTLGuard and related pages at zukiapps.com/ztl-guard.",
       "section1": {
         "title": "1. Who we are",
@@ -176,13 +174,19 @@
       },
       "section2": {
         "title": "2. Information we collect",
-        "content": "ZTLGuard is designed to work on-device. Location is used only to measure distance to zone boundaries.",
+        "content": "You can use ZTLGuard without signing in. Distance to zone boundaries is measured on your device, and your GPS position is not sent to us. The app handles the following information:",
         "items": [
-          "On-device location while the app is open (optional, after permission) — not stored or uploaded",
-          "City and zone data cached on device",
-          "Premium status stored on device",
-          "Feedback and support messages you send",
-          "Purchase records handled by Apple or Google — tokens only, not full card data"
+          "Location: used on the device while the app is open, after you give permission (optional). It is not stored or uploaded",
+          "Guest ID: a random identifier created by Firebase Authentication when you use the app without signing in. It contains no name or email",
+          "Account details, if you choose to sign in with Google or Apple: user ID, and the name, email address and profile picture that Google or Apple provides",
+          "Profile and settings stored with your account, including points from zone reports",
+          "Zone reports you send: the zone, the type of issue and any text you write. GPS coordinates are not attached",
+          "Usage events, such as which features are opened. They do not contain coordinates. Events sent to our own server can carry your account ID or guest ID",
+          "Crash logs and performance data, such as app start and loading times, with device and app version details",
+          "Advertising identifier, if you do not have Premium and you allow it",
+          "Purchase records for Premium, handled by Apple or Google. We do not receive your card details",
+          "Messages you send to support",
+          "City and zone data, and Premium status, stored on your device"
         ]
       },
       "section3": {
@@ -190,7 +194,10 @@
         "content": "We use information to:",
         "items": [
           "Show nearby ZTL zones and distances on your device",
-          "Operate and improve ZTLGuard",
+          "Provide sign-in, your profile and the status of your zone reports",
+          "Review zone reports and correct zone data",
+          "Fix crashes, measure performance and improve ZTLGuard",
+          "Show ads to users who do not have Premium",
           "Respond to support requests",
           "Validate in-app purchases"
         ],
@@ -198,22 +205,22 @@
       },
       "section4": {
         "title": "4. Advertising and tracking",
-        "content": "Users who do not have Premium see ads. Ads are not shown in Driving Mode. Location is not used for ads.",
-        "content2": "Location permission can be denied; you can still browse cities and zones."
+        "content": "Users who do not have Premium see ads from Google AdMob. AdMob may use your device’s advertising identifier and may treat it as tracking. On iPhone, the app asks for tracking permission first. In the EEA and the UK, a Google consent form is shown before ads start, and you can change your choice in Settings under “Ad privacy choices”.",
+        "content2": "Ads are not shown in Driving Mode. Your GPS position is not used for ads. You can deny the location permission and still browse cities and zones."
       },
       "section5": {
         "title": "5. Storage and retention",
-        "content": "Zone cache and settings remain on device until you uninstall. Location is not retained after you leave the session.",
-        "content2": "Ad and purchase partners retain data under their own policies."
+        "content": "Zone data and settings on your device remain until you uninstall the app. Location is not retained after you leave the session. Account data is kept until you delete your account.",
+        "content2": "After an account is deleted, its zone reports and usage events may be kept without your account ID. Google, Apple and our other providers keep data under their own policies."
       },
       "section6": {
         "title": "6. Third-party services",
-        "content": "Apple App Store and Google Play Billing may process purchase data under their policies. Map tiles may be fetched from the map provider while you browse.",
+        "content": "We use Google Firebase (sign-in, database, analytics, crash reports and performance), Google AdMob (ads), Google and Apple sign-in, and Apple App Store and Google Play billing. Map images come from Esri (ArcGIS). To send them, Esri receives your IP address and the map area you are viewing. Each provider processes data under its own privacy policy.",
         "content2": "We do not sell your personal information. We do not upload your GPS track."
       },
       "section7": {
         "title": "7. Your rights and children",
-        "content": "Depending on your jurisdiction, you may have rights to access, correct, delete, or object to certain processing. To delete a ZTLGuard account, follow the steps at zukiapps.com/ztl-guard/delete-account or email zuki.apps.dev@gmail.com.",
+        "content": "Depending on your jurisdiction, you may have rights to access, correct, delete, or object to certain processing. To delete your ZTLGuard account, open Settings → Account → Delete account in the app, follow the steps at zukiapps.com/ztl-guard/delete-account, or email zuki.apps.dev@gmail.com.",
         "content2": "ZTLGuard is a general-audience travel utility. It is not directed to children under 13. It is not a substitute for official signs or local rules."
       },
       "section8": {
@@ -308,7 +315,7 @@
         },
         "deleteAccount": {
           "title": "Delete account",
-          "description": "Ask Zuki Apps to delete your ZTLGuard account and associated data"
+          "description": "Delete your ZTLGuard account and associated data"
         }
       },
       "faq": {
@@ -337,33 +344,34 @@
     },
     "deleteAccount": {
       "title": "Delete your ZTLGuard account",
-      "metaDescription": "Request deletion of your ZTLGuard account and associated data from Zuki Apps. Steps, what is deleted, what is kept, and the retention period.",
-      "intro": "ZTLGuard by Zuki Apps lets you sign in with Google or Apple. This page is how you ask Zuki Apps to delete that account and the data tied to it.",
+      "metaDescription": "Delete your ZTLGuard account in the app or by email. Steps, what is deleted, what is kept, and the retention period.",
+      "intro": "ZTLGuard by Zuki Apps lets you sign in with Google or Apple. You can delete that account in the app, or ask Zuki Apps to delete it by email.",
       "warningTitle": "This cannot be undone",
-      "warningBody": "After we delete the account, sign-in, reports, and saved settings for that account are gone. Store purchases stay with Apple or Google.",
-      "stepsTitle": "How to request deletion",
-      "step1": "Send an email to zuki.apps.dev@gmail.com from the Google or Apple address you used in ZTLGuard.",
-      "step2": "Use the subject line: Delete ZTLGuard account.",
-      "step3": "Say whether you signed in with Google or Apple, and include the email shown on that account.",
-      "step4": "We reply to confirm, then delete the ZTLGuard account and the associated data listed below.",
-      "step5": "On your phone, uninstall ZTLGuard or use Settings to remove the offline city pack. That data never leaves the device.",
+      "warningBody": "After the account is deleted, your sign-in, profile, points and saved settings are gone. Deleting the account does not cancel a Premium subscription. Cancel it in your App Store or Google Play subscription settings.",
+      "stepsTitle": "How to delete your account",
+      "step1": "In ZTLGuard, open Settings → Account → Delete account. If you do not see this option, update the app or use the email steps below.",
+      "step2": "Confirm. If you signed in with Apple, Apple asks you to authorize once more.",
+      "step3": "No access to the app? Email zuki.apps.dev@gmail.com from the Google or Apple address you used in ZTLGuard, with the subject line: Delete ZTLGuard account.",
+      "step4": "In the email, say whether you signed in with Google or Apple. We reply to confirm, then delete the account and the data listed below.",
+      "step5": "To remove the data stored on your phone, uninstall ZTLGuard.",
       "deletedTitle": "Data we delete",
-      "deletedIntro": "Within 30 days of a confirmed request we delete:",
-      "deleted1": "The ZTLGuard sign-in account (Firebase Auth user id, and the name or email provided by Google or Apple).",
-      "deleted2": "Profile and settings stored with that account.",
-      "deleted3": "Zone reports you submitted while signed in.",
+      "deletedIntro": "When you delete the account in the app, or within 30 days of a confirmed email request, we delete:",
+      "deleted1": "The ZTLGuard sign-in account (Firebase Auth user ID, and the name, email and profile picture provided by Google or Apple).",
+      "deleted2": "The profile, points and settings stored with that account.",
+      "deleted3": "Any photos stored with your zone reports, and the link between your account and those reports.",
       "keptTitle": "Data we keep",
       "keptIntro": "We do not delete:",
       "kept1": "Location. ZTLGuard does not upload your GPS position or trip history, so there is no location record to delete.",
       "kept2": "Purchase records held by Apple or Google for ztlguard_premium. Refunds and restore follow the store, not this request.",
-      "kept3": "Crash logs and analytics events that are not linked to your account.",
-      "kept4": "Zone data and municipal sources. Those are not your personal data.",
+      "kept3": "Zone reports, without your account ID, so that other drivers keep the corrections. Text you wrote in a report stays with it. To have that text removed, email us.",
+      "kept4": "Crash logs, and usage events without your account ID.",
       "retentionTitle": "Retention period",
-      "retentionBody": "Account data is deleted from our active systems within 30 days of confirmation. Copies in backups are removed on the next backup cycle, and no later than 30 days after the account is deleted. We do not keep the account for longer than that unless the law requires a specific record.",
+      "retentionBody": "Account data is deleted from our active systems when you delete the account in the app, or within 30 days of confirming an email request. Copies in backups are removed on the next backup cycle, and no later than 30 days after the account is deleted. We do not keep the account for longer than that unless the law requires a specific record.",
       "guestTitle": "If you never signed in",
-      "guestBody": "A guest session is not an account. Uninstalling ZTLGuard removes the on-device cache. There is no Zuki Apps account to delete.",
+      "guestBody": "Without sign-in, ZTLGuard uses a random guest ID that contains no name or email. There is no named account to delete. Uninstalling ZTLGuard removes the data stored on your phone.",
       "contactTitle": "Contact Zuki Apps",
-      "linkLabel": "Delete account"
+      "linkLabel": "Delete account",
+      "kept5": "Zone data and municipal sources. Those are not your personal data."
     },
     "howToUse": {
       "title": "How to use",

@@ -51,9 +51,9 @@
       "subtitle": "Умное приложение камеры",
       "description": "Whistle Camera - это инновационное приложение камеры, которое привносит новые функции и возможности в мобильную фотографию. С расширенными инструментами редактирования и умными фильтрами, захватывайте и улучшайте свои моменты, как никогда раньше.",
       "features": {
-        "handsFree": "Whistle to capture",
-        "calibration": "Tuned to your whistle",
-        "widgets": "Widgets & shortcuts",
+        "handsFree": "Съёмка по свисту",
+        "calibration": "Настроено на ваш свист",
+        "widgets": "Виджеты и быстрые команды",
         "smart": "Умные функции",
         "editing": "Расширенное редактирование",
         "filters": "Креативные фильтры"
@@ -137,14 +137,14 @@
     },
     "trackLedger": {
       "title": "Track Ledger",
-      "subtitle": "Log GPS data",
-      "description": "Offline-first GPS logger: raw GNSS points, configurable sampling, export (CSV, GPX, GeoJSON), and map overlays on OpenStreetMap.",
+      "subtitle": "Запись данных GPS",
+      "description": "GPS-логгер для работы офлайн: необработанные точки GNSS, настраиваемая частота, экспорт (CSV, GPX, GeoJSON) и карты OpenStreetMap.",
       "features": {
-        "gnss": "Raw GNSS logging",
-        "export": "Export & share",
-        "map": "Map & OpenStreetMap"
+        "gnss": "Необработанные данные GNSS",
+        "export": "Экспорт и отправка",
+        "map": "Карта и OpenStreetMap"
       },
-      "learnMore": "Learn more about Track Ledger →"
+      "learnMore": "Подробнее о Track Ledger →"
     },
     "tempoLabPro": {
       "title": "TempoLab Pro - Темп и высота тона",
@@ -152,7 +152,7 @@
       "description": "Приложение Flutter для аудиопрактики с изменением темпа и высоты тона. Tap tempo, определение BPM, сдвиг тона, цикл и экспорт.",
       "features": {
         "tempoPitch": "Tempo и Pitch",
-        "tapTempo": "Tap Tempo",
+        "tapTempo": "Темп нажатием",
         "export": "Экспорт и Loop"
       },
       "learnMore": "Подробнее о TempoLab Pro →",
@@ -163,38 +163,42 @@
       "backToHome": "Вернуться на главную"
     },
     "dreambitLegacy": {
-      "gridTitle": "Legacy Dreambit (Android)",
+      "gridTitle": "Архив Dreambit (Android)",
       "gridBadge": "Archive"
     },
     "appsGrid": {
       "title": "Our Apps"
     },
     "faq": {
-      "title": "Common questions",
+      "title": "Частые вопросы",
       "items": [
         {
-          "question": "Who is Zuki Apps?",
-          "answer": "Zuki Apps is an independent mobile software publisher. The developer is based in Israel, previously developed Android and iOS apps as part of DreamBit Apps (2012–2016), and now ships consumer apps built with Flutter for iOS and Android."
+          "question": "Что такое Zuki Apps?",
+          "answer": "Zuki Apps — независимый издатель мобильных приложений. Разработчик находится в Израиле, ранее создавал приложения для Android и iOS в DreamBit Apps (2012–2016), а сейчас выпускает приложения для iOS и Android на Flutter."
         },
         {
-          "question": "What is zukiapps.com?",
-          "answer": "This site is the public marketing presence for Zuki Apps: short descriptions of each app, links to the App Store and Google Play when available, support email, and links to each app’s Privacy Policy and Terms of Use. There is no user login on the website itself."
+          "question": "Что такое zukiapps.com?",
+          "answer": "Это публичный сайт Zuki Apps: краткие описания приложений, ссылки на App Store и Google Play, если они доступны, адрес поддержки и ссылки на Политику конфиденциальности и Условия каждого приложения. Входа для пользователей на сайте нет."
         },
         {
-          "question": "How do I contact Zuki Apps?",
-          "answer": "For support and general inquiries, email zuki.apps.dev@gmail.com. The same address appears on app pages and in store listings where applicable."
+          "question": "Как связаться с Zuki Apps?",
+          "answer": "По вопросам поддержки и общим вопросам пишите на zuki.apps.dev@gmail.com или звоните +972-50-6566393, +972-50-6823501. Те же контакты указаны на страницах «О нас» и «Соответствие DSA», а также, где применимо, в магазинах приложений."
         },
         {
-          "question": "Where can I read privacy policies and terms?",
-          "answer": "Each app has its own pages: open the app’s section on this site and follow Privacy Policy and Terms of Use. EU Digital Services Act (DSA) trader information is on the DSA Compliance page. A legacy DreamBit archive is also linked from the footer."
+          "question": "Где прочитать политики конфиденциальности и условия?",
+          "answer": "У каждого приложения свои страницы: откройте раздел приложения на этом сайте и перейдите по ссылкам на Политику конфиденциальности и Условия. Сведения о продавце по Закону ЕС о цифровых услугах (DSA) приведены на странице соответствия DSA. Внизу страницы есть также ссылка на архив DreamBit."
         },
         {
-          "question": "Which apps are listed on this site?",
-          "answer": "The home page showcases multiple titles (for example ZuList, Hush Gallery, games, utilities, Track Ledger, Noise Meter — Shusher, Paratrooper Blitz, and others). Use the app tiles to open each product page for details and policies."
+          "question": "Какие приложения есть на сайте?",
+          "answer": "На главной странице представлено несколько приложений (например, ZuList, Hush Gallery, игры, утилиты, Track Ledger, Noise Meter — Shusher, Paratrooper Blitz и другие). Нажмите на плитку, чтобы открыть страницу приложения с подробностями и правилами."
         },
         {
-          "question": "Is there a public API documented here?",
-          "answer": "No. This website does not document a public REST or GraphQL API for end users. Apps use their own clients on the device and normal app-store distribution."
+          "question": "Описан ли здесь публичный API?",
+          "answer": "Нет. На этом сайте не описан публичный REST или GraphQL API для конечных пользователей. Приложения используют собственные клиенты на устройстве и обычное распространение через магазины."
+        },
+        {
+          "question": "Как удалить аккаунт Zuki?",
+          "answer": "Единого аккаунта Zuki Apps на сайте нет. Удалите аккаунт в том приложении, где он был создан: ZuList — https://zukiapps.com/zulist/delete-account, ToldYa — https://zukiapps.com/toldya/delete-account, Hush Gallery — https://zukiapps.com/hush-gallery/delete-account, Questivo — https://zukiapps.com/questivo/delete-account, ZTLGuard — https://zukiapps.com/ztl-guard/delete-account. Можно также написать на zuki.apps.dev@gmail.com."
         }
       ]
     },
@@ -211,12 +215,12 @@
       "description": "Все могут подписаться в соцсетях на новости, обновления приложений и чтобы оставаться на связи. Можно написать с отзывом или просьбой и там — стараюсь отвечать и на почте, и в соцсетях.",
       "instagram": "Подписывайтесь на нас в Instagram",
       "facebook": "Подписывайтесь на нас в Facebook",
-      "tiktok": "Follow us on TikTok",
-      "youtube": "Subscribe on YouTube",
-      "whatsapp": "Follow our WhatsApp channel"
+      "tiktok": "Мы в TikTok",
+      "youtube": "Подпишитесь на YouTube",
+      "whatsapp": "Наш канал в WhatsApp"
     },
     "footer": {
-      "copyright": "© 2025 Zuki Apps - All rights reserved. Zuki Apps is a brand of <pulse>Pulse Studio</pulse>.",
+      "copyright": "© 2025 Zuki Apps - Все права защищены. Zuki Apps — бренд <pulse>Pulse Studio</pulse>.",
       "tagline": "Разработано в Израиле • Как хобби • С увлечением",
       "support": "Поддержать мою работу",
       "about": "Около Zuki Apps",
@@ -224,25 +228,25 @@
     },
     "noiseMeterShusher": {
       "title": "Noise Meter — Shusher",
-      "subtitle": "Real-time dB & noise scoring",
-      "description": "Measure ambient noise with timed sessions, category scoring, local history, CSV export, and charts. Ad-supported with optional Premium unlock.",
+      "subtitle": "Уровень дБ и оценка шума в реальном времени",
+      "description": "Измеряйте окружающий шум: сеансы по таймеру, оценка по категориям, локальная история, экспорт в CSV и графики. С рекламой и необязательным Premium.",
       "features": {
-        "meter": "Live meter & scoring",
-        "history": "History & export",
-        "premium": "Premium & charts"
+        "meter": "Измерение и оценка",
+        "history": "История и экспорт",
+        "premium": "Premium и графики"
       },
-      "learnMore": "Learn more about Noise Meter — Shusher →"
+      "learnMore": "Подробнее о Noise Meter — Shusher →"
     },
     "paratrooperBlitz": {
       "title": "Paratrooper Blitz",
-      "subtitle": "Classic arcade action",
-      "description": "Destroy aircraft and paratroopers before they reach your turret. Arcade and Classic DOS modes, scores, career ranks, leaderboards and achievements on mobile.",
+      "subtitle": "Классический аркадный экшен",
+      "description": "Уничтожайте самолёты и парашютистов, пока они не добрались до вашей турели. Режимы Arcade и Classic DOS, очки, звания, таблицы лидеров и достижения на телефоне.",
       "features": {
-        "modes": "Arcade & Classic DOS",
-        "action": "Scores & ranks",
-        "social": "Leaderboards & achievements"
+        "modes": "Arcade и Classic DOS",
+        "action": "Очки и звания",
+        "social": "Лидеры и достижения"
       },
-      "learnMore": "Learn more about Paratrooper Blitz →"
+      "learnMore": "Подробнее о Paratrooper Blitz →"
     },
     "seoTitle": "Zuki Apps — iOS и Android Мобильные приложения",
     "metaDescription": "Мобильные приложения из Израиля, ориентированные на конфиденциальность: Hush Gallery, ZuList, Whistle Camera, таймеры HIIT и многое другое. Бесплатно на iOS и Android.",
@@ -294,6 +298,121 @@
         "arena": "Голосование на Арене",
         "share": "Карточки результата"
       }
+    },
+    "eventTick": {
+      "title": "EventTick — Event Countdown",
+      "subtitle": "Обратный отсчёт до важных дней",
+      "description": "Обратный отсчёт в реальном времени и виджеты на главном экране для поездок, дней рождения и запусков. Бесплатно в App Store и Google Play. Аккаунт не требуется.",
+      "learnMore": "Подробнее о EventTick →",
+      "features": {
+        "countdown": "Живой отсчёт",
+        "widgets": "Виджеты",
+        "styles": "Восемь стилей"
+      }
+    },
+    "tallyNudge": {
+      "title": "TallyNudge — Tally Counter",
+      "subtitle": "Считайте что угодно ощутимым нажатием",
+      "description": "Тёмный тактильный счётчик для повторений, воды, кругов и учёта. Бесплатно в App Store и Google Play. Макеты виджетов в версии 0.9.1 — это предпросмотр в приложении, а не виджеты главного экрана.",
+      "learnMore": "Подробнее о TallyNudge →",
+      "features": {
+        "tap": "Огромная кнопка",
+        "targets": "Цели",
+        "premium": "Кнопки громкости"
+      }
+    },
+    "blockiva": {
+      "title": "Blockiva – Block Puzzle",
+      "subtitle": "Ставьте. Очищайте. Переживите правило.",
+      "description": "Ставьте фигуры, очищайте линии и подстраивайтесь, когда правило меняется. Пять сменяющихся правил, четыре уровня сложности. Бесплатно в App Store и Google Play.",
+      "learnMore": "Подробнее о Blockiva →",
+      "features": {
+        "rules": "Пять правил",
+        "difficulty": "Четыре сложности",
+        "combo": "Очки за комбо"
+      }
+    },
+    "photoStamp": {
+      "title": "Photo Stamp: Date & Location",
+      "subtitle": "Добавьте дату, время и место на уже сделанные фото",
+      "description": "Наносите дату, время и место на фото и видео, которые у вас уже есть. На устройстве. Оригиналы не меняются. Бесплатно в App Store и Google Play.",
+      "learnMore": "Подробнее о Photo Stamp →",
+      "features": {
+        "gallery": "Сначала галерея",
+        "metadata": "Честные метаданные",
+        "export": "Экспорт в новый файл"
+      }
+    },
+    "contactsToolbox": {
+      "title": "Contacts Toolbox — Contacts Organizer",
+      "subtitle": "Наведите порядок в контактах на устройстве",
+      "description": "Находите дубликаты, просматривайте объединения заранее, редактируйте группами с отменой и экспортируйте в CSV. Бесплатно в App Store и Google Play.",
+      "learnMore": "Подробнее о Contacts Toolbox →",
+      "features": {
+        "scan": "Поиск дубликатов",
+        "preview": "Просмотр и отмена",
+        "private": "На устройстве"
+      }
+    },
+    "coloringMyPhoto": {
+      "title": "Coloring My Photo",
+      "subtitle": "Ваши воспоминания. Ваши раскраски.",
+      "description": "Превращайте фото в раскраски по номерам на своём устройстве. Бесплатно в App Store и Google Play.",
+      "learnMore": "Подробнее о Coloring My Photo →",
+      "features": {
+        "onDevice": "На устройстве",
+        "detail": "От простых до сложных",
+        "share": "Сохранить и поделиться"
+      }
+    },
+    "questivo": {
+      "title": "Questivo — Scavenger Hunts",
+      "subtitle": "Превратите любое место в приключение",
+      "description": "Создавайте квесты и маршруты с вопросами, затем делитесь кодом игры. Бесплатно в App Store и Google Play.",
+      "learnMore": "Подробнее о Questivo →",
+      "features": {
+        "codes": "Вход по коду",
+        "missions": "Фото- и GPS-задания",
+        "host": "Ведите игру вживую"
+      }
+    },
+    "drawingPilot": {
+      "title": "DrawingPilot — Photo Tracer",
+      "subtitle": "Перерисуйте фото на бумагу",
+      "description": "Наложите фото на изображение с камеры и обведите его от руки. Бесплатно в App Store. Контурный рисунок остаётся на устройстве.",
+      "learnMore": "Подробнее о DrawingPilot →",
+      "features": {
+        "trace": "Обводка через камеру",
+        "lineArt": "Контурный рисунок",
+        "private": "На устройстве"
+      }
+    },
+    "trickyRooms": {
+      "title": "Tricky Rooms — What is wrong?",
+      "subtitle": "Найдите ошибку в каждой комнате",
+      "description": "30 нарисованных от руки комнат, в каждой одна ошибка. Найдите её за несколько нажатий и исправьте комнату. Бесплатно в App Store.",
+      "learnMore": "Подробнее о Tricky Rooms →",
+      "features": {
+        "spot": "Найдите ошибку",
+        "halls": "6 тематических залов",
+        "offline": "Работает офлайн"
+      }
+    },
+    "ztlGuard": {
+      "title": "ZTLGuard — Italy ZTL Alerts",
+      "subtitle": "Оповещения о зонах ограниченного движения в Италии",
+      "description": "Смотрите итальянские ZTL и измеряйте расстояние на устройстве. Бесплатно в App Store и Google Play.",
+      "learnMore": "Подробнее о ZTLGuard →",
+      "features": {
+        "map": "Карта города",
+        "alerts": "Оповещения о расстоянии",
+        "private": "На устройстве"
+      }
+    },
+    "heroCta": {
+      "browseApps": "Наши приложения",
+      "googlePlay": "Страница разработчика в Google Play",
+      "appStore": "Страница разработчика в App Store"
     }
   },
   "common": {
@@ -308,7 +427,7 @@
     "contact": "Контакты",
     "contactUs": "Свяжитесь с нами",
     "dsaCompliance": "Соответствие DSA",
-    "deleteAccount": "Delete Account",
+    "deleteAccount": "Удалить аккаунт",
     "changeLanguage": "Сменить язык",
     "siteLegalNav": "Правовая информация и доступность",
     "accessibilityFab": "Заявление о доступности",
@@ -322,7 +441,8 @@
       "reject": "Отклонить",
       "learnMore": "DSA / правовое",
       "learnMoreA11y": "Доступность",
-      "learnMorePrivacy": "Конфиденциальность сайта"
+      "learnMorePrivacy": "Конфиденциальность сайта",
+      "settings": "Настройки cookie"
     },
     "carousel": {
       "previous": "Предыдущее приложение",
@@ -372,7 +492,7 @@
     },
     "contact": {
       "title": "Contact Us",
-      "content": "For inquiries, complaints, or to exercise your consumer rights, please contact us:",
+      "content": "По вопросам, жалобам или для реализации ваших прав потребителя свяжитесь с нами:",
       "email": "zuki.apps.dev@gmail.com",
       "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL",
       "phone": "+972-50-6566393, +972-50-6823501"
@@ -392,7 +512,9 @@
     "catalogTitle": "Каталог приложений",
     "catalogBody": "Просмотрите все страницы продуктов, информацию о поддержке и политиках на домашней странице или в нашем машиночитаемом каталоге по адресу /api/site-facts.",
     "email": "zuki.apps.dev@gmail.com",
-    "phone": "+972-50-6566393, +972-50-6823501"
+    "phone": "+972-50-6566393, +972-50-6823501",
+    "inDevTitle": "В разработке",
+    "inDevBody": "Этих приложений пока нет на главной странице. У каждого есть страница продукта, а также страницы конфиденциальности, условий и поддержки для проверки магазинами."
   },
   "accessibility": {
     "metaTitle": "Заявление о доступности | Zuki Apps",
@@ -423,6 +545,33 @@
     "contact": {
       "title": "Сообщить о барьере",
       "body": "Если вы столкнулись с барьером на zukiapps.com, напишите или позвоните. Укажите URL и что вы хотели сделать — мы постараемся помочь."
+    }
+  },
+  "sitePrivacy": {
+    "subtitle": "zukiapps.com",
+    "metaTitle": "Конфиденциальность сайта | Zuki Apps",
+    "metaDescription": "Как zukiapps.com обращается с аналитическими cookie и контактными данными, со ссылками на политики конфиденциальности приложений.",
+    "title": "Конфиденциальность сайта",
+    "lastUpdated": "Последнее обновление: август 2026 г.",
+    "s1": {
+      "title": "Область действия",
+      "body": "Это уведомление относится к публичному сайту zukiapps.com (включая языковые версии). У каждого приложения есть своя Политика конфиденциальности, ссылка на неё есть на странице приложения."
+    },
+    "s2": {
+      "title": "Что мы собираем на сайте",
+      "body": "• На этом сайте нет аккаунтов и входа\n• Google Analytics необязателен и включается только после того, как вы примете cookie (можно отказаться)\n• Если вы пишете или звоните нам, мы обрабатываем присланные контактные данные, чтобы ответить\n• Журналы сервера или CDN могут содержать обычные технические данные (IP, user agent) для безопасности и надёжности"
+    },
+    "s3": {
+      "title": "Cookie и аналитика",
+      "body": "Необязательные аналитические cookie загружаются только после согласия в баннере. При отказе сайт остаётся полностью рабочим. Ссылка «Настройки cookie» внизу страницы позволяет изменить выбор. Он хранится на этом устройстве около года."
+    },
+    "s4": {
+      "title": "Политики конфиденциальности приложений",
+      "body": "Чтобы узнать, как каждое приложение обращается с данными (камера, списки, местоположение, рекламные SDK и т. д.), откройте его страницу на этом сайте и прочитайте Политику конфиденциальности."
+    },
+    "s5": {
+      "title": "Контакты",
+      "body": "Вопросы о конфиденциальности этого сайта: zuki.apps.dev@gmail.com или +972-50-6566393, +972-50-6823501."
     }
   }
 }

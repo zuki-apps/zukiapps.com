@@ -51,9 +51,9 @@
       "subtitle": "智能相机应用",
       "description": "Whistle Camera是一款创新的相机应用程序，为移动摄影带来新功能和能力。具有先进的编辑工具和智能滤镜，以前所未有的方式捕捉和增强您的瞬间。",
       "features": {
-        "handsFree": "Whistle to capture",
-        "calibration": "Tuned to your whistle",
-        "widgets": "Widgets & shortcuts",
+        "handsFree": "吹口哨即可拍照",
+        "calibration": "适配您的口哨声",
+        "widgets": "小组件与快捷指令",
         "smart": "智能功能",
         "editing": "高级编辑",
         "filters": "创意滤镜"
@@ -137,14 +137,14 @@
     },
     "trackLedger": {
       "title": "Track Ledger",
-      "subtitle": "Log GPS data",
-      "description": "Offline-first GPS logger: raw GNSS points, configurable sampling, export (CSV, GPX, GeoJSON), and map overlays on OpenStreetMap.",
+      "subtitle": "记录 GPS 数据",
+      "description": "离线优先的 GPS 记录工具：原始 GNSS 点、可配置采样、导出（CSV、GPX、GeoJSON）以及 OpenStreetMap 地图显示。",
       "features": {
-        "gnss": "Raw GNSS logging",
-        "export": "Export & share",
-        "map": "Map & OpenStreetMap"
+        "gnss": "原始 GNSS 记录",
+        "export": "导出与分享",
+        "map": "地图与 OpenStreetMap"
       },
-      "learnMore": "Learn more about Track Ledger →"
+      "learnMore": "了解更多 Track Ledger →"
     },
     "tempoLabPro": {
       "title": "TempoLab Pro - 节奏与音高",
@@ -152,7 +152,7 @@
       "description": "用于节奏与音高音频练习的 Flutter 应用。Tap tempo、BPM 检测、变调、循环与导出。",
       "features": {
         "tempoPitch": "Tempo 与 Pitch",
-        "tapTempo": "Tap Tempo",
+        "tapTempo": "点按测速",
         "export": "导出与循环"
       },
       "learnMore": "了解更多 TempoLab Pro →",
@@ -163,38 +163,42 @@
       "backToHome": "返回首页"
     },
     "dreambitLegacy": {
-      "gridTitle": "Legacy Dreambit (Android)",
+      "gridTitle": "Dreambit 存档（Android）",
       "gridBadge": "Archive"
     },
     "appsGrid": {
       "title": "Our Apps"
     },
     "faq": {
-      "title": "Common questions",
+      "title": "常见问题",
       "items": [
         {
-          "question": "Who is Zuki Apps?",
-          "answer": "Zuki Apps is an independent mobile software publisher. The developer is based in Israel, previously developed Android and iOS apps as part of DreamBit Apps (2012–2016), and now ships consumer apps built with Flutter for iOS and Android."
+          "question": "Zuki Apps 是谁？",
+          "answer": "Zuki Apps 是一家独立的移动软件发行商。开发者位于以色列，曾在 DreamBit Apps（2012–2016）开发 Android 和 iOS 应用，现在使用 Flutter 开发并发布 iOS 与 Android 应用。"
         },
         {
-          "question": "What is zukiapps.com?",
-          "answer": "This site is the public marketing presence for Zuki Apps: short descriptions of each app, links to the App Store and Google Play when available, support email, and links to each app’s Privacy Policy and Terms of Use. There is no user login on the website itself."
+          "question": "zukiapps.com 是什么？",
+          "answer": "这是 Zuki Apps 的公开网站，提供各应用的简介、已上架应用的 App Store 与 Google Play 链接、支持邮箱，以及各应用的隐私政策和使用条款链接。网站本身没有用户登录功能。"
         },
         {
-          "question": "How do I contact Zuki Apps?",
-          "answer": "For support and general inquiries, email zuki.apps.dev@gmail.com. The same address appears on app pages and in store listings where applicable."
+          "question": "如何联系 Zuki Apps？",
+          "answer": "如需支持或一般咨询，请发送邮件至 zuki.apps.dev@gmail.com ，或致电 +972-50-6566393、+972-50-6823501。“关于”页面、DSA 合规页面以及适用的商店页面也列有相同的联系方式。"
         },
         {
-          "question": "Where can I read privacy policies and terms?",
-          "answer": "Each app has its own pages: open the app’s section on this site and follow Privacy Policy and Terms of Use. EU Digital Services Act (DSA) trader information is on the DSA Compliance page. A legacy DreamBit archive is also linked from the footer."
+          "question": "在哪里可以查看隐私政策和条款？",
+          "answer": "每个应用都有自己的页面：在本网站打开该应用的页面，然后点击隐私政策和使用条款链接。欧盟《数字服务法》（DSA）要求的经营者信息位于 DSA 合规页面。页脚还提供 DreamBit 存档的链接。"
         },
         {
-          "question": "Which apps are listed on this site?",
-          "answer": "The home page showcases multiple titles (for example ZuList, Hush Gallery, games, utilities, Track Ledger, Noise Meter — Shusher, Paratrooper Blitz, and others). Use the app tiles to open each product page for details and policies."
+          "question": "本网站列出了哪些应用？",
+          "answer": "首页展示多款应用（例如 ZuList、Hush Gallery、游戏、实用工具、Track Ledger、Noise Meter — Shusher、Paratrooper Blitz 等）。点击应用卡片即可打开产品页面，查看详情和政策。"
         },
         {
-          "question": "Is there a public API documented here?",
-          "answer": "No. This website does not document a public REST or GraphQL API for end users. Apps use their own clients on the device and normal app-store distribution."
+          "question": "这里有公开 API 文档吗？",
+          "answer": "没有。本网站不提供面向最终用户的公开 REST 或 GraphQL API 文档。应用使用设备上的自有客户端，并通过应用商店正常分发。"
+        },
+        {
+          "question": "如何删除 Zuki 账户？",
+          "answer": "本网站没有统一的 Zuki Apps 账户。请在创建账户的应用中删除：ZuList： https://zukiapps.com/zulist/delete-account 、ToldYa： https://zukiapps.com/toldya/delete-account 、Hush Gallery： https://zukiapps.com/hush-gallery/delete-account 、Questivo： https://zukiapps.com/questivo/delete-account 、ZTLGuard： https://zukiapps.com/ztl-guard/delete-account 。您也可以发送邮件至 zuki.apps.dev@gmail.com 。"
         }
       ]
     },
@@ -211,12 +215,12 @@
       "description": "欢迎在社交媒体上关注我们，获取资讯与应用更新，也是一种轻松的联系方式。也欢迎在那里留言反馈或需求——我会尽量在邮件和社交平台上回复大家。",
       "instagram": "在 Instagram 上关注我们",
       "facebook": "在 Facebook 上关注我们",
-      "tiktok": "Follow us on TikTok",
-      "youtube": "Subscribe on YouTube",
-      "whatsapp": "Follow our WhatsApp channel"
+      "tiktok": "在 TikTok 上关注我们",
+      "youtube": "在 YouTube 上订阅",
+      "whatsapp": "关注我们的 WhatsApp 频道"
     },
     "footer": {
-      "copyright": "© 2025 Zuki Apps - All rights reserved. Zuki Apps is a brand of <pulse>Pulse Studio</pulse>.",
+      "copyright": "© 2025 Zuki Apps - 保留所有权利。Zuki Apps 是 <pulse>Pulse Studio</pulse> 旗下品牌。",
       "tagline": "在以色列开发 • 作为爱好 • 充满热情",
       "support": "支持我的工作",
       "about": "约Zuki Apps",
@@ -224,25 +228,25 @@
     },
     "noiseMeterShusher": {
       "title": "Noise Meter — Shusher",
-      "subtitle": "Real-time dB & noise scoring",
-      "description": "Measure ambient noise with timed sessions, category scoring, local history, CSV export, and charts. Ad-supported with optional Premium unlock.",
+      "subtitle": "实时分贝与噪音评分",
+      "description": "通过定时测量、分类评分、本地历史、CSV 导出和图表来测量环境噪音。含广告，可选购 Premium。",
       "features": {
-        "meter": "Live meter & scoring",
-        "history": "History & export",
-        "premium": "Premium & charts"
+        "meter": "实时测量与评分",
+        "history": "历史与导出",
+        "premium": "Premium 与图表"
       },
-      "learnMore": "Learn more about Noise Meter — Shusher →"
+      "learnMore": "了解更多 Noise Meter — Shusher →"
     },
     "paratrooperBlitz": {
       "title": "Paratrooper Blitz",
-      "subtitle": "Classic arcade action",
-      "description": "Destroy aircraft and paratroopers before they reach your turret. Arcade and Classic DOS modes, scores, career ranks, leaderboards and achievements on mobile.",
+      "subtitle": "经典街机动作",
+      "description": "在飞机和伞兵抵达炮塔之前将其击毁。Arcade 与 Classic DOS 模式、得分、军衔、排行榜和成就，尽在手机上。",
       "features": {
-        "modes": "Arcade & Classic DOS",
-        "action": "Scores & ranks",
-        "social": "Leaderboards & achievements"
+        "modes": "Arcade 与 Classic DOS",
+        "action": "得分与军衔",
+        "social": "排行榜与成就"
       },
-      "learnMore": "Learn more about Paratrooper Blitz →"
+      "learnMore": "了解更多 Paratrooper Blitz →"
     },
     "seoTitle": "Zuki Apps — iOS 和 Android 移动应用",
     "metaDescription": "来自以色列的隐私第一移动应用程序：Hush Gallery、ZuList、Whistle Camera、HIIT 计时器等。 iOS 和 Android 免费。",
@@ -294,6 +298,121 @@
         "arena": "竞技场投票",
         "share": "分享结果卡"
       }
+    },
+    "eventTick": {
+      "title": "EventTick — Event Countdown",
+      "subtitle": "为重要的日子倒计时",
+      "description": "为旅行、生日和发布日提供实时倒计时和主屏幕小组件。App Store 与 Google Play 免费下载。无需账户。",
+      "learnMore": "了解更多 EventTick →",
+      "features": {
+        "countdown": "实时倒计时",
+        "widgets": "主屏幕小组件",
+        "styles": "八种样式"
+      }
+    },
+    "tallyNudge": {
+      "title": "TallyNudge — Tally Counter",
+      "subtitle": "轻点有感，万物可计",
+      "description": "深色触感计数器，可记录次数、饮水、圈数和库存。App Store 与 Google Play 免费下载。0.9.1 中的小组件布局仅为应用内预览，并非主屏幕小组件。",
+      "learnMore": "了解更多 TallyNudge →",
+      "features": {
+        "tap": "超大按钮",
+        "targets": "目标",
+        "premium": "音量键计数"
+      }
+    },
+    "blockiva": {
+      "title": "Blockiva – Block Puzzle",
+      "subtitle": "放置。消除。挺过规则。",
+      "description": "放置方块、消除整行，并在规则变化时随机应变。五种轮换规则，四种难度。App Store 与 Google Play 免费下载。",
+      "learnMore": "了解更多 Blockiva →",
+      "features": {
+        "rules": "五种规则",
+        "difficulty": "四种难度",
+        "combo": "连击得分"
+      }
+    },
+    "photoStamp": {
+      "title": "Photo Stamp: Date & Location",
+      "subtitle": "为已拍摄的照片添加日期、时间和地点",
+      "description": "为现有的照片和视频加上日期、时间和地点。在设备上处理，原文件保持不变。App Store 与 Google Play 免费下载。",
+      "learnMore": "了解更多 Photo Stamp →",
+      "features": {
+        "gallery": "以相册为先",
+        "metadata": "如实的元数据",
+        "export": "导出为新文件"
+      }
+    },
+    "contactsToolbox": {
+      "title": "Contacts Toolbox — Contacts Organizer",
+      "subtitle": "在设备上整理通讯录",
+      "description": "扫描重复联系人、预览合并、可撤销的批量编辑，并导出 CSV。App Store 与 Google Play 免费下载。",
+      "learnMore": "了解更多 Contacts Toolbox →",
+      "features": {
+        "scan": "重复扫描",
+        "preview": "预览与撤销",
+        "private": "设备端处理"
+      }
+    },
+    "coloringMyPhoto": {
+      "title": "Coloring My Photo",
+      "subtitle": "您的回忆，您的填色画。",
+      "description": "在设备上将照片变成数字填色画。App Store 与 Google Play 免费下载。",
+      "learnMore": "了解更多 Coloring My Photo →",
+      "features": {
+        "onDevice": "设备端处理",
+        "detail": "从简单到高级",
+        "share": "保存与分享"
+      }
+    },
+    "questivo": {
+      "title": "Questivo — Scavenger Hunts",
+      "subtitle": "让任何地方变成一场探险",
+      "description": "创建寻宝游戏和问答路线，然后分享游戏代码。App Store 与 Google Play 免费下载。",
+      "learnMore": "了解更多 Questivo →",
+      "features": {
+        "codes": "使用代码加入",
+        "missions": "拍照与 GPS 任务",
+        "host": "实时主持"
+      }
+    },
+    "drawingPilot": {
+      "title": "DrawingPilot — Photo Tracer",
+      "subtitle": "将照片临摹到纸上",
+      "description": "将照片叠加在实时相机画面上，用手描摹。App Store 免费下载。线稿只保留在您的设备上。",
+      "learnMore": "了解更多 DrawingPilot →",
+      "features": {
+        "trace": "相机描摹",
+        "lineArt": "线稿",
+        "private": "设备端处理"
+      }
+    },
+    "trickyRooms": {
+      "title": "Tricky Rooms — What is wrong?",
+      "subtitle": "找出每个房间的错误",
+      "description": "30 个手绘房间，每间有一处错误。轻点几下找到它并修好房间。App Store 免费下载。",
+      "learnMore": "了解更多 Tricky Rooms →",
+      "features": {
+        "spot": "找出错误",
+        "halls": "6 个主题大厅",
+        "offline": "可离线游玩"
+      }
+    },
+    "ztlGuard": {
+      "title": "ZTLGuard — Italy ZTL Alerts",
+      "subtitle": "意大利限制通行区提醒",
+      "description": "浏览意大利 ZTL 区域，并在设备上测量距离。App Store 与 Google Play 免费下载。",
+      "learnMore": "了解更多 ZTLGuard →",
+      "features": {
+        "map": "城市地图",
+        "alerts": "距离提醒",
+        "private": "设备端处理"
+      }
+    },
+    "heroCta": {
+      "browseApps": "浏览我们的应用",
+      "googlePlay": "Google Play 开发者页面",
+      "appStore": "App Store 开发者页面"
     }
   },
   "common": {
@@ -308,7 +427,7 @@
     "contact": "联系",
     "contactUs": "联系我们",
     "dsaCompliance": "DSA合规",
-    "deleteAccount": "Delete Account",
+    "deleteAccount": "删除账户",
     "changeLanguage": "更改语言",
     "siteLegalNav": "法律与无访问性",
     "accessibilityFab": "无访问性声明",
@@ -322,7 +441,8 @@
       "reject": "拒绝",
       "learnMore": "DSA / 法律",
       "learnMoreA11y": "无障碍",
-      "learnMorePrivacy": "网站隐私"
+      "learnMorePrivacy": "网站隐私",
+      "settings": "Cookie 设置"
     },
     "carousel": {
       "previous": "上一个应用",
@@ -372,7 +492,7 @@
     },
     "contact": {
       "title": "Contact Us",
-      "content": "For inquiries, complaints, or to exercise your consumer rights, please contact us:",
+      "content": "如有咨询、投诉或需要行使消费者权利，请联系我们：",
       "email": "zuki.apps.dev@gmail.com",
       "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL",
       "phone": "+972-50-6566393, +972-50-6823501"
@@ -392,7 +512,9 @@
     "catalogTitle": "应用目录",
     "catalogBody": "从主页或位于 /api/site-facts 的机器可读目录浏览所有产品页面、支持和政策。",
     "email": "zuki.apps.dev@gmail.com",
-    "phone": "+972-50-6566393, +972-50-6823501"
+    "phone": "+972-50-6566393, +972-50-6823501",
+    "inDevTitle": "开发中",
+    "inDevBody": "这些应用尚未出现在首页列表中。每个应用都有产品页面，以及供商店审核使用的隐私、条款和支持页面。"
   },
   "accessibility": {
     "metaTitle": "无障碍声明 | Zuki Apps",
@@ -423,6 +545,33 @@
     "contact": {
       "title": "报告障碍",
       "body": "若在 zukiapps.com 遇到障碍，请发邮件或致电。请提供页面 URL 与您想完成的操作——我们会尽力协助。"
+    }
+  },
+  "sitePrivacy": {
+    "subtitle": "zukiapps.com",
+    "metaTitle": "网站隐私 | Zuki Apps",
+    "metaDescription": "zukiapps.com 如何处理分析 Cookie 和联系数据，并附各应用隐私政策的链接。",
+    "title": "网站隐私",
+    "lastUpdated": "最后更新：2026年8月",
+    "s1": {
+      "title": "适用范围",
+      "body": "本声明适用于公开网站 zukiapps.com（包括各语言版本）。每款移动应用都有自己的隐私政策，可从该应用的产品页面进入。"
+    },
+    "s2": {
+      "title": "我们在网站上收集的信息",
+      "body": "• 本网站没有账户或登录功能\n• Google Analytics 为可选项，仅在您接受 Cookie 后启用（您可以拒绝）\n• 如果您给我们发邮件或打电话，我们会处理您提供的联系方式以便回复\n• 出于安全性和可靠性考虑，服务器或 CDN 日志可能包含常规技术数据（IP、用户代理）"
+    },
+    "s3": {
+      "title": "Cookie 与分析",
+      "body": "非必要的分析 Cookie 仅在您于 Cookie 横幅中选择接受后加载。拒绝后网站仍可完整使用。您可以通过页脚的“Cookie 设置”链接更改选择。该选择会在此设备上保存约一年。"
+    },
+    "s4": {
+      "title": "应用隐私政策",
+      "body": "要了解各应用如何处理数据（相机、列表、位置、广告 SDK 等），请在本网站打开该应用的页面并阅读其隐私政策。"
+    },
+    "s5": {
+      "title": "联系方式",
+      "body": "有关本网站隐私的问题：zuki.apps.dev@gmail.com 或 +972-50-6566393、+972-50-6823501。"
     }
   }
 }
