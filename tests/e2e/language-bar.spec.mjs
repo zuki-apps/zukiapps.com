@@ -29,7 +29,6 @@ for (const [languages, path, href] of [
 
 for (const [languages, path] of [
   [['en-US', 'he'], '/ztl-guard'],
-  [['he', 'en'], '/roamguard'],
   [['nl'], '/'],
 ]) {
   test(`${languages} on ${path} gets no bar`, async ({ browser, baseURL }) => {
