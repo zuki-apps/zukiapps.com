@@ -19,10 +19,10 @@ export async function generateMetadata({
   
   const title = locale === 'he' 
     ? 'מחיקת חשבון - ZuList | Zuki Apps'
-    : 'Delete Account - ZuList | Zuki Apps';
+    : 'How to Delete Your ZuList Account | Zuki Apps';
   const description = locale === 'he' 
     ? 'למד כיצד למחוק את חשבון ZuList שלך. הוראות מפורטות למחיקת חשבון וכל המידע הרלוונטי.'
-    : 'Learn how to delete your ZuList account. Detailed instructions for account deletion and all relevant information.';
+    : 'How to delete your ZuList account: Profile → Settings → Delete Account. What gets deleted, and what happens to lists you share.';
   
   return {
     title,

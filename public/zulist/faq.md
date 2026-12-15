@@ -14,6 +14,10 @@ Yes. Free tier includes up to 5 lists, 150 items per list, and sharing with one 
 
 You can start as a guest. Sign in to sync across devices and accept invites reliably.
 
+## How do I delete my ZuList account?
+
+In the app: Profile → Settings → Delete Account. Deletion is permanent and removes your lists, items, and photos; lists you share with others pass to another member. Step-by-step: https://zukiapps.com/zulist/delete-account
+
 ## Which languages are supported?
 
 English, Hebrew, Arabic, German, Spanish, French, Italian, Portuguese, Russian, Chinese (Simplified), Japanese, and Korean.
