@@ -19,9 +19,13 @@ export async function generateMetadata({
   
   const title = locale === 'he' 
     ? 'מחיקת חשבון - Hush Gallery | Zuki Apps'
+    : locale === 'ko'
+    ? 'Hush Gallery 계정 삭제 방법 | Zuki Apps'
     : 'How to Delete Your Hush Gallery Account | Zuki Apps';
   const description = locale === 'he' 
     ? 'למד כיצד למחוק את חשבון Hush Gallery שלך. הוראות מפורטות למחיקת חשבון וכל המידע הרלוונטי.'
+    : locale === 'ko'
+    ? 'Hush Gallery 계정 삭제 방법: 설정 → 계정 → 계정 삭제. 삭제되는 데이터와 서버에서 삭제되기까지 걸리는 기간을 안내합니다.'
     : 'How to delete your Hush Gallery account: Settings → Account → Delete Account. What gets deleted, and how long removal from our servers takes.';
   
   return {
