@@ -5,7 +5,12 @@ import { deepMergeMessages } from '@/lib/deepMergeMessages';
 import { buildCanonical, buildLanguageAlternates, openGraphLocale } from '@/lib/hreflang';
 import { dismissLanguageSuggestion, languageSuggestionDismissed } from '@/lib/languageSuggestion';
 import { localePath, localePrefix } from '@/lib/localePath';
-import { classifyOutboundHref, installOutboundClickTracking } from '@/lib/outboundAnalytics';
+import {
+  campaignFromPath,
+  classifyOutboundHref,
+  installOutboundClickTracking,
+  withStoreCampaign,
+} from '@/lib/outboundAnalytics';
 import { readAnalyticsConsent, writeAnalyticsConsent } from '@/lib/analyticsConsent';
 import { routing } from '@/routing';
 
@@ -96,6 +101,34 @@ describe('classifyOutboundHref', () => {
   for (const [href, want] of Object.entries(cases)) {
     it(`${href || '(empty)'} → ${want}`, () => assert.equal(classifyOutboundHref(href), want));
   }
+});
+
+describe('store campaign tags', () => {
+  it('names the campaign after the page, without the locale', () => {
+    assert.equal(campaignFromPath('/he/hush-gallery'), 'hush-gallery');
+    assert.equal(campaignFromPath('/whistle-camera/'), 'whistle-camera');
+    assert.equal(campaignFromPath('/'), 'home');
+    assert.equal(campaignFromPath('/ar'), 'home');
+  });
+  it('tags a Play app link with an encoded UTM referrer', () => {
+    const url = new URL(withStoreCampaign('https://play.google.com/store/apps/details?id=com.x', 'hush-gallery'));
+    assert.equal(url.searchParams.get('id'), 'com.x');
+    assert.equal(
+      url.searchParams.get('referrer'),
+      'utm_source=zukiapps.com&utm_medium=website&utm_campaign=hush-gallery',
+    );
+  });
+  it('leaves tagged, non-app, App Store and bad links unchanged', () => {
+    for (const href of [
+      'https://play.google.com/store/apps/details?id=com.x&referrer=keep',
+      'https://play.google.com/store/apps/dev?id=1',
+      'https://apps.apple.com/app/id1',
+      'https://wa.me/1',
+      'not a url',
+    ]) {
+      assert.equal(withStoreCampaign(href, 'home'), href);
+    }
+  });
 });
 
 describe('browser storage helpers', () => {
