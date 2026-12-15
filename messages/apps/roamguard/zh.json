@@ -1,0 +1,346 @@
+{
+  "roamGuard": {
+    "back": "返回主页",
+    "hero": {
+      "badge": "即将推出 · Android",
+      "title": "Roam Guard",
+      "productName": "Roam Guard — 境外流量监控",
+      "subtitle": "实时保护您的跨境流量套餐",
+      "description": "Roam Guard 会监控每个应用的移动数据用量，在视频、备份或更新耗尽您的 eSIM 或漫游套餐前发出提醒。",
+      "socialProof": "实时网速监控 · 智能提醒 · 旅行配置 · Ultra Saver VPN · 隐私优先",
+      "structuredDataDescription": "Roam Guard 为 Android 旅行者监控应用级移动数据。包含实时仪表盘、智能提醒、旅行配置以及可选的本地 VPN 拦截功能。即将在 Google Play 上架。com.zuki.apps.roamguard。",
+      "seoTitle": "Roam Guard — 境外流量监控 | Zuki Apps",
+      "metaDescription": "旅途中监控各应用的移动数据用量。在 eSIM 耗尽前获得智能提醒。即将在 Google Play Android 平台推出。"
+    },
+    "pageNav": {
+      "features": "功能",
+      "howTo": "使用说明",
+      "faq": "常见问题",
+      "premium": "Pro",
+      "download": "下载"
+    },
+    "features": {
+      "title": "专为流量受限的旅行者打造",
+      "dashboard": {
+        "title": "实时仪表盘",
+        "description": "今日用量、剩余流量、当前网速及剩余时长一目了然。",
+        "items": [
+          "实时移动数据总计",
+          "套餐剩余时间预测",
+          "当前下载/上传速度"
+        ]
+      },
+      "monitor": {
+        "title": "应用级监控",
+        "description": "精准查看当前是哪个应用正在消耗移动流量。",
+        "items": [
+          "单应用用量统计",
+          "智能识别流媒体与后台备份",
+          "关键应用白名单"
+        ]
+      },
+      "alerts": {
+        "title": "智能提醒",
+        "description": "在流量激增、备份、流媒体播放及套餐不足时发出预警。",
+        "items": [
+          "自定义提醒阈值",
+          "旅行模式配置",
+          "后台监控通知"
+        ]
+      },
+      "privacy": {
+        "title": "隐私优先",
+        "description": "数据处理均在您的手机上完成，不收集任何浏览记录。",
+        "items": [
+          "设备本地 Room 数据库",
+          "可选 CSV 导出 (Pro)",
+          "仅限本地 VPN — 无远程服务器"
+        ]
+      }
+    },
+    "howTo": {
+      "title": "使用说明",
+      "subtitle": "三步轻松掌控流量。",
+      "steps": [
+        {
+          "title": "授予权限",
+          "description": "Android 系统允许 Roam Guard 读取各应用的移动数据用量。"
+        },
+        {
+          "title": "设置套餐",
+          "description": "输入您的 eSIM 或漫游数据总量并切换旅行配置。"
+        },
+        {
+          "title": "安心畅游",
+          "description": "查看仪表盘，在流量耗尽前接收提醒。"
+        }
+      ]
+    },
+    "howToUse": {
+      "title": "如何使用 Roam Guard",
+      "subtitle": "几分钟即可设置完毕，提醒功能在后台持续运行。",
+      "steps": [
+        {
+          "title": "授予使用权",
+          "description": "打开 Roam Guard 并允许使用权。Android 系统需要此权限以读取应用级移动数据。"
+        },
+        {
+          "title": "设置旅行套餐",
+          "description": "输入您的 eSIM 或漫游套餐大小。可为不同行程创建多个旅行配置。"
+        },
+        {
+          "title": "查看仪表盘",
+          "description": "查看今日用量、剩余流量、实时网速以及预计剩余可用时间。"
+        },
+        {
+          "title": "获取智能提醒",
+          "description": "在流量激增、后台备份、视频流媒体及套餐不足时接收预警，不再仅限于查看每日用量总计。"
+        },
+        {
+          "title": "开启 Ultra Saver（可选）",
+          "description": "激活手机本地 VPN，在每一兆流量都珍贵时自动拦截后台应用。"
+        }
+      ]
+    },
+    "premium": {
+      "title": "Roam Guard Pro",
+      "subtitle": "一次性购买，无订阅费用。",
+      "items": [
+        "不限数量的旅行配置",
+        "不限数量的应用忽略规则",
+        "完整使用历史记录 + CSV 导出",
+        "主屏幕小部件与快捷设置磁贴",
+        "Premium 主题与全面智能分析"
+      ]
+    },
+    "faq": {
+      "title": "常见问题解答",
+      "subtitle": "关于流量监控、隐私及 Android 系统要求。",
+      "viewAllSupport": "查看完整支持与 FAQ",
+      "items": [
+        {
+          "question": "什么是 Roam Guard？",
+          "answer": "这是一款为旅行者设计的 Android 应用，可实时监控各应用的移动数据使用情况，并在您的 eSIM 或漫游套餐用尽前发出提醒。包名：com.zuki.apps.roamguard。"
+        },
+        {
+          "question": "Roam Guard 会将我的使用数据上传到云端吗？",
+          "answer": "不会。使用统计信息仅在您的设备上进行处理和存储。您可以手动导出 CSV 文件（Pro 版）并自行分享。"
+        },
+        {
+          "question": "VPN 是用来做什么的？",
+          "answer": "Ultra Saver 模式使用手机上的本地 VPN 来拦截您未授权应用的移动数据流量。流量不会发送到 Roam Guard 服务器。"
+        },
+        {
+          "question": "Roam Guard 是免费的吗？",
+          "answer": "是的。核心监控、警报、旅行模式和一个旅行配置文件均可免费使用。Roam Guard Pro 是通过 Google Play 进行的一次性可选升级。"
+        },
+        {
+          "question": "它能在 iPhone 上运行吗？",
+          "answer": "Roam Guard v1.0.0 仅支持 Android（Android 10 / API 29 或更高版本）。"
+        },
+        {
+          "question": "为什么需要“使用情况访问权限”？",
+          "answer": "Android 系统要求此特殊权限才能读取各应用的移动数据使用情况。若没有此权限，Roam Guard 将无法进行监控。"
+        },
+        {
+          "question": "我可以分别监控两张 SIM 卡或 eSIM 吗？",
+          "answer": "可以，在双卡双待的 Android 手机上支持此功能。您可以在应用中选择要监控的线路。按线路统计可能需要电话权限。部分制造商无论是否授予权限，报告的均为合并数据。"
+        },
+        {
+          "question": "什么是智能检测？",
+          "answer": "通过启发式算法识别可能的流量使用模式，例如照片备份、视频流媒体、云同步、应用更新和大型下载。"
+        },
+        {
+          "question": "Roam Guard Pro 包含什么？",
+          "answer": "无限旅行配置文件、无限应用忽略规则、完整使用历史记录、CSV 导出、主屏幕小部件、快捷设置磁贴、Premium 主题以及全面的智能分析。一次性购买，无需订阅。"
+        },
+        {
+          "question": "如何获取支持？",
+          "answer": "发送电子邮件至 zuki.apps@gmail.com 或访问 https://zukiapps.com/roamguard/support。"
+        }
+      ]
+    },
+    "status": {
+      "title": "可用性",
+      "description": "Roam Guard 正在开发中。Google Play 商店页面即将上线。",
+      "version": "版本",
+      "status": "平台",
+      "statusValue": "Google Play (Android) · 即将上线"
+    },
+    "download": {
+      "title": "下载 Roam Guard",
+      "description": "通过应用级监控和智能警报保护您的旅行流量套餐。即将登陆 Google Play。",
+      "soon": "即将登陆 Google Play",
+      "googlePlaySoon": "即将登陆 Google Play",
+      "appIconAlt": "Roam Guard 应用图标",
+      "appStoreAlt": "在 App Store 上下载",
+      "googlePlayAlt": "在 Google Play 上获取"
+    },
+    "footer": {
+      "copyright": "© 2026 Roam Guard — 保留所有权利",
+      "tagline": "Zuki Apps 出品 · 由 Zuki.Apps 开发"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "metaDescription": "Roam Guard 隐私政策。",
+      "lastUpdated": "最后更新：2026 年 7 月",
+      "intro": "本隐私政策说明了当您使用 Roam Guard 及 zukiapps.com/roamguard 相关页面时，Zuki Apps 如何处理信息。",
+      "section1": {
+        "title": "1. 我们是谁",
+        "content": "数据控制方为 Zuki Apps。联系方式见本政策末尾。",
+        "content2": "本政策适用于 Roam Guard 应用以及我们为该产品发布的法律页面。"
+      },
+      "section2": {
+        "title": "2. 我们收集的信息",
+        "content": "Roam Guard 通过 Android 使用情况访问权限读取各应用的移动数据。此数据存储在本地，不会由应用上传。",
+        "items": [
+          "各应用的移动数据使用量 — 仅在设备上处理和存储",
+          "崩溃日志/诊断信息 (Firebase Crashlytics) — 仅在应用崩溃时",
+          "购买记录 — 通过 Google Play 结算以解锁 Pro 功能",
+          "支持邮件 — 若您直接联系我们"
+        ]
+      },
+      "section3": {
+        "title": "3. 我们如何使用信息",
+        "content": "我们使用信息用于：",
+        "items": [
+          "监控各应用的移动数据并显示警报",
+          "在您启用时运行可选的 Ultra Saver 本地 VPN",
+          "通过 Google Play 验证 Pro 购买",
+          "诊断崩溃并处理支持请求"
+        ],
+        "content2": "我们不会出售您的个人信息。"
+      },
+      "section4": {
+        "title": "4. 权限与本地 VPN",
+        "content": "Roam Guard 可能会请求使用情况访问权限、通知权限以及用于 Ultra Saver 模式的可选 VPN 权限。",
+        "content2": "Ultra Saver 仅在您的设备上使用本地 VPN。流量不会发送到 Roam Guard 服务器。您可以通过标准的 Android 对话框批准 VPN 连接。"
+      },
+      "section5": {
+        "title": "5. 数据存储与保留",
+        "content": "使用数据将保留在您的设备上，直到您删除 app 或清除 app 数据。",
+        "content2": "支持服务的电子邮件将在解决您的问题所需的期限内保留。"
+      },
+      "section6": {
+        "title": "6. 第三方服务",
+        "content": "崩溃诊断可能会使用 Firebase Crashlytics。购买事宜由 Google Play 处理。",
+        "content2": "这些服务提供商根据其各自的政策处理数据。"
+      },
+      "section7": {
+        "title": "7. 您的权利与儿童保护",
+        "content": "根据您所在司法管辖区的法律，您可能拥有访问、更正、删除或反对某些处理行为的权利。请联系我们以行使您的权利。",
+        "content2": "Roam Guard 不面向 13 岁以下（或您所在国家/地区的最低年龄）的儿童。我们不会有意收集儿童的个人数据。"
+      },
+      "section8": {
+        "title": "8. 条款变更",
+        "content": "我们可能会不时更新本政策。我们将发布修订后的版本，并更新“最后更新”日期。"
+      },
+      "sectionContact": {
+        "title": "联系我们",
+        "content": "有关本隐私政策的问题，请联系："
+      }
+    },
+    "terms": {
+      "title": "使用条款",
+      "metaDescription": "Roam Guard 使用条款。",
+      "lastUpdated": "最后更新：July 2026",
+      "intro": "在使用 Roam Guard 前，请仔细阅读这些条款。下载或使用本 app 即表示您同意这些条款及我们的隐私政策。",
+      "section1": {
+        "title": "1. 条款接受",
+        "content": "这些条款约束您对 Zuki Apps 运营的 Roam Guard 的使用。如果您不同意，请勿使用本服务。",
+        "content2": "如果您代表某个组织使用本服务，则表示您有权约束该组织。"
+      },
+      "section2": {
+        "title": "2. 服务说明",
+        "content": "Roam Guard 包括：",
+        "items": [
+          "实时显示每个 app 的移动数据仪表盘",
+          "智能使用提醒和旅行配置",
+          "可选的 Ultra Saver 本地 VPN 拦截功能",
+          "可选的 Roam Guard Pro 一次性升级"
+        ]
+      },
+      "section3": {
+        "title": "3. 监控免责声明",
+        "content": "Roam Guard 是一个数据监控工具。它不保证与运营商账单金额完全一致。",
+        "content2": "必要时请与您的运营商核对关键限额。"
+      },
+      "section4": {
+        "title": "4. 购买事项",
+        "content": "Roam Guard Pro 如经购买，属于 Google Play 的一次性购买。适用 Google 的条款和退款政策。",
+        "content2": "在同一 Google 账户重新安装后，请使用“恢复购买”功能。"
+      },
+      "section5": {
+        "title": "5. 可接受的使用",
+        "content": "您同意不会：",
+        "items": [
+          "将本服务用于非法目的",
+          "除法律允许外，对本 app 进行反向工程",
+          "干扰安全或稳定性功能",
+          "创建侵犯他人权利的内容"
+        ]
+      },
+      "section6": {
+        "title": "6. 免责声明",
+        "content": "本服务按“原样”提供，不包含任何形式的保证。",
+        "content2": "您有责任备份您创建的任何 CSV 导出文件。"
+      },
+      "section7": {
+        "title": "7. 责任限制",
+        "content": "在法律允许的最大范围内，Zuki Apps 对因使用本服务而引起的间接、附带或后果性损害不承担责任。"
+      },
+      "section8": {
+        "title": "8. 条款变更",
+        "content": "我们可能会修改这些条款。在生效日期后继续使用即视为接受。"
+      },
+      "sectionContact": {
+        "title": "联系我们",
+        "content": "有关这些条款的问题，请联系："
+      }
+    },
+    "support": {
+      "title": "支持与帮助",
+      "subtitle": "查找有关 Roam Guard 的答案。",
+      "metaTitle": "支持与帮助 — Roam Guard | Zuki Apps",
+      "metaDescription": "Roam Guard 常见问题解答 — app 数据监控、VPN、Pro 版本及故障排查。",
+      "contact": {
+        "title": "联系我们",
+        "description": "给我们发电子邮件，我们将尽快回复您。"
+      },
+      "quickLinks": {
+        "title": "快捷链接",
+        "privacy": {
+          "title": "隐私政策",
+          "description": "Roam Guard 如何处理您的数据"
+        },
+        "terms": {
+          "title": "使用条款",
+          "description": "Roam Guard 使用条款"
+        }
+      },
+      "faq": {
+        "title": "常见问题解答",
+        "q1": {
+          "question": "为什么 Roam Guard 需要使用权限？",
+          "answer": "Android 系统要求此权限以允许应用读取各应用的移动数据使用情况。若未授权，Roam Guard 将无法进行监测。"
+        },
+        "q2": {
+          "question": "有哪些数据会离开我的设备？",
+          "answer": "若应用发生崩溃，会通过 Firebase Crashlytics 发送可选的崩溃报告。使用统计数据不会被上传。"
+        },
+        "q3": {
+          "question": "Pro 是订阅服务吗？",
+          "answer": "不是。Roam Guard Pro 是通过 Google Play 进行的一次性买断购买。"
+        },
+        "q4": {
+          "question": "重启后监测停止了？",
+          "answer": "请打开一次 Roam Guard — 如果之前已启用监测，它会自动恢复。"
+        }
+      },
+      "additionalHelp": {
+        "title": "需要更多帮助？",
+        "description": "如果您未找到答案，请发送电子邮件至 zuki.apps@gmail.com。我们通常会在 24–48 小时内回复。"
+      }
+    }
+  }
+}

@@ -5,8 +5,6 @@
  * Keep in sync with the message folders (checked by scripts/verify-product-pages.mjs).
  */
 export const LIMITED_LOCALE_APPS: Record<string, readonly string[]> = {
-  '/roamguard': ['en'],
-  '/triggerlab': ['en'],
 };
 
 /** Locales that have real copy for `pathname` (e.g. "/blockiva/privacy"). */

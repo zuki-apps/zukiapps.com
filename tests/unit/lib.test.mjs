@@ -44,6 +44,16 @@ describe('deepMergeMessages', () => {
   });
 });
 
+/** Runs `fn` while `app` is listed as English-only, as an untranslated app would be. */
+function withEnglishOnly(app, fn) {
+  LIMITED_LOCALE_APPS[app] = ['en'];
+  try {
+    fn();
+  } finally {
+    delete LIMITED_LOCALE_APPS[app];
+  }
+}
+
 describe('locale URLs', () => {
   it('leaves English unprefixed', () => {
     assert.equal(localePrefix('en'), '');
@@ -53,10 +63,14 @@ describe('locale URLs', () => {
   it('builds canonicals, and points untranslated pages at English', () => {
     assert.equal(buildCanonical('en', ''), 'https://zukiapps.com');
     assert.equal(buildCanonical('he', 'ztl-guard'), 'https://zukiapps.com/he/ztl-guard');
-    assert.equal(buildCanonical('he', '/roamguard'), 'https://zukiapps.com/roamguard');
+    withEnglishOnly('/demo-app', () =>
+      assert.equal(buildCanonical('he', '/demo-app'), 'https://zukiapps.com/demo-app'),
+    );
   });
   it('lists only real translations in hreflang', () => {
-    assert.deepEqual(Object.keys(buildLanguageAlternates('/roamguard')).sort(), ['en', 'x-default']);
+    withEnglishOnly('/demo-app', () =>
+      assert.deepEqual(Object.keys(buildLanguageAlternates('/demo-app')).sort(), ['en', 'x-default']),
+    );
     const full = buildLanguageAlternates('ztl-guard');
     assert.equal(Object.keys(full).length, all.length + 1);
     assert.equal(full.ar, 'https://zukiapps.com/ar/ztl-guard');
