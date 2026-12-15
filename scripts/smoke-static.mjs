@@ -350,6 +350,27 @@ async function checkLiveHttp(sitemapPaths) {
   }
   console.log('smoke: live 404 OK');
 
+  // Facebook (fbclid), Google Ads (gclid) and tagged links (utm_*) add a query string.
+  // A broken deployment once answered every such URL with an empty 404.
+  const queryPaths = [
+    '/?utm_source=smoke&utm_medium=test',
+    '/hush-gallery?fbclid=smoke',
+    '/he/zulist?gclid=smoke',
+    '/robots.txt?smoke=1',
+  ];
+  const queryErrors = [];
+  for (const path of queryPaths) {
+    const res = await fetch(`${base}${path}`, { redirect: 'follow' });
+    const body = await res.text();
+    if (res.status !== 200 || body.length === 0) {
+      queryErrors.push(`${path} → ${res.status} (${body.length} bytes)`);
+    }
+  }
+  if (queryErrors.length) {
+    fail(`live query-string URLs must load:\n  ${queryErrors.join('\n  ')}`);
+  }
+  console.log(`smoke: live query strings OK (${queryPaths.length})`);
+
   const storeCompliancePaths = [
     '/dreambit-legacy/privacy',
     '/dreambit-legacy/terms',
