@@ -1,0 +1,357 @@
+{
+  "contactsToolbox": {
+    "back": "חזרה לדף הבית",
+    "hero": {
+      "badge": "זמין ב-App Store וב-Google Play",
+      "title": "Contacts Toolbox — ארגון אנשי קשר",
+      "productName": "Contacts Toolbox — ארגון אנשי קשר",
+      "subtitle": "ארגון אנשי קשר",
+      "description": "ארגון, הסרת כפילויות ועריכה מרוכזת של ספר הכתובות במכשיר שלכם. התאמה, מיזוג ועריכה מבוצעים מקומית במכשיר עם תצוגה מקדימה ואפשרות ביטול.",
+      "socialProof": "פועל במכשיר · תצוגה מקדימה + ביטול · Premium לבחירה · חינם ב-iOS וב-Android",
+      "structuredDataDescription": "Contacts Toolbox הוא כלי לארגון אנשי קשר עבור iOS ו-Android מבית Zuki Apps. הסרת כפילויות ועריכה מרוכזת של ספר הכתובות במכשיר עם תצוגה מקדימה ואפשרות ביטול. חינם ב-App Store (id6813645876) וב-Google Play. שדרוג Premium הוא רכישה חד-פעמית. מזהה חבילה: com.zuki.apps.contactstoolbox.",
+      "seoTitle": "Contacts Toolbox — ארגון אנשי קשר | Zuki Apps",
+      "metaDescription": "Contacts Toolbox — הסרת כפילויות ועריכה מרוכזת של ספר הכתובות במכשיר עם תצוגה מקדימה ואפשרות ביטול. חינם ב-App Store וב-Google Play מאת Zuki Apps."
+    },
+    "pageNav": {
+      "features": "תכונות",
+      "howTo": "אופן השימוש",
+      "faq": "שאלות נפוצות",
+      "download": "הורדה"
+    },
+    "features": {
+      "title": "ניקוי ספר כתובות מבולגן",
+      "play": {
+        "title": "איתור כפילויות",
+        "description": "התאמת אנשי קשר דומים ובחינת המיזוגים לפני החלתם.",
+        "items": [
+          "התאמה מקומית במכשיר",
+          "תצוגה מקדימה לפני מיזוג",
+          "ביטול פעולה לאחר עריכה"
+        ]
+      },
+      "create": {
+        "title": "עריכה מרוכזת",
+        "description": "עדכון קבוצות אנשי קשר במעבר אחד במקום לעבור כרטיס אחר כרטיס.",
+        "items": [
+          "קבוצות ותובנות",
+          "היסטוריית שינויים",
+          "ללא העלאה של ספר הכתובות שלכם"
+        ]
+      },
+      "host": {
+        "title": "חינם ו-Premium",
+        "description": "שדרוג Premium הוא רכישה חד-פעמית (contacts_toolbox_premium). חינם ב-App Store וב-Google Play.",
+        "items": [
+          "מזהה מוצר: contacts_toolbox_premium",
+          "שחזור רכישות לאחר התקנה מחדש",
+          "תמיכה: zuki.apps.dev@gmail.com"
+        ]
+      }
+    },
+    "screenshots": {
+      "title": "Contacts Toolbox בפעולה",
+      "subtitle": "ארגון, הסרת כפילויות ועריכה מרוכזת של אנשי הקשר שלכם — הכול במכשיר.",
+      "items": [
+        {
+          "id": "ss-home",
+          "title": "מסך הבית",
+          "description": "סקירה של אנשי הקשר, כפילויות שאותרו וקיצורי דרך לפעולות מהירות.",
+          "image": "/images/contacts-toolbox/01-home.png",
+          "alt": "מסך הבית של Contacts Toolbox עם סיכום אנשי הקשר",
+          "category": "features"
+        },
+        {
+          "id": "ss-contacts",
+          "title": "רשימת אנשי קשר",
+          "description": "עיון בכל אנשי הקשר באמצעות חיפוש. שום דבר אינו מועלה — הקריאה מתבצעת מתוך אפליקציית אנשי הקשר במכשיר.",
+          "image": "/images/contacts-toolbox/02-contacts.png",
+          "alt": "מסך רשימת אנשי הקשר של Contacts Toolbox",
+          "category": "features"
+        },
+        {
+          "id": "ss-duplicates",
+          "title": "מאתר הכפילויות",
+          "description": "בחינת צמדי כפילויות מוצעים זה לצד זה לפני ביצוע המיזוג.",
+          "image": "/images/contacts-toolbox/03-duplicates.png",
+          "alt": "מסך זיהוי הכפילויות של Contacts Toolbox",
+          "category": "features"
+        },
+        {
+          "id": "ss-insights",
+          "title": "תובנות",
+          "description": "איתור אנשי קשר שחסרים בהם מספר טלפון, אימייל או שדות אחרים — ותיקון מרוכז שלהם.",
+          "image": "/images/contacts-toolbox/04-insights.png",
+          "alt": "מסך התובנות של Contacts Toolbox המציג אנשי קשר חלקיים",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "הגדרות ו-Premium",
+          "description": "שדרוג ל-Premium עבור מיזוג ללא הגבלה, ייצוא ל-CSV וללא פרסומות.",
+          "image": "/images/contacts-toolbox/05-settings.png",
+          "alt": "מסך ההגדרות ושדרוג ה-Premium של Contacts Toolbox",
+          "category": "features"
+        },
+        {
+          "id": "ss-groups",
+          "title": "קבוצות",
+          "description": "ניהול קבוצות אנשי קשר ועריכה מרוכזת של חברי הקבוצות ממסך אחד.",
+          "image": "/images/contacts-toolbox/06-groups.png",
+          "alt": "מסך ניהול הקבוצות של Contacts Toolbox",
+          "category": "features"
+        }
+      ]
+    },
+    "faq": {
+      "title": "שאלות נפוצות",
+      "subtitle": "כפילויות, עריכה מרוכזת ו-Premium.",
+      "viewAllSupport": "הצגת כל התמיכה והשאלות הנפוצות",
+      "items": [
+        {
+          "question": "מה זה Contacts Toolbox?",
+          "answer": "Contacts Toolbox הוא כלי לארגון אנשי קשר עבור iOS ו-Android. הוא מאתר כפילויות, מאפשר עריכה מרוכזת ומציג תובנות על אנשי קשר חלקיים — כולו ישירות במכשיר שלכם. חינם ב-App Store (id6813645876) וב-Google Play. מזהה חבילה: com.zuki.apps.contactstoolbox."
+        },
+        {
+          "question": "האם האפליקציה קוראת את אנשי הקשר בטלפון שלי?",
+          "answer": "כן. לאחר מתן הרשאה, האפליקציה קוראת ומעדכנת את אפליקציית אנשי הקשר של המערכת במכשיר זה. ההתאמה והעריכות נשארות במכשיר — שום דבר אינו מועלה."
+        },
+        {
+          "question": "האם האפליקציה מעלה את אנשי הקשר שלי?",
+          "answer": "לא. התאמה, מיזוג ועריכה מרוכזת פועלים במלואם אך ורק במכשיר שלכם."
+        },
+        {
+          "question": "האם צריך חשבון?",
+          "answer": "לא. Contacts Toolbox פועלת ללא צורך בהתחברות או ביצירת חשבון."
+        },
+        {
+          "question": "מה ההבדל בין גרסה חינמית לגרסת Premium?",
+          "answer": "הגרסה החינמית כוללת עיון, סריקה ותצוגה מקדימה של כפילויות. גרסת Premium (מזהה מוצר: contacts_toolbox_premium) פותחת את האפשרות לבצע מיזוגים, עריכות מרוכזות, תובנות וייצוא CSV, וכן מסירה פרסומות."
+        },
+        {
+          "question": "האם אפשר לבטל מיזוג או עריכה מרוכזת?",
+          "answer": "כן. צילומי מצב היסטוריים מאפשרים לבטל פעולות שכבר בוצעו."
+        },
+        {
+          "question": "באילו פורמטים אפשר לייצא?",
+          "answer": "ייצוא CSV הוא תכונת Premium. משתמשי הגרסה החינמית יכולים לצפות בהצעות בתצוגה מקדימה ללא ייצוא."
+        },
+        {
+          "question": "היכן אפשר להוריד את Contacts Toolbox?",
+          "answer": "האפליקציה Contacts Toolbox חינמית ב-App Store (id6813645876) וב-Google Play (com.zuki.apps.contactstoolbox)."
+        },
+        {
+          "question": "איך יוצרים קשר עם התמיכה?",
+          "answer": "יש לשלוח אימייל לכתובת zuki.apps.dev@gmail.com או לבקר בכתובת https://zukiapps.com/contacts-toolbox/support."
+        }
+      ]
+    },
+    "status": {
+      "title": "זמינות",
+      "description": "Contacts Toolbox חינמית ב-App Store וב-Google Play.",
+      "version": "גרסה",
+      "status": "פלטפורמה",
+      "statusValue": "App Store (iOS) · Google Play (Android)"
+    },
+    "download": {
+      "title": "הורדת Contacts Toolbox — Contacts Organizer",
+      "description": "ארגון, הסרת כפילויות ועריכה מרוכזת של ספר הכתובות ישירות במכשיר. חינם ב-App Store וב-Google Play.",
+      "soon": "",
+      "googlePlaySoon": "בקרוב ב-Google Play",
+      "appIconAlt": "סמל האפליקציה Contacts Toolbox — Contacts Organizer",
+      "appStoreAlt": "הורדה ב-App Store",
+      "googlePlayAlt": "הורדה מ-Google Play"
+    },
+    "footer": {
+      "copyright": "© 2026 Contacts Toolbox — Contacts Organizer — כל הזכויות שמורות",
+      "tagline": "חלק מ-Zuki Apps · מבית Zuki.Apps"
+    },
+    "privacy": {
+      "title": "מדיניות פרטיות",
+      "metaDescription": "מדיניות פרטיות עבור Contacts Toolbox — Contacts Organizer.",
+      "lastUpdated": "עדכון אחרון: דצמבר 2026",
+      "intro": "מדיניות פרטיות זו מתארת כיצד Zuki Apps מטפלת במידע בעת השימוש ב-Contacts Toolbox ובעמודים הנלווים בכתובת zukiapps.com/contacts-toolbox.",
+      "section1": {
+        "title": "1. מי אנחנו",
+        "content": "בעלת השליטה במידע היא Zuki Apps. פרטי ההתקשרות מופיעים בסוף מדיניות זו.",
+        "content2": "מדיניות זו חלה על אפליקציית Contacts Toolbox ועל העמודים המשפטיים שאנו מפרסמים עבור המוצר."
+      },
+      "section2": {
+        "title": "2. המידע שאנו אוספים",
+        "content": "Contacts Toolbox תוכננה לפעול במכשיר. נתוני אנשי הקשר מעובדים באופן מקומי.",
+        "items": [
+          "רשומות אנשי קשר שתבחרו לארגן, המעובדות במכשיר (אינן מועלות אל Zuki Apps)",
+          "קבוצות, הצעות התאמה, היסטוריית עריכות ומצב Premium המאוחסנים במכשיר",
+          "מזהי מכשיר ונתוני ביצועי מודעות דרך Google AdMob (ב-iOS לא מתבקש ולא נעשה שימוש במזהה הפרסום, IDFA)",
+          "נתוני קריסה ונתונים אבחוניים דרך Firebase Crashlytics",
+          "מזהה משתמש אנונימי ואקראי מ-Firebase Authentication, שנוצר אך ורק לצורך אימות רכישות Premium – ללא שם, אימייל או חשבון",
+          "קבלות רכישה או אסימונים מ-Apple או Google, הנשלחים לשרת שלנו לצורך אימות Premium — לעולם לא נתוני כרטיס אשראי",
+          "משוב והודעות תמיכה שתשלחו"
+        ]
+      },
+      "section3": {
+        "title": "3. כיצד אנו משתמשים במידע",
+        "content": "אנו משתמשים במידע כדי:",
+        "items": [
+          "לארגן את אנשי הקשר במכשיר שלכם ולהסיר כפילויות",
+          "להפעיל ולשפר את Contacts Toolbox",
+          "להגיב לפניות תמיכה",
+          "לאמת רכישות בתוך האפליקציה בשרת שלנו ולזהות החזרים כספיים"
+        ],
+        "content2": "איננו מוכרים את המידע האישי שלכם."
+      },
+      "section4": {
+        "title": "4. פרסום ומעקב",
+        "content": "הגרסה החינמית מציגה פרסומות של Google AdMob. איננו עוקבים אחריכם באפליקציות או באתרי אינטרנט של חברות אחרות. ב-iOS איננו מבקשים אישור שקיפות מעקב באפליקציות (App Tracking Transparency) ואיננו משתמשים במזהה הפרסום (IDFA). במקומות הנדרשים (כגון האזור הכלכלי האירופי EEA, בריטניה ושווייץ), טופס ההסכמה של Google מאפשר לבחור כיצד להתאים אישית פרסומות.",
+        "content2": "איננו מעלים את ספר הכתובות שלכם לשרתים של Zuki Apps. גרסת Premium מסירה פרסומות."
+      },
+      "section5": {
+        "title": "5. אחסון ושמירת נתונים",
+        "content": "עריכות והיסטוריית אנשי קשר נשארים במכשיר עד שתסירו את ההתקנה או תנקו אותם.",
+        "content2": "לצורך אימות Premium, השרת שלנו (Firebase Cloud Functions) בודק את הרכישה מול Apple או Google ואינו שומר את הקבלה. מזהה המשתמש האנונימי נשאר ב-Firebase Authentication, ויומני השרת נשמרים למשך כ-30 יום. שותפי הפרסום והרכישות שומרים נתונים בהתאם למדיניות שלהם."
+      },
+      "section6": {
+        "title": "6. שירותי צד שלישי",
+        "content": "Apple App Store, Google Play Billing, Google AdMob ו-Firebase (Analytics, Crashlytics, Authentication ו-Cloud Functions) מעבדים נתונים תחת המדיניות שלהם.",
+        "content2": "איננו מוכרים את המידע האישי או את ספר הכתובות שלכם."
+      },
+      "section7": {
+        "title": "7. הזכויות שלכם וקטינים",
+        "content": "בהתאם לתחום השיפוט שלכם, ייתכן שיהיו לכם זכויות לעיין במידע, לתקן אותו, למחוק אותו או להתנגד לעיבוד מסוים. צרו איתנו קשר כדי לממש זכויות אלו.",
+        "content2": "Contacts Toolbox היא כלי שימושי לקהל רחב. היא אינה מיועדת לילדים מתחת לגיל 13."
+      },
+      "section8": {
+        "title": "8. שינויים",
+        "content": "מדיניות זו עשויה להתעדכן מעת לעת. הגרסה המעודכנת תפורסם בציון תאריך עדכון אחרון חדש."
+      },
+      "sectionContact": {
+        "title": "יצירת קשר",
+        "content": "שאלות לגבי מדיניות פרטיות זו:"
+      }
+    },
+    "terms": {
+      "title": "תנאי שימוש",
+      "metaDescription": "תנאי שימוש עבור Contacts Toolbox — Contacts Organizer.",
+      "lastUpdated": "עודכן לאחרונה: ספטמבר 2026",
+      "intro": "יש לקרוא תנאים אלו בעיון בטרם השימוש ב-Contacts Toolbox. הורדת האפליקציה או השימוש בה מהווים הסכמה לתנאים אלו ולמדיניות הפרטיות.",
+      "section1": {
+        "title": "1. קבלת התנאים",
+        "content": "תנאים אלו חלים על השימוש שלכם ב-Contacts Toolbox המופעלת על ידי Zuki Apps. אם אין הסכמה לתנאים, אין להשתמש בשירות.",
+        "content2": "אם השימוש בשירות נעשה מטעם ארגון, אתם מצהירים שיש לכם סמכות לחייב את אותו ארגון."
+      },
+      "section2": {
+        "title": "2. תיאור השירות",
+        "content": "השירות ב-Contacts Toolbox כולל:",
+        "items": [
+          "ארגון אנשי קשר במכשיר, זיהוי כפילויות ועריכה מרוכזת",
+          "Premium אופציונלי דרך חנויות האפליקציות"
+        ]
+      },
+      "section3": {
+        "title": "3. שימוש הוגן",
+        "content": "האפליקציה Contacts Toolbox היא כלי עזר. יש לבדוק תמיד את התצוגה המקדימה של מיזוגים ועריכות מרוכזות לפני החלתם. איננו אחראים לנתוני אנשי קשר שנמחקו.",
+        "content2": "אין לנסות לבצע הנדסה לאחור (Reverse Engineering) או שימוש לרעה בשירות, אלא כפי שמותר על פי חוק."
+      },
+      "section4": {
+        "title": "4. רכישות",
+        "content": "רכישות Premium מעובדות על ידי Apple או Google, בכפוף לתנאים ולמדיניות ההחזרים שלהן.",
+        "content2": "יש להשתמש באפשרות שחזור רכישות (Restore purchases) לאחר התקנה מחדש במקרה הצורך."
+      },
+      "section5": {
+        "title": "5. שימוש מותר",
+        "content": "אתם מסכימים להימנע מהפעולות הבאות:",
+        "items": [
+          "שימוש בשירות למטרות בלתי חוקיות",
+          "ביצוע הנדסה לאחור באפליקציה אלא אם הדבר מותר לפי חוק",
+          "פגיעה באבטחה או בתכונות הרכישה"
+        ]
+      },
+      "section6": {
+        "title": "6. הצהרת אחריות",
+        "content": "האפליקציה ניתנת \"כמות שהיא\" (AS IS) ללא אחריות מכל סוג שהוא לגבי סחירות או התאמה למטרה מסוימת.",
+        "content2": "איננו מתחייבים לשירות רציף או ללא תקלות."
+      },
+      "section7": {
+        "title": "7. הגבלת אחריות",
+        "content": "עד למרב המותר לפי חוק, Zuki Apps לא תישא באחריות לנזקים עקיפים, מקריים או תוצאתיים הנובעים מהשימוש בשירות."
+      },
+      "section8": {
+        "title": "8. שינויים",
+        "content": "אנו עשויים לעדכן תנאים אלו. המשך השימוש לאחר מועד הכניסה לתוקף מהווה הסכמה לשינויים."
+      },
+      "sectionContact": {
+        "title": "יצירת קשר",
+        "content": "שאלות לגבי תנאים אלו:"
+      }
+    },
+    "support": {
+      "title": "תמיכה ועזרה",
+      "subtitle": "מציאת תשובות לגבי Contacts Toolbox — Contacts Organizer.",
+      "metaTitle": "תמיכה ועזרה — Contacts Toolbox — Contacts Organizer | Zuki Apps",
+      "metaDescription": "שאלות נפוצות על Contacts Toolbox — כפילויות, עריכה מרוכזת, Premium ושחזור רכישות.",
+      "contact": {
+        "title": "יצירת קשר",
+        "description": "שלחו לנו אימייל ואנו נחזור אליכם בהקדם האפשרי."
+      },
+      "quickLinks": {
+        "title": "קישורים מהירים",
+        "privacy": {
+          "title": "מדיניות פרטיות",
+          "description": "כיצד Contacts Toolbox מטפלת בנתונים שלכם"
+        },
+        "terms": {
+          "title": "תנאי שימוש",
+          "description": "תנאי השימוש עבור Contacts Toolbox — Contacts Organizer"
+        }
+      },
+      "faq": {
+        "title": "שאלות נפוצות",
+        "q1": {
+          "question": "האם אנשי הקשר שלי מועלים לשרת?",
+          "answer": "לא. ההתאמה והעריכות מבוצעות על גבי המכשיר בלבד."
+        },
+        "q2": {
+          "question": "האם ניתן לבטל מיזוג?",
+          "answer": "כן. יש לבדוק את התצוגה המקדימה תחילה; ההיסטוריה תומכת בביטול פעולה."
+        },
+        "q3": {
+          "question": "איך משחזרים את ה-Premium?",
+          "answer": "יש להשתמש באפשרות שחזור רכישות לאחר התקנה מחדש. מזהה מוצר (Product ID): contacts_toolbox_premium."
+        },
+        "q4": {
+          "question": "האם נדרש חשבון משתמש?",
+          "answer": "לא."
+        }
+      },
+      "additionalHelp": {
+        "title": "צריכים עזרה נוספת?",
+        "description": "אם לא נמצאה תשובה, ניתן לשלוח אימייל אל zuki.apps.dev@gmail.com. אנו משתדלים להשיב תוך 24–48 שעות."
+      }
+    },
+    "howToUse": {
+      "title": "אופן השימוש",
+      "subtitle": "בדיקה. מיזוג. ביטול פעולה במידת הצורך.",
+      "steps": [
+        {
+          "title": "פתיחת האפליקציה",
+          "description": "הפעלת Contacts Toolbox. ניתן לדלג על מסכי ההיכרות — ייתכן שתוצג בקשת הסכמה למעקב (ATT) במכשירי iOS."
+        },
+        {
+          "title": "סריקת כפילויות",
+          "description": "יש להקיש על סריקת כפילויות. אפשר לפתוח כל זוג ולצפות בתצוגה מקדימה של תוצאת המיזוג לפני האישור."
+        },
+        {
+          "title": "עריכה מרוכזת עם תצוגה מקדימה",
+          "description": "ניתן לבצע שינויים מרוכזים — הוספת שדות, ניקוי עיצוב — ולהשתמש בהיסטוריה כדי לבטל במידת הצורך."
+        },
+        {
+          "title": "בדיקת תובנות",
+          "description": "אפשר לראות אנשי קשר חסרי מספרי טלפון, אימיילים או שמות. ניתן לצפות בתצוגה מקדימה של ההצעות לפני החלתן."
+        },
+        {
+          "title": "Premium וייצוא",
+          "description": "שדרגו ל-Premium כדי להחיל שינויים, לייצא ל-CSV ולהסיר פרסומות."
+        }
+      ]
+    }
+  }
+}
