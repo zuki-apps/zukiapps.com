@@ -51,7 +51,9 @@
           "Protección PIN/contraseña",
           "Autenticación biométrica (Face ID/Touch ID)",
           "Bloqueo automático después de inactividad",
-          "Punto de entrada seguro"
+          "Punto de entrada seguro",
+          "PIN señuelo que abre una galería vacía (Premium)",
+          "Foto del intruso tras 3 PIN incorrectos, guardada en este dispositivo (Premium)"
         ]
       },
       "backup": {
@@ -159,7 +161,8 @@
           "Autenticación biométrica",
           "Gestión avanzada de carpetas",
           "Herramientas de metadatos",
-          "Soporte prioritario"
+          "Soporte prioritario",
+          "PIN señuelo y fotos del intruso"
         ]
       },
       "pricing": {
@@ -358,6 +361,14 @@
         {
           "question": "¿Cómo configuro el bloqueo de aplicaciones?",
           "answer": "Premium requerido. Vaya a Configuración → Seguridad → Bloqueo de aplicaciones. Configure un PIN de 4 o 6 dígitos y, opcionalmente, habilite Face ID/Touch ID/huella digital. Configure el tiempo de espera de bloqueo automático (inmediatamente, 1, 5 o 15 minutos). Se requiere un correo electrónico verificado para recuperar el PIN."
+        },
+        {
+          "question": "¿Qué es un PIN señuelo?",
+          "answer": "Un segundo PIN que abre una galería vacía, por si alguien te obliga a desbloquear la app. Tu PIN real sigue abriendo tu bóveda. Premium: configúralo en Configuración → Seguridad después de activar el bloqueo de la app."
+        },
+        {
+          "question": "¿Qué son las fotos del intruso?",
+          "answer": "Tras 3 intentos de PIN incorrectos, Hush Gallery toma una foto con la cámara frontal. Las fotos se quedan solo en este dispositivo. Premium: actívalo en Configuración → Seguridad; requiere acceso a la cámara."
         },
         {
           "question": "Olvidé mi PIN. ¿Cómo recupero el acceso?",

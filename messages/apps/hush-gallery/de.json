@@ -51,7 +51,9 @@
           "PIN/Passwort-Schutz",
           "Biometrische Authentifizierung (Face ID/Touch ID)",
           "Automatische Sperre nach Inaktivität",
-          "Sicherer Einstiegspunkt"
+          "Sicherer Einstiegspunkt",
+          "Tarn-PIN, die eine leere Galerie öffnet (Premium)",
+          "Eindringlingsfoto nach 3 falschen PINs, bleibt auf diesem Gerät (Premium)"
         ]
       },
       "backup": {
@@ -159,7 +161,8 @@
           "Biometrische Authentifizierung",
           "Erweiterte Ordnerverwaltung",
           "Metadaten-Tools",
-          "Prioritäts-Support"
+          "Prioritäts-Support",
+          "Tarn-PIN und Eindringlingsfotos"
         ]
       },
       "pricing": {
@@ -358,6 +361,14 @@
         {
           "question": "Wie richte ich die App-Sperre ein?",
           "answer": "Premium erforderlich. Gehen Sie zu Einstellungen → Sicherheit → App-Sperre. Legen Sie eine 4- oder 6-stellige PIN fest und aktivieren Sie optional Face ID / Touch ID / Fingerabdruck. Konfigurieren Sie das Zeitlimit für die automatische Sperre (sofort, 1, 5 oder 15 Minuten). Für die PIN-Wiederherstellung ist eine bestätigte E-Mail-Adresse erforderlich."
+        },
+        {
+          "question": "Was ist eine Tarn-PIN?",
+          "answer": "Eine zweite PIN, die eine leere Galerie öffnet – für den Fall, dass dich jemand zwingt, die App zu entsperren. Deine echte PIN öffnet weiterhin deinen Tresor. Premium: Richte sie unter Einstellungen → Sicherheit ein, nachdem du die App-Sperre aktiviert hast."
+        },
+        {
+          "question": "Was sind Eindringlingsfotos?",
+          "answer": "Nach 3 falschen PIN-Eingaben macht Hush Gallery ein Foto mit der Frontkamera. Die Fotos bleiben nur auf diesem Gerät. Premium: Aktiviere die Funktion unter Einstellungen → Sicherheit; Kamerazugriff ist erforderlich."
         },
         {
           "question": "Ich habe meine PIN vergessen. Wie kann ich den Zugriff wiederherstellen?",

@@ -51,7 +51,9 @@
           "Protection par code PIN/mot de passe",
           "Authentification biométrique (Face ID/Touch ID)",
           "Verrouillage automatique après inactivité",
-          "Point d'entrée sécurisé"
+          "Point d'entrée sécurisé",
+          "Code PIN leurre qui ouvre une galerie vide (Premium)",
+          "Photo de l'intrus après 3 codes PIN erronés, conservée sur cet appareil (Premium)"
         ]
       },
       "backup": {
@@ -159,7 +161,8 @@
           "Biometric authentication",
           "Advanced folder management",
           "Metadata tools",
-          "Priority support"
+          "Priority support",
+          "Code PIN leurre et photos de l'intrus"
         ]
       },
       "pricing": {
@@ -358,6 +361,14 @@
         {
           "question": "Comment configurer App Lock ?",
           "answer": "Premium requis. Accédez à Paramètres → Sécurité → Verrouillage des applications. Définissez un code PIN à 4 ou 6 chiffres et activez éventuellement Face ID / Touch ID / empreinte digitale. Configurez le délai d'expiration du verrouillage automatique (immédiatement, 1, 5 ou 15 minutes). Une adresse e-mail vérifiée est requise pour la récupération du code PIN."
+        },
+        {
+          "question": "Qu'est-ce qu'un code PIN leurre ?",
+          "answer": "Un second code PIN qui ouvre une galerie vide, si quelqu'un vous force à déverrouiller l'app. Votre vrai code PIN ouvre toujours votre coffre. Premium : configurez-le dans Paramètres → Sécurité après avoir activé le verrouillage de l'app."
+        },
+        {
+          "question": "Que sont les photos de l'intrus ?",
+          "answer": "Après 3 codes PIN erronés, Hush Gallery prend une photo avec la caméra frontale. Les photos restent uniquement sur cet appareil. Premium : activez-le dans Paramètres → Sécurité ; l'accès à la caméra est requis."
         },
         {
           "question": "J'ai oublié mon code PIN. Comment récupérer l'accès ?",

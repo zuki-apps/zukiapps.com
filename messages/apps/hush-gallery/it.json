@@ -51,7 +51,9 @@
           "Protezione PIN/password",
           "Autenticazione biometrica (Face ID/Touch ID)",
           "Blocco automatico dopo inattività",
-          "Punto di ingresso sicuro"
+          "Punto di ingresso sicuro",
+          "PIN civetta che apre una galleria vuota (Premium)",
+          "Foto dell'intruso dopo 3 PIN errati, conservata su questo dispositivo (Premium)"
         ]
       },
       "backup": {
@@ -159,7 +161,8 @@
           "Autenticazione biometrica",
           "Gestione avanzata delle cartelle",
           "Strumenti metadati",
-          "Supporto prioritario"
+          "Supporto prioritario",
+          "PIN civetta e foto dell'intruso"
         ]
       },
       "pricing": {
@@ -358,6 +361,14 @@
         {
           "question": "Come faccio a impostare il Blocco app?",
           "answer": "Premium obbligatorio. Vai su Impostazioni → Sicurezza → Blocco app. Imposta un PIN di 4 o 6 cifre e opzionalmente abilita Face ID / Touch ID / impronta digitale. Configura il timeout del blocco automatico (immediatamente, 1, 5 o 15 minuti). Per il recupero del PIN è necessaria l'e-mail verificata."
+        },
+        {
+          "question": "Cos'è un PIN civetta?",
+          "answer": "Un secondo PIN che apre una galleria vuota, nel caso qualcuno ti costringa a sbloccare l'app. Il tuo PIN reale continua ad aprire la tua cassaforte. Premium: impostalo in Impostazioni → Sicurezza dopo aver attivato il blocco app."
+        },
+        {
+          "question": "Cosa sono le foto dell'intruso?",
+          "answer": "Dopo 3 tentativi di PIN errati, Hush Gallery scatta una foto con la fotocamera frontale. Le foto restano solo su questo dispositivo. Premium: attivalo in Impostazioni → Sicurezza; serve l'accesso alla fotocamera."
         },
         {
           "question": "Ho dimenticato il mio PIN. Come posso recuperare l'accesso?",

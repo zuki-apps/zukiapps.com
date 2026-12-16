@@ -51,7 +51,9 @@
           "PIN/密码保护",
           "生物特征认证（Face ID/Touch ID）",
           "不活动后自动锁定",
-          "安全入口点"
+          "安全入口点",
+          "打开空图库的伪装 PIN（Premium）",
+          "PIN 错误 3 次后拍摄入侵者照片，仅保存在本设备（Premium）"
         ]
       },
       "backup": {
@@ -159,7 +161,8 @@
           "Biometric authentication",
           "Advanced folder management",
           "Metadata tools",
-          "Priority support"
+          "Priority support",
+          "伪装 PIN 和入侵者照片"
         ]
       },
       "pricing": {
@@ -358,6 +361,14 @@
         {
           "question": "如何设置应用锁？",
           "answer": "需要Premium。进入设置 → 安全 → 应用程序锁定。设置 4 位或 6 位 PIN 码，并可选择启用 Face ID/Touch ID/指纹。配置自动锁定超时（立即、1、5 或 15 分钟）。恢复 PIN 码需要经过验证的电子邮件。"
+        },
+        {
+          "question": "什么是伪装 PIN？",
+          "answer": "第二个 PIN，会打开一个空的图库，用于有人强迫你解锁应用时。你的真实 PIN 仍会打开你的保险库。Premium：开启应用锁后，在 设置 → 安全 中设置。"
+        },
+        {
+          "question": "什么是入侵者照片？",
+          "answer": "PIN 输错 3 次后，Hush Gallery 会用前置摄像头拍一张照片。照片只保存在本设备上。Premium：在 设置 → 安全 中开启；需要相机权限。"
         },
         {
           "question": "我忘记了 PIN 码。如何恢复访问权限？",

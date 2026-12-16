@@ -51,7 +51,9 @@
           "Proteção PIN/senha",
           "Autenticação biométrica (Face ID/Touch ID)",
           "Bloqueio automático após inatividade",
-          "Ponto de entrada seguro"
+          "Ponto de entrada seguro",
+          "PIN de disfarce que abre uma galeria vazia (Premium)",
+          "Foto do intruso após 3 PINs errados, guardada neste aparelho (Premium)"
         ]
       },
       "backup": {
@@ -159,7 +161,8 @@
           "Autenticação biométrica",
           "Gerenciamento avançado de pastas",
           "Ferramentas de metadados",
-          "Suporte prioritário"
+          "Suporte prioritário",
+          "PIN de disfarce e fotos do intruso"
         ]
       },
       "pricing": {
@@ -358,6 +361,14 @@
         {
           "question": "Como configuro o bloqueio de aplicativos?",
           "answer": "Premium obrigatório. Vá para Configurações → Segurança → Bloqueio de aplicativos. Defina um PIN de 4 ou 6 dígitos e, opcionalmente, ative Face ID/Touch ID/impressão digital. Configure o tempo limite de bloqueio automático (imediatamente, 1, 5 ou 15 minutos). O e-mail verificado é necessário para a recuperação do PIN."
+        },
+        {
+          "question": "O que é um PIN de disfarce?",
+          "answer": "Um segundo PIN que abre uma galeria vazia, para quando alguém obrigar você a desbloquear o app. Seu PIN real continua abrindo seu cofre. Premium: configure em Configurações → Segurança depois de ativar o bloqueio do app."
+        },
+        {
+          "question": "O que são fotos do intruso?",
+          "answer": "Após 3 tentativas de PIN erradas, o Hush Gallery tira uma foto com a câmera frontal. As fotos ficam apenas neste aparelho. Premium: ative em Configurações → Segurança; é preciso permitir o acesso à câmera."
         },
         {
           "question": "Esqueci meu PIN. Como faço para recuperar o acesso?",
