@@ -78,7 +78,11 @@ jobs:
 
       - name: Save the live sitemap for IndexNow
         # Compared after the deploy, so only new or changed URLs are submitted.
-        run: curl -sSf -m 30 https://zukiapps.com/sitemap.xml -o prev-sitemap.xml || echo "no previous sitemap"
+        # Falls back to pages.dev (same file) if the custom domain answers with an error, as it once did with a 404.
+        run: |
+          curl -sSf --retry 3 --retry-all-errors -m 30 https://zukiapps.com/sitemap.xml -o prev-sitemap.xml \
+            || curl -sSf --retry 3 --retry-all-errors -m 30 https://zukiapps-site.pages.dev/sitemap.xml -o prev-sitemap.xml \
+            || echo "no previous sitemap"
 
       - name: Deploy to Cloudflare Pages
         run: |
