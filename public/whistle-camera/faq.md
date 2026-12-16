@@ -45,6 +45,10 @@ On-device whistle detection only — audio is not stored as recordings.
 
 In-app gallery; optional copy to Photos album “Whistle Camera”.
 
+## Send to Hush Gallery
+
+Select photos or videos (or open one) and tap Hush to send copies to Hush Gallery, the Zuki Apps private photo vault (must be installed). Originals stay in Whistle Camera. iOS and Android.
+
 ## Timer alternative
 
 Countdown 3, 5, or 10 seconds works with or without whistle detection.

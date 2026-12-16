@@ -51,7 +51,9 @@
           "PIN/password protection",
           "Biometric authentication (Face ID/Touch ID)",
           "Auto-lock after inactivity",
-          "Secure entry point"
+          "Secure entry point",
+          "Decoy PIN that opens an empty gallery (Premium)",
+          "Intruder photo after 3 wrong PINs, kept on this device (Premium)"
         ]
       },
       "backup": {
@@ -159,6 +161,7 @@
           "Unlimited cloud backup",
           "Unlimited tags",
           "App Lock (PIN + biometric)",
+          "Decoy PIN and intruder photos",
           "All future premium features"
         ]
       },
@@ -613,6 +616,14 @@
         {
           "question": "How do I set up App Lock?",
           "answer": "Premium required. Go to Settings → Security → App Lock. Set a 4- or 6-digit PIN and optionally enable Face ID / Touch ID / fingerprint. Configure auto-lock timeout (immediately, 1, 5, or 15 minutes). Verified email is required for PIN recovery."
+        },
+        {
+          "question": "What is a decoy PIN?",
+          "answer": "A second PIN that opens an empty gallery, for when someone makes you unlock the app. Your real PIN still opens your vault. Premium: set it in Settings → Security after turning on App Lock."
+        },
+        {
+          "question": "What are intruder photos?",
+          "answer": "After 3 wrong PIN attempts, Hush Gallery takes a photo with the front camera. The photos stay on this device only. Premium: turn it on in Settings → Security; camera access is required."
         },
         {
           "question": "I forgot my PIN. How do I recover access?",

@@ -50,7 +50,8 @@
           "In-app media grid",
           "Pinch-zoom preview",
           "Bulk share and delete",
-          "Optional “Whistle Camera” album"
+          "Optional “Whistle Camera” album",
+          "Send to Hush Gallery: copies go across, originals stay"
         ]
       },
       "shortcuts": {
@@ -428,6 +429,10 @@
         {
           "question": "Where are photos stored?",
           "answer": "In the in-app gallery by default. You can optionally copy captures to a Photos album named Whistle Camera in Settings."
+        },
+        {
+          "question": "Can I move photos to Hush Gallery?",
+          "answer": "Yes. Select photos or videos in the gallery, or open one, and tap Hush to send them to Hush Gallery, Zuki Apps' private photo vault (it must be installed). Copies go across; the originals stay in Whistle Camera."
         },
         {
           "question": "What is Pro?",

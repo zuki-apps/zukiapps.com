@@ -34,11 +34,13 @@ A: Create tags, filter All/Untagged/custom. Batch tag in selection mode. Free: 5
 ## Free vs Premium
 
 **Free:** private gallery, import/export, 5 tags, ads (rewarded ad = 24h ad-free).  
-**Premium (one-time):** no ads, unlimited tags, App Lock, cloud backup.
+**Premium (one-time):** no ads, unlimited tags, App Lock, decoy PIN, intruder photos, cloud backup.
 
 ## Security & backup
 
 **App Lock:** Premium. Settings → Security → PIN + biometric + auto-lock.  
+**Decoy PIN:** Premium. A second PIN that opens an empty gallery. Settings → Security, after App Lock is on.  
+**Intruder photo:** Premium. After 3 wrong PINs the front camera takes a photo; kept on this device only. Settings → Security.  
 **Cloud backup:** Premium. iCloud (iOS) or Google Drive (Android).  
 **Encryption:** Coming soon in app Settings; media today is in private app directory.
 
