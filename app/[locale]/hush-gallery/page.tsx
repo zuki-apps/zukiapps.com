@@ -12,6 +12,7 @@ import AppIconFrame from '@/components/AppIconFrame';
 import PromoMascotStill from '@/components/PromoMascotStill';
 import PressMentions from '@/components/PressMentions';
 import { HUSH_GALLERY_PRESS } from '@/lib/hushGalleryPress';
+import { HUSH_GALLERY_GUIDES_PATH } from '@/lib/hushGalleryGuides';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import { HUSH_GALLERY_ICON } from '@/lib/appIcons';
 import StarBackground from '@/components/StarBackground';
@@ -663,6 +664,21 @@ export default function HushGalleryPage() {
                 </div>
                 <ExternalLink className="w-5 h-5 text-gray-400 group-hover:text-purple-400 transition-colors" />
               </Link>
+              {locale === 'en' && (
+                <Link
+                  href={HUSH_GALLERY_GUIDES_PATH}
+                  className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl hover:border-purple-500/50 transition-all flex items-center gap-4 group border-2 border-purple-600/30 backdrop-blur-sm bg-opacity-90"
+                >
+                  <div className="bg-purple-600/30 p-3 rounded-lg group-hover:bg-purple-600/50 border border-purple-500/50 transition-colors">
+                    <Upload className="w-6 h-6 text-purple-400" />
+                  </div>
+                  <div className="flex-grow text-left">
+                    <h3 className="text-xl font-semibold text-white mb-1">{t('guides.title')}</h3>
+                    <p className="text-gray-300 text-sm">{t('guides.metaDescription')}</p>
+                  </div>
+                  <ExternalLink className="w-5 h-5 text-gray-400 group-hover:text-purple-400 transition-colors" />
+                </Link>
+              )}
             </div>
           </div>
         </section>

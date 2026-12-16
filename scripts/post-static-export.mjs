@@ -147,6 +147,13 @@ const LIMITED_LOCALE_SUBPAGES = {
   trickyrooms: ['privacy', 'support', 'terms'],
   triggerlab: ['privacy', 'support', 'terms'],
   drawingpilot: ['privacy', 'support', 'terms'],
+  // HUSH_GALLERY_GUIDE_SLUGS in lib/hushGalleryGuides.ts
+  'hush-gallery/guides': [
+    'hide-photos-from-any-app',
+    'hide-whatsapp-photos',
+    'hide-telegram-photos',
+    'hide-photos-iphone-without-hidden-album',
+  ],
 };
 
 function limitedLocaleRedirectLines() {

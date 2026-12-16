@@ -10,6 +10,7 @@ import {
   buildLanguageAlternateMap,
 } from '@/lib/sitemap-build';
 import { getPathLocales } from '@/lib/appLocales';
+import { HUSH_GALLERY_GUIDES_PATH, HUSH_GALLERY_GUIDE_SLUGS } from '@/lib/hushGalleryGuides';
 
 /**
  * Static routes for sitemap generation.
@@ -39,6 +40,10 @@ const routes: SitemapRouteMeta[] = [
   { path: '/hush-gallery/terms', priority: 0.5, changefreq: 'monthly' },
   { path: '/hush-gallery/support', priority: 0.7, changefreq: 'monthly' },
   { path: '/hush-gallery/delete-account', priority: 0.3, changefreq: 'yearly' },
+  { path: HUSH_GALLERY_GUIDES_PATH, priority: 0.6, changefreq: 'monthly' },
+  ...HUSH_GALLERY_GUIDE_SLUGS.map(
+    (slug) => ({ path: `${HUSH_GALLERY_GUIDES_PATH}/${slug}`, priority: 0.7, changefreq: 'monthly' }) satisfies SitemapRouteMeta
+  ),
   { path: '/whistle-camera', priority: 0.9, changefreq: 'weekly' },
   { path: '/whistle-camera/privacy', priority: 0.5, changefreq: 'monthly' },
   { path: '/whistle-camera/terms', priority: 0.5, changefreq: 'monthly' },

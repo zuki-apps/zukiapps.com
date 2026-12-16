@@ -32,6 +32,12 @@ describe('appLocales', () => {
   it('does not match apps by partial name', () => {
     assert.deepEqual(getPathLocales('/roamguard-two', all), all);
   });
+  it('limits a section without limiting the rest of its app', () => {
+    assert.deepEqual(getPathLocales('/hush-gallery/guides/hide-whatsapp-photos', all), ['en']);
+    assert.deepEqual(getPathLocales('/hush-gallery', all), all);
+    assert.deepEqual(getPathLocales('/hush-gallery/support', all), all);
+    assert.deepEqual(getPathLocales('/hush-gallery/guidesx', all), all);
+  });
 });
 
 describe('deepMergeMessages', () => {
