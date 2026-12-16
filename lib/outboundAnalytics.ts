@@ -55,9 +55,9 @@ function trackOutbound(name: OutboundEventName, href: string): void {
 
 /**
  * App Store Connect provider token (Analytics → Campaigns → "pt" in a generated link).
- * Apple ignores `ct` without it, so App Store links stay untagged while this is empty.
+ * One token covers every app of the account; Apple ignores `ct` without it.
  */
-const APPLE_PROVIDER_TOKEN = '';
+const APPLE_PROVIDER_TOKEN = '128208738';
 
 /** Campaign name for a page: '/he/hush-gallery' → 'hush-gallery', '/' → 'home'. */
 export function campaignFromPath(pathname: string): string {

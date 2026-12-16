@@ -118,11 +118,19 @@ describe('store campaign tags', () => {
       'utm_source=zukiapps.com&utm_medium=website&utm_campaign=hush-gallery',
     );
   });
-  it('leaves tagged, non-app, App Store and bad links unchanged', () => {
+  it('tags an App Store app link with the provider token and campaign', () => {
+    const url = new URL(withStoreCampaign('https://apps.apple.com/il/app/hush-gallery/id6756169045', 'hush-gallery'));
+    assert.equal(url.pathname, '/il/app/hush-gallery/id6756169045');
+    assert.equal(url.searchParams.get('pt'), '128208738');
+    assert.equal(url.searchParams.get('ct'), 'web-hush-gallery');
+    assert.equal(url.searchParams.get('mt'), '8');
+  });
+  it('leaves tagged, non-app and bad links unchanged', () => {
     for (const href of [
       'https://play.google.com/store/apps/details?id=com.x&referrer=keep',
       'https://play.google.com/store/apps/dev?id=1',
-      'https://apps.apple.com/app/id1',
+      'https://apps.apple.com/app/id1?ct=keep',
+      'https://apps.apple.com/us/developer/lior-zukman/id1845410217',
       'https://wa.me/1',
       'not a url',
     ]) {
