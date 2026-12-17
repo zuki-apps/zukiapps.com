@@ -390,6 +390,111 @@
           "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
         }
       ]
+    },
+    "converter": {
+      "metaTitle": "Conversor de binário, hex e decimal (8 a 64 bits), grátis | Bit Scope",
+      "metaDescription": "Conversor online grátis entre binário, hexadecimal, decimal e octal. 8, 16, 32 e 64 bits, com sinal (complemento de dois) ou sem sinal, com grade de bits e ordem de bytes. Funciona no seu navegador.",
+      "breadcrumb": "Conversor de binário e hex",
+      "title": "Conversor de binário, hex e decimal",
+      "intro": "Digite um número em binário, hex, decimal ou octal e veja-o nos quatro formatos ao mesmo tempo. Escolha 8, 16, 32 ou 64 bits, alterne entre com sinal (complemento de dois) ou sem sinal, e toque em qualquer bit para invertê-lo. Funciona no seu navegador, portanto, nada do que você digita é enviado para lugar nenhum.",
+      "openApp": "App Bit Scope",
+      "tool": {
+        "width": "Bits:",
+        "signed": "Com sinal (complemento de dois)",
+        "names": {
+          "bin": "Binário",
+          "oct": "Octal",
+          "dec": "Decimal",
+          "hex": "Hexadecimal"
+        },
+        "invalid": "Este não é um número válido nesta base.",
+        "range": "Fora do intervalo para {width} bits: use de {min} a {max}, ou escolha um tamanho maior.",
+        "copy": "Copiar",
+        "copied": "Copiado",
+        "bitsTitle": "Bits (toque em um bit para invertê-lo; o bit 0 é o menos significativo)",
+        "bitLabel": "Bit {index}",
+        "unsignedValue": "Sem sinal",
+        "signedValue": "Com sinal",
+        "bigEndian": "Bytes, big-endian",
+        "littleEndian": "Bytes, little-endian",
+        "privacy": "Calculado no seu navegador. Nada é enviado ou armazenado."
+      },
+      "howTo": {
+        "title": "Como usar o conversor",
+        "steps": [
+          "Escolha o tamanho do número: 8, 16, 32 ou 64 bits.",
+          "Digite em qualquer campo: binário, octal, decimal ou hex. Prefixos como 0x e 0b e espaços são permitidos. Os outros campos são atualizados conforme você digita.",
+          "Ative 'Com sinal' para ler os bits como um número em complemento de dois, para que FF em 8 bits seja -1. Toque nos bits na grade para definir flags ou máscaras e copie qualquer resultado."
+        ]
+      },
+      "guide": {
+        "title": "Sistemas de numeração explicados",
+        "items": [
+          {
+            "name": "Binário (base 2)",
+            "example": "0010 1010",
+            "text": "Cada dígito é um bit, 0 ou 1. O bit 0, à direita, vale 1; cada posição para a esquerda dobra o valor: 2, 4, 8 e assim por diante. 0010 1010 é 32 + 8 + 2 = 42."
+          },
+          {
+            "name": "Hexadecimal (base 16)",
+            "example": "2A",
+            "text": "Dígitos 0–9 e A–F. Um dígito hex equivale exatamente a quatro bits, então o hex é uma forma curta de escrever binário: 2A é 0010 1010. Usado para endereços de memória, cores e despejos de bytes."
+          },
+          {
+            "name": "Decimal (base 10)",
+            "example": "42",
+            "text": "O número do dia a dia. Se os mesmos bits significam um número positivo grande ou negativo depende se ele está com ou sem sinal."
+          },
+          {
+            "name": "Octal (base 8)",
+            "example": "52",
+            "text": "Dígitos 0–7; cada dígito vale três bits. Visto principalmente em permissões de arquivos Unix, como 755."
+          }
+        ]
+      },
+      "app": {
+        "title": "Precisa de algo além de conversão?",
+        "text": "O Bit Scope coloca uma calculadora completa de nível de bit no seu celular:",
+        "items": [
+          "Detalhamento de ponto flutuante IEEE 754: meia, simples e dupla precisão",
+          "Operações bit a bit (bitwise) AND, OR, XOR e NOT com um segundo operando",
+          "Tamanhos de bits personalizados, endianness e ordem de bits MSB/LSB",
+          "Ferramentas grátis: Base64, timestamp, conversor em lote",
+          "CRC e hashes com a compra única Premium"
+        ],
+        "cta": "Grátis no iPhone e Android."
+      },
+      "faq": {
+        "title": "Perguntas frequentes sobre o conversor de binário e hex",
+        "items": [
+          {
+            "question": "Como converto hex para decimal?",
+            "answer": "Multiplique cada dígito hex por 16 elevado à sua posição, contando a partir de 0 à direita, e some os resultados. A a F representam 10 a 15. Por exemplo, 2A = 2 × 16 + 10 = 42. Ou digite no campo Hexadecimal acima."
+          },
+          {
+            "question": "Como converto decimal para binário?",
+            "answer": "Divida por 2 repetidamente e anote os restos; leia-os do último para o primeiro. 42 → 21 r0 → 10 r1 → 5 r0 → 2 r1 → 1 r0 → 0 r1, portanto, 42 é 101010. O conversor preenche com zeros até o tamanho escolhido: 0010 1010 em 8 bits."
+          },
+          {
+            "question": "O que é complemento de dois?",
+            "answer": "A forma padrão como os computadores armazenam números inteiros negativos. O bit mais à esquerda conta como negativo: em 8 bits, ele vale -128 em vez de +128. Assim, 1111 1111 é -1 com sinal e 255 sem sinal. Para negar um número, inverta todos os bits e adicione 1."
+          },
+          {
+            "question": "Por que FF é -1 em um modo e 255 em outro?",
+            "answer": "Os bits são os mesmos; apenas a leitura muda. Sem sinal, lê todos os 8 bits como positivos (255). Com sinal, no complemento de dois, o bit mais à esquerda recebe um peso negativo (-128 + 127 = -1)."
+          },
+          {
+            "question": "O que são big-endian e little-endian?",
+            "answer": "A ordem na qual os bytes de um número são armazenados. Big-endian coloca o byte mais significativo primeiro (12 34 56 78); little-endian coloca-o por último (78 56 34 12). A maioria dos PCs e celulares usa little-endian; protocolos de rede usam big-endian."
+          },
+          {
+            "question": "O que eu digito é enviado para um servidor?",
+            "answer": "Não. A conversão é feita no seu navegador, e nada é enviado ou armazenado."
+          }
+        ]
+      },
+      "cardTitle": "Conversor online grátis de binário e hex",
+      "cardText": "Converta binário, hex e decimal no seu navegador, sem necessidade de download."
     }
   }
 }

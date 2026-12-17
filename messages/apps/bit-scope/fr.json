@@ -390,6 +390,111 @@
           "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
         }
       ]
+    },
+    "converter": {
+      "metaTitle": "Convertisseur binaire, hexadécimal et décimal (8 à 64 bits), gratuit | Bit Scope",
+      "metaDescription": "Convertisseur en ligne gratuit entre binaire, hexadécimal, décimal et octal. 8, 16, 32 et 64 bits, signé (complément à deux) ou non signé, avec grille de bits et ordre des octets. Fonctionne dans votre navigateur.",
+      "breadcrumb": "Convertisseur binaire et hexadécimal",
+      "title": "Convertisseur binaire, hexadécimal et décimal",
+      "intro": "Saisissez un nombre en binaire, hexadécimal, décimal ou octal et visualisez-le dans les quatre bases simultanément. Choisissez 8, 16, 32 ou 64 bits, alternez entre signé (complément à deux) et non signé, et cliquez sur n'importe quel bit pour l'inverser. L'outil fonctionne dans votre navigateur, rien de ce que vous tapez n'est envoyé ailleurs.",
+      "openApp": "Application Bit Scope",
+      "tool": {
+        "width": "Bits :",
+        "signed": "Signé (complément à deux)",
+        "names": {
+          "bin": "Binaire",
+          "oct": "Octal",
+          "dec": "Décimal",
+          "hex": "Hexadécimal"
+        },
+        "invalid": "Ce n'est pas un nombre valide dans cette base.",
+        "range": "Hors plage pour {width} bits : utilisez une valeur entre {min} et {max}, ou choisissez une taille plus grande.",
+        "copy": "Copier",
+        "copied": "Copié",
+        "bitsTitle": "Bits (cliquez sur un bit pour l'inverser ; le bit 0 est le bit de poids faible)",
+        "bitLabel": "Bit {index}",
+        "unsignedValue": "Non signé",
+        "signedValue": "Signé",
+        "bigEndian": "Octets, big-endian",
+        "littleEndian": "Octets, little-endian",
+        "privacy": "Calcul effectué dans votre navigateur. Aucune donnée n'est envoyée ou stockée."
+      },
+      "howTo": {
+        "title": "Comment utiliser le convertisseur",
+        "steps": [
+          "Choisissez la taille du nombre : 8, 16, 32 ou 64 bits.",
+          "Saisissez votre valeur dans n'importe quel champ : binaire, octal, décimal ou hexadécimal. Les préfixes tels que 0x et 0b ainsi que les espaces sont acceptés. Les autres champs se mettent à jour automatiquement.",
+          "Activez le mode Signé pour lire les bits comme un nombre en complément à deux, afin que FF sur 8 bits devienne -1. Cliquez sur les bits dans la grille pour définir des drapeaux ou des masques, puis copiez le résultat souhaité."
+        ]
+      },
+      "guide": {
+        "title": "Systèmes de numération expliqués",
+        "items": [
+          {
+            "name": "Binaire (base 2)",
+            "example": "0010 1010",
+            "text": "Chaque chiffre est un bit, 0 ou 1. Le bit 0, à droite, vaut 1 ; chaque position vers la gauche double la valeur : 2, 4, 8, etc. 0010 1010 correspond à 32 + 8 + 2 = 42."
+          },
+          {
+            "name": "Hexadécimal (base 16)",
+            "example": "2A",
+            "text": "Chiffres de 0 à 9 et lettres de A à F. Un chiffre hexadécimal correspond exactement à quatre bits, l'hexadécimal est donc un moyen concis d'écrire du binaire : 2A vaut 0010 1010. Utilisé pour les adresses mémoire, les couleurs et les dumps d'octets."
+          },
+          {
+            "name": "Décimal (base 10)",
+            "example": "42",
+            "text": "Le nombre courant. Le fait que les mêmes bits représentent un grand nombre positif ou un nombre négatif dépend du mode signé ou non signé."
+          },
+          {
+            "name": "Octal (base 8)",
+            "example": "52",
+            "text": "Chiffres de 0 à 7 ; chaque chiffre représente trois bits. Principalement utilisé dans les permissions de fichiers Unix, comme 755."
+          }
+        ]
+      },
+      "app": {
+        "title": "Besoin de plus qu'une simple conversion ?",
+        "text": "Bit Scope vous offre une calculatrice complète au niveau des bits sur votre téléphone :",
+        "items": [
+          "Analyse IEEE 754 des nombres flottants : demi, simple et double précision",
+          "Opérations bit à bit AND, OR, XOR et NOT avec un second opérande",
+          "Tailles de bits personnalisées, endianness et ordre des bits MSB/LSB",
+          "Outils gratuits : Base64, horodatage (timestamp), convertisseur par lot",
+          "CRC et hachages via l'achat Premium unique"
+        ],
+        "cta": "Gratuit sur iPhone et Android."
+      },
+      "faq": {
+        "title": "FAQ sur le convertisseur binaire et hexadécimal",
+        "items": [
+          {
+            "question": "Comment convertir l'hexadécimal en décimal ?",
+            "answer": "Multipliez chaque chiffre hexadécimal par 16 élevé à la puissance de sa position, en commençant par 0 à droite, puis additionnez les résultats. A à F correspondent à 10 à 15. Par exemple, 2A = 2 × 16 + 10 = 42. Vous pouvez également saisir la valeur dans le champ Hexadécimal ci-dessus."
+          },
+          {
+            "question": "Comment convertir le décimal en binaire ?",
+            "answer": "Divisez successivement par 2 et notez les restes ; lisez-les du dernier au premier. 42 → 21 reste 0 → 10 reste 1 → 5 reste 0 → 2 reste 1 → 1 reste 0 → 0 reste 1, donc 42 donne 101010. Le convertisseur complète avec des zéros selon la taille choisie : 0010 1010 sur 8 bits."
+          },
+          {
+            "question": "Qu'est-ce que le complément à deux ?",
+            "answer": "La méthode standard utilisée par les ordinateurs pour stocker les entiers négatifs. Le bit de poids fort est compté comme négatif : sur 8 bits, il vaut -128 au lieu de +128. Ainsi, 1111 1111 vaut -1 en mode signé et 255 en mode non signé. Pour inverser le signe d'un nombre, inversez tous les bits et ajoutez 1."
+          },
+          {
+            "question": "Pourquoi FF est-il -1 dans un mode et 255 dans l'autre ?",
+            "answer": "Les bits sont identiques, seule leur interprétation change. Le mode non signé lit les 8 bits comme une valeur positive (255). Le mode signé, avec le complément à deux, donne au bit de poids fort un poids négatif (-128 + 127 = -1)."
+          },
+          {
+            "question": "Qu'est-ce que le big-endian et le little-endian ?",
+            "answer": "Il s'agit de l'ordre dans lequel les octets d'un nombre sont stockés. Le big-endian place l'octet de poids fort en premier (12 34 56 78) ; le little-endian le place en dernier (78 56 34 12). La plupart des PC et téléphones utilisent le little-endian ; les protocoles réseau utilisent le big-endian."
+          },
+          {
+            "question": "Ce que je saisis est-il envoyé sur un serveur ?",
+            "answer": "Non. La conversion s'effectue dans votre navigateur et aucune donnée n'est envoyée ou stockée."
+          }
+        ]
+      },
+      "cardTitle": "Convertisseur binaire et hexadécimal en ligne gratuit",
+      "cardText": "Convertissez du binaire, de l'hexadécimal et du décimal dans votre navigateur, sans aucun téléchargement."
     }
   }
 }

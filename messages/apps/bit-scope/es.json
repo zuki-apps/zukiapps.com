@@ -390,6 +390,111 @@
           "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
         }
       ]
+    },
+    "converter": {
+      "metaTitle": "Convertidor de binario, hexadecimal y decimal (8 a 64 bits), gratis | Bit Scope",
+      "metaDescription": "Convertidor online gratuito entre binario, hexadecimal, decimal y octal. De 8, 16, 32 y 64 bits, con o sin signo (complemento a dos), con cuadrícula de bits y orden de bytes. Funciona en su navegador.",
+      "breadcrumb": "Convertidor de binario y hexadecimal",
+      "title": "Convertidor de binario, hexadecimal y decimal",
+      "intro": "Escriba un número en binario, hexadecimal, decimal u octal y véalo en los cuatro formatos al mismo tiempo. Elija entre 8, 16, 32 o 64 bits, cambie entre con signo (complemento a dos) y sin signo, y toque cualquier bit para invertirlo. Se ejecuta en su navegador, por lo que nada de lo que escribe se envía a ninguna parte.",
+      "openApp": "App Bit Scope",
+      "tool": {
+        "width": "Bits:",
+        "signed": "Con signo (complemento a dos)",
+        "names": {
+          "bin": "Binario",
+          "oct": "Octal",
+          "dec": "Decimal",
+          "hex": "Hexadecimal"
+        },
+        "invalid": "Ese no es un número válido en esta base.",
+        "range": "Fuera de rango para {width} bits: use de {min} a {max}, o elija un tamaño mayor.",
+        "copy": "Copiar",
+        "copied": "Copiado",
+        "bitsTitle": "Bits (toque un bit para invertirlo; el bit 0 es el menos significativo)",
+        "bitLabel": "Bit {index}",
+        "unsignedValue": "Sin signo",
+        "signedValue": "Con signo",
+        "bigEndian": "Bytes, big-endian",
+        "littleEndian": "Bytes, little-endian",
+        "privacy": "Calculado en su navegador. No se envía ni almacena nada."
+      },
+      "howTo": {
+        "title": "Cómo usar el convertidor",
+        "steps": [
+          "Elija el tamaño del número: 8, 16, 32 o 64 bits.",
+          "Escriba en cualquier campo: binario, octal, decimal o hexadecimal. Los prefijos como 0x y 0b y los espacios están permitidos. Los demás campos se actualizarán mientras escribe.",
+          "Active \"Con signo\" para leer los bits como un número en complemento a dos, de modo que FF en 8 bits sea -1. Toque los bits en la cuadrícula para establecer flags o máscaras, y copie cualquier resultado."
+        ]
+      },
+      "guide": {
+        "title": "Sistemas numéricos explicados",
+        "items": [
+          {
+            "name": "Binario (base 2)",
+            "example": "0010 1010",
+            "text": "Cada dígito es un bit, 0 o 1. El bit 0, a la derecha, vale 1; cada posición a la izquierda duplica su valor: 2, 4, 8, etcétera. 0010 1010 es 32 + 8 + 2 = 42."
+          },
+          {
+            "name": "Hexadecimal (base 16)",
+            "example": "2A",
+            "text": "Dígitos 0–9 y A–F. Un dígito hexadecimal equivale exactamente a cuatro bits, por lo que el hexadecimal es una forma abreviada de escribir binario: 2A es 0010 1010. Se utiliza para direcciones de memoria, colores y volcados de bytes."
+          },
+          {
+            "name": "Decimal (base 10)",
+            "example": "42",
+            "text": "El número cotidiano. Si los mismos bits significan un número positivo grande o uno negativo depende de si se usa con signo o sin signo."
+          },
+          {
+            "name": "Octal (base 8)",
+            "example": "52",
+            "text": "Dígitos 0–7; cada dígito equivale a tres bits. Se ve principalmente en los permisos de archivos de Unix, como 755."
+          }
+        ]
+      },
+      "app": {
+        "title": "¿Necesita más que una conversión?",
+        "text": "Bit Scope pone una calculadora a nivel de bits completa en su teléfono:",
+        "items": [
+          "Desglose de punto flotante IEEE 754: precisión media, simple y doble",
+          "Operaciones bit a bit AND, OR, XOR y NOT con un segundo operando",
+          "Anchos de bits personalizados, endianness y orden de bits MSB/LSB",
+          "Herramientas gratuitas: Base64, timestamp, convertidor por lotes",
+          "CRC y hashes con la compra única de Premium"
+        ],
+        "cta": "Gratis en iPhone y Android."
+      },
+      "faq": {
+        "title": "Preguntas frecuentes sobre el convertidor de binario y hexadecimal",
+        "items": [
+          {
+            "question": "¿Cómo convierto hexadecimal a decimal?",
+            "answer": "Multiplique cada dígito hexadecimal por 16 elevado a su posición, contando desde 0 a la derecha, y sume los resultados. De A a F equivalen de 10 a 15. Por ejemplo, 2A = 2 × 16 + 10 = 42. O escríbalo en el campo Hexadecimal de arriba."
+          },
+          {
+            "question": "¿Cómo convierto decimal a binario?",
+            "answer": "Divida por 2 repetidamente y anote los restos; léalos del último al primero. 42 → 21 r0 → 10 r1 → 5 r0 → 2 r1 → 1 r0 → 0 r1, por lo que 42 es 101010. El convertidor lo rellena al tamaño que elija: 0010 1010 en 8 bits."
+          },
+          {
+            "question": "¿Qué es el complemento a dos?",
+            "answer": "La forma habitual en que los ordenadores almacenan números enteros negativos. El bit más alto cuenta como negativo: en 8 bits vale -128 en lugar de +128. Por lo tanto, 1111 1111 es -1 cuando tiene signo y 255 cuando no tiene. Para negar un número, invierta cada bit y sume 1."
+          },
+          {
+            "question": "¿Por qué FF es -1 en un modo y 255 en el otro?",
+            "answer": "Los bits son los mismos; solo cambia la interpretación. \"Sin signo\" lee los 8 bits como positivos (255). \"Con signo\" (complemento a dos) le da al bit más alto un valor negativo (-128 + 127 = -1)."
+          },
+          {
+            "question": "¿Qué son big-endian y little-endian?",
+            "answer": "El orden en que se almacenan los bytes de un número. Big-endian coloca el byte más significativo primero (12 34 56 78); little-endian lo coloca al final (78 56 34 12). La mayoría de los ordenadores y teléfonos son little-endian; los protocolos de red usan big-endian."
+          },
+          {
+            "question": "¿Se envía algo de lo que escribo a un servidor?",
+            "answer": "No. La conversión se ejecuta en su navegador y no se envía ni almacena nada."
+          }
+        ]
+      },
+      "cardTitle": "Convertidor online gratuito de binario y hexadecimal",
+      "cardText": "Convierta binario, hexadecimal y decimal en su navegador, sin necesidad de descarga."
     }
   }
 }

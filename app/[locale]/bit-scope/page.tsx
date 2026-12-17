@@ -71,6 +71,16 @@ export default function BitScopePage() {
             <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">
               {t('hero.description')}
             </p>
+            <Link
+              href={`${localePrefix(locale)}/bit-scope/binary-hex-converter`}
+              className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-cyan-500/40 bg-cyan-950/40 px-5 py-4 text-start hover:bg-cyan-900/40 transition-colors"
+            >
+              <Binary className="w-6 h-6 shrink-0 text-cyan-300" aria-hidden />
+              <span>
+                <span className="block font-semibold text-cyan-200">{t('converter.cardTitle')}</span>
+                <span className="block text-sm text-gray-400">{t('converter.cardText')}</span>
+              </span>
+            </Link>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
               <Link
                 href={`${localePrefix(locale)}/bit-scope/privacy`}

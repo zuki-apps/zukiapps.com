@@ -54,6 +54,7 @@ const routes: SitemapRouteMeta[] = [
   { path: '/power-interval-timer/terms', priority: 0.5, changefreq: 'monthly' },
   { path: '/power-interval-timer/support', priority: 0.7, changefreq: 'monthly' },
   { path: '/bit-scope', priority: 0.9, changefreq: 'weekly' },
+  { path: '/bit-scope/binary-hex-converter', priority: 0.8, changefreq: 'monthly' },
   { path: '/bit-scope/privacy', priority: 0.5, changefreq: 'monthly' },
   { path: '/bit-scope/terms', priority: 0.5, changefreq: 'monthly' },
   { path: '/bit-scope/support', priority: 0.7, changefreq: 'monthly' },

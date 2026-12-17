@@ -6,6 +6,10 @@ Canonical page: https://zukiapps.com/bit-scope
 
 Bit Scope is a bit-level calculator and converter for developers. It converts between binary, octal, decimal, and hex; supports IEEE 754 floats; includes bitwise operations; and bundles converters and (with Premium) utilities like CRC and hash.
 
+## Is there a free online binary and hex converter?
+
+Yes: [zukiapps.com/bit-scope/binary-hex-converter](https://zukiapps.com/bit-scope/binary-hex-converter), free, in 12 languages. Type a number in binary, octal, decimal or hex and see all four at once, at 8, 16, 32 or 64 bits, signed (two's complement) or unsigned, with a clickable bit grid and big-/little-endian bytes. It runs in the browser and sends nothing. IEEE 754 floats, bitwise operations and custom widths are in the app.
+
 ## Is Bit Scope free?
 
 Yes. The calculator, bitwise tools, converters, history, and learning examples are free. Premium is a one-time purchase that removes ads and unlocks the Utilities tab.

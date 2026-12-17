@@ -390,6 +390,111 @@
           "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
         }
       ]
+    },
+    "converter": {
+      "metaTitle": "Convertitore binario, esadecimale e decimale (da 8 a 64 bit), gratis | Bit Scope",
+      "metaDescription": "Convertitore online gratuito tra binario, esadecimale, decimale e ottale. 8, 16, 32 e 64 bit, con segno (complemento a due) o senza segno, con griglia di bit e ordine dei byte. Funziona nel tuo browser.",
+      "breadcrumb": "Convertitore binario ed esadecimale",
+      "title": "Convertitore binario, esadecimale e decimale",
+      "intro": "Digita un numero in binario, esadecimale, decimale o ottale e visualizzalo in tutti e quattro i formati contemporaneamente. Scegli 8, 16, 32 o 64 bit, passa da con segno (complemento a due) a senza segno e tocca qualsiasi bit per invertirlo. Funziona nel tuo browser, quindi nulla di ciò che scrivi viene inviato altrove.",
+      "openApp": "App Bit Scope",
+      "tool": {
+        "width": "Bit:",
+        "signed": "Con segno (complemento a due)",
+        "names": {
+          "bin": "Binario",
+          "oct": "Ottale",
+          "dec": "Decimale",
+          "hex": "Esadecimale"
+        },
+        "invalid": "Non è un numero valido per questa base.",
+        "range": "Fuori intervallo per {width} bit: usa da {min} a {max}, oppure scegli una dimensione maggiore.",
+        "copy": "Copia",
+        "copied": "Copiato",
+        "bitsTitle": "Bit (tocca un bit per invertirlo; il bit 0 è il meno significativo)",
+        "bitLabel": "Bit {index}",
+        "unsignedValue": "Senza segno",
+        "signedValue": "Con segno",
+        "bigEndian": "Byte, big-endian",
+        "littleEndian": "Byte, little-endian",
+        "privacy": "Calcolato nel tuo browser. Nulla viene inviato o memorizzato."
+      },
+      "howTo": {
+        "title": "Come usare il convertitore",
+        "steps": [
+          "Scegli la dimensione del numero: 8, 16, 32 o 64 bit.",
+          "Digita in qualsiasi campo: binario, ottale, decimale o esadecimale. Prefissi come 0x e 0b e gli spazi sono consentiti. Gli altri campi si aggiornano mentre scrivi.",
+          "Attiva \"Con segno\" per leggere i bit come numero in complemento a due, così che FF su 8 bit sia -1. Tocca i bit nella griglia per impostare flag o maschere e copia qualsiasi risultato."
+        ]
+      },
+      "guide": {
+        "title": "Spiegazione dei sistemi numerici",
+        "items": [
+          {
+            "name": "Binario (base 2)",
+            "example": "0010 1010",
+            "text": "Ogni cifra è un bit, 0 o 1. Il bit 0, a destra, vale 1; ogni posizione a sinistra raddoppia: 2, 4, 8 e così via. 0010 1010 è 32 + 8 + 2 = 42."
+          },
+          {
+            "name": "Esadecimale (base 16)",
+            "example": "2A",
+            "text": "Cifre 0–9 e A–F. Una cifra esadecimale equivale esattamente a quattro bit, quindi l'esadecimale è un modo rapido per scrivere il binario: 2A corrisponde a 0010 1010. Usato per indirizzi di memoria, colori e dump di byte."
+          },
+          {
+            "name": "Decimale (base 10)",
+            "example": "42",
+            "text": "Il numero di tutti i giorni. Il fatto che gli stessi bit rappresentino un numero positivo grande o uno negativo dipende dall'impostazione con o senza segno."
+          },
+          {
+            "name": "Ottale (base 8)",
+            "example": "52",
+            "text": "Cifre 0–7; ogni cifra equivale a tre bit. Si incontra principalmente nei permessi dei file Unix, come 755."
+          }
+        ]
+      },
+      "app": {
+        "title": "Ti serve qualcosa di più di una conversione?",
+        "text": "Bit Scope offre una calcolatrice completa a livello di bit sul tuo telefono:",
+        "items": [
+          "Analisi dei float IEEE 754: precisione singola, doppia e ridotta (half)",
+          "Operazioni bitwise AND, OR, XOR e NOT con un secondo operando",
+          "Dimensioni dei bit personalizzate, endianness e ordine dei bit MSB/LSB",
+          "Strumenti gratuiti: Base64, timestamp, convertitore batch",
+          "CRC e hash con l'acquisto una tantum Premium"
+        ],
+        "cta": "Gratis su iPhone e Android."
+      },
+      "faq": {
+        "title": "FAQ sul convertitore binario ed esadecimale",
+        "items": [
+          {
+            "question": "Come converto da esadecimale a decimale?",
+            "answer": "Moltiplica ogni cifra esadecimale per 16 elevato alla sua posizione, contando da 0 partendo da destra, e somma i risultati. A-F corrispondono a 10-15. Ad esempio, 2A = 2 × 16 + 10 = 42. Oppure digitalo nel campo Esadecimale qui sopra."
+          },
+          {
+            "question": "Come converto da decimale a binario?",
+            "answer": "Dividi ripetutamente per 2 e segna i resti; leggili dall'ultimo al primo. 42 → 21 r0 → 10 r1 → 5 r0 → 2 r1 → 1 r0 → 0 r1, quindi 42 è 101010. Il convertitore lo riempie con zeri fino alla dimensione scelta: 0010 1010 su 8 bit."
+          },
+          {
+            "question": "Cos'è il complemento a due?",
+            "answer": "Il metodo standard utilizzato dai computer per memorizzare numeri interi negativi. Il bit più significativo conta come negativo: su 8 bit vale -128 anziché +128. Pertanto, 1111 1111 è -1 se con segno e 255 se senza segno. Per negare un numero, inverti ogni bit e aggiungi 1."
+          },
+          {
+            "question": "Perché FF è -1 in una modalità e 255 nell'altra?",
+            "answer": "I bit sono gli stessi, cambia solo l'interpretazione. Senza segno, tutti gli 8 bit sono letti come positivi (255). Con segno (complemento a due), il bit più significativo ha un peso negativo (-128 + 127 = -1)."
+          },
+          {
+            "question": "Cosa sono big-endian e little-endian?",
+            "answer": "L'ordine in cui vengono memorizzati i byte di un numero. Big-endian mette per primo il byte più significativo (12 34 56 78); little-endian lo mette per ultimo (78 56 34 12). La maggior parte di PC e telefoni sono little-endian; i protocolli di rete usano big-endian."
+          },
+          {
+            "question": "Ciò che scrivo viene inviato a un server?",
+            "answer": "No. La conversione avviene nel tuo browser e nulla viene inviato o memorizzato."
+          }
+        ]
+      },
+      "cardTitle": "Convertitore online gratuito binario ed esadecimale",
+      "cardText": "Converti binario, esadecimale e decimale nel tuo browser, senza alcun download."
     }
   }
 }

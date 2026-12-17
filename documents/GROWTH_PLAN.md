@@ -96,7 +96,7 @@ A free web tool ranks for searches with high volume ("coordinate converter", "ta
 
 - [x] **2.1 Coordinate converter** (GEO Calc; built 2026-12-17 at /geo-calc/coordinate-converter, DD/DMS/DDM/UTM, 12 languages; map pin and MGRS left to the app) [C, M]: decimal ↔ DMS ↔ UTM, with a map pin, in it/es/pt/en first, since that's where the impressions are. Target queries: *calcolo coordinate wgs84*, *conversor de coordenadas*, *calculadora de coordenadas*.
 - [ ] **2.2 Tap tempo / BPM finder + metronome** (TempoLab Pro) [C, M]
-- [ ] **2.3 Bits and bytes converter** (Bit Scope) [C, S]
+- [x] **2.3 Binary / hex / decimal converter** (Bit Scope; built 2026-12-17 at /bit-scope/binary-hex-converter: 8–64 bit, signed/unsigned, bit grid, byte order, 12 languages. Matches what the app does; a KB/MB data-size converter would not) [C, S]
 - [ ] **2.4 Interval timer: Tabata, HIIT, EMOM presets** (Power Interval Timer) [C, M]
 - [ ] **2.5 "How many days since…" calculator** (Time Since) and **countdown to a date** (EventTick) [C, S]
 - [ ] **2.6 Decibel reference chart + browser sound meter** (Noise Meter) [C, M]: honest note that phone readings are estimates.

@@ -1,6 +1,111 @@
 {
   "bitScope": {
     "back": "Back to Home",
+    "converter": {
+      "metaTitle": "Binary, Hex and Decimal Converter (8 to 64-bit), Free | Bit Scope",
+      "metaDescription": "Free online converter between binary, hex, decimal and octal. 8, 16, 32 and 64-bit, signed (two's complement) or unsigned, with a bit grid and byte order. Runs in your browser.",
+      "breadcrumb": "Binary and hex converter",
+      "title": "Binary, hex and decimal converter",
+      "intro": "Type a number in binary, hex, decimal or octal and see it in all four at once. Pick 8, 16, 32 or 64 bits, switch between signed (two's complement) and unsigned, and tap any bit to flip it. It runs in your browser, so nothing you type is sent anywhere.",
+      "openApp": "Bit Scope app",
+      "tool": {
+        "width": "Bits:",
+        "signed": "Signed (two's complement)",
+        "names": {
+          "bin": "Binary",
+          "oct": "Octal",
+          "dec": "Decimal",
+          "hex": "Hexadecimal"
+        },
+        "invalid": "That isn't a valid number in this base.",
+        "range": "Out of range for {width} bits: use {min} to {max}, or pick a wider size.",
+        "copy": "Copy",
+        "copied": "Copied",
+        "bitsTitle": "Bits (tap a bit to flip it; bit 0 is the least significant)",
+        "bitLabel": "Bit {index}",
+        "unsignedValue": "Unsigned",
+        "signedValue": "Signed",
+        "bigEndian": "Bytes, big-endian",
+        "littleEndian": "Bytes, little-endian",
+        "privacy": "Calculated in your browser. Nothing is sent or stored."
+      },
+      "howTo": {
+        "title": "How to use the converter",
+        "steps": [
+          "Pick the size of the number: 8, 16, 32 or 64 bits.",
+          "Type in any field: binary, octal, decimal or hex. Prefixes like 0x and 0b and spaces are fine. The other fields update as you type.",
+          "Turn on Signed to read the bits as a two's complement number, so that FF in 8 bits is -1. Tap bits in the grid to set flags or masks, and copy any result."
+        ]
+      },
+      "guide": {
+        "title": "Number systems explained",
+        "items": [
+          {
+            "name": "Binary (base 2)",
+            "example": "0010 1010",
+            "text": "Each digit is one bit, 0 or 1. Bit 0, on the right, is worth 1; each step left doubles: 2, 4, 8 and so on. 0010 1010 is 32 + 8 + 2 = 42."
+          },
+          {
+            "name": "Hexadecimal (base 16)",
+            "example": "2A",
+            "text": "Digits 0–9 and A–F. One hex digit is exactly four bits, so hex is a short way to write binary: 2A is 0010 1010. Used for memory addresses, colours and byte dumps."
+          },
+          {
+            "name": "Decimal (base 10)",
+            "example": "42",
+            "text": "The everyday number. Whether the same bits mean a large positive number or a negative one depends on signed or unsigned."
+          },
+          {
+            "name": "Octal (base 8)",
+            "example": "52",
+            "text": "Digits 0–7; each digit is three bits. Mostly seen in Unix file permissions, such as 755."
+          }
+        ]
+      },
+      "app": {
+        "title": "Need more than conversion?",
+        "text": "Bit Scope puts a full bit-level calculator on your phone:",
+        "items": [
+          "IEEE 754 float breakdown: half, single and double precision",
+          "Bitwise AND, OR, XOR and NOT with a second operand",
+          "Custom bit widths, endianness and MSB/LSB bit order",
+          "Free tools: Base64, timestamp, batch converter",
+          "CRC and hashes with the one-time Premium purchase"
+        ],
+        "cta": "Free on iPhone and Android."
+      },
+      "faq": {
+        "title": "Binary and hex converter FAQ",
+        "items": [
+          {
+            "question": "How do I convert hex to decimal?",
+            "answer": "Multiply each hex digit by 16 raised to its position, counting from 0 on the right, and add the results. A to F stand for 10 to 15. For example, 2A = 2 × 16 + 10 = 42. Or type it into the Hexadecimal field above."
+          },
+          {
+            "question": "How do I convert decimal to binary?",
+            "answer": "Divide by 2 again and again and write down the remainders; read them from last to first. 42 → 21 r0 → 10 r1 → 5 r0 → 2 r1 → 1 r0 → 0 r1, so 42 is 101010. The converter pads it to the size you pick: 0010 1010 in 8 bits."
+          },
+          {
+            "question": "What is two's complement?",
+            "answer": "The usual way computers store negative integers. The top bit counts as negative: in 8 bits it is worth -128 instead of +128. So 1111 1111 is -1 when signed and 255 when unsigned. To negate a number, flip every bit and add 1."
+          },
+          {
+            "question": "Why is FF -1 in one mode and 255 in the other?",
+            "answer": "The bits are the same; only the reading changes. Unsigned reads all 8 bits as positive (255). Signed, two's complement, gives the top bit a negative weight (-128 + 127 = -1)."
+          },
+          {
+            "question": "What are big-endian and little-endian?",
+            "answer": "The order in which a number's bytes are stored. Big-endian puts the most significant byte first (12 34 56 78); little-endian puts it last (78 56 34 12). Most PCs and phones are little-endian; network protocols use big-endian."
+          },
+          {
+            "question": "Is anything I type sent to a server?",
+            "answer": "No. The conversion runs in your browser, and nothing is sent or stored."
+          }
+        ]
+      },
+      "cardTitle": "Free online binary and hex converter",
+      "cardText": "Convert binary, hex and decimal in your browser, no download needed."
+    },
     "hero": {
       "badge": "Available Now",
       "title": "Bit Scope - Bit & Number Calculator",

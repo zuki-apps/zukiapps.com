@@ -390,6 +390,111 @@
           "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
         }
       ]
+    },
+    "converter": {
+      "metaTitle": "Binär-, Hex- und Dezimal-Konverter (8 bis 64-Bit), Kostenlos | Bit Scope",
+      "metaDescription": "Kostenloser Online-Konverter für Binär-, Hex-, Dezimal- und Oktalzahlen. 8, 16, 32 und 64-Bit, vorzeichenbehaftet (Zweierkomplement) oder vorzeichenlos, mit Bit-Raster und Byte-Reihenfolge. Läuft direkt in Ihrem Browser.",
+      "breadcrumb": "Binär- und Hex-Konverter",
+      "title": "Binär-, Hex- und Dezimal-Konverter",
+      "intro": "Geben Sie eine Zahl binär, hexadezimal, dezimal oder oktal ein und sehen Sie diese sofort in allen vier Formaten. Wählen Sie 8, 16, 32 oder 64 Bit, schalten Sie zwischen vorzeichenbehaftet (Zweierkomplement) und vorzeichenlos um und tippen Sie auf ein beliebiges Bit, um es zu kippen. Das Tool läuft in Ihrem Browser, daher werden Ihre Eingaben nirgendwohin gesendet.",
+      "openApp": "Bit Scope App",
+      "tool": {
+        "width": "Bits:",
+        "signed": "Vorzeichenbehaftet (Zweierkomplement)",
+        "names": {
+          "bin": "Binär",
+          "oct": "Oktal",
+          "dec": "Dezimal",
+          "hex": "Hexadezimal"
+        },
+        "invalid": "Dies ist keine gültige Zahl in dieser Basis.",
+        "range": "Außerhalb des Bereichs für {width} Bits: Verwenden Sie {min} bis {max} oder wählen Sie eine größere Bitbreite.",
+        "copy": "Kopieren",
+        "copied": "Kopiert",
+        "bitsTitle": "Bits (Tippen Sie auf ein Bit zum Umschalten; Bit 0 ist das niederwertigste Bit)",
+        "bitLabel": "Bit {index}",
+        "unsignedValue": "Vorzeichenlos",
+        "signedValue": "Vorzeichenbehaftet",
+        "bigEndian": "Bytes, Big-Endian",
+        "littleEndian": "Bytes, Little-Endian",
+        "privacy": "Berechnung erfolgt in Ihrem Browser. Es wird nichts gesendet oder gespeichert."
+      },
+      "howTo": {
+        "title": "So verwenden Sie den Konverter",
+        "steps": [
+          "Wählen Sie die Größe der Zahl: 8, 16, 32 oder 64 Bit.",
+          "Geben Sie einen Wert in ein beliebiges Feld ein: binär, oktal, dezimal oder hexadezimal. Präfixe wie 0x und 0b sowie Leerzeichen sind erlaubt. Die anderen Felder aktualisieren sich automatisch bei der Eingabe.",
+          "Aktivieren Sie \"Vorzeichenbehaftet\", um die Bits als Zweierkomplement zu lesen, sodass FF bei 8 Bits -1 entspricht. Tippen Sie auf Bits im Raster, um Flags oder Masken zu setzen, und kopieren Sie jedes Ergebnis."
+        ]
+      },
+      "guide": {
+        "title": "Zahlensysteme erklärt",
+        "items": [
+          {
+            "name": "Binär (Basis 2)",
+            "example": "0010 1010",
+            "text": "Jede Ziffer ist ein Bit, 0 oder 1. Bit 0, ganz rechts, ist 1 wert; jeder Schritt nach links verdoppelt den Wert: 2, 4, 8 usw. 0010 1010 entspricht 32 + 8 + 2 = 42."
+          },
+          {
+            "name": "Hexadezimal (Basis 16)",
+            "example": "2A",
+            "text": "Ziffern 0–9 und A–F. Eine Hex-Ziffer entspricht genau vier Bits, daher ist Hex eine Kurzschreibweise für Binär: 2A ist 0010 1010. Wird für Speicheradressen, Farben und Byte-Dumps verwendet."
+          },
+          {
+            "name": "Dezimal (Basis 10)",
+            "example": "42",
+            "text": "Die alltägliche Zahl. Ob dieselben Bits eine große positive oder eine negative Zahl bedeuten, hängt von der Einstellung \"vorzeichenbehaftet\" oder \"vorzeichenlos\" ab."
+          },
+          {
+            "name": "Oktal (Basis 8)",
+            "example": "52",
+            "text": "Ziffern 0–7; jede Ziffer entspricht drei Bits. Meist bei Unix-Dateiberechtigungen zu finden, z. B. 755."
+          }
+        ]
+      },
+      "app": {
+        "title": "Benötigen Sie mehr als nur Konvertierung?",
+        "text": "Bit Scope bietet einen vollständigen Bit-Level-Rechner für Ihr Smartphone:",
+        "items": [
+          "IEEE 754 Fließkomma-Aufschlüsselung: Half, Single und Double Precision",
+          "Bitweises AND, OR, XOR und NOT mit einem zweiten Operanden",
+          "Benutzerdefinierte Bitbreiten, Endianness und MSB/LSB-Bitreihenfolge",
+          "Kostenlose Tools: Base64, Zeitstempel, Batch-Konverter",
+          "CRC und Hashes mit dem einmaligen Premium-Kauf"
+        ],
+        "cta": "Kostenlos für iPhone und Android."
+      },
+      "faq": {
+        "title": "FAQ zum Binär- und Hex-Konverter",
+        "items": [
+          {
+            "question": "Wie rechne ich Hex in Dezimal um?",
+            "answer": "Multiplizieren Sie jede Hex-Ziffer mit 16 hoch ihrer Position, beginnend bei 0 von rechts, und addieren Sie die Ergebnisse. A bis F stehen für 10 bis 15. Beispiel: 2A = 2 × 16 + 10 = 42. Oder geben Sie den Wert einfach in das obige Hexadezimal-Feld ein."
+          },
+          {
+            "question": "Wie rechne ich Dezimal in Binär um?",
+            "answer": "Teilen Sie die Zahl immer wieder durch 2 und notieren Sie die Reste; lesen Sie diese von der letzten zur ersten. 42 → 21 R0 → 10 R1 → 5 R0 → 2 R1 → 1 R0 → 0 R1, also ist 42 gleich 101010. Der Konverter füllt dies auf die gewählte Größe auf: 0010 1010 bei 8 Bits."
+          },
+          {
+            "question": "Was ist das Zweierkomplement?",
+            "answer": "Die übliche Art, wie Computer negative Ganzzahlen speichern. Das oberste Bit zählt als negativ: Bei 8 Bits ist es -128 statt +128 wert. Daher ist 1111 1111 bei Vorzeichenbehaftung -1 und bei Vorzeichenlosigkeit 255. Um eine Zahl zu negieren, kippen Sie alle Bits und addieren 1."
+          },
+          {
+            "question": "Warum ist FF einmal -1 und einmal 255?",
+            "answer": "Die Bits sind identisch; nur die Interpretation ändert sich. \"Vorzeichenlos\" liest alle 8 Bits als positiv (255). \"Vorzeichenbehaftet\" (Zweierkomplement) gibt dem obersten Bit eine negative Gewichtung (-128 + 127 = -1)."
+          },
+          {
+            "question": "Was sind Big-Endian und Little-Endian?",
+            "answer": "Die Reihenfolge, in der die Bytes einer Zahl gespeichert werden. Big-Endian speichert das höchstwertige Byte zuerst (12 34 56 78); Little-Endian speichert es zuletzt (78 56 34 12). Die meisten PCs und Smartphones verwenden Little-Endian; Netzwerkprotokolle verwenden Big-Endian."
+          },
+          {
+            "question": "Werden meine Eingaben an einen Server gesendet?",
+            "answer": "Nein. Die Konvertierung erfolgt direkt in Ihrem Browser; es wird nichts gesendet oder gespeichert."
+          }
+        ]
+      },
+      "cardTitle": "Kostenloser Online-Binär- und Hex-Konverter",
+      "cardText": "Konvertieren Sie Binär-, Hex- und Dezimalzahlen direkt im Browser, kein Download erforderlich."
     }
   }
 }
