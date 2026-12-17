@@ -33,6 +33,7 @@ export async function generateMetadata({
   const meta = buildProductPageMetadata({
     locale,
     appPath: '/drawingpilot',
+    itunesAppId: '6840308228',
     t,
     keywords: [
       'DrawingPilot',

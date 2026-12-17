@@ -30,6 +30,7 @@ export async function generateMetadata({
   const meta = buildProductPageMetadata({
     locale,
     appPath: '/timesince',
+    itunesAppId: '6787023926',
     t,
     keywords: [
       'Time Since',

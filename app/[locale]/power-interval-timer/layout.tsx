@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/power-interval-timer',
+    itunesAppId: '6758246007',
     t,
   });
 }

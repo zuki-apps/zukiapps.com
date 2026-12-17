@@ -23,6 +23,7 @@ export async function generateMetadata({
   const meta = buildProductPageMetadata({
     locale,
     appPath: '/toldya',
+    itunesAppId: '6756342206',
     t,
     keywords: [
       'ToldYa',

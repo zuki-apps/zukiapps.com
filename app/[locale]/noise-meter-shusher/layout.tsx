@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/noise-meter-shusher',
+    itunesAppId: '6763019075',
     t,
   });
 }

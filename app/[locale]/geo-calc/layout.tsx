@@ -33,6 +33,7 @@ export async function generateMetadata({
   const meta = buildProductPageMetadata({
     locale,
     appPath: '/geo-calc',
+    itunesAppId: '6787519144',
     t,
     keywords: [
       'GEO Calc',

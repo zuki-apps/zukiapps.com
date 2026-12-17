@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/hush-gallery',
+    itunesAppId: '6756169045',
     t,
   });
 }

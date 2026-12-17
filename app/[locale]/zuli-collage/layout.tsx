@@ -24,6 +24,7 @@ export async function generateMetadata({
   const meta = buildProductPageMetadata({
     locale,
     appPath: '/zuli-collage',
+    itunesAppId: '6774583525',
     t,
     keywords: [
       'Zuli Collage',

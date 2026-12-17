@@ -33,6 +33,7 @@ export async function generateMetadata({
   const meta = buildProductPageMetadata({
     locale,
     appPath: '/trickyrooms',
+    itunesAppId: '6822868371',
     t,
     keywords: [
       'Tricky Rooms',

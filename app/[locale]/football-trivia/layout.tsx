@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/football-trivia',
+    itunesAppId: '6760652362',
     t,
   });
 }

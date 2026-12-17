@@ -33,6 +33,7 @@ export async function generateMetadata({
   const meta = buildProductPageMetadata({
     locale,
     appPath: '/ztl-guard',
+    itunesAppId: '6816073300',
     t,
     keywords: [
       'ZTLGuard',

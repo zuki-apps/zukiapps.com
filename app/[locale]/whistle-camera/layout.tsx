@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/whistle-camera',
+    itunesAppId: '1037716421',
     t,
     keywords: [
       'whistle camera',

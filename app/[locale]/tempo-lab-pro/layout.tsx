@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/tempo-lab-pro',
+    itunesAppId: '6760204327',
     t,
   });
 }

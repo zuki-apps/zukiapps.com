@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/zulist',
+    itunesAppId: '6753878439',
     t,
   });
 }

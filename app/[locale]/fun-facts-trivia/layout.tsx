@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/fun-facts-trivia',
+    itunesAppId: '6762831794',
     t,
   });
 }

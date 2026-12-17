@@ -33,6 +33,7 @@ export async function generateMetadata({
   const meta = buildProductPageMetadata({
     locale,
     appPath: '/coloring-my-photo',
+    itunesAppId: '6789850054',
     t,
     keywords: [
       'Coloring My Photo',

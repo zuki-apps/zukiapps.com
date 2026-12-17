@@ -33,6 +33,7 @@ export async function generateMetadata({
   const meta = buildProductPageMetadata({
     locale,
     appPath: '/questivo',
+    itunesAppId: '6789838700',
     t,
     keywords: [
       'Questivo',

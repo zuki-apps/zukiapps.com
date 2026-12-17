@@ -33,6 +33,7 @@ export async function generateMetadata({
   const meta = buildProductPageMetadata({
     locale,
     appPath: '/contacts-toolbox',
+    itunesAppId: '6813645876',
     t,
     keywords: [
       'Contacts Toolbox',

@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/sudoku-puzzle',
+    itunesAppId: '6759739806',
     t,
   });
 }

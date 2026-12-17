@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/track-ledger',
+    itunesAppId: '6762567364',
     t,
   });
 }

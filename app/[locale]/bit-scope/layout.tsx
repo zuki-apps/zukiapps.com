@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/bit-scope',
+    itunesAppId: '6759933934',
     t,
   });
 }

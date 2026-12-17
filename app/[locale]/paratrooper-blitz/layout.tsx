@@ -21,6 +21,7 @@ export async function generateMetadata({
   return buildProductPageMetadata({
     locale,
     appPath: '/paratrooper-blitz',
+    itunesAppId: '6763775995',
     t,
   });
 }
