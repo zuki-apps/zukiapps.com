@@ -593,6 +593,114 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       }
+    },
+    "calculator": {
+      "metaTitle": "Calculateur de jours écoulés : combien de jours depuis une date ? Gratuit | Time Since",
+      "metaDescription": "Calculateur gratuit de jours écoulés. Choisissez une date pour voir combien de jours, semaines, mois et années se sont écoulés, avec un compteur en temps réel et votre prochain objectif. Fonctionne dans votre navigateur.",
+      "breadcrumb": "Calculateur de jours écoulés",
+      "title": "Calculateur de jours écoulés",
+      "intro": "Combien de jours depuis votre arrêt, vos débuts, votre déménagement ou votre rencontre ? Choisissez une date et voyez le nombre de jours, semaines, mois et années écoulés, avec un compteur en temps réel à la seconde près. L'outil fonctionne dans votre navigateur ; aucune donnée saisie n'est envoyée ailleurs.",
+      "openApp": "App Time Since",
+      "tool": {
+        "dateLabel": "Date de début",
+        "timeLabel": "Heure (optionnel)",
+        "useOtherDate": "Compter jusqu'à une autre date au lieu d'aujourd'hui",
+        "otherDateLabel": "Date de fin",
+        "totalDays": "Jours écoulés",
+        "years": "Années",
+        "months": "Mois",
+        "days": "Jours",
+        "weeks": "Semaines (+ jours)",
+        "hours": "Heures",
+        "live": "Compteur en temps réel",
+        "liveUnits": {
+          "days": "jours",
+          "hours": "heures",
+          "minutes": "minutes",
+          "seconds": "secondes"
+        },
+        "milestone": "Prochain objectif : jour {day}, le {date}.",
+        "wrongSide": "Cette date est dans le futur.",
+        "otherTool": "Compter à rebours jusqu'à cette date",
+        "pickDate": "Choisissez une date.",
+        "privacy": "Calculé dans votre navigateur. Rien n'est envoyé ni stocké."
+      },
+      "howTo": {
+        "title": "Comment compter les jours depuis une date",
+        "steps": [
+          "Choisissez la date de début : le jour où vous avez arrêté, commencé une habitude, déménagé ou fait une rencontre. Ajoutez une heure si vous voulez que le compteur en temps réel soit exact.",
+          "Consultez le nombre total de jours, les années, mois, jours et semaines. Le compteur en temps réel continue de tourner à la seconde près.",
+          "Pour compter entre deux dates passées, cochez \"Compter jusqu'à une autre date\" et choisissez la date de fin."
+        ]
+      },
+      "guide": {
+        "title": "Ce que les gens comptent",
+        "items": [
+          {
+            "name": "Jours depuis un arrêt",
+            "example": "Jour 100",
+            "text": "Tabac, alcool, sucre, réseaux sociaux : chaque jour sans compte. Les nombres ronds comme 30, 100 ou 365 jours méritent d'être célébrés."
+          },
+          {
+            "name": "Jours depuis le début d'une habitude",
+            "example": "Jour 30",
+            "text": "Lecture quotidienne, course à pied ou entraînement. Voir la série progresser aide à rester motivé."
+          },
+          {
+            "name": "Anniversaires",
+            "example": "1 an, 2 mois",
+            "text": "En couple, marié, dans une nouvelle maison ou un nouveau travail : visualisez cela en jours ainsi qu'en années."
+          },
+          {
+            "name": "Depuis un événement",
+            "example": "1 000 jours",
+            "text": "Un voyage, une naissance, un lancement, une opération ou un déménagement. Mille jours arrivent plus vite qu'on ne le pense."
+          }
+        ]
+      },
+      "app": {
+        "title": "Gardez le compte sur votre téléphone",
+        "text": "Time Since garde ce compteur actif pour vous, pour les habitudes que vous avez arrêtées ou celles que vous construisez :",
+        "items": [
+          "Compteurs de jours en temps réel pour chaque série",
+          "Anneaux d'objectifs et paliers",
+          "Widgets sur l'écran d'accueil",
+          "Cartes de partage pour vos paliers",
+          "Aucun compte requis ; vos séries restent sur votre appareil"
+        ],
+        "cta": "Gratuit sur iPhone et Android."
+      },
+      "faq": {
+        "title": "FAQ du calculateur de jours écoulés",
+        "items": [
+          {
+            "question": "Comment calculer le nombre de jours depuis une date ?",
+            "answer": "Comptez les jours du calendrier de la date de début à aujourd'hui, sans compter le jour de départ lui-même : du 1er janvier au 2 janvier représente 1 jour. Le calculateur ci-dessus effectue ce calcul pour n'importe quelle date, années bissextiles incluses."
+          },
+          {
+            "question": "Le jour de départ est-il compté ?",
+            "answer": "Non. Le jour de départ est le jour 0, donc le même jour donne 0 jour. Si vous comptez à la fois le premier et le dernier jour, ajoutez 1."
+          },
+          {
+            "question": "Les années bissextiles sont-elles incluses ?",
+            "answer": "Oui. Chaque jour du calendrier est compté, donc du 1er janvier 2024 au 1er janvier 2025 il y a 366 jours, et les changements d'heure ne suppriment ni n'ajoutent jamais un jour."
+          },
+          {
+            "question": "Comment les années, mois et jours sont-ils comptés ?",
+            "answer": "Par mois calendaires, de la façon habituelle : du 15 mai 2020 au 17 décembre 2026, cela représente 6 ans, 7 mois et 2 jours. Lorsque le jour de départ n'existe pas dans un mois, comme le 31, le mois se termine le dernier jour de celui-ci."
+          },
+          {
+            "question": "Quelle est la prochaine étape marquante ?",
+            "answer": "Le prochain nombre rond de jours : 7, 30, 50, 100, 200, 365, 500, 1 000, et ainsi de suite, accompagné de la date correspondante."
+          },
+          {
+            "question": "La date que je saisis est-elle envoyée quelque part ?",
+            "answer": "Non. Le calcul s'effectue directement dans votre navigateur et aucune donnée n'est envoyée ou stockée."
+          }
+        ]
+      },
+      "cardTitle": "Calculateur gratuit du nombre de jours écoulés",
+      "cardText": "Découvrez combien de jours se sont écoulés depuis n'importe quelle date, directement dans votre navigateur."
     }
   }
 }

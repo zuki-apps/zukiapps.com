@@ -453,6 +453,110 @@
           "description": "No hay cuentas ni copias de seguridad en la nube. Desinstalar la app elimina los eventos."
         }
       ]
+    },
+    "calculator": {
+      "metaTitle": "Calculadora de cuenta regresiva: ¿Cuántos días faltan para una fecha? Gratis | EventTick",
+      "metaDescription": "Calculadora de cuenta regresiva gratuita. Elija una fecha y vea cuántos días, semanas y meses faltan, con una cuenta regresiva en tiempo real hasta el segundo. Abre en Año Nuevo. Funciona en su navegador.",
+      "breadcrumb": "Calculadora de cuenta regresiva",
+      "title": "¿Cuántos días faltan para…? Calculadora de cuenta regresiva",
+      "intro": "Elija una fecha y vea cuánto falta: para Año Nuevo, un cumpleaños, un viaje o una fecha límite. Obtendrá los días, semanas y meses, y una cuenta regresiva en tiempo real hasta el segundo. Funciona en su navegador, por lo que nada de lo que introduzca se envía a ninguna parte.",
+      "openApp": "App EventTick",
+      "tool": {
+        "dateLabel": "Fecha del evento",
+        "timeLabel": "Hora (opcional)",
+        "useOtherDate": "Contar desde otra fecha en lugar de hoy",
+        "otherDateLabel": "Fecha de inicio",
+        "totalDays": "Días restantes",
+        "years": "Años",
+        "months": "Meses",
+        "days": "Días",
+        "weeks": "Semanas (+ días)",
+        "hours": "Horas",
+        "live": "Cuenta regresiva en tiempo real",
+        "liveUnits": {
+          "days": "días",
+          "hours": "horas",
+          "minutes": "minutos",
+          "seconds": "segundos"
+        },
+        "eventDay": "El día: {date}.",
+        "wrongSide": "Esa fecha ya ha pasado.",
+        "otherTool": "Contar los días transcurridos en su lugar",
+        "pickDate": "Elija una fecha.",
+        "privacy": "Calculado en su navegador. Nada se envía ni se almacena."
+      },
+      "howTo": {
+        "title": "Cómo hacer una cuenta regresiva hasta una fecha",
+        "steps": [
+          "Elija la fecha del evento. La calculadora abre el próximo 1 de enero, por lo que verá directamente los días que faltan para Año Nuevo.",
+          "Añada una hora, como la medianoche o el inicio de un vuelo, para obtener una cuenta regresiva exacta en tiempo real.",
+          "Lea los días, semanas y meses restantes. Para contar entre dos fechas futuras, marque \"Contar desde otra fecha\"."
+        ]
+      },
+      "guide": {
+        "title": "Cosas para las que la gente hace cuenta regresiva",
+        "items": [
+          {
+            "name": "Año Nuevo",
+            "example": "1 de enero",
+            "text": "La calculadora comienza aquí. Añada 00:00 para ver los últimos segundos del año."
+          },
+          {
+            "name": "Cumpleaños y aniversarios",
+            "example": "Días restantes",
+            "text": "Elija la próxima fecha y vea cuánto falta, o cuántas semanas tiene para organizar una fiesta."
+          },
+          {
+            "name": "Viajes y vacaciones",
+            "example": "Semanas + días",
+            "text": "Las semanas y los días facilitan la planificación de equipaje, reservas y tiempo libre."
+          },
+          {
+            "name": "Fechas límite y lanzamientos",
+            "example": "Horas",
+            "text": "Exámenes, fechas de entrega, lanzamientos de productos: el contador de horas muestra cuánto tiempo queda realmente."
+          }
+        ]
+      },
+      "app": {
+        "title": "Mantenga sus cuentas regresivas en su pantalla de inicio",
+        "text": "EventTick mantiene cuentas regresivas en tiempo real en su teléfono, para cada fecha importante:",
+        "items": [
+          "Cuentas regresivas en tiempo real para viajes, cumpleaños, lanzamientos y más",
+          "Widgets para la pantalla de inicio",
+          "Gratis hasta con 3 eventos",
+          "Premium: un pago único para desbloquear eventos ilimitados, todas las apariencias y sin anuncios",
+          "No se requiere cuenta"
+        ],
+        "cta": "Gratis en iPhone y Android."
+      },
+      "faq": {
+        "title": "Preguntas frecuentes sobre la calculadora de cuenta regresiva",
+        "items": [
+          {
+            "question": "¿Cuántos días faltan para Año Nuevo?",
+            "answer": "La calculadora abre el próximo 1 de enero, por lo que el número en la parte superior indica los días que faltan para Año Nuevo desde hoy. Añada 00:00 como hora para una cuenta regresiva en tiempo real hasta la medianoche."
+          },
+          {
+            "question": "¿La cuenta regresiva incluye el día de hoy?",
+            "answer": "Cuenta los días completos desde hoy hasta el evento, sin incluir el día del evento: si el evento es mañana, muestra 1 día."
+          },
+          {
+            "question": "¿Puedo hacer una cuenta regresiva hasta una hora, no solo a una fecha?",
+            "answer": "Sí. Añada una hora y la cuenta regresiva en tiempo real mostrará días, horas, minutos y segundos hasta ese momento, en su zona horaria."
+          },
+          {
+            "question": "¿Cuenta solo los días laborables?",
+            "answer": "No. Cuenta todos los días del calendario, incluidos fines de semana y festivos."
+          },
+          {
+            "question": "¿La fecha que introduzco se envía a algún lugar?",
+            "answer": "No. El cálculo se ejecuta en su navegador y no se envía ni se almacena nada."
+          }
+        ]
+      },
+      "cardTitle": "Calculadora de cuenta atrás gratuita",
+      "cardText": "Vea cuántos días faltan para cualquier fecha desde su navegador."
     }
   }
 }

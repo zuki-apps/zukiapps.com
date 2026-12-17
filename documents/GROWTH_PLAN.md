@@ -1,6 +1,6 @@
 # Zuki Apps growth plan: get the site and the apps found
 
-Written 2026-12-17. We walk through it top to bottom and tick items off as they ship.
+Written 2026-12-17, last updated 2026-12-17 (evening). We walk through it top to bottom and tick items off as they ship.
 
 **Who does what:** **[C]** = Claude in this repo or the app repos · **[You]** = needs your accounts, your face or your voice · **[AI]** = bulk work for Gemini or another engine, checked by Claude.
 **Effort:** S = under an hour · M = a session · L = several sessions.
@@ -19,8 +19,8 @@ Written 2026-12-17. We walk through it top to bottom and tick items off as they 
 | Facebook referrals | 70 sessions, 0–12% engaged | Visitors leave at once; the posts or the landing pages don't match |
 | GEO Calc | 314 impressions at position 44 | Real demand (Italian, Spanish, Portuguese coordinate queries), but the page ranks too low |
 | App Store ratings | 3 ratings across 26 iOS apps | The biggest single gap: ratings drive store ranking, clicks and AI recommendations |
-| Smart App Banner | 4 of ~26 product pages | iPhone visitors on the other pages get no one-tap install |
-| App Store "website" links | Power Interval Timer → 404 | Its listing links to /power-interval-time, which doesn't exist |
+| Smart App Banner | 4 of ~26 product pages → **all 26 (fixed 2026-12-17)** | iPhone visitors now get a one-tap install on every product page |
+| App Store "website" links | Power Interval Timer → 404 → **fixed** | 4 iOS and 9 Play listings still point at a redirect or the home page (see 1.2) |
 
 **Strategy in one line:** stop depending on people who already know the app names. Win **generic searches** (free web tools + guides), **AI answers** (facts + third-party mentions) and **store search** (ratings + keywords). Then make sure each visit ends in a download.
 
@@ -28,10 +28,12 @@ Written 2026-12-17. We walk through it top to bottom and tick items off as they 
 
 ## Phase 0: Setup (do first, mostly once)
 
-- [ ] **0.1 Sign in to Gemini** [You, S]: run `gemini` in a terminal → Login with Google. Unlocks cheap bulk translation for every later phase.
+- [x] **0.1 Sign in to Gemini** (done: works through `GEMINI_API_KEY` in .env.local and `npm run translate:gemini -- <app>`; used for the converters' translations) [You, S]: run `gemini` in a terminal → Login with Google. Unlocks cheap bulk translation for every later phase.
 - [ ] **0.2 Authorize connectors** [You, S]: in claude.ai connector settings, authorize **Perplexity** (AI-answer checks and competitor research) and **Firecrawl** (reading competitor pages and store listings at scale).
 - [ ] **0.3 Bing Webmaster Tools** [You, S]: sign in at bing.com/webmasters → "Import from Google Search Console". Bing feeds ChatGPT search and Copilot, and ChatGPT is already our #2 source. IndexNow is already live.
 - [x] **0.4 Weekly growth report** (built 2026-12-17: `npm run report:growth`, `-- --save` keeps a copy in `documents/growth-reports/`) [C, M]: `scripts/growth-report.mjs` pulls Search Console, GA4, store ratings (iTunes lookup) and AI referrals into one table. Run it every Monday to tell what works.
+  - First run (week of Dec 8–14 vs the week before): Google clicks 23 (was 11), generic clicks 4 (was 2); GA sessions 84 (was 19, mostly Facebook); store clicks 7 (was 3); ChatGPT 2 sessions.
+  - Gaps: App Store ratings are skipped when Apple's lookup doesn't answer (retry); real-visitor counts from Cloudflare Web Analytics need "Account Analytics: Read" added to `CF_TOKEN`.
 - [ ] **0.5 AI visibility tracker** [C + AI, M]: 40 real questions people ask, such as "best app to hide photos iPhone", "ZTL fine app Italy", "free BPM tap tempo app" and "noise meter app for classroom". Ask ChatGPT, Perplexity, Gemini and Claude once a month and record whether a Zuki app is named. Start with a sheet in `documents/`.
 
 - [ ] **0.6 Data health check** [C + You, M]: make sure the numbers we steer by are right.
@@ -62,6 +64,7 @@ Written 2026-12-17. We walk through it top to bottom and tick items off as they 
     - Optional: set minimum TLS to 1.2.
     - Resubmit the sitemap in Search Console.
     - ~~Request indexing for the 8 pages above~~ (done by you, 2026-12-17).
+    - Request indexing for the new free tools: /geo-calc/coordinate-converter (plus /it, /es, /pt) and /bit-scope/binary-hex-converter.
     - Mark `store_click` as a key event in GA4 Admin → Events.
   - **Search Console** [C]: which pages are indexed and why others are not; sitemap status; Core Web Vitals; FAQ and breadcrumb markup errors; manual actions.
   - **GA4** [C]: `store_click` set as a key event; no double page views (stray `/en/` paths); bot traffic; AI referrals (ChatGPT, Perplexity, Gemini, Copilot) as their own channel group.
@@ -70,8 +73,10 @@ Written 2026-12-17. We walk through it top to bottom and tick items off as they 
 
 ## Phase 1: Quick wins (this week)
 
-- [x] **1.1 Fix the Power Interval Timer 404** (site redirect done 2026-12-17) [C, S]: add a redirect /power-interval-time → /power-interval-timer. [You] change the website URL in App Store Connect.
-- [ ] **1.2 Clean up store "website" URLs** [You, S]: point them at the canonical page, not a redirect: /hushgallery → /hush-gallery, /tempoLabPro → /tempo-lab-pro, /en/eventtick → /eventtick. Check every Google Play listing too. Claude gives you the list.
+- [x] **1.1 Fix the Power Interval Timer 404** (site redirect done 2026-12-17; App Store URL fixed by you, checked 2026-12-17) [C, S]: add a redirect /power-interval-time → /power-interval-timer. [You] change the website URL in App Store Connect.
+- [ ] **1.2 Clean up store "website" URLs** [You, S]: point them at the canonical page, not a redirect. Every live listing checked 2026-12-17; these are left:
+  - App Store Connect: Hush Gallery /hushgallery → /hush-gallery; Tempo Lab Pro /tempoLabPro → /tempo-lab-pro; EventTick /en/eventtick → /eventtick; Coloring My Photo /coloring-my-photo/ → /coloring-my-photo.
+  - Play Console (Store settings → Website): Whistle Camera, Football Trivia and Tempo Lab Pro link to the home page → their own pages; EventTick /en/eventtick, Photo Stamp /en/photo-stamp, Time Since /en/timesince → without /en; Zuli Collage, Contacts Toolbox, GEO Calc → drop the trailing slash.
 - [x] **1.3 Smart App Banner on every iOS product page** (22 layouts, IDs checked against Apple, 2026-12-17) [C, S]: only 4 pages have `apple-itunes-app`. Add the App Store ID to the other ~22 layouts (IDs already in `lib/appStructuredData.ts`).
 - [ ] **1.4 Ratings, part 1: audit review prompts** (audit done 2026-12-17, fixes pending)
   - Findings:
@@ -98,7 +103,7 @@ A free web tool ranks for searches with high volume ("coordinate converter", "ta
 - [ ] **2.2 Tap tempo / BPM finder + metronome** (TempoLab Pro) [C, M]
 - [x] **2.3 Binary / hex / decimal converter** (Bit Scope; built 2026-12-17 at /bit-scope/binary-hex-converter: 8–64 bit, signed/unsigned, bit grid, byte order, 12 languages. Matches what the app does; a KB/MB data-size converter would not) [C, S]
 - [ ] **2.4 Interval timer: Tabata, HIIT, EMOM presets** (Power Interval Timer) [C, M]
-- [ ] **2.5 "How many days since…" calculator** (Time Since) and **countdown to a date** (EventTick) [C, S]
+- [x] **2.5 "How many days since…" calculator** (Time Since) and **countdown to a date** (EventTick) [C, S] (built 2026-12-17: /timesince/days-since-calculator and /eventtick/countdown-calculator, one shared calculator; live counter, next milestone, opens on New Year; 12 languages)
 - [ ] **2.6 Decibel reference chart + browser sound meter** (Noise Meter) [C, M]: honest note that phone readings are estimates.
 - [ ] **2.7 ZTL zone checker for Italian cities** (ZTL Guard) [C, L]: only with official municipal data; otherwise the guides (3.2) cover it.
 - [ ] **2.8 Tools hub** `/tools` [C, S]: links all tools, in the sitemap, llms.txt and the home page.
@@ -119,7 +124,7 @@ Same model as the Hush Gallery guides. Each guide answers one question people se
   - Whistle Camera: hands-free selfies and group photos
   - ZuList: shared shopping lists for families
 - [ ] **3.5 Honest comparison pages** [C, M]: "Hush Gallery vs. the iPhone Hidden album" and "free alternatives to X". Facts only, no attacks on competitors.
-- [ ] **3.6 Season hooks, now** [C, S] (page /new-year-resolutions built 2026-12-17, English; to do: social posts, translations): January resolutions → Time Since (quit habits), TallyNudge (habit counting), Power Interval Timer (workouts). A New Year landing section and social posts before Jan 1.
+- [ ] **3.6 Season hooks, now** [C, S] (page /new-year-resolutions built 2026-12-17, English; 5 social posts ready in `documents/NEW_YEAR_POSTS.md`, Dec 26 – Jan 7, campaign `new-year-2027`; to do: you post them, pull the campaign numbers from GA on Jan 8, translations): January resolutions → Time Since (quit habits), TallyNudge (habit counting), Power Interval Timer (workouts). A New Year landing section and social posts before Jan 1.
 - [ ] **3.7 Internal links** (2026-12-17: "More from Zuki Apps" now shows 4 apps on a related topic on all 26 product pages, `RELATED_APPS` in `lib/homeApps.ts`; duplicate section removed from GEO Calc, Time Since and Zuli Collage. Still to do: guides ↔ tools links) [C, S]: "Related apps" on every product page; guides link to tools and tools to guides.
 
 ## Phase 4: AI engines (ChatGPT, Perplexity, Gemini, Claude, AI Overviews)
@@ -162,7 +167,7 @@ AI engines repeat what they find in two places: the site's own clear facts, and 
 
 - [ ] **6.1 Keyword sets per app** [C + AI, M]: iOS subtitle + 100-character keyword field + Play short description, researched with store autocomplete and Search Console queries. Claude gives a ready-to-paste sheet per app and language.
 - [ ] **6.2 Store screenshots** [C, M per app]: captions that sell the benefit, in the 12 languages. The appstore-screenshots skill can automate this from the marketing folders.
-- [ ] **6.3 App Store In-App Events** [You + C, S each]: free featured placement in search and Today. Ideas:
+- [ ] **6.3 App Store In-App Events** [You + C, S each]: free featured placement in search and Today. Status 2026-12-17: event text drafted; Time Since can deep-link with `timesince://editor` (opens a new streak); Power Interval Timer has no deep links, so its event opens the app's main screen unless App Store Connect requires a link. Ideas:
   - "New Year: start a streak" (Time Since)
   - "Countdown to New Year" (EventTick)
   - "January workout challenge" (Power Interval Timer)

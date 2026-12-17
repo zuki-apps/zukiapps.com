@@ -453,6 +453,110 @@
           "description": "Il n'y a pas de compte ni de sauvegarde dans le cloud. La désinstallation supprimera vos événements."
         }
       ]
+    },
+    "calculator": {
+      "metaTitle": "Calculateur de compte à rebours : combien de jours avant une date ? Gratuit | EventTick",
+      "metaDescription": "Calculateur de compte à rebours gratuit. Choisissez une date et découvrez les jours, semaines et mois restants, avec un compte à rebours en temps réel à la seconde près. S'ouvre sur le Nouvel An. Fonctionne dans votre navigateur.",
+      "breadcrumb": "Calculateur de compte à rebours",
+      "title": "Combien de jours avant... ? Calculateur de compte à rebours",
+      "intro": "Choisissez une date et voyez combien de jours il reste : pour le Nouvel An, un anniversaire, un voyage ou une échéance. Vous obtenez les jours, les semaines et les mois, ainsi qu'un compte à rebours en temps réel à la seconde près. Il fonctionne dans votre navigateur, rien n'est donc envoyé nulle part.",
+      "openApp": "Application EventTick",
+      "tool": {
+        "dateLabel": "Date de l'événement",
+        "timeLabel": "Heure (facultatif)",
+        "useOtherDate": "Compter à partir d'une autre date au lieu d'aujourd'hui",
+        "otherDateLabel": "Date de début",
+        "totalDays": "Jours restants",
+        "years": "Années",
+        "months": "Mois",
+        "days": "Jours",
+        "weeks": "Semaines (+ jours)",
+        "hours": "Heures",
+        "live": "Compte à rebours en temps réel",
+        "liveUnits": {
+          "days": "jours",
+          "hours": "heures",
+          "minutes": "minutes",
+          "seconds": "secondes"
+        },
+        "eventDay": "Le jour J : {date}.",
+        "wrongSide": "Cette date est déjà passée.",
+        "otherTool": "Compter les jours écoulés depuis",
+        "pickDate": "Choisissez une date.",
+        "privacy": "Calculé dans votre navigateur. Rien n'est envoyé ni stocké."
+      },
+      "howTo": {
+        "title": "Comment afficher un compte à rebours jusqu'à une date",
+        "steps": [
+          "Choisissez la date de l'événement. Le calculateur s'ouvre sur le prochain 1er janvier, vous voyez donc directement les jours restants jusqu'au Nouvel An.",
+          "Ajoutez une heure, comme minuit ou le début d'un vol, pour un compte à rebours en temps réel exact.",
+          "Consultez les jours, semaines et mois restants. Pour compter entre deux dates futures, cochez « Compter à partir d'une autre date »."
+        ]
+      },
+      "guide": {
+        "title": "Ce que les gens décomptent",
+        "items": [
+          {
+            "name": "Nouvel An",
+            "example": "1er janvier",
+            "text": "Le calculateur commence ici. Ajoutez 00:00 pour observer les dernières secondes de l'année."
+          },
+          {
+            "name": "Anniversaires et célébrations",
+            "example": "Jours restants",
+            "text": "Choisissez la date suivante et découvrez le temps restant, ou le nombre de semaines pour organiser une fête."
+          },
+          {
+            "name": "Voyages et vacances",
+            "example": "Semaines + jours",
+            "text": "Les semaines et les jours facilitent la planification des bagages, des réservations et des congés."
+          },
+          {
+            "name": "Échéances et lancements",
+            "example": "Heures",
+            "text": "Examens, dates limites, lancements de produits : l'affichage des heures indique le temps qu'il reste réellement."
+          }
+        ]
+      },
+      "app": {
+        "title": "Gardez vos comptes à rebours sur votre écran d'accueil",
+        "text": "EventTick garde des comptes à rebours en temps réel sur votre téléphone pour chaque date importante :",
+        "items": [
+          "Comptes à rebours en temps réel pour les voyages, anniversaires, lancements et plus encore",
+          "Widgets pour l'écran d'accueil",
+          "Gratuit jusqu'à 3 événements",
+          "Premium : un achat unique pour des événements illimités, tous les styles et sans publicités",
+          "Aucun compte requis"
+        ],
+        "cta": "Gratuit sur iPhone et Android."
+      },
+      "faq": {
+        "title": "FAQ du calculateur de compte à rebours",
+        "items": [
+          {
+            "question": "Combien de jours avant le Nouvel An ?",
+            "answer": "Le calculateur s'ouvre sur le prochain 1er janvier, le nombre affiché en haut correspond donc aux jours restants jusqu'au Nouvel An à partir d'aujourd'hui. Ajoutez 00:00 comme heure pour un compte à rebours en temps réel jusqu'à minuit."
+          },
+          {
+            "question": "Le compte à rebours inclut-il la journée d'aujourd'hui ?",
+            "answer": "Il compte les jours complets à partir d'aujourd'hui jusqu'à l'événement, sans inclure le jour de l'événement : si l'événement a lieu demain, il affiche 1 jour."
+          },
+          {
+            "question": "Puis-je décompter jusqu'à une heure précise et non seulement une date ?",
+            "answer": "Oui. Ajoutez une heure et le compte à rebours en temps réel affiche les jours, heures, minutes et secondes jusqu'à ce moment, dans votre propre fuseau horaire."
+          },
+          {
+            "question": "Compte-t-il uniquement les jours ouvrés ?",
+            "answer": "Non. Il compte tous les jours du calendrier, week-ends et jours fériés compris."
+          },
+          {
+            "question": "La date que je saisis est-elle envoyée quelque part ?",
+            "answer": "Non. Le calcul s'effectue directement dans votre navigateur et aucune donnée n'est envoyée ou stockée."
+          }
+        ]
+      },
+      "cardTitle": "Calculateur de compte à rebours gratuit",
+      "cardText": "Découvrez le nombre de jours restants avant n'importe quelle date, directement dans votre navigateur."
     }
   }
 }

@@ -593,6 +593,114 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       }
+    },
+    "calculator": {
+      "metaTitle": "Tage seit Rechner: Wie viele Tage sind seit einem Datum vergangen? Kostenlos | Time Since",
+      "metaDescription": "Kostenloser Rechner für Tage seit einem Ereignis. Wählen Sie ein Datum und sehen Sie, wie viele Tage, Wochen, Monate und Jahre vergangen sind – inklusive Live-Zähler und Ihrem nächsten Meilenstein. Läuft direkt in Ihrem Browser.",
+      "breadcrumb": "Tage-seit-Rechner",
+      "title": "Tage-seit-Rechner",
+      "intro": "Wie viele Tage ist es her, dass Sie etwas beendet, begonnen, sind oder jemanden getroffen haben? Wählen Sie ein Datum und sehen Sie, wie viele Tage, Wochen, Monate und Jahre vergangen sind, inklusive einem Live-Zähler bis auf die Sekunde genau. Alles läuft in Ihrem Browser, Ihre Eingaben werden nirgendwohin gesendet.",
+      "openApp": "Time Since App",
+      "tool": {
+        "dateLabel": "Startdatum",
+        "timeLabel": "Uhrzeit (optional)",
+        "useOtherDate": "Bis zu einem anderen Datum zählen anstatt bis heute",
+        "otherDateLabel": "Enddatum",
+        "totalDays": "Tage seit",
+        "years": "Jahre",
+        "months": "Monate",
+        "days": "Tage",
+        "weeks": "Wochen (+ Tage)",
+        "hours": "Stunden",
+        "live": "Live-Zähler",
+        "liveUnits": {
+          "days": "Tage",
+          "hours": "Stunden",
+          "minutes": "Minuten",
+          "seconds": "Sekunden"
+        },
+        "milestone": "Nächster Meilenstein: Tag {day}, am {date}.",
+        "wrongSide": "Dieses Datum liegt in der Zukunft.",
+        "otherTool": "Stattdessen bis dahin herunterzählen",
+        "pickDate": "Wählen Sie ein Datum.",
+        "privacy": "Die Berechnung erfolgt in Ihrem Browser. Es wird nichts gesendet oder gespeichert."
+      },
+      "howTo": {
+        "title": "So zählen Sie die Tage seit einem Datum",
+        "steps": [
+          "Wählen Sie das Startdatum: den Tag, an dem Sie etwas aufgegeben oder begonnen haben, umgezogen sind oder sich getroffen haben. Fügen Sie eine Uhrzeit hinzu, wenn der Live-Zähler sekundengenau sein soll.",
+          "Lesen Sie die Gesamtzahl der Tage, die Jahre, Monate, Tage und Wochen ab. Der Live-Zähler läuft sekundengenau weiter.",
+          "Um die Zeit zwischen zwei vergangenen Daten zu berechnen, aktivieren Sie \"Bis zu einem anderen Datum zählen\" und wählen Sie das Enddatum."
+        ]
+      },
+      "guide": {
+        "title": "Was Menschen zählen",
+        "items": [
+          {
+            "name": "Tage seit dem Aufhören",
+            "example": "Tag 100",
+            "text": "Rauchen, Alkohol, Zucker, soziale Medien: Jeder Tag ohne ist ein Erfolg. Runde Zahlen wie 30, 100 oder 365 Tage sind es wert, gefeiert zu werden."
+          },
+          {
+            "name": "Tage seit Beginn einer Gewohnheit",
+            "example": "Tag 30",
+            "text": "Tägliches Lesen, Joggen oder Üben. Die wachsende Serie zu sehen, macht es leichter, dranzubleiben."
+          },
+          {
+            "name": "Jahrestage",
+            "example": "1 Jahr, 2 Monate",
+            "text": "Zusammen sein, verheiratet, ein neues Zuhause oder ein neuer Job: Sehen Sie die Zeit sowohl in Tagen als auch in Jahren."
+          },
+          {
+            "name": "Seit einem Ereignis",
+            "example": "1.000 Tage",
+            "text": "Eine Reise, eine Geburt, eine Einführung, eine Operation oder ein Umzug. Tausend Tage sind schneller vergangen, als man denkt."
+          }
+        ]
+      },
+      "app": {
+        "title": "Behalten Sie den Überblick auf Ihrem Handy",
+        "text": "Time Since hält diesen Zähler für Sie am Laufen, egal ob für Dinge, mit denen Sie aufgehört haben, oder Gewohnheiten, die Sie aufbauen:",
+        "items": [
+          "Live-Tage-Zähler für jede Serie",
+          "Ziel-Ringe und Meilensteine",
+          "Home-Screen-Widgets",
+          "Teilen-Karten für Ihre Meilensteine",
+          "Kein Konto erforderlich; Ihre Serien bleiben auf Ihrem Gerät"
+        ],
+        "cta": "Kostenlos für iPhone und Android."
+      },
+      "faq": {
+        "title": "Häufige Fragen zum Tage-seit-Rechner",
+        "items": [
+          {
+            "question": "Wie berechne ich, wie viele Tage seit einem Datum vergangen sind?",
+            "answer": "Zählen Sie die Kalendertage vom Startdatum bis heute, ohne den Starttag selbst mitzuzählen: Vom 1. Januar bis zum 2. Januar ist 1 Tag. Der obige Rechner erledigt dies für jedes beliebige Datum, Schaltjahre inbegriffen."
+          },
+          {
+            "question": "Wird das Startdatum mitgezählt?",
+            "answer": "Nein. Der Starttag ist Tag 0, daher ergibt der gleiche Tag 0 Tage. Wenn Sie sowohl den ersten als auch den letzten Tag mitzählen möchten, addieren Sie 1."
+          },
+          {
+            "question": "Werden Schaltjahre berücksichtigt?",
+            "answer": "Ja. Jeder Kalendertag wird gezählt, daher sind es vom 1. Januar 2024 bis zum 1. Januar 2025 genau 366 Tage. Zeitumstellungen fügen niemals einen Tag hinzu oder entfernen ihn."
+          },
+          {
+            "question": "Wie werden Jahre, Monate und Tage gezählt?",
+            "answer": "Nach Kalendermonaten, so wie man es im Alltag ausdrückt: Vom 15. Mai 2020 bis zum 17. Dezember 2026 sind es 6 Jahre, 7 Monate und 2 Tage. Wenn ein Starttag in einem Monat nicht existiert, wie z. B. der 31., endet der Monat an dessen letztem Tag."
+          },
+          {
+            "question": "Was ist der nächste Meilenstein?",
+            "answer": "Die nächste runde Tageszahl: 7, 30, 50, 100, 200, 365, 500, 1.000 und so weiter, inklusive des Datums, an das sie fällt."
+          },
+          {
+            "question": "Wird das von mir eingegebene Datum irgendwohin übertragen?",
+            "answer": "Nein. Die Berechnung erfolgt direkt in Ihrem Browser; es werden keine Daten übertragen oder gespeichert."
+          }
+        ]
+      },
+      "cardTitle": "Kostenloser „Tage seit“-Rechner",
+      "cardText": "Sehen Sie direkt in Ihrem Browser, wie viele Tage seit einem beliebigen Datum vergangen sind."
     }
   }
 }

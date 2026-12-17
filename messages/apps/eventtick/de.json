@@ -453,6 +453,110 @@
           "description": "Es gibt kein Konto und kein Cloud-Backup. Das Deinstallieren löscht alle Ereignisse."
         }
       ]
+    },
+    "calculator": {
+      "metaTitle": "Countdown-Rechner: Wie viele Tage bis zu einem Datum? Kostenlos | EventTick",
+      "metaDescription": "Kostenloser Countdown-Rechner. Wählen Sie ein Datum und sehen Sie, wie viele Tage, Wochen und Monate verbleiben – mit Live-Countdown bis auf die Sekunde genau. Startet bei Neujahr. Läuft direkt in Ihrem Browser.",
+      "breadcrumb": "Countdown-Rechner",
+      "title": "Wie viele Tage bis zu einem Ereignis? Countdown-Rechner",
+      "intro": "Wählen Sie ein Datum und sehen Sie sofort, wie viele Tage es noch bis Neujahr, einem Geburtstag, einer Reise oder einer Frist sind. Sie erhalten die Anzeige in Tagen, Wochen und Monaten sowie einen Live-Countdown bis auf die Sekunde genau. Alles läuft in Ihrem Browser, Ihre Daten werden nirgendwohin übertragen.",
+      "openApp": "EventTick App",
+      "tool": {
+        "dateLabel": "Ereignisdatum",
+        "timeLabel": "Uhrzeit (optional)",
+        "useOtherDate": "Ab einem anderen Datum als heute rechnen",
+        "otherDateLabel": "Startdatum",
+        "totalDays": "Verbleibende Tage",
+        "years": "Jahre",
+        "months": "Monate",
+        "days": "Tage",
+        "weeks": "Wochen (+ Tage)",
+        "hours": "Stunden",
+        "live": "Live-Countdown",
+        "liveUnits": {
+          "days": "Tage",
+          "hours": "Stunden",
+          "minutes": "Minuten",
+          "seconds": "Sekunden"
+        },
+        "eventDay": "Der Tag: {date}.",
+        "wrongSide": "Dieses Datum liegt bereits in der Vergangenheit.",
+        "otherTool": "Stattdessen Tage seit einem Ereignis zählen",
+        "pickDate": "Wählen Sie ein Datum.",
+        "privacy": "Berechnung erfolgt in Ihrem Browser. Es wird nichts übertragen oder gespeichert."
+      },
+      "howTo": {
+        "title": "So erstellen Sie einen Countdown für ein Datum",
+        "steps": [
+          "Wählen Sie das Datum des Ereignisses. Der Rechner startet automatisch am nächsten 1. Januar, sodass Sie sofort sehen, wie viele Tage es bis Neujahr sind.",
+          "Fügen Sie eine Uhrzeit hinzu, z. B. Mitternacht oder den Beginn eines Fluges, um einen exakten Live-Countdown zu erhalten.",
+          "Lesen Sie die verbleibenden Tage, Wochen und Monate ab. Um zwischen zwei zukünftigen Daten zu zählen, aktivieren Sie \"Ab einem anderen Datum rechnen\"."
+        ]
+      },
+      "guide": {
+        "title": "Wofür Menschen Countdowns nutzen",
+        "items": [
+          {
+            "name": "Neujahr",
+            "example": "1. Januar",
+            "text": "Der Rechner beginnt hier. Fügen Sie 00:00 Uhr hinzu, um die letzten Sekunden des Jahres zu verfolgen."
+          },
+          {
+            "name": "Geburtstage und Jahrestage",
+            "example": "Verbleibende Tage",
+            "text": "Wählen Sie das nächste Datum und sehen Sie, wie viel Zeit bleibt oder wie viele Wochen Sie noch für die Partyplanung haben."
+          },
+          {
+            "name": "Reisen und Urlaub",
+            "example": "Wochen + Tage",
+            "text": "Mit Wochen und Tagen lassen sich das Packen, Buchungen und der Urlaub einfach planen."
+          },
+          {
+            "name": "Fristen und Markteinführungen",
+            "example": "Stunden",
+            "text": "Prüfungen, Abgabetermine, Produktlaunches: Die Stundenanzeige zeigt genau, wie viel Zeit wirklich noch bleibt."
+          }
+        ]
+      },
+      "app": {
+        "title": "Behalten Sie Ihre Countdowns auf dem Homescreen",
+        "text": "EventTick bringt Live-Countdowns auf Ihr Telefon, für jedes Datum, das Ihnen wichtig ist:",
+        "items": [
+          "Live-Countdowns für Reisen, Geburtstage, Launches und mehr",
+          "Widgets für den Homescreen",
+          "Kostenlos für bis zu 3 Ereignisse",
+          "Premium: Einmaliger Kauf für unbegrenzte Ereignisse, alle Designs und werbefrei",
+          "Kein Account erforderlich"
+        ],
+        "cta": "Kostenlos für iPhone und Android."
+      },
+      "faq": {
+        "title": "Häufig gestellte Fragen (FAQ) zum Countdown-Rechner",
+        "items": [
+          {
+            "question": "Wie viele Tage sind es noch bis Neujahr?",
+            "answer": "Der Rechner ist standardmäßig auf den nächsten 1. Januar eingestellt, sodass die Zahl oben angibt, wie viele Tage es ab heute bis Neujahr sind. Fügen Sie 00:00 Uhr als Zeit hinzu, um einen Live-Countdown bis Mitternacht zu erhalten."
+          },
+          {
+            "question": "Beinhaltet der Countdown den heutigen Tag?",
+            "answer": "Es werden die vollen Tage von heute bis zum Ereignis gezählt, der Tag des Ereignisses selbst ist nicht enthalten: Wenn das Ereignis morgen ist, wird 1 Tag angezeigt."
+          },
+          {
+            "question": "Kann ich einen Countdown auf eine Uhrzeit und nicht nur auf ein Datum einstellen?",
+            "answer": "Ja. Fügen Sie eine Uhrzeit hinzu und der Live-Countdown zeigt Ihnen Tage, Stunden, Minuten und Sekunden bis zu diesem Moment in Ihrer Zeitzone an."
+          },
+          {
+            "question": "Werden nur Arbeitstage gezählt?",
+            "answer": "Nein. Es werden alle Kalendertage gezählt, einschließlich Wochenenden und Feiertagen."
+          },
+          {
+            "question": "Wird das von mir eingegebene Datum irgendwohin übertragen?",
+            "answer": "Nein. Die Berechnung erfolgt direkt in Ihrem Browser; es werden keinerlei Daten übertragen oder gespeichert."
+          }
+        ]
+      },
+      "cardTitle": "Kostenloser Countdown-Rechner",
+      "cardText": "Sehen Sie direkt in Ihrem Browser, wie viele Tage es noch bis zu einem bestimmten Datum sind."
     }
   }
 }

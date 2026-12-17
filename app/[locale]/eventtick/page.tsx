@@ -4,7 +4,7 @@ import NewYearResolutionsLink from '@/components/NewYearResolutionsLink';
 
 import Link from 'next/link';
 import { useTranslations, useLocale } from 'next-intl';
-import { ArrowLeft, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, CalendarClock } from 'lucide-react';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Logo from '@/components/Logo';
 import AppIconFrame from '@/components/AppIconFrame';
@@ -63,6 +63,16 @@ export default function EventTickPage() {
           </h1>
           <p className="text-xl text-sky-300/90 mb-2">{t('hero.subtitle')}</p>
           <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">{t('hero.description')}</p>
+          <Link
+            href={`${localePrefix(locale)}/eventtick/countdown-calculator`}
+            className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-sky-500/40 bg-sky-950/40 px-5 py-4 text-start hover:bg-sky-900/40 transition-colors"
+          >
+            <CalendarClock className="w-6 h-6 shrink-0 text-sky-300" aria-hidden />
+            <span>
+              <span className="block font-semibold text-sky-200">{t('calculator.cardTitle')}</span>
+              <span className="block text-sm text-gray-400">{t('calculator.cardText')}</span>
+            </span>
+          </Link>
           <p className="text-sm text-gray-500 mb-8 max-w-2xl mx-auto">{t('hero.socialProof')}</p>
 
           <ProductPageNav namespace="eventTick" accent="sky" />

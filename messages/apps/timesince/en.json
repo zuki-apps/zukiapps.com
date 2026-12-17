@@ -1,6 +1,114 @@
 {
   "timeSince": {
     "back": "Back to Home",
+    "calculator": {
+      "metaTitle": "Days Since Calculator: How Many Days Since a Date? Free | Time Since",
+      "metaDescription": "Free days since calculator. Pick a date and see how many days, weeks, months and years have passed, with a live counter and your next milestone. Runs in your browser.",
+      "breadcrumb": "Days since calculator",
+      "title": "Days since calculator",
+      "intro": "How many days since you quit, started, moved or met? Pick a date and see the days, weeks, months and years that have passed, with a live counter to the second. It runs in your browser, so nothing you enter is sent anywhere.",
+      "openApp": "Time Since app",
+      "tool": {
+        "dateLabel": "Start date",
+        "timeLabel": "Time (optional)",
+        "useOtherDate": "Count to another date instead of today",
+        "otherDateLabel": "End date",
+        "totalDays": "Days since",
+        "years": "Years",
+        "months": "Months",
+        "days": "Days",
+        "weeks": "Weeks (+ days)",
+        "hours": "Hours",
+        "live": "Live counter",
+        "liveUnits": {
+          "days": "days",
+          "hours": "hours",
+          "minutes": "minutes",
+          "seconds": "seconds"
+        },
+        "milestone": "Next milestone: day {day}, on {date}.",
+        "wrongSide": "That date is in the future.",
+        "otherTool": "Count down to it instead",
+        "pickDate": "Pick a date.",
+        "privacy": "Calculated in your browser. Nothing is sent or stored."
+      },
+      "howTo": {
+        "title": "How to count the days since a date",
+        "steps": [
+          "Pick the start date: the day you quit, started a habit, moved or met. Add a time if you want the live counter to be exact.",
+          "Read the total days, the years, months and days, and the weeks. The live counter keeps running to the second.",
+          "To count between two past dates, tick \"Count to another date\" and pick the end date."
+        ]
+      },
+      "guide": {
+        "title": "What people count",
+        "items": [
+          {
+            "name": "Days since quitting",
+            "example": "Day 100",
+            "text": "Smoking, alcohol, sugar, social media: each day without it counts. Round numbers such as 30, 100 and 365 days are worth celebrating."
+          },
+          {
+            "name": "Days since a habit started",
+            "example": "Day 30",
+            "text": "Daily reading, running or practice. Seeing the streak grow makes it easier to keep going."
+          },
+          {
+            "name": "Anniversaries",
+            "example": "1 year, 2 months",
+            "text": "Together, married, in a new home or a new job: see it in days as well as years."
+          },
+          {
+            "name": "Since an event",
+            "example": "1,000 days",
+            "text": "A trip, a birth, a launch, an operation or a move. A thousand days arrives sooner than you think."
+          }
+        ]
+      },
+      "app": {
+        "title": "Keep the count on your phone",
+        "text": "Time Since keeps this counter running for you, for habits you quit and habits you build:",
+        "items": [
+          "Live day counters for every streak",
+          "Goal rings and milestones",
+          "Home Screen widgets",
+          "Share cards for your milestones",
+          "No account; your streaks stay on your device"
+        ],
+        "cta": "Free on iPhone and Android."
+      },
+      "faq": {
+        "title": "Days since calculator FAQ",
+        "items": [
+          {
+            "question": "How do I calculate how many days since a date?",
+            "answer": "Count the calendar days from the start date to today, without counting the start day itself: 1 January to 2 January is 1 day. The calculator above does this for any date, leap years included."
+          },
+          {
+            "question": "Does it count the start date?",
+            "answer": "No. The start day is day 0, so the same day gives 0 days. If you count both the first and the last day, add 1."
+          },
+          {
+            "question": "Are leap years included?",
+            "answer": "Yes. Every calendar day is counted, so 1 January 2024 to 1 January 2025 is 366 days, and daylight-saving changes never add or remove a day."
+          },
+          {
+            "question": "How are years, months and days counted?",
+            "answer": "By calendar months, the way people say it: 15 May 2020 to 17 December 2026 is 6 years, 7 months and 2 days. When the start day doesn't exist in a month, as with the 31st, the month ends on its last day."
+          },
+          {
+            "question": "What is the next milestone?",
+            "answer": "The next round number of days: 7, 30, 50, 100, 200, 365, 500, 1,000 and so on, with the date it falls on."
+          },
+          {
+            "question": "Is the date I enter sent anywhere?",
+            "answer": "No. The calculation runs in your browser, and nothing is sent or stored."
+          }
+        ]
+      },
+      "cardTitle": "Free days since calculator",
+      "cardText": "See how many days have passed since any date, in your browser."
+    },
     "hero": {
       "badge": "Live on App Store & Google Play",
       "title": "Don't break the chain.",

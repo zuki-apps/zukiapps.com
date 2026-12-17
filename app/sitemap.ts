@@ -110,6 +110,7 @@ const routes: SitemapRouteMeta[] = [
   ...(TIMESINCE_PUBLISHED || TIMESINCE_PILOT
     ? [
         { path: '/timesince', priority: 0.9, changefreq: 'weekly' } satisfies SitemapRouteMeta,
+        { path: '/timesince/days-since-calculator', priority: 0.8, changefreq: 'monthly' } satisfies SitemapRouteMeta,
         { path: '/timesince/support', priority: 0.7, changefreq: 'monthly' } satisfies SitemapRouteMeta,
         { path: '/timesince/privacy', priority: 0.5, changefreq: 'monthly' } satisfies SitemapRouteMeta,
         { path: '/timesince/terms', priority: 0.5, changefreq: 'monthly' } satisfies SitemapRouteMeta,
@@ -216,6 +217,7 @@ const routes: SitemapRouteMeta[] = [
   ...(EVENTTICK_PUBLISHED || EVENTTICK_PILOT
     ? [
         { path: '/eventtick', priority: 0.9, changefreq: 'weekly' } satisfies SitemapRouteMeta,
+        { path: '/eventtick/countdown-calculator', priority: 0.8, changefreq: 'monthly' } satisfies SitemapRouteMeta,
         { path: '/eventtick/support', priority: 0.7, changefreq: 'monthly' } satisfies SitemapRouteMeta,
         { path: '/eventtick/privacy', priority: 0.5, changefreq: 'monthly' } satisfies SitemapRouteMeta,
         { path: '/eventtick/terms', priority: 0.5, changefreq: 'monthly' } satisfies SitemapRouteMeta,

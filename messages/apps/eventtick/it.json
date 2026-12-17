@@ -453,6 +453,110 @@
           "description": "Non ci sono account né backup sul cloud. Disinstallare l'app elimina gli eventi."
         }
       ]
+    },
+    "calculator": {
+      "metaTitle": "Calcolatore di conto alla rovescia: quanti giorni mancano a una data? Gratis | EventTick",
+      "metaDescription": "Calcolatore di conto alla rovescia gratuito. Scegli una data e scopri quanti giorni, settimane e mesi mancano, con un conto alla rovescia in tempo reale al secondo. Si apre sul Capodanno. Funziona nel tuo browser.",
+      "breadcrumb": "Calcolatore di conto alla rovescia",
+      "title": "Quanti giorni mancano a...? Calcolatore di conto alla rovescia",
+      "intro": "Scegli una data e scopri quanti giorni mancano: per il Capodanno, un compleanno, un viaggio o una scadenza. Ottieni giorni, settimane e mesi, oltre a un conto alla rovescia in tempo reale al secondo. Funziona nel tuo browser, quindi nulla di ciò che inserisci viene inviato altrove.",
+      "openApp": "App EventTick",
+      "tool": {
+        "dateLabel": "Data dell'evento",
+        "timeLabel": "Orario (opzionale)",
+        "useOtherDate": "Conta da un'altra data anziché da oggi",
+        "otherDateLabel": "Data di inizio",
+        "totalDays": "Giorni rimanenti",
+        "years": "Anni",
+        "months": "Mesi",
+        "days": "Giorni",
+        "weeks": "Settimane (+ giorni)",
+        "hours": "Ore",
+        "live": "Conto alla rovescia in tempo reale",
+        "liveUnits": {
+          "days": "giorni",
+          "hours": "ore",
+          "minutes": "minuti",
+          "seconds": "secondi"
+        },
+        "eventDay": "Il giorno: {date}.",
+        "wrongSide": "Quella data è già passata.",
+        "otherTool": "Conta invece i giorni trascorsi",
+        "pickDate": "Scegli una data.",
+        "privacy": "Calcolato nel tuo browser. Nulla viene inviato o memorizzato."
+      },
+      "howTo": {
+        "title": "Come fare il conto alla rovescia verso una data",
+        "steps": [
+          "Scegli la data dell'evento. Il calcolatore si apre sul prossimo 1 gennaio, così vedrai subito i giorni che mancano a Capodanno.",
+          "Aggiungi un orario, come la mezzanotte o l'inizio di un volo, per un conto alla rovescia in tempo reale preciso.",
+          "Leggi i giorni, le settimane e i mesi rimanenti. Per contare tra due date future, spunta \"Conta da un'altra data\"."
+        ]
+      },
+      "guide": {
+        "title": "Per cosa fanno il conto alla rovescia le persone",
+        "items": [
+          {
+            "name": "Capodanno",
+            "example": "1 gennaio",
+            "text": "Il calcolatore parte da qui. Aggiungi 00:00 per guardare gli ultimi secondi dell'anno."
+          },
+          {
+            "name": "Compleanni e anniversari",
+            "example": "Giorni rimanenti",
+            "text": "Scegli la prossima data e vedi quanto tempo manca, o quante settimane restano per organizzare una festa."
+          },
+          {
+            "name": "Viaggi e vacanze",
+            "example": "Settimane + giorni",
+            "text": "Settimane e giorni rendono facile pianificare valigie, prenotazioni e ferie."
+          },
+          {
+            "name": "Scadenze e lanci",
+            "example": "Ore",
+            "text": "Esami, scadenze, lanci di prodotti: il conteggio delle ore mostra quanto tempo rimane davvero."
+          }
+        ]
+      },
+      "app": {
+        "title": "Tieni i tuoi conti alla rovescia sulla schermata Home",
+        "text": "EventTick mantiene i conti alla rovescia in tempo reale sul tuo telefono, per ogni data importante:",
+        "items": [
+          "Conti alla rovescia in tempo reale per viaggi, compleanni, lanci e altro",
+          "Widget per la schermata Home",
+          "Gratis fino a 3 eventi",
+          "Premium: sblocco una tantum per eventi illimitati, ogni aspetto e nessuna pubblicità",
+          "Nessun account richiesto"
+        ],
+        "cta": "Gratis su iPhone e Android."
+      },
+      "faq": {
+        "title": "FAQ calcolatore di conto alla rovescia",
+        "items": [
+          {
+            "question": "Quanti giorni mancano a Capodanno?",
+            "answer": "Il calcolatore si apre sul prossimo 1 gennaio, quindi il numero in alto rappresenta i giorni che mancano a Capodanno da oggi. Aggiungi 00:00 come orario per un conto alla rovescia in tempo reale fino a mezzanotte."
+          },
+          {
+            "question": "Il conto alla rovescia include oggi?",
+            "answer": "Conta i giorni interi da oggi all'evento, escluso il giorno stesso dell'evento: se l'evento è domani, mostra 1 giorno."
+          },
+          {
+            "question": "Posso fare il conto alla rovescia fino a un orario, non solo a una data?",
+            "answer": "Sì. Aggiungi un orario e il conto alla rovescia in tempo reale mostrerà giorni, ore, minuti e secondi fino a quel momento, nel tuo fuso orario."
+          },
+          {
+            "question": "Conta solo i giorni lavorativi?",
+            "answer": "No. Conta ogni giorno di calendario, inclusi fine settimana e festivi."
+          },
+          {
+            "question": "La data che inserisco viene inviata da qualche parte?",
+            "answer": "No. Il calcolo viene eseguito nel tuo browser e nulla viene inviato o memorizzato."
+          }
+        ]
+      },
+      "cardTitle": "Calcolatore countdown gratuito",
+      "cardText": "Scopri quanti giorni mancano a qualsiasi data, direttamente nel tuo browser."
     }
   }
 }

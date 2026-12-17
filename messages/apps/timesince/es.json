@@ -593,6 +593,114 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       }
+    },
+    "calculator": {
+      "metaTitle": "Calculadora de días transcurridos: ¿Cuántos días han pasado desde una fecha? Gratis | Time Since",
+      "metaDescription": "Calculadora gratuita de días transcurridos. Seleccione una fecha y vea cuántos días, semanas, meses y años han pasado, con un contador en tiempo real y su próximo hito. Funciona en su navegador.",
+      "breadcrumb": "Calculadora de días transcurridos",
+      "title": "Calculadora de días transcurridos",
+      "intro": "¿Cuántos días han pasado desde que dejó algo, comenzó algo, se mudó o conoció a alguien? Seleccione una fecha y vea los días, semanas, meses y años transcurridos, con un contador en tiempo real hasta el segundo. Funciona en su navegador, por lo que nada de lo que ingrese se envía a ninguna parte.",
+      "openApp": "App Time Since",
+      "tool": {
+        "dateLabel": "Fecha de inicio",
+        "timeLabel": "Hora (opcional)",
+        "useOtherDate": "Contar hasta otra fecha en lugar de hoy",
+        "otherDateLabel": "Fecha de finalización",
+        "totalDays": "Días transcurridos",
+        "years": "Años",
+        "months": "Meses",
+        "days": "Días",
+        "weeks": "Semanas (+ días)",
+        "hours": "Horas",
+        "live": "Contador en tiempo real",
+        "liveUnits": {
+          "days": "días",
+          "hours": "horas",
+          "minutes": "minutos",
+          "seconds": "segundos"
+        },
+        "milestone": "Próximo hito: día {day}, el {date}.",
+        "wrongSide": "Esa fecha está en el futuro.",
+        "otherTool": "Contar hacia atrás hasta esa fecha en su lugar",
+        "pickDate": "Seleccione una fecha.",
+        "privacy": "Calculado en su navegador. Nada se envía ni se almacena."
+      },
+      "howTo": {
+        "title": "Cómo contar los días desde una fecha",
+        "steps": [
+          "Seleccione la fecha de inicio: el día en que dejó algo, comenzó un hábito, se mudó o conoció a alguien. Agregue una hora si desea que el contador en tiempo real sea exacto.",
+          "Lea el total de días, los años, meses y días, y las semanas. El contador en tiempo real sigue corriendo hasta el segundo.",
+          "Para contar entre dos fechas pasadas, marque \"Contar hasta otra fecha\" y seleccione la fecha de finalización."
+        ]
+      },
+      "guide": {
+        "title": "Lo que la gente cuenta",
+        "items": [
+          {
+            "name": "Días desde que lo dejó",
+            "example": "Día 100",
+            "text": "Tabaco, alcohol, azúcar, redes sociales: cada día sin ello cuenta. Los números redondos como 30, 100 y 365 días merecen celebrarse."
+          },
+          {
+            "name": "Días desde que comenzó un hábito",
+            "example": "Día 30",
+            "text": "Lectura diaria, correr o practicar. Ver crecer la racha facilita seguir adelante."
+          },
+          {
+            "name": "Aniversarios",
+            "example": "1 año, 2 meses",
+            "text": "Juntos, casados, en un nuevo hogar o un nuevo trabajo: véalo tanto en días como en años."
+          },
+          {
+            "name": "Desde un evento",
+            "example": "1.000 días",
+            "text": "Un viaje, un nacimiento, un lanzamiento, una operación o una mudanza. Mil días llegan antes de lo que piensa."
+          }
+        ]
+      },
+      "app": {
+        "title": "Mantenga la cuenta en su teléfono",
+        "text": "Time Since mantiene este contador en funcionamiento para usted, para los hábitos que abandona y los hábitos que construye:",
+        "items": [
+          "Contadores de días en tiempo real para cada racha",
+          "Anillos de objetivos e hitos",
+          "Widgets para la pantalla de inicio",
+          "Tarjetas para compartir sus hitos",
+          "Sin cuenta; sus rachas permanecen en su dispositivo"
+        ],
+        "cta": "Gratis en iPhone y Android."
+      },
+      "faq": {
+        "title": "Preguntas frecuentes sobre la calculadora de días transcurridos",
+        "items": [
+          {
+            "question": "¿Cómo calculo cuántos días han pasado desde una fecha?",
+            "answer": "Cuente los días del calendario desde la fecha de inicio hasta hoy, sin contar el día de inicio en sí: del 1 de enero al 2 de enero es 1 día. La calculadora de arriba hace esto para cualquier fecha, incluidos los años bisiestos."
+          },
+          {
+            "question": "¿Cuenta el día de inicio?",
+            "answer": "No. El día de inicio es el día 0, por lo que el mismo día da 0 días. Si cuenta tanto el primer como el último día, sume 1."
+          },
+          {
+            "question": "¿Están incluidos los años bisiestos?",
+            "answer": "Sí. Se cuenta cada día del calendario, por lo que del 1 de enero de 2024 al 1 de enero de 2025 son 366 días, y los cambios de horario de verano nunca agregan ni quitan un día."
+          },
+          {
+            "question": "¿Cómo se cuentan los años, meses y días?",
+            "answer": "Por meses naturales, de la forma en que la gente lo dice: del 15 de mayo de 2020 al 17 de diciembre de 2026 son 6 años, 7 meses y 2 días. Cuando el día de inicio no existe en un mes, como ocurre con el día 31, el mes termina en su último día."
+          },
+          {
+            "question": "¿Cuál es el siguiente hito?",
+            "answer": "El siguiente número redondo de días: 7, 30, 50, 100, 200, 365, 500, 1,000 y así sucesivamente, junto con la fecha en la que ocurre."
+          },
+          {
+            "question": "¿Se envía a algún lugar la fecha que introduzco?",
+            "answer": "No. El cálculo se realiza en su navegador y no se envía ni se almacena nada."
+          }
+        ]
+      },
+      "cardTitle": "Calculadora gratuita de días transcurridos",
+      "cardText": "Vea cuántos días han pasado desde cualquier fecha, directamente en su navegador."
     }
   }
 }

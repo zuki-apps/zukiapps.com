@@ -4,7 +4,7 @@ import NewYearResolutionsLink from '@/components/NewYearResolutionsLink';
 
 import Link from 'next/link';
 import { useTranslations, useLocale } from 'next-intl';
-import { ArrowLeft, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, History } from 'lucide-react';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Logo from '@/components/Logo';
 import AppIconFrame from '@/components/AppIconFrame';
@@ -64,6 +64,16 @@ export default function TimeSincePage() {
             </h1>
             <p className="text-xl text-orange-300/90 mb-2">{t('hero.subtitle')}</p>
             <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">{t('hero.description')}</p>
+            <Link
+              href={`${localePrefix(locale)}/timesince/days-since-calculator`}
+              className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-orange-500/40 bg-orange-950/40 px-5 py-4 text-start hover:bg-orange-900/40 transition-colors"
+            >
+              <History className="w-6 h-6 shrink-0 text-orange-300" aria-hidden />
+              <span>
+                <span className="block font-semibold text-orange-200">{t('calculator.cardTitle')}</span>
+                <span className="block text-sm text-gray-400">{t('calculator.cardText')}</span>
+              </span>
+            </Link>
             <p className="text-sm text-gray-500 mb-8 max-w-2xl mx-auto">{t('hero.socialProof')}</p>
 
             <ProductPageNav namespace="timeSince" accent="orange" />

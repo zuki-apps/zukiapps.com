@@ -593,6 +593,114 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       }
+    },
+    "calculator": {
+      "metaTitle": "Calcolatore giorni trascorsi: quanti giorni sono passati da una data? Gratis | Time Since",
+      "metaDescription": "Calcolatore gratuito di giorni trascorsi. Scegli una data e scopri quanti giorni, settimane, mesi e anni sono passati, con un contatore in tempo reale e il tuo prossimo traguardo. Funziona nel browser.",
+      "breadcrumb": "Calcolatore giorni trascorsi",
+      "title": "Calcolatore giorni trascorsi",
+      "intro": "Quanti giorni sono passati da quando hai smesso, iniziato, traslocato o conosciuto qualcuno? Seleziona una data per vedere giorni, settimane, mesi e anni trascorsi, con un contatore in tempo reale aggiornato al secondo. Funziona nel browser, quindi nulla di ciò che inserisci viene inviato altrove.",
+      "openApp": "App Time Since",
+      "tool": {
+        "dateLabel": "Data di inizio",
+        "timeLabel": "Ora (opzionale)",
+        "useOtherDate": "Conta fino a un'altra data invece che a oggi",
+        "otherDateLabel": "Data di fine",
+        "totalDays": "Giorni trascorsi",
+        "years": "Anni",
+        "months": "Mesi",
+        "days": "Giorni",
+        "weeks": "Settimane (+ giorni)",
+        "hours": "Ore",
+        "live": "Contatore in tempo reale",
+        "liveUnits": {
+          "days": "giorni",
+          "hours": "ore",
+          "minutes": "minuti",
+          "seconds": "secondi"
+        },
+        "milestone": "Prossimo traguardo: giorno {day}, il {date}.",
+        "wrongSide": "Quella data è nel futuro.",
+        "otherTool": "Conta alla rovescia fino ad allora",
+        "pickDate": "Seleziona una data.",
+        "privacy": "Calcolato nel browser. Nulla viene inviato o memorizzato."
+      },
+      "howTo": {
+        "title": "Come contare i giorni trascorsi da una data",
+        "steps": [
+          "Scegli la data di inizio: il giorno in cui hai smesso, iniziato un'abitudine, traslocato o conosciuto qualcuno. Aggiungi un orario se vuoi che il contatore in tempo reale sia preciso.",
+          "Leggi il totale dei giorni, gli anni, i mesi, i giorni e le settimane. Il contatore in tempo reale continua ad avanzare al secondo.",
+          "Per contare tra due date passate, seleziona \"Conta fino a un'altra data\" e scegli la data di fine."
+        ]
+      },
+      "guide": {
+        "title": "Cosa contano le persone",
+        "items": [
+          {
+            "name": "Giorni da quando hai smesso",
+            "example": "Giorno 100",
+            "text": "Fumo, alcol, zuccheri, social media: ogni giorno senza conta. Le cifre tonde come 30, 100 e 365 giorni meritano di essere festeggiate."
+          },
+          {
+            "name": "Giorni dall'inizio di un'abitudine",
+            "example": "Giorno 30",
+            "text": "Lettura quotidiana, corsa o esercizio. Vedere la striscia crescere rende più facile andare avanti."
+          },
+          {
+            "name": "Anniversari",
+            "example": "1 anno, 2 mesi",
+            "text": "Insieme, sposati, in una nuova casa o in un nuovo lavoro: guardalo sia in giorni che in anni."
+          },
+          {
+            "name": "Da un evento",
+            "example": "1.000 giorni",
+            "text": "Un viaggio, una nascita, un lancio, un'operazione o un trasloco. Mille giorni arrivano prima di quanto pensi."
+          }
+        ]
+      },
+      "app": {
+        "title": "Tieni il conteggio sul tuo telefono",
+        "text": "Time Since mantiene questo contatore attivo per te, per le abitudini che vuoi abbandonare e quelle che vuoi costruire:",
+        "items": [
+          "Contatori giornalieri in tempo reale per ogni striscia",
+          "Anelli di obiettivo e traguardi",
+          "Widget per la schermata Home",
+          "Schede di condivisione per i tuoi traguardi",
+          "Nessun account; le tue strisce restano sul tuo dispositivo"
+        ],
+        "cta": "Gratis su iPhone e Android."
+      },
+      "faq": {
+        "title": "FAQ Calcolatore giorni trascorsi",
+        "items": [
+          {
+            "question": "Come calcolo quanti giorni sono passati da una data?",
+            "answer": "Conta i giorni del calendario dalla data di inizio a oggi, senza contare il giorno di inizio stesso: dal 1° gennaio al 2 gennaio è 1 giorno. Il calcolatore qui sopra lo fa per qualsiasi data, anni bisestili inclusi."
+          },
+          {
+            "question": "Conta il giorno di inizio?",
+            "answer": "No. Il giorno di inizio è il giorno 0, quindi lo stesso giorno dà 0 giorni. Se vuoi contare sia il primo che l'ultimo giorno, aggiungi 1."
+          },
+          {
+            "question": "Gli anni bisestili sono inclusi?",
+            "answer": "Sì. Ogni giorno del calendario viene conteggiato, quindi dal 1° gennaio 2024 al 1° gennaio 2025 sono 366 giorni; i cambi dell'ora legale non aggiungono né tolgono mai un giorno."
+          },
+          {
+            "question": "Come vengono conteggiati anni, mesi e giorni?",
+            "answer": "Tramite i mesi del calendario, nel modo comune: dal 15 maggio 2020 al 17 dicembre 2026 sono 6 anni, 7 mesi e 2 giorni. Quando il giorno di inizio non esiste in un mese, come con il 31, il mese termina nel suo ultimo giorno."
+          },
+          {
+            "question": "Qual è il prossimo traguardo?",
+            "answer": "Il prossimo numero tondo di giorni: 7, 30, 50, 100, 200, 365, 500, 1.000 e così via, con la data in cui cade."
+          },
+          {
+            "question": "La data che inserisco viene inviata da qualche parte?",
+            "answer": "No. Il calcolo viene eseguito nel tuo browser e nulla viene inviato o memorizzato."
+          }
+        ]
+      },
+      "cardTitle": "Calcolatore gratuito dei giorni trascorsi",
+      "cardText": "Scopri quanti giorni sono passati da una qualsiasi data, direttamente nel tuo browser."
     }
   }
 }

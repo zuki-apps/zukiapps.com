@@ -1,6 +1,110 @@
 {
   "eventTick": {
     "back": "Back to Home",
+    "calculator": {
+      "metaTitle": "Countdown Calculator: How Many Days Until a Date? Free | EventTick",
+      "metaDescription": "Free countdown calculator. Pick a date and see how many days, weeks and months are left, with a live countdown to the second. Opens on New Year. Runs in your browser.",
+      "breadcrumb": "Countdown calculator",
+      "title": "How many days until…? Countdown calculator",
+      "intro": "Pick a date and see how many days are left: for New Year, a birthday, a trip or a deadline. You get days, weeks and months, and a live countdown to the second. It runs in your browser, so nothing you enter is sent anywhere.",
+      "openApp": "EventTick app",
+      "tool": {
+        "dateLabel": "Event date",
+        "timeLabel": "Time (optional)",
+        "useOtherDate": "Count from another date instead of today",
+        "otherDateLabel": "Start date",
+        "totalDays": "Days to go",
+        "years": "Years",
+        "months": "Months",
+        "days": "Days",
+        "weeks": "Weeks (+ days)",
+        "hours": "Hours",
+        "live": "Live countdown",
+        "liveUnits": {
+          "days": "days",
+          "hours": "hours",
+          "minutes": "minutes",
+          "seconds": "seconds"
+        },
+        "eventDay": "The day: {date}.",
+        "wrongSide": "That date has already passed.",
+        "otherTool": "Count the days since instead",
+        "pickDate": "Pick a date.",
+        "privacy": "Calculated in your browser. Nothing is sent or stored."
+      },
+      "howTo": {
+        "title": "How to count down to a date",
+        "steps": [
+          "Pick the date of the event. The calculator opens on the next 1 January, so you see the days until New Year straight away.",
+          "Add a time, such as midnight or the start of a flight, for an exact live countdown.",
+          "Read the days, weeks and months left. To count between two future dates, tick \"Count from another date\"."
+        ]
+      },
+      "guide": {
+        "title": "What people count down to",
+        "items": [
+          {
+            "name": "New Year",
+            "example": "1 January",
+            "text": "The calculator starts here. Add 00:00 to watch the last seconds of the year."
+          },
+          {
+            "name": "Birthdays and anniversaries",
+            "example": "Days to go",
+            "text": "Pick the next date and see how long is left, or how many weeks to plan a party."
+          },
+          {
+            "name": "Trips and holidays",
+            "example": "Weeks + days",
+            "text": "Weeks and days make it easy to plan packing, bookings and time off."
+          },
+          {
+            "name": "Deadlines and launches",
+            "example": "Hours",
+            "text": "Exams, due dates, product launches: the hours count shows how much time is really left."
+          }
+        ]
+      },
+      "app": {
+        "title": "Keep your countdowns on your Home Screen",
+        "text": "EventTick keeps live countdowns on your phone, for every date that matters:",
+        "items": [
+          "Live countdowns for trips, birthdays, launches and more",
+          "Home Screen widgets",
+          "Free with up to 3 events",
+          "Premium: a one-time unlock for unlimited events, every look and no ads",
+          "No account required"
+        ],
+        "cta": "Free on iPhone and Android."
+      },
+      "faq": {
+        "title": "Countdown calculator FAQ",
+        "items": [
+          {
+            "question": "How many days until New Year?",
+            "answer": "The calculator opens on the next 1 January, so the number at the top is the days left until New Year from today. Add 00:00 as the time for a live countdown to midnight."
+          },
+          {
+            "question": "Does the countdown include today?",
+            "answer": "It counts the full days from today to the event, not including the event day: if the event is tomorrow, it shows 1 day."
+          },
+          {
+            "question": "Can I count down to a time, not just a date?",
+            "answer": "Yes. Add a time and the live countdown shows days, hours, minutes and seconds until that moment, in your own time zone."
+          },
+          {
+            "question": "Does it count working days only?",
+            "answer": "No. It counts every calendar day, weekends and holidays included."
+          },
+          {
+            "question": "Is the date I enter sent anywhere?",
+            "answer": "No. The calculation runs in your browser, and nothing is sent or stored."
+          }
+        ]
+      },
+      "cardTitle": "Free countdown calculator",
+      "cardText": "See how many days are left until any date, in your browser."
+    },
     "hero": {
       "badge": "Live on App Store & Google Play",
       "title": "EventTick — Event Countdown",

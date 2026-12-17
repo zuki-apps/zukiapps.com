@@ -10,6 +10,10 @@
 
 EventTick is a Lifestyle countdown app for iOS and Android by Zuki Apps. Name a date, pick a style, and keep it on your Home Screen. Free on the App Store (id6813929052) and Google Play. Package: `com.zuki.apps.eventtick`.
 
+## Is there a free online countdown calculator?
+
+Yes: [zukiapps.com/eventtick/countdown-calculator](https://zukiapps.com/eventtick/countdown-calculator), free, in 12 languages. Pick a date and see how many days, weeks and months are left, with a live countdown to the second. It opens on the next 1 January (days until New Year). It runs in the browser and sends nothing.
+
 ## Do I need an account?
 
 No. Events stay on your device. Crash and usage diagnostics go to Firebase.
