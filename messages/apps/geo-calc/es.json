@@ -213,7 +213,8 @@
           "title": "SAR y equipos al aire libre",
           "description": "Mide zonas y caminos en un mapa cuando no hay señal de celular."
         }
-      ]
+      ],
+      "disclaimer": "No es un sustituto de instrumentos de topografía certificados ni de trabajos de límites legales. Verifique las mediciones críticas con los métodos profesionales adecuados."
     },
     "manual": {
       "title": "manual de usuario",
@@ -294,43 +295,47 @@
       "items": [
         {
           "question": "¿Qué es GEO Calc?",
-          "answer": "GEO Calc es una calculadora de coordenadas WGS84 fuera de línea para iOS y Android. Convierta DD, DMS, UTM y MGRS; calcular Vincenty distancia y rumbo; medir en un mapa; exportar GPX. Paquete Android: com.zuki.apps.geocalc."
+          "answer": "GEO Calc es una calculadora de coordenadas WGS84 offline para iOS y Android. Convierta entre DD, DMS, UTM y MGRS; calcule distancias y rumbos de Vincenty; mida sobre un mapa; exporte archivos GPX. ID del paquete de Android: com.zuki.apps.geocalc."
         },
         {
-          "question": "¿GEO Calc necesita internet?",
-          "answer": "La conversión principal, la distancia y la medición de mapas funcionan sin conexión. Los anuncios y análisis pueden utilizar la red cuando estén disponibles."
+          "question": "¿GEO Calc necesita conexión a Internet?",
+          "answer": "La conversión básica, las distancias y las mediciones en mapas funcionan sin conexión. Los anuncios y las herramientas de análisis pueden utilizar la red cuando esté disponible."
         },
         {
-          "question": "¿Es apto para encuestas?",
-          "answer": "Los cálculos utilizan geodesia estándar WGS84 (Vincenty, área elipsoidal). Verifique las mediciones críticas con equipos topográficos certificados: GEO Calc es una herramienta de referencia de campo, no una autoridad de límites legales."
+          "question": "¿Es de grado topográfico?",
+          "answer": "Los cálculos utilizan geodesia estándar WGS84 (Vincenty, área elipsoidal). Verifique las mediciones críticas con equipos topográficos certificados; GEO Calc es una herramienta de referencia de campo, no una autoridad legal sobre límites."
         },
         {
           "question": "¿Necesito una cuenta?",
-          "answer": "No. Los waypoints y las preferencias se almacenan únicamente en su dispositivo."
+          "answer": "No. Sus puntos de referencia y preferencias se almacenan únicamente en su dispositivo."
         },
         {
-          "question": "¿Existe una suscripción?",
-          "answer": "No. GEO Calc v1.0 es gratuito con banners y anuncios intersticiales opcionales. No hay compras dentro de la aplicación en el momento del lanzamiento."
+          "question": "¿Existe alguna suscripción?",
+          "answer": "No. GEO Calc es gratuito y contiene anuncios tipo banner e intersticiales opcionales. No hay compras dentro de la app en el lanzamiento."
         },
         {
           "question": "¿Utiliza mi ubicación GPS?",
-          "answer": "La ubicación es opcional y se utiliza al abrir el mapa o las funciones de GPS. Las herramientas de conversión y distancia funcionan únicamente a partir de coordenadas escritas."
+          "answer": "La ubicación es opcional; se utiliza cuando usted abre el mapa o funciones de GPS. Las herramientas de conversión y distancia funcionan exclusivamente mediante coordenadas introducidas manualmente."
         },
         {
-          "question": "¿Qué formatos de coordenadas se admiten?",
-          "answer": "Grados decimales (DD), grados-minutos-segundos (DMS), UTM y MGRS en WGS84."
+          "question": "¿Qué formatos de coordenadas son compatibles?",
+          "answer": "Grados Decimales (DD), Grados-Minutos-Segundos (DMS), UTM y MGRS basados en WGS84."
         },
         {
-          "question": "¿Puedo exportar a SIG?",
-          "answer": "Sí: guarde waypoints y exporte GPX 1.1 para QGIS, ArcGIS, Google Earth y dispositivos GPS."
+          "question": "¿Puedo exportar a GIS?",
+          "answer": "Sí, puede guardar puntos de referencia y exportar archivos GPX 1.1 para QGIS, ArcGIS, Google Earth y dispositivos GPS."
         },
         {
-          "question": "¿Qué idiomas son compatibles?",
+          "question": "¿Qué idiomas están disponibles?",
           "answer": "12 idiomas: inglés, hebreo, árabe, alemán, español, francés, italiano, japonés, coreano, portugués, ruso y chino (simplificado)."
         },
         {
-          "question": "¿Cómo obtengo soporte?",
-          "answer": "Envíe un correo electrónico a zuki.apps.dev@gmail.com o visite https://zukiapps.com/geo-calc/support. Privacidad: https://zukiapps.com/geo-calc/privacy"
+          "question": "¿Cómo puedo obtener soporte técnico?",
+          "answer": "Envíe un correo electrónico a zuki.apps@gmail.com o visite https://zukiapps.com/geo-calc/support. Privacidad: https://zukiapps.com/geo-calc/privacy"
+        },
+        {
+          "question": "¿Dónde puedo descargar GEO Calc?",
+          "answer": "iOS: https://apps.apple.com/il/app/geo-calc-coordinates/id6787519144 · Android: https://play.google.com/store/apps/details?id=com.zuki.apps.geocalc · Página del producto: https://zukiapps.com/geo-calc"
         }
       ]
     },
@@ -546,6 +551,110 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       }
+    },
+    "converter": {
+      "metaTitle": "Convertidor de coordenadas: DD, DMS y UTM (WGS84), gratis | GEO Calc",
+      "metaDescription": "Convertidor de coordenadas WGS84 online gratuito. Pegue grados decimales, DMS, grados y minutos decimales o UTM y obtenga todos los formatos a la vez. Funciona en su navegador.",
+      "breadcrumb": "Convertidor de coordenadas",
+      "title": "Convertidor de coordenadas: grados decimales, DMS y UTM",
+      "intro": "Pegue una coordenada en cualquier formato común y obténgala en todos los demás al instante. WGS84 es el datum utilizado por GPS y Google Maps. Funciona en su navegador, por lo que nada de lo que escribe se envía a ninguna parte.",
+      "openApp": "App GEO Calc",
+      "tool": {
+        "label": "Coordenada",
+        "placeholder": "p. ej. 41.9028, 12.4964 o 41°54'10\"N 12°29'47\"E o 33T 292335 4642015",
+        "examplesLabel": "Pruebe:",
+        "detected": "Interpretado como: {format}",
+        "empty": "Pegue o escriba una coordenada arriba.",
+        "invalid": "No parece una coordenada. Utilice uno de los formatos de los ejemplos.",
+        "range": "Fuera de rango: la latitud debe estar entre -90 y 90, la longitud entre -180 y 180, y las coordenadas UTM este entre 100000 y 900000.",
+        "outsideUtm": "UTM cubre solo de 80°S a 84°N.",
+        "copy": "Copiar",
+        "copied": "Copiado",
+        "openMap": "Abrir en Google Maps",
+        "privacy": "Calculado en su navegador. No se envía ni se almacena nada.",
+        "formats": {
+          "dd": "Grados decimales (DD)",
+          "ddm": "Grados y minutos decimales (DDM)",
+          "dms": "Grados, minutos, segundos (DMS)",
+          "utm": "UTM"
+        }
+      },
+      "howTo": {
+        "title": "Cómo convertir coordenadas",
+        "steps": [
+          "Pegue una coordenada de Google Maps, un dispositivo GPS, un mapa o un documento. Primero la latitud, luego la longitud, o utilice las letras N/S/E/W en cualquier orden.",
+          "El convertidor detecta el formato y muestra el punto en grados decimales, DMS, grados y minutos decimales, y UTM.",
+          "Toque Copiar junto al formato que necesite o abra el punto en Google Maps para verificarlo."
+        ]
+      },
+      "formatsGuide": {
+        "title": "Explicación de los formatos de coordenadas",
+        "items": [
+          {
+            "name": "Grados decimales (DD)",
+            "example": "41.902800, 12.496400",
+            "text": "Latitud y longitud como números simples. La latitud negativa es sur, la longitud negativa es oeste. Utilizado por Google Maps, apps de GPS y la mayoría del software."
+          },
+          {
+            "name": "Grados, minutos, segundos (DMS)",
+            "example": "41°54'10.08\"N 12°29'47.04\"E",
+            "text": "Un grado tiene 60 minutos y un minuto tiene 60 segundos. Común en mapas de papel, registros de tierras y aviación."
+          },
+          {
+            "name": "Grados y minutos decimales (DDM)",
+            "example": "41°54.1680'N 12°29.7840'E",
+            "text": "Grados enteros más minutos decimales. Utilizado por muchas unidades GPS marinas y portátiles, y en geocaching."
+          },
+          {
+            "name": "UTM",
+            "example": "33T 292335 4642015",
+            "text": "Universal Transverse Mercator divide el mundo en 60 zonas de 6° de ancho, con una letra de banda de latitud. El este y el norte se miden en metros, lo que facilita la lectura de distancias. Cubre desde 80°S hasta 84°N."
+          }
+        ]
+      },
+      "app": {
+        "title": "¿Lo necesita sin conexión, en el campo?",
+        "text": "GEO Calc realiza estas conversiones en su teléfono sin conexión y añade lo que una página web no puede:",
+        "items": [
+          "MGRS además de DD, DMS y UTM",
+          "Cálculo de distancia y azimut de Vincenty entre dos puntos",
+          "Medición de rutas y áreas en un mapa",
+          "Guardar puntos de referencia y exportar GPX",
+          "Sin cuenta; los puntos de referencia permanecen en su dispositivo"
+        ],
+        "cta": "Gratis en iPhone y Android."
+      },
+      "faq": {
+        "title": "Preguntas frecuentes sobre el convertidor de coordenadas",
+        "items": [
+          {
+            "question": "¿Cómo convierto DMS a grados decimales?",
+            "answer": "Divida los minutos entre 60 y los segundos entre 3600, luego sume ambos a los grados. Por ejemplo, 41°54'10\" es 41 + 54/60 + 10/3600 = 41.9028°. Asigne un valor negativo para latitudes sur y longitudes oeste. El convertidor de arriba lo hace por usted."
+          },
+          {
+            "question": "¿Qué es WGS84?",
+            "answer": "WGS84 (World Geodetic System 1984) es el elipsoide de referencia y el datum utilizado por el GPS. Google Maps, los teléfonos y la mayoría de los dispositivos GPS proporcionan coordenadas en WGS84, y este convertidor lo utiliza para todos los formatos."
+          },
+          {
+            "question": "¿Cómo se lee una coordenada UTM?",
+            "answer": "Una coordenada UTM como 33T 292335 4642015 tiene un número de zona (33), una letra de banda de latitud (T), una coordenada este en metros (292335) y una norte en metros (4642015). Las bandas C a M están en el hemisferio sur, y N a X en el hemisferio norte."
+          },
+          {
+            "question": "¿Qué precisión tiene este convertidor?",
+            "answer": "Las conversiones de formato son exactas, salvo por el redondeo. UTM utiliza la serie estándar de Krüger en el elipsoide WGS84, que es precisa a menos de un metro dentro de una zona. El resultado se redondea a 6 decimales (aproximadamente 10 cm) y a metros enteros en UTM."
+          },
+          {
+            "question": "¿Se envía mi ubicación a algún lugar?",
+            "answer": "No. El cálculo se realiza en su navegador y nada de lo que escribe se envía o almacena."
+          },
+          {
+            "question": "¿Puedo convertir MGRS?",
+            "answer": "No en esta página. La app GEO Calc convierte MGRS además de DD, DMS y UTM, sin conexión, en iPhone y Android."
+          }
+        ]
+      },
+      "cardTitle": "Convertidor de coordenadas online gratuito",
+      "cardText": "Convierta DD, DMS y UTM en su navegador, sin necesidad de descargar nada."
     }
   }
 }

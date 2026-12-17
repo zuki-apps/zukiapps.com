@@ -213,7 +213,8 @@
           "title": "SAR 및 야외 팀",
           "description": "셀 신호가 없을 때 지도에서 구역과 경로를 측정합니다."
         }
-      ]
+      ],
+      "disclaimer": "공인 측량 기기나 법적 경계 측량을 대신할 수 없습니다. 중요한 측정값은 적절한 전문가의 방식을 통해 검증하십시오."
     },
     "manual": {
       "title": "사용설명서",
@@ -293,44 +294,48 @@
       "viewAllSupport": "전체 지원 및 FAQ 보기",
       "items": [
         {
-          "question": "GEO Calc은(는) 무엇인가요?",
-          "answer": "GEO Calc은 iOS 및 Android에 대한 오프라인 WGS84 좌표 계산기입니다. DD, DMS, UTM 및 MGRS을 변환합니다. Vincenty 거리와 방위를 계산합니다. 지도에서 측정하세요. GPX을 내보냅니다. Android 패키지: com.zuki.apps.geocalc."
+          "question": "GEO Calc란 무엇인가요?",
+          "answer": "GEO Calc는 iOS 및 Android용 오프라인 WGS84 좌표 계산기입니다. DD, DMS, UTM, MGRS 좌표 변환, Vincenty 방식의 거리 및 방위각 계산, 지도 측정, GPX 내보내기 기능을 제공합니다. Android 패키지: com.zuki.apps.geocalc."
         },
         {
-          "question": "GEO Calc에 인터넷이 필요합니까?",
-          "answer": "코어 변환, 거리 및 지도 측정은 오프라인으로 작동합니다. 광고 및 분석은 가능한 경우 네트워크를 사용할 수 있습니다."
+          "question": "GEO Calc는 인터넷이 필요한가요?",
+          "answer": "기본 좌표 변환, 거리 계산, 지도 측정 기능은 오프라인에서 작동합니다. 광고 및 분석 서비스는 네트워크 사용이 가능할 때만 네트워크를 사용할 수 있습니다."
         },
         {
-          "question": "설문조사 등급인가요?",
-          "answer": "계산에는 표준 WGS84 측지학(Vincenty, 타원체 영역)이 사용됩니다. 인증된 측량 장비로 중요한 측정값을 확인하십시오. — GEO Calc는 법적 경계 권한이 아닌 현장 참조 도구입니다."
+          "question": "측량용으로 사용 가능한가요?",
+          "answer": "계산에는 표준 WGS84 측지학(Vincenty, 타원체 면적)이 사용됩니다. 중요한 측정값은 인증된 측량 장비로 확인하십시오. GEO Calc는 현장 참조 도구일 뿐, 법적 경계 결정 권한을 갖지 않습니다."
         },
         {
-          "question": "계정이 필요합니까?",
-          "answer": "아니요. 웨이포인트와 기본 설정은 귀하의 장치에만 저장됩니다."
+          "question": "계정을 만들어야 하나요?",
+          "answer": "아니요. 웨이포인트와 환경 설정은 기기에만 저장됩니다."
         },
         {
-          "question": "구독이 있나요?",
-          "answer": "아니요. GEO Calc v1.0에는 선택적 배너 및 전면 광고가 포함되어 무료입니다. 출시 시 인앱 구매가 없습니다."
+          "question": "구독 서비스가 있나요?",
+          "answer": "아니요. GEO Calc은 무료이며 선택적으로 배너 및 전면 광고가 표시될 수 있습니다. 출시 시점에는 앱 내 구매 항목이 없습니다."
         },
         {
-          "question": "내 GPS 위치를 사용하나요?",
-          "answer": "위치는 선택 사항입니다. 지도나 GPS 기능을 열 때 사용됩니다. 변환기 및 거리 도구는 입력된 좌표에서만 작동합니다."
+          "question": "GPS 위치 정보를 사용하나요?",
+          "answer": "위치 정보는 선택 사항이며, 지도나 GPS 기능을 사용할 때만 사용됩니다. 좌표 변환 및 거리 도구는 좌표를 직접 입력하여 사용할 수 있습니다."
         },
         {
-          "question": "어떤 좌표 형식이 지원되나요?",
-          "answer": "WGS84의 십진수 도(DD), 도-분-초(DMS), UTM 및 MGRS."
+          "question": "어떤 좌표 형식을 지원하나요?",
+          "answer": "WGS84 기준의 십진도(DD), 도-분-초(DMS), UTM, MGRS를 지원합니다."
         },
         {
           "question": "GIS로 내보낼 수 있나요?",
-          "answer": "예. 경유지를 저장하고 QGIS, ArcGIS, Google Earth 및 GPS 장치에 대해 GPX 1.1을 내보냅니다."
+          "answer": "네. 웨이포인트를 저장하고 QGIS, ArcGIS, Google Earth 및 GPS 장치용 GPX 1.1 파일을 내보낼 수 있습니다."
         },
         {
-          "question": "어떤 언어가 지원되나요?",
-          "answer": "12개 언어: 영어, 히브리어, 아랍어, 독일어, 스페인어, 프랑스어, 이탈리아어, 일본어, 한국어, 포르투갈어, 러시아어, 중국어(간체)."
+          "question": "지원하는 언어는 무엇인가요?",
+          "answer": "영어, 히브리어, 아랍어, 독일어, 스페인어, 프랑스어, 이탈리아어, 일본어, 한국어, 포르투갈어, 러시아어, 중국어(간체) 등 총 12개 언어를 지원합니다."
         },
         {
-          "question": "지원을 받으려면 어떻게 해야 하나요?",
-          "answer": "zuki.apps.dev@gmail.com로 이메일을 보내거나 https://zukiapps.com/geo-calc/support.을(를) 방문하세요. 개인정보 보호: https://zukiapps.com/geo-calc/privacy"
+          "question": "지원은 어떻게 받나요?",
+          "answer": "zuki.apps@gmail.com으로 이메일을 보내거나 https://zukiapps.com/geo-calc/support를 방문하세요. 개인정보 처리방침: https://zukiapps.com/geo-calc/privacy"
+        },
+        {
+          "question": "GEO Calc는 어디서 다운로드하나요?",
+          "answer": "iOS: https://apps.apple.com/il/app/geo-calc-coordinates/id6787519144 · Android: https://play.google.com/store/apps/details?id=com.zuki.apps.geocalc · 제품 페이지: https://zukiapps.com/geo-calc"
         }
       ]
     },
@@ -343,7 +348,7 @@
       "description": "GEO Calc : Coordinates는 App Store와 Google Play에서 이용할 수 있습니다.",
       "version": "대상 버전",
       "status": "유효성",
-      "versionValue": "0.9.0",
+      "versionValue": "1.0.5+9",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
@@ -546,6 +551,110 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       }
+    },
+    "converter": {
+      "metaTitle": "좌표 변환기: DD, DMS 및 UTM (WGS84), 무료 | GEO Calc",
+      "metaDescription": "무료 온라인 WGS84 좌표 변환기. 십진 도(DD), 도분초(DMS), 도 및 십진 분, 또는 UTM을 붙여넣고 모든 형식을 한 번에 확인하세요. 브라우저에서 실행됩니다.",
+      "breadcrumb": "좌표 변환기",
+      "title": "좌표 변환기: 십진 도, 도분초(DMS) 및 UTM",
+      "intro": "일반적인 형식의 좌표를 붙여넣으면 다른 모든 형식으로 즉시 변환됩니다. GPS와 Google Maps에서 사용하는 WGS84 기준입니다. 브라우저 내에서 실행되므로 입력하신 내용은 외부로 전송되지 않습니다.",
+      "openApp": "GEO Calc 앱",
+      "tool": {
+        "label": "좌표",
+        "placeholder": "예: 41.9028, 12.4964 또는 41°54'10\"N 12°29'47\"E 또는 33T 292335 4642015",
+        "examplesLabel": "예시:",
+        "detected": "인식된 형식: {format}",
+        "empty": "위 칸에 좌표를 붙여넣거나 입력하세요.",
+        "invalid": "좌표 형식이 올바르지 않습니다. 예시에 제시된 형식 중 하나를 사용하세요.",
+        "range": "범위 초과: 위도는 -90에서 90 사이, 경도는 -180에서 180 사이여야 하며, UTM 동향(easting)은 100,000에서 900,000 사이여야 합니다.",
+        "outsideUtm": "UTM은 남위 80°에서 북위 84° 사이만 지원합니다.",
+        "copy": "복사",
+        "copied": "복사됨",
+        "openMap": "Google Maps에서 보기",
+        "privacy": "브라우저에서 계산됩니다. 데이터는 전송되거나 저장되지 않습니다.",
+        "formats": {
+          "dd": "십진 도 (DD)",
+          "ddm": "도 및 십진 분 (DDM)",
+          "dms": "도분초 (DMS)",
+          "utm": "UTM"
+        }
+      },
+      "howTo": {
+        "title": "좌표 변환 방법",
+        "steps": [
+          "Google Maps, GPS 장치, 지도 또는 문서에서 좌표를 복사하여 붙여넣으세요. 위도를 먼저 입력하거나, N/S/E/W 문자를 사용하여 순서와 관계없이 입력할 수 있습니다.",
+          "변환기가 형식을 감지하여 십진 도, DMS, 도 및 십진 분, UTM 형식으로 좌표를 표시합니다.",
+          "필요한 형식 옆의 '복사'를 누르거나, Google Maps에서 해당 지점을 열어 확인하세요."
+        ]
+      },
+      "formatsGuide": {
+        "title": "좌표 형식 설명",
+        "items": [
+          {
+            "name": "십진 도 (DD)",
+            "example": "41.902800, 12.496400",
+            "text": "위도와 경도를 일반 숫자로 표시합니다. 음수 위도는 남위, 음수 경도는 서경을 의미합니다. Google Maps, GPS 앱 및 대부분의 소프트웨어에서 사용됩니다."
+          },
+          {
+            "name": "도분초 (DMS)",
+            "example": "41°54'10.08\"N 12°29'47.04\"E",
+            "text": "1도는 60분, 1분은 60초입니다. 종이 지도, 토지 기록 및 항공 분야에서 흔히 사용됩니다."
+          },
+          {
+            "name": "도 및 십진 분 (DDM)",
+            "example": "41°54.1680'N 12°29.7840'E",
+            "text": "도 단위와 십진법으로 된 분 단위입니다. 해양 GPS 장치 및 지오캐싱에서 많이 사용됩니다."
+          },
+          {
+            "name": "UTM",
+            "example": "33T 292335 4642015",
+            "text": "범용 횡단 메르카토르(UTM) 좌표계는 세계를 6° 폭의 60개 구역으로 나누고 위도 대역 문자를 함께 사용합니다. 동향(easting)과 북향(northing)은 미터 단위로 표시되어 거리를 계산하기 쉽습니다. 남위 80°에서 북위 84°까지를 다룹니다."
+          }
+        ]
+      },
+      "app": {
+        "title": "현장에서 오프라인으로 사용해야 하나요?",
+        "text": "GEO Calc는 인터넷 연결 없이도 휴대폰에서 이러한 변환을 수행하며, 웹 페이지에서는 불가능한 기능을 제공합니다:",
+        "items": [
+          "DD, DMS, UTM 외에 MGRS 지원",
+          "두 지점 간의 빈센티 거리 및 방위각 계산",
+          "지도에서 경로 및 면적 측정",
+          "웨이포인트 저장 및 GPX 내보내기",
+          "계정 불필요; 웨이포인트는 기기에만 저장"
+        ],
+        "cta": "iPhone 및 Android용 무료 제공."
+      },
+      "faq": {
+        "title": "좌표 변환기 FAQ",
+        "items": [
+          {
+            "question": "DMS를 십진 도로 어떻게 변환하나요?",
+            "answer": "분을 60으로 나누고 초를 3600으로 나눈 다음, 두 값을 도에 더합니다. 예를 들어 41°54'10\"은 41 + 54/60 + 10/3600 = 41.9028°가 됩니다. 남위나 서경인 경우 음수 값을 취하세요. 위 변환기가 이 과정을 자동으로 수행합니다."
+          },
+          {
+            "question": "WGS84란 무엇인가요?",
+            "answer": "WGS84(세계 측지계 1984)는 GPS에서 사용하는 참조 타원체이자 측지계입니다. Google Maps, 휴대폰 및 대부분의 GPS 장치는 WGS84 좌표를 제공하며, 이 변환기 또한 모든 형식에 WGS84를 사용합니다."
+          },
+          {
+            "question": "UTM 좌표는 어떻게 읽나요?",
+            "answer": "예를 들어 33T 292335 4642015라는 UTM 좌표는 구역 번호(33), 위도 대역 문자(T), 동향 거리(292335m), 북향 거리(4642015m)로 구성됩니다. C부터 M까지의 대역은 남반구, N부터 X까지는 북반구를 나타냅니다."
+          },
+          {
+            "question": "이 변환기는 얼마나 정확한가요?",
+            "answer": "형식 변환은 반올림을 제외하면 정확합니다. UTM은 WGS84 타원체 기반의 표준 크뤼거(Krüger) 계열을 사용하며, 구역 내에서 1미터 이내의 정밀도를 가집니다. 결과값은 소수점 6자리(약 10cm) 및 UTM의 경우 미터 단위로 반올림됩니다."
+          },
+          {
+            "question": "내 위치 정보가 어디론가 전송되나요?",
+            "answer": "아니요. 계산은 브라우저 내에서만 이루어지며, 입력하신 내용은 전송되거나 저장되지 않습니다."
+          },
+          {
+            "question": "MGRS 변환도 가능한가요?",
+            "answer": "이 페이지에서는 지원하지 않습니다. GEO Calc 앱을 사용하면 iPhone 및 Android에서 오프라인으로 DD, DMS, UTM은 물론 MGRS 변환도 가능합니다."
+          }
+        ]
+      },
+      "cardTitle": "무료 온라인 좌표 변환기",
+      "cardText": "다운로드 없이 브라우저에서 DD, DMS 및 UTM 좌표를 변환하세요."
     }
   }
 }

@@ -213,7 +213,8 @@
           "title": "搜救和户外团队",
           "description": "当没有小区信号时测量地图上的区域和路径。"
         }
-      ]
+      ],
+      "disclaimer": "本工具不能替代经过认证的测量仪器或法律边界工作。请使用专业的测量方法核实关键测量数据。"
     },
     "manual": {
       "title": "用户手册",
@@ -294,43 +295,47 @@
       "items": [
         {
           "question": "什么是 GEO Calc？",
-          "answer": "GEO Calc 是 iOS 和 Android 的离线 WGS84 坐标计算器。转换 DD、DMS、UTM 和 MGRS；计算 Vincenty 距离和方位；在地图上测量；导出GPX。 Android 封装：com.zuki.apps.geocalc。"
+          "answer": "GEO Calc 是一款适用于 iOS 和 Android 的离线 WGS84 坐标计算器。支持 DD、DMS、UTM 和 MGRS 格式转换；计算 Vincenty 距离和方位角；在地图上进行测量；导出 GPX 文件。Android 包名：com.zuki.apps.geocalc。"
         },
         {
-          "question": "GEO Calc 需要互联网吗？",
-          "answer": "核心转换、距离和地图测量可离线工作。广告和分析可能会在可用时使用网络。"
+          "question": "GEO Calc 是否需要互联网连接？",
+          "answer": "核心坐标转换、距离和地图测量功能均可离线使用。广告和分析功能可能会在网络可用时联网。"
         },
         {
-          "question": "是调查级别的吗？",
-          "answer": "计算使用标准 WGS84 大地测量（Vincenty，椭圆体面积）。使用经过认证的测量设备验证关键测量结果 - GEO Calc 是现场参考工具，而不是法定边界当局。"
+          "question": "它是测量级别的吗？",
+          "answer": "计算基于标准的 WGS84 大地测量学（Vincenty 公式、椭球面积）。关键测量数据请务必使用专业测绘设备核实——GEO Calc 仅作为现场参考工具，不具备法律边界裁定效力。"
         },
         {
-          "question": "我需要一个帐户吗？",
-          "answer": "不会。航点和偏好设置仅存储在您的设备上。"
+          "question": "我需要注册账户吗？",
+          "answer": "不需要。航点和个人偏好设置仅保存在您的设备本地。"
         },
         {
-          "question": "有订阅吗？",
-          "answer": "不会。GEO Calc v1.0 是免费的，带有可选的横幅和插页式广告。发布时没有应用内购买。"
+          "question": "有订阅服务吗？",
+          "answer": "没有。GEO Calc 是免费应用，包含可选的横幅广告和插页广告。发布初期暂无应用内购买项目。"
         },
         {
-          "question": "它使用我的 GPS 位置吗？",
-          "answer": "位置是可选的 - 当您打开地图或 GPS 功能时使用。转换器和距离工具仅根据输入的坐标工作。"
+          "question": "它会使用我的 GPS 定位吗？",
+          "answer": "位置信息是可选的，仅在您使用地图或 GPS 功能时调用。坐标转换和距离工具仅需手动输入坐标即可使用。"
         },
         {
-          "question": "支持哪些坐标格式？",
-          "answer": "十进制度 (DD)、度分秒 (DMS)、UTM 和 WGS84 上的 MGRS。"
+          "question": "支持基于 WGS84 的十进制度 (DD)、度分秒 (DMS)、UTM 和 MGRS 格式。",
+          "answer": "支持 WGS84 坐标系下的十进制度 (DD)、度分秒 (DMS)、UTM 和 MGRS 格式。"
         },
         {
-          "question": "我可以导出到 GIS 吗？",
-          "answer": "是 — 保存航路点并导出 GPX 1.1 至 QGIS、ArcGIS、Google Earth 和 GPS 设备。"
+          "question": "可以导出到 GIS 软件吗？",
+          "answer": "可以。您可以保存航点并导出为 GPX 1.1 格式，以便在 QGIS、ArcGIS、Google Earth 和其他 GPS 设备中使用。"
         },
         {
           "question": "支持哪些语言？",
-          "answer": "12 种语言：英语、希伯来语、阿拉伯语、德语、西班牙语、法语、意大利语、日语、韩语、葡萄牙语、俄语和中文（简体）。"
+          "answer": "支持 12 种语言：英语、希伯来语、阿拉伯语、德语、西班牙语、法语、意大利语、日语、韩语、葡萄牙语、俄语和中文（简体）。"
         },
         {
-          "question": "我如何获得支持？",
-          "answer": "发送电子邮件至 zuki.apps.dev@gmail.com 或访问 https://zukiapps.com/geo-calc/support. 隐私权：https://zukiapps.com/geo-calc/privacy"
+          "question": "如何获取支持？",
+          "answer": "请发送电子邮件至 zuki.apps@gmail.com 或访问 https://zukiapps.com/geo-calc/support。隐私政策：https://zukiapps.com/geo-calc/privacy"
+        },
+        {
+          "question": "我在哪里可以下载 GEO Calc？",
+          "answer": "iOS: https://apps.apple.com/il/app/geo-calc-coordinates/id6787519144 · Android: https://play.google.com/store/apps/details?id=com.zuki.apps.geocalc · 产品页面: https://zukiapps.com/geo-calc"
         }
       ]
     },
@@ -343,7 +348,7 @@
       "description": "GEO Calc : Coordinates 已在 App Store 与 Google Play 上线。",
       "version": "目标版本",
       "status": "可用性",
-      "versionValue": "0.9.0",
+      "versionValue": "1.0.5+9",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
@@ -546,6 +551,110 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       }
+    },
+    "converter": {
+      "metaTitle": "坐标转换器：DD、DMS 和 UTM (WGS84)，免费 | GEO Calc",
+      "metaDescription": "免费在线 WGS84 坐标转换器。粘贴十进制度 (DD)、度分秒 (DMS)、度分 (DDM) 或 UTM 坐标，即可同时获取所有格式。运行于您的浏览器中。",
+      "breadcrumb": "坐标转换器",
+      "title": "坐标转换器：十进制度 (DD)、度分秒 (DMS) 和 UTM",
+      "intro": "粘贴任何常用格式的坐标，即可立即将其转换为其他所有格式。使用 WGS84，这是 GPS 和 Google Maps 所采用的基准面。转换在您的浏览器中完成，因此您输入的内容不会被发送至任何地方。",
+      "openApp": "GEO Calc app",
+      "tool": {
+        "label": "坐标",
+        "placeholder": "例如 41.9028, 12.4964 或 41°54'10\"N 12°29'47\"E 或 33T 292335 4642015",
+        "examplesLabel": "尝试：",
+        "detected": "识别为：{format}",
+        "empty": "请在上方粘贴或输入坐标。",
+        "invalid": "这看起来不像是一个坐标。请使用示例中的格式。",
+        "range": "超出范围：纬度必须介于 -90 到 90 之间，经度介于 -180 到 180 之间，UTM 东距必须介于 100000 到 900000 之间。",
+        "outsideUtm": "UTM 仅覆盖南纬 80° 至北纬 84° 区域。",
+        "copy": "复制",
+        "copied": "已复制",
+        "openMap": "在 Google Maps 中打开",
+        "privacy": "在您的浏览器中完成计算。不会发送或存储任何数据。",
+        "formats": {
+          "dd": "十进制度 (DD)",
+          "ddm": "度分 (DDM)",
+          "dms": "度分秒 (DMS)",
+          "utm": "UTM"
+        }
+      },
+      "howTo": {
+        "title": "如何转换坐标",
+        "steps": [
+          "粘贴来自 Google Maps、GPS 设备、地图或文档的坐标。格式为先纬度后经度，或使用 N/S/E/W 字母（顺序不限）。",
+          "转换器会自动识别格式，并显示该点在十进制度 (DD)、度分秒 (DMS)、度分 (DDM) 以及 UTM 下的坐标。",
+          "点击所需格式旁边的“复制”，或在 Google Maps 中打开该点以核对位置。"
+        ]
+      },
+      "formatsGuide": {
+        "title": "坐标格式说明",
+        "items": [
+          {
+            "name": "十进制度 (DD)",
+            "example": "41.902800, 12.496400",
+            "text": "经纬度以普通数字表示。负纬度表示南纬，负经度表示西经。被 Google Maps、GPS 应用和大多数软件所使用。"
+          },
+          {
+            "name": "度分秒 (DMS)",
+            "example": "41°54'10.08\"N 12°29'47.04\"E",
+            "text": "1 度等于 60 分，1 分等于 60 秒。常见于纸质地图、土地记录和航空领域。"
+          },
+          {
+            "name": "度分 (DDM)",
+            "example": "41°54.1680'N 12°29.7840'E",
+            "text": "由度数和带小数的分钟组成。被许多航海和手持 GPS 设备以及地理寻宝 (geocaching) 所使用。"
+          },
+          {
+            "name": "UTM",
+            "example": "33T 292335 4642015",
+            "text": "通用横轴墨卡托投影 (UTM) 将全球划分为 60 个区域，每个区域宽 6°，并带有一个纬度带字母。东距和北距以米为单位，方便读取距离。它覆盖南纬 80° 至北纬 84°。"
+          }
+        ]
+      },
+      "app": {
+        "title": "需要在户外离线使用？",
+        "text": "GEO Calc 可在手机上离线执行这些转换，并提供网页版无法实现的功能：",
+        "items": [
+          "支持 MGRS 以及 DD、DMS 和 UTM",
+          "计算两点间的 Vincenty 距离和方位角",
+          "测量地图上的路径和面积",
+          "保存航点并导出为 GPX",
+          "无需注册账号；航点仅保留在您的设备上"
+        ],
+        "cta": "可在 iPhone 和 Android 上免费下载。"
+      },
+      "faq": {
+        "title": "坐标转换器常见问题解答",
+        "items": [
+          {
+            "question": "如何将 DMS 转换为十进制度？",
+            "answer": "将分钟除以 60，秒除以 3600，然后将两者与度数相加。例如，41°54'10\" 等于 41 + 54/60 + 10/3600 = 41.9028°。南纬和西经的值需设为负数。上方的转换器可自动为您完成此操作。"
+          },
+          {
+            "question": "什么是 WGS84？",
+            "answer": "WGS84（1984 年世界大地测量系统）是 GPS 使用的参考椭球体和基准面。Google Maps、手机和大多数 GPS 设备均提供基于 WGS84 的坐标，该转换器也将其用于所有格式的转换。"
+          },
+          {
+            "question": "如何读取 UTM 坐标？",
+            "answer": "UTM 坐标（如 33T 292335 4642015）包含区域号 (33)、纬度带字母 (T)、东距（以米为单位，292335）和北距（以米为单位，4642015）。C 到 M 带位于南半球，N 到 X 带位于北半球。"
+          },
+          {
+            "question": "该转换器的准确度如何？",
+            "answer": "除舍入误差外，格式转换结果均准确。UTM 使用 WGS84 椭球体上的标准 Krüger 系列算法，区域内精度远高于一米。输出结果保留 6 位小数（约 10 厘米），UTM 坐标则以整米显示。"
+          },
+          {
+            "question": "我的位置信息会被发送吗？",
+            "answer": "不会。计算过程在您的浏览器内完成，您输入的内容不会被发送或存储。"
+          },
+          {
+            "question": "可以转换 MGRS 吗？",
+            "answer": "此网页暂不支持。但 GEO Calc app 可在 iPhone 和 Android 上离线转换 MGRS、DD、DMS 和 UTM。"
+          }
+        ]
+      },
+      "cardTitle": "免费在线坐标转换器",
+      "cardText": "在浏览器中转换 DD、DMS 和 UTM，无需下载。"
     }
   }
 }

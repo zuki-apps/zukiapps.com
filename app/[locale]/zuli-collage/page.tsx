@@ -23,7 +23,6 @@ import AppIconFrame from '@/components/AppIconFrame';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import { ZULI_COLLAGE_ICON } from '@/lib/appIcons';
 import StarBackground from '@/components/StarBackground';
-import OtherZukiApps from '@/components/OtherZukiApps';
 import { ProductMarketingSections, ProductPageNav, DownloadStoreFab } from '@/lib/lazyProductComponents';
 
 const FEATURE_ICONS = {
@@ -301,8 +300,6 @@ export default function ZuliCollagePage() {
             </div>
           </div>
         </section>
-
-        <OtherZukiApps currentAppId="zuli-collage" />
 
         <footer className="twilight-footer-bar text-white py-8 px-4 mt-12 relative z-10">
           <div className="max-w-4xl mx-auto text-center">

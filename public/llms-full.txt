@@ -471,6 +471,16 @@ Offline WGS84 coordinate tools for field professionals. Live on the [App Store](
 
 Free on the [App Store](https://apps.apple.com/il/app/geo-calc-coordinates/id6787519144) for iPhone and iPad, and on [Google Play](https://play.google.com/store/apps/details?id=com.zuki.apps.geocalc) for Android.
 
+## Is there a free online coordinate converter?
+
+Yes: [zukiapps.com/geo-calc/coordinate-converter](https://zukiapps.com/geo-calc/coordinate-converter), free, in 12 languages. Paste a coordinate in decimal degrees (DD), degrees-minutes-seconds (DMS), degrees and decimal minutes (DDM) or UTM, and it shows all four formats at once, on WGS84. It runs in the browser and sends nothing. It does not convert MGRS; the app does.
+
+**Q: How do I convert DMS to decimal degrees?**  
+A: Degrees + minutes/60 + seconds/3600; negative for south and west. Example: 41°54'10" N = 41 + 54/60 + 10/3600 = 41.9028.
+
+**Q: How do I read a UTM coordinate?**  
+A: `33T 292335 4642015` = zone 33, latitude band T, easting 292335 m, northing 4642015 m. Bands C–M are south of the equator, N–X north. UTM covers 80°S to 84°N.
+
 ## Offline & accuracy
 
 **Q: Does GEO Calc need internet?**  

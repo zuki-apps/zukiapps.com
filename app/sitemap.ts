@@ -124,6 +124,7 @@ const routes: SitemapRouteMeta[] = [
   ...(GEO_CALC_PUBLISHED || GEO_CALC_PILOT
     ? [
         { path: '/geo-calc', priority: 0.9, changefreq: 'weekly' } satisfies SitemapRouteMeta,
+        { path: '/geo-calc/coordinate-converter', priority: 0.8, changefreq: 'monthly' } satisfies SitemapRouteMeta,
         { path: '/geo-calc/support', priority: 0.7, changefreq: 'monthly' } satisfies SitemapRouteMeta,
         { path: '/geo-calc/privacy', priority: 0.5, changefreq: 'monthly' } satisfies SitemapRouteMeta,
         { path: '/geo-calc/terms', priority: 0.5, changefreq: 'monthly' } satisfies SitemapRouteMeta,

@@ -75,3 +75,40 @@ export function getPublishedHomeAppIds(): HomeAppId[] {
     return published === undefined ? true : published;
   });
 }
+
+/** Apps shown in "Other Zuki Apps" on each product page, closest topic first (growth plan 3.7). */
+const RELATED_APPS: Record<HomeAppId, readonly HomeAppId[]> = {
+  zulist: ['toldya', 'contacts-toolbox', 'questivo', 'tally-nudge'],
+  'hush-gallery': ['whistle-camera', 'photo-stamp', 'zuli-collage', 'contacts-toolbox'],
+  'whistle-camera': ['hush-gallery', 'photo-stamp', 'zuli-collage', 'coloring-my-photo'],
+  'geo-calc': ['track-ledger', 'ztl-guard', 'photo-stamp', 'bit-scope'],
+  'power-interval-timer': ['tempo-lab-pro', 'timesince', 'tally-nudge', 'noise-meter-shusher'],
+  'bit-scope': ['geo-calc', 'contacts-toolbox', 'noise-meter-shusher', 'track-ledger'],
+  'track-ledger': ['geo-calc', 'ztl-guard', 'power-interval-timer', 'photo-stamp'],
+  'noise-meter-shusher': ['tempo-lab-pro', 'power-interval-timer', 'bit-scope', 'tally-nudge'],
+  'paratrooper-blitz': ['blockiva', 'sudoku-puzzle', 'trickyrooms', 'football-trivia'],
+  'sudoku-puzzle': ['blockiva', 'trickyrooms', 'fun-facts-trivia', 'paratrooper-blitz'],
+  'tempo-lab-pro': ['noise-meter-shusher', 'power-interval-timer', 'tally-nudge', 'timesince'],
+  'football-trivia': ['fun-facts-trivia', 'questivo', 'sudoku-puzzle', 'toldya'],
+  'fun-facts-trivia': ['football-trivia', 'questivo', 'trickyrooms', 'sudoku-puzzle'],
+  'zuli-collage': ['coloring-my-photo', 'photo-stamp', 'drawingpilot', 'hush-gallery'],
+  timesince: ['tally-nudge', 'eventtick', 'power-interval-timer', 'toldya'],
+  toldya: ['questivo', 'zulist', 'timesince', 'fun-facts-trivia'],
+  eventtick: ['timesince', 'tally-nudge', 'zulist', 'toldya'],
+  'tally-nudge': ['timesince', 'eventtick', 'power-interval-timer', 'zulist'],
+  blockiva: ['sudoku-puzzle', 'trickyrooms', 'paratrooper-blitz', 'fun-facts-trivia'],
+  'photo-stamp': ['zuli-collage', 'whistle-camera', 'geo-calc', 'hush-gallery'],
+  'contacts-toolbox': ['zulist', 'hush-gallery', 'bit-scope', 'toldya'],
+  'coloring-my-photo': ['drawingpilot', 'zuli-collage', 'photo-stamp', 'whistle-camera'],
+  'ztl-guard': ['geo-calc', 'track-ledger', 'photo-stamp', 'eventtick'],
+  questivo: ['toldya', 'fun-facts-trivia', 'football-trivia', 'zulist'],
+  drawingpilot: ['coloring-my-photo', 'zuli-collage', 'photo-stamp', 'whistle-camera'],
+  trickyrooms: ['sudoku-puzzle', 'blockiva', 'fun-facts-trivia', 'paratrooper-blitz'],
+};
+
+/** Related published apps for a product page; unpublished picks are skipped and the rest filled in home order. */
+export function getRelatedAppIds(currentAppId: string, limit = 4): HomeAppId[] {
+  const published = getPublishedHomeAppIds().filter((id) => id !== currentAppId);
+  const related = (RELATED_APPS[currentAppId as HomeAppId] ?? []).filter((id) => published.includes(id));
+  return [...related, ...published.filter((id) => !related.includes(id))].slice(0, limit);
+}

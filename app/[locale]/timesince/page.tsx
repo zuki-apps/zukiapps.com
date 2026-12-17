@@ -10,7 +10,6 @@ import Logo from '@/components/Logo';
 import AppIconFrame from '@/components/AppIconFrame';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import StarBackground from '@/components/StarBackground';
-import OtherZukiApps from '@/components/OtherZukiApps';
 import { ProductMarketingSections, ProductPageNav, DownloadStoreFab } from '@/lib/lazyProductComponents';
 import { TIMESINCE_ICON } from '@/lib/appIcons';
 
@@ -135,8 +134,6 @@ export default function TimeSincePage() {
         </section>
 
         <NewYearResolutionsLink locale={locale} />
-
-        <OtherZukiApps currentAppId="timesince" />
 
         <footer className="twilight-footer-bar text-white py-8 px-4 mt-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">

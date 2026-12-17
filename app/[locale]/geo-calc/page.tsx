@@ -3,13 +3,12 @@ import { localePrefix, localePath } from '@/lib/localePath';
 
 import Link from 'next/link';
 import { useTranslations, useLocale } from 'next-intl';
-import { ArrowLeft, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, MapPin } from 'lucide-react';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Logo from '@/components/Logo';
 import AppIconFrame from '@/components/AppIconFrame';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import StarBackground from '@/components/StarBackground';
-import OtherZukiApps from '@/components/OtherZukiApps';
 import { ProductMarketingSections, ProductPageNav, DownloadStoreFab } from '@/lib/lazyProductComponents';
 import { GEO_CALC_ICON } from '@/lib/appIcons';
 
@@ -65,6 +64,17 @@ export default function GeoCalcPage() {
             <p className="text-xl text-amber-300/90 mb-2">{t('hero.subtitle')}</p>
             <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">{t('hero.description')}</p>
             <p className="text-sm text-gray-500 mb-8 max-w-2xl mx-auto">{t('hero.socialProof')}</p>
+
+            <Link
+              href={`${localePrefix(locale)}/geo-calc/coordinate-converter`}
+              className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-amber-500/40 bg-amber-950/40 px-5 py-4 text-start hover:bg-amber-900/40 transition-colors"
+            >
+              <MapPin className="w-6 h-6 shrink-0 text-amber-300" aria-hidden />
+              <span>
+                <span className="block font-semibold text-amber-200">{t('converter.cardTitle')}</span>
+                <span className="block text-sm text-gray-400">{t('converter.cardText')}</span>
+              </span>
+            </Link>
 
             <ProductPageNav namespace="geoCalc" accent="amber" />
 
@@ -132,8 +142,6 @@ export default function GeoCalcPage() {
             />
           </div>
         </section>
-
-        <OtherZukiApps currentAppId="geo-calc" />
 
         <footer className="twilight-footer-bar text-white py-8 px-4 mt-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">

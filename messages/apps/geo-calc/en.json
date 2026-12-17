@@ -1,6 +1,110 @@
 {
   "geoCalc": {
     "back": "Back to Home",
+    "converter": {
+      "metaTitle": "Coordinate Converter: DD, DMS and UTM (WGS84), Free | GEO Calc",
+      "metaDescription": "Free online WGS84 coordinate converter. Paste decimal degrees, DMS, degrees and decimal minutes or UTM, and get every format at once. Runs in your browser.",
+      "breadcrumb": "Coordinate converter",
+      "title": "Coordinate converter: decimal degrees, DMS and UTM",
+      "intro": "Paste a coordinate in any common format and get it in all the others at once. WGS84, the datum used by GPS and Google Maps. It runs in your browser, so nothing you type is sent anywhere.",
+      "openApp": "GEO Calc app",
+      "tool": {
+        "label": "Coordinate",
+        "placeholder": "e.g. 41.9028, 12.4964 or 41°54'10\"N 12°29'47\"E or 33T 292335 4642015",
+        "examplesLabel": "Try:",
+        "detected": "Read as: {format}",
+        "empty": "Paste or type a coordinate above.",
+        "invalid": "That doesn't look like a coordinate. Use one of the formats in the examples.",
+        "range": "Out of range: latitude must be between -90 and 90, longitude between -180 and 180, and UTM eastings between 100000 and 900000.",
+        "outsideUtm": "UTM covers 80°S to 84°N only.",
+        "copy": "Copy",
+        "copied": "Copied",
+        "openMap": "Open in Google Maps",
+        "privacy": "Calculated in your browser. Nothing is sent or stored.",
+        "formats": {
+          "dd": "Decimal degrees (DD)",
+          "ddm": "Degrees and decimal minutes (DDM)",
+          "dms": "Degrees, minutes, seconds (DMS)",
+          "utm": "UTM"
+        }
+      },
+      "howTo": {
+        "title": "How to convert coordinates",
+        "steps": [
+          "Paste a coordinate from Google Maps, a GPS device, a map or a document. Latitude first, then longitude, or use N/S/E/W letters in any order.",
+          "The converter detects the format and shows the point in decimal degrees, DMS, degrees and decimal minutes, and UTM.",
+          "Tap Copy next to the format you need, or open the point in Google Maps to check it."
+        ]
+      },
+      "formatsGuide": {
+        "title": "Coordinate formats explained",
+        "items": [
+          {
+            "name": "Decimal degrees (DD)",
+            "example": "41.902800, 12.496400",
+            "text": "Latitude and longitude as plain numbers. Negative latitude is south, negative longitude is west. Used by Google Maps, GPS apps and most software."
+          },
+          {
+            "name": "Degrees, minutes, seconds (DMS)",
+            "example": "41°54'10.08\"N 12°29'47.04\"E",
+            "text": "One degree is 60 minutes and one minute is 60 seconds. Common on paper maps, in land records and in aviation."
+          },
+          {
+            "name": "Degrees and decimal minutes (DDM)",
+            "example": "41°54.1680'N 12°29.7840'E",
+            "text": "Whole degrees plus decimal minutes. Used by many marine and handheld GPS units and by geocaching."
+          },
+          {
+            "name": "UTM",
+            "example": "33T 292335 4642015",
+            "text": "Universal Transverse Mercator divides the world into 60 zones, each 6° wide, with a latitude band letter. Easting and northing are in metres, which makes distances easy to read. It covers 80°S to 84°N."
+          }
+        ]
+      },
+      "app": {
+        "title": "Need it offline, in the field?",
+        "text": "GEO Calc does these conversions on your phone without a connection, and adds what a web page can't:",
+        "items": [
+          "MGRS as well as DD, DMS and UTM",
+          "Vincenty distance and bearing between two points",
+          "Measure paths and areas on a map",
+          "Save waypoints and export GPX",
+          "No account; waypoints stay on your device"
+        ],
+        "cta": "Free on iPhone and Android."
+      },
+      "faq": {
+        "title": "Coordinate converter FAQ",
+        "items": [
+          {
+            "question": "How do I convert DMS to decimal degrees?",
+            "answer": "Divide the minutes by 60 and the seconds by 3600, then add both to the degrees. For example, 41°54'10\" is 41 + 54/60 + 10/3600 = 41.9028°. Make the value negative for south latitudes and west longitudes. The converter above does this for you."
+          },
+          {
+            "question": "What is WGS84?",
+            "answer": "WGS84 (World Geodetic System 1984) is the reference ellipsoid and datum used by GPS. Google Maps, phones and most GPS devices give coordinates in WGS84, and this converter uses it for every format."
+          },
+          {
+            "question": "How do I read a UTM coordinate?",
+            "answer": "A UTM coordinate such as 33T 292335 4642015 has a zone number (33), a latitude band letter (T), an easting in metres (292335) and a northing in metres (4642015). Bands C to M are in the southern hemisphere, N to X in the northern."
+          },
+          {
+            "question": "How accurate is this converter?",
+            "answer": "Format conversions are exact apart from rounding. UTM uses the standard Krüger series on the WGS84 ellipsoid, which is accurate to well under a metre inside a zone. Output is rounded to 6 decimal places (about 10 cm) and to whole metres in UTM."
+          },
+          {
+            "question": "Is my location sent anywhere?",
+            "answer": "No. The calculation runs in your browser, and nothing you type is sent or stored."
+          },
+          {
+            "question": "Can I convert MGRS?",
+            "answer": "Not on this page. The GEO Calc app converts MGRS as well as DD, DMS and UTM, offline, on iPhone and Android."
+          }
+        ]
+      },
+      "cardTitle": "Free online coordinate converter",
+      "cardText": "Convert DD, DMS and UTM in your browser, no download needed."
+    },
     "hero": {
       "badge": "Live on App Store & Google Play",
       "title": "GEO Calc — Offline Coordinate Converter",
@@ -311,7 +415,7 @@
         },
         {
           "question": "Is there a subscription?",
-          "answer": "No. GEO Calc v0.9.0 is free with optional banner and interstitial ads. No in-app purchases at launch."
+          "answer": "No. GEO Calc is free with optional banner and interstitial ads. No in-app purchases at launch."
         },
         {
           "question": "Does it use my GPS location?",
@@ -519,7 +623,7 @@
       },
       "section4": {
         "title": "4. Free service and ads",
-        "content": "GEO Calc v0.9.0 is free with optional banner and interstitial ads. There is no subscription at launch.",
+        "content": "GEO Calc is free with optional banner and interstitial ads. There is no subscription at launch.",
         "content2": "Features and ad placement may change with notice where required by law."
       },
       "section5": {

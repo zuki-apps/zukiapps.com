@@ -31,7 +31,7 @@ Written 2026-12-17. We walk through it top to bottom and tick items off as they 
 - [ ] **0.1 Sign in to Gemini** [You, S]: run `gemini` in a terminal → Login with Google. Unlocks cheap bulk translation for every later phase.
 - [ ] **0.2 Authorize connectors** [You, S]: in claude.ai connector settings, authorize **Perplexity** (AI-answer checks and competitor research) and **Firecrawl** (reading competitor pages and store listings at scale).
 - [ ] **0.3 Bing Webmaster Tools** [You, S]: sign in at bing.com/webmasters → "Import from Google Search Console". Bing feeds ChatGPT search and Copilot, and ChatGPT is already our #2 source. IndexNow is already live.
-- [ ] **0.4 Weekly growth report** [C, M]: `scripts/growth-report.mjs` pulls Search Console, GA4, store ratings (iTunes lookup) and AI referrals into one table. Run it every Monday to tell what works.
+- [x] **0.4 Weekly growth report** (built 2026-12-17: `npm run report:growth`, `-- --save` keeps a copy in `documents/growth-reports/`) [C, M]: `scripts/growth-report.mjs` pulls Search Console, GA4, store ratings (iTunes lookup) and AI referrals into one table. Run it every Monday to tell what works.
 - [ ] **0.5 AI visibility tracker** [C + AI, M]: 40 real questions people ask, such as "best app to hide photos iPhone", "ZTL fine app Italy", "free BPM tap tempo app" and "noise meter app for classroom". Ask ChatGPT, Perplexity, Gemini and Claude once a month and record whether a Zuki app is named. Start with a sheet in `documents/`.
 
 - [ ] **0.6 Data health check** [C + You, M]: make sure the numbers we steer by are right.
@@ -58,10 +58,10 @@ Written 2026-12-17. We walk through it top to bottom and tick items off as they 
     - Settings: min TLS is 1.0; the cache hit rate (18%) is not meaningful for a Pages site.
   - **For you:**
     - Remove zukiapps.com from the old Firebase Hosting project's custom domains.
-    - Turn on Cloudflare Web Analytics, which is cookieless: it counts real visitors (GA only counts people who accept cookies) and reports Core Web Vitals.
+    - ~~Turn on Cloudflare Web Analytics~~ (done 2026-12-17; the CSP fix shipped the same day).
     - Optional: set minimum TLS to 1.2.
     - Resubmit the sitemap in Search Console.
-    - Request indexing for the 8 pages above.
+    - ~~Request indexing for the 8 pages above~~ (done by you, 2026-12-17).
     - Mark `store_click` as a key event in GA4 Admin → Events.
   - **Search Console** [C]: which pages are indexed and why others are not; sitemap status; Core Web Vitals; FAQ and breadcrumb markup errors; manual actions.
   - **GA4** [C]: `store_click` set as a key event; no double page views (stray `/en/` paths); bot traffic; AI referrals (ChatGPT, Perplexity, Gemini, Copilot) as their own channel group.
@@ -94,7 +94,7 @@ Written 2026-12-17. We walk through it top to bottom and tick items off as they 
 
 A free web tool ranks for searches with high volume ("coordinate converter", "tap tempo", "decibel chart") and earns links on its own. Each tool page then says: *want this on your phone, offline, with history? Get the app.* Everything runs in the browser and fits the static export.
 
-- [ ] **2.1 Coordinate converter** (GEO Calc) [C, M]: decimal ↔ DMS ↔ UTM, with a map pin, in it/es/pt/en first, since that's where the impressions are. Target queries: *calcolo coordinate wgs84*, *conversor de coordenadas*, *calculadora de coordenadas*.
+- [x] **2.1 Coordinate converter** (GEO Calc; built 2026-12-17 at /geo-calc/coordinate-converter, DD/DMS/DDM/UTM, 12 languages; map pin and MGRS left to the app) [C, M]: decimal ↔ DMS ↔ UTM, with a map pin, in it/es/pt/en first, since that's where the impressions are. Target queries: *calcolo coordinate wgs84*, *conversor de coordenadas*, *calculadora de coordenadas*.
 - [ ] **2.2 Tap tempo / BPM finder + metronome** (TempoLab Pro) [C, M]
 - [ ] **2.3 Bits and bytes converter** (Bit Scope) [C, S]
 - [ ] **2.4 Interval timer: Tabata, HIIT, EMOM presets** (Power Interval Timer) [C, M]
@@ -120,7 +120,7 @@ Same model as the Hush Gallery guides. Each guide answers one question people se
   - ZuList: shared shopping lists for families
 - [ ] **3.5 Honest comparison pages** [C, M]: "Hush Gallery vs. the iPhone Hidden album" and "free alternatives to X". Facts only, no attacks on competitors.
 - [ ] **3.6 Season hooks, now** [C, S] (page /new-year-resolutions built 2026-12-17, English; to do: social posts, translations): January resolutions → Time Since (quit habits), TallyNudge (habit counting), Power Interval Timer (workouts). A New Year landing section and social posts before Jan 1.
-- [ ] **3.7 Internal links** [C, S]: "Related apps" on every product page; guides link to tools and tools to guides.
+- [ ] **3.7 Internal links** (2026-12-17: "More from Zuki Apps" now shows 4 apps on a related topic on all 26 product pages, `RELATED_APPS` in `lib/homeApps.ts`; duplicate section removed from GEO Calc, Time Since and Zuli Collage. Still to do: guides ↔ tools links) [C, S]: "Related apps" on every product page; guides link to tools and tools to guides.
 
 ## Phase 4: AI engines (ChatGPT, Perplexity, Gemini, Claude, AI Overviews)
 
