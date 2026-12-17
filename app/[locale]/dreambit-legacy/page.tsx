@@ -23,6 +23,7 @@ import PressMentions from '@/components/PressMentions';
 import UpdateStarAward from '@/components/UpdateStarAward';
 import { FaqStructuredData } from '@/components/FaqHowToStructuredData';
 import { HUSH_GALLERY_PRESS } from '@/lib/hushGalleryPress';
+import { DREAMBIT_PRESS, DREAMBIT_PRESS_APPS } from '@/lib/dreambitPress';
 import {
   UPDATESTAR_WHISTLE_CAMERA_LEGACY,
   WHISTLE_CAMERA_PRESS,
@@ -31,9 +32,39 @@ import {
 const ARCHIVE_PRESS = [
   WHISTLE_CAMERA_PRESS[0],
   { name: 'Android Authority — Whistle Camera', href: WHISTLE_CAMERA_PRESS[1].href },
-  WHISTLE_CAMERA_PRESS[2],
+  WHISTLE_CAMERA_PRESS.find((item) => item.name === 'Geektime')!,
   { name: 'Android Authority — Hush Gallery', href: HUSH_GALLERY_PRESS[0].href },
 ] as const;
+
+/** "2014-03-16" → "Mar 16, 2014"; "2014-01" → "Jan 2014"; "2014" stays. */
+function pressDate(date: string, locale: string): string {
+  const [y, m, d] = date.split('-').map(Number);
+  if (!m) return String(y);
+  const opts: Intl.DateTimeFormatOptions = d
+    ? { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }
+    : { year: 'numeric', month: 'short', timeZone: 'UTC' };
+  return new Intl.DateTimeFormat(locale, opts).format(new Date(Date.UTC(y, m - 1, d || 1)));
+}
+
+const PRESS_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'DreamBit Apps press coverage (2014)',
+  itemListElement: DREAMBIT_PRESS.map((item, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    item: {
+      '@type': 'Article',
+      headline: item.title,
+      url: item.url,
+      datePublished: item.date,
+      inLanguage: item.lang,
+      publisher: { '@type': 'Organization', name: item.outlet },
+      ...(item.author ? { author: { '@type': 'Person', name: item.author } } : {}),
+      about: { '@type': 'Organization', name: 'DreamBit Apps' },
+    },
+  })),
+};
 
 const APP_KEYS = [
   'hushGallery',
@@ -92,6 +123,11 @@ export default function DreambitLegacyPage() {
       {faqItems.length > 0 ? (
         <FaqStructuredData id="dreambit-legacy-faq-ld" items={faqItems} />
       ) : null}
+      <script
+        id="dreambit-legacy-press-ld"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(PRESS_LD) }}
+      />
       <div className="min-h-screen relative overflow-hidden">
         <div className="fixed inset-0 z-0" aria-hidden="true">
           <div className="absolute inset-0 twilight-sky-overlay" />
@@ -185,6 +221,42 @@ export default function DreambitLegacyPage() {
                 {t('currentApps.cta')}
               </Link>
             </p>
+          </section>
+
+          <section className="mb-12 max-w-3xl mx-auto text-start" aria-labelledby="dreambit-legacy-press">
+            <h2 id="dreambit-legacy-press" className="text-2xl font-extrabold text-white mb-3 text-center">
+              {t('press.title')}
+            </h2>
+            <p className="text-slate-400 text-sm leading-relaxed mb-6 text-center">{t('press.intro')}</p>
+            {DREAMBIT_PRESS_APPS.map((app) => (
+              <div key={app} className="mb-6">
+                <h3 className="text-lg font-bold text-amber-200 mb-2">{t(`press.apps.${app}`)}</h3>
+                <ul className="space-y-2">
+                  {DREAMBIT_PRESS.filter((item) => item.app === app).map((item) => (
+                    <li key={item.url} className="rounded-xl border border-indigo-400/20 bg-indigo-950/40 px-4 py-3">
+                      <a
+                        href={item.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        lang={item.lang}
+                        dir="auto"
+                        className="font-semibold text-violet-200 hover:text-white underline underline-offset-2"
+                      >
+                        {item.title}
+                      </a>
+                      <p className="mt-1 text-xs text-slate-400">
+                        {item.outlet}
+                        {item.author ? ` · ${t('press.by')} ${item.author}` : ''}
+                        {' · '}
+                        <time dateTime={item.date}>{pressDate(item.date, locale)}</time>
+                        {' · '}
+                        {item.archived ? t('press.archived') : t('press.live')}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </section>
 
           <p className="text-center text-slate-400 text-sm mb-6">{t('legalLinksIntro')}</p>

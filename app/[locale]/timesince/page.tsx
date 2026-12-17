@@ -1,5 +1,6 @@
 'use client';
 import { localePrefix, localePath } from '@/lib/localePath';
+import NewYearResolutionsLink from '@/components/NewYearResolutionsLink';
 
 import Link from 'next/link';
 import { useTranslations, useLocale } from 'next-intl';
@@ -132,6 +133,8 @@ export default function TimeSincePage() {
             />
           </div>
         </section>
+
+        <NewYearResolutionsLink locale={locale} />
 
         <OtherZukiApps currentAppId="timesince" />
 

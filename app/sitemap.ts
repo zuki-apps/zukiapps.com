@@ -27,6 +27,7 @@ import { HUSH_GALLERY_GUIDES_PATH, HUSH_GALLERY_GUIDE_SLUGS } from '@/lib/hushGa
 const routes: SitemapRouteMeta[] = [
   { path: '', priority: 1.0, changefreq: 'weekly' },
   { path: '/about', priority: 0.7, changefreq: 'monthly' },
+  { path: '/new-year-resolutions', priority: 0.7, changefreq: 'yearly' },
   { path: '/privacy', priority: 0.55, changefreq: 'yearly' },
   { path: '/accessibility', priority: 0.55, changefreq: 'yearly' },
   { path: '/zulist', priority: 0.9, changefreq: 'weekly' },

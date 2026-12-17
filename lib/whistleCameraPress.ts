@@ -11,6 +11,16 @@ export const WHISTLE_CAMERA_PRESS = [
     date: '2014-05-19',
   },
   {
+    name: 'XDA Developers',
+    href: 'https://web.archive.org/web/20140505231545/http://www.xda-developers.com/android/snap-your-selfies-with-nothing-more-than-a-whistle/',
+    date: '2014-04-06',
+  },
+  {
+    name: 'AddictiveTips',
+    href: 'https://web.archive.org/web/20210301160850/https://www.addictivetips.com/android/whistle-camera-listens-for-an-audio-cue-snaps-a-picture/',
+    date: '2014-04-11',
+  },
+  {
     name: 'Geektime',
     href: 'https://www.geektime.co.il/whistle-camera-for-android-lets-you-take-selfies-with-a-whistle/',
   },

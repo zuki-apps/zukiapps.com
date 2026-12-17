@@ -1,5 +1,6 @@
 'use client';
 import { localePrefix, localePath } from '@/lib/localePath';
+import NewYearResolutionsLink from '@/components/NewYearResolutionsLink';
 
 import Link from 'next/link';
 import { useTranslations, useLocale } from 'next-intl';
@@ -130,6 +131,8 @@ export default function EventTickPage() {
           />
         </div>
       </section>
+
+      <NewYearResolutionsLink locale={locale} />
 
       <footer className="twilight-footer-bar text-white py-8 px-4 mt-8 relative z-10">
         <div className="max-w-4xl mx-auto text-center">

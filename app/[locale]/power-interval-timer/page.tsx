@@ -1,5 +1,6 @@
 'use client';
 import { localePrefix, localePath } from '@/lib/localePath';
+import NewYearResolutionsLink from '@/components/NewYearResolutionsLink';
 
 import Link from 'next/link';
 import Image from 'next/image';
@@ -281,6 +282,8 @@ export default function PowerIntervalTimerPage() {
             </div>
           </div>
         </section>
+
+        <NewYearResolutionsLink locale={locale} />
 
         {/* Footer */}
         <footer className="twilight-footer-bar text-white py-8 px-4 mt-12 relative z-10">

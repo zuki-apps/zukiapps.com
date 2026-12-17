@@ -85,7 +85,7 @@ Same model as the Hush Gallery guides. Each guide answers one question people se
   - Whistle Camera: hands-free selfies and group photos
   - ZuList: shared shopping lists for families
 - [ ] **3.5 Honest comparison pages** [C, M]: "Hush Gallery vs. the iPhone Hidden album" and "free alternatives to X". Facts only, no attacks on competitors.
-- [ ] **3.6 Season hooks, now** [C, S]: January resolutions → Time Since (quit habits), TallyNudge (habit counting), Power Interval Timer (workouts). A New Year landing section and social posts before Jan 1.
+- [ ] **3.6 Season hooks, now** [C, S] (page /new-year-resolutions built 2026-12-17, English; to do: social posts, translations): January resolutions → Time Since (quit habits), TallyNudge (habit counting), Power Interval Timer (workouts). A New Year landing section and social posts before Jan 1.
 - [ ] **3.7 Internal links** [C, S]: "Related apps" on every product page; guides link to tools and tools to guides.
 
 ## Phase 4: AI engines (ChatGPT, Perplexity, Gemini, Claude, AI Overviews)
