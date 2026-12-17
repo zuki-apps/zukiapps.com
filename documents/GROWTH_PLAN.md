@@ -12,7 +12,7 @@ Written 2026-12-17. We walk through it top to bottom and tick items off as they 
 | Signal | Number | What it tells us |
 |---|---|---|
 | Site sessions | ~290 | Very small audience; every channel below is worth building |
-| Store clicks from the site | 7 | Visitors arrive but don't go on to download |
+| Store clicks from the site | ~71 (GA outbound clicks; corrected 2026-12-17) | About 1 in 4 visits clicks through to a store: the pages convert, the problem is too few visitors |
 | Google clicks | ~140 | Almost all are people typing an app's name: zuslist, toldya, shushometer |
 | Generic searches won | 1 | Korean "축구 퀴즈 게임" (football quiz game): Football Trivia, ko page, 32 clicks |
 | ChatGPT referrals | 45 sessions | More than Google (28). AI engines already recommend us; feed them more |
@@ -33,6 +33,40 @@ Written 2026-12-17. We walk through it top to bottom and tick items off as they 
 - [ ] **0.3 Bing Webmaster Tools** [You, S]: sign in at bing.com/webmasters → "Import from Google Search Console". Bing feeds ChatGPT search and Copilot, and ChatGPT is already our #2 source. IndexNow is already live.
 - [ ] **0.4 Weekly growth report** [C, M]: `scripts/growth-report.mjs` pulls Search Console, GA4, store ratings (iTunes lookup) and AI referrals into one table. Run it every Monday to tell what works.
 - [ ] **0.5 AI visibility tracker** [C + AI, M]: 40 real questions people ask, such as "best app to hide photos iPhone", "ZTL fine app Italy", "free BPM tap tempo app" and "noise meter app for classroom". Ask ChatGPT, Perplexity, Gemini and Claude once a month and record whether a Zuki app is named. Start with a sheet in `documents/`.
+
+- [ ] **0.6 Data health check** [C + You, M]: make sure the numbers we steer by are right.
+  - **Done 2026-12-17 (Search Console + GA4):**
+    - Sitemap has 0 errors, but Google last read it on Dec 13 (989 URLs; it now has 1,518).
+    - 6 pages are unknown to Google: /eventtick, /contacts-toolbox, /questivo, /hush-gallery/guides, /new-year-resolutions, /it/ztl-guard.
+    - 2 still show an old noindex: /coloring-my-photo, /trickyrooms. Both are indexable today.
+    - All indexed pages pass the rich-results check.
+    - GA4 key events are `ads_conversion_Sign_up_1` and `purchase`; `store_click` is not one.
+    - `store_click` exists only since Dec 11; it matches GA's own outbound clicks since then.
+    - The stray `/en/` paths stopped in early December.
+    - About 60 sessions (~20%) come from Meta data centers (Prineville, Luleå, Forest City, Fort Worth, Dublin): Facebook's link-preview crawler, 0% engaged.
+    - GA4 already groups ChatGPT under "AI Assistant".
+  - **Done 2026-12-17 (Cloudflare, read-only token `CF_TOKEN` in .env.local):**
+    - All bot blocking is off (AI bots, Bot Fight Mode, managed robots.txt), so AI crawlers are allowed.
+    - Crawler requests in 24 h:
+      - Search: Googlebot 216, Bingbot 62
+      - OpenAI: OAI-SearchBot 175, GPTBot 37, ChatGPT-User 20
+      - Others: ClaudeBot 129, Amazonbot 51, Applebot 27
+    - 30-day totals:
+      - Traffic: 332k requests, 99k "page views", ~2,150 uniques a day. Mostly bots: Play Store and Firebase checkers, Facebook previews, headless browsers, scanners.
+      - Errors: 21% of requests are 404s. These are vulnerability scanners (.env, .git), the RSC `.txt` files removed on purpose for legal pages, and Firebase Hosting.
+      - Firebase Hosting still tries to renew a certificate for zukiapps.com (~400 `/.well-known/acme-challenge` hits a day). No real broken page found.
+    - Settings: min TLS is 1.0; the cache hit rate (18%) is not meaningful for a Pages site.
+  - **For you:**
+    - Remove zukiapps.com from the old Firebase Hosting project's custom domains.
+    - Turn on Cloudflare Web Analytics, which is cookieless: it counts real visitors (GA only counts people who accept cookies) and reports Core Web Vitals.
+    - Optional: set minimum TLS to 1.2.
+    - Resubmit the sitemap in Search Console.
+    - Request indexing for the 8 pages above.
+    - Mark `store_click` as a key event in GA4 Admin → Events.
+  - **Search Console** [C]: which pages are indexed and why others are not; sitemap status; Core Web Vitals; FAQ and breadcrumb markup errors; manual actions.
+  - **GA4** [C]: `store_click` set as a key event; no double page views (stray `/en/` paths); bot traffic; AI referrals (ChatGPT, Perplexity, Gemini, Copilot) as their own channel group.
+  - **Cloudflare** [C, needs `wrangler login`]: share of bot traffic; 404 and 5xx by URL; AI crawlers (GPTBot, ClaudeBot, PerplexityBot) allowed; cache hit rate.
+  - **App Store Connect / Play Console** [You, C says where to look]: store visits and installs from zukiapps.com, by campaign (`pt=128208738`, `utm_source=zukiapps`).
 
 ## Phase 1: Quick wins (this week)
 
