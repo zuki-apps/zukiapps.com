@@ -352,6 +352,139 @@
           "description": "两个制片人，两个号码。敲击凹槽——挥杆位于网格上。在您同意感觉后使用节拍器。 ---"
         }
       ]
+    },
+    "tapTempo": {
+      "metaTitle": "点击测速：BPM 计数器，免费在线 | TempoLab Pro",
+      "metaDescription": "免费在线 Tap Tempo BPM 计数器。点击任意歌曲以获取其速度，并查看速度标记和毫秒级的延迟时间。直接在浏览器中运行。",
+      "breadcrumb": "Tap tempo",
+      "title": "Tap tempo：BPM 计数器",
+      "intro": "寻找任意歌曲的速度：跟着节拍点击按钮即可读取 BPM。你还可以获取速度标记、半拍与双倍拍，以及每个音符时值的毫秒级延迟时间。它在你的浏览器中运行，不会发送任何数据。",
+      "openApp": "TempoLab Pro app",
+      "tool": {
+        "tap": "点击",
+        "tapHint": "跟随节拍点击按钮，或按下 T 键或空格键。",
+        "keepTapping": "继续点击…",
+        "taps": "{count} 次点击",
+        "paused": "已暂停。再次点击开始新的计数。",
+        "bpm": "BPM",
+        "exact": "正好 {bpm} BPM",
+        "halfDouble": "半拍 {half} · 双倍拍 {double}",
+        "reset": "重置",
+        "markings": {
+          "larghissimo": "Larghissimo：极慢",
+          "grave": "Grave：很慢",
+          "largo": "Largo：宽广且慢",
+          "adagio": "Adagio：慢",
+          "andante": "Andante：行板",
+          "moderato": "Moderato：中速",
+          "allegro": "Allegro：快",
+          "vivace": "Vivace：活泼且快",
+          "presto": "Presto：很快",
+          "prestissimo": "Prestissimo：极快"
+        },
+        "delaysTitle": "延迟时间",
+        "bpmInput": "BPM",
+        "delaysHint": "点击一个速度或输入 BPM 以查看每个音符时值的延迟时间。",
+        "bpmRange": "请输入 20 到 400 之间的 BPM。",
+        "ms": "ms",
+        "delays": {
+          "whole": "全音符",
+          "half": "二分音符",
+          "quarter": "四分音符 (1 拍)",
+          "dottedEighth": "附点八分音符",
+          "eighth": "八分音符",
+          "eighthTriplet": "八分音符三连音",
+          "sixteenth": "十六分音符"
+        },
+        "privacy": "在浏览器中计算。不会发送或存储任何内容。"
+      },
+      "howTo": {
+        "title": "如何查找歌曲的 BPM",
+        "steps": [
+          "播放歌曲并聆听节拍：底鼓，或者你会拍手、跺脚的节奏。",
+          "在每个节拍处点击按钮，或按下 T 键或空格键。点击 8 到 16 次后，BPM 就会稳定下来。",
+          "读取 BPM。如果数值是你预期的两倍或一半，请使用半拍或双倍拍数值。",
+          "要重新开始，请停止 2 秒钟然后再次点击，或点击“重置”。"
+        ]
+      },
+      "guide": {
+        "title": "不同风格的典型速度",
+        "items": [
+          {
+            "name": "抒情歌与慢歌",
+            "example": "60–80 BPM",
+            "text": "慢板流行乐、灵歌以及许多情歌。在 60 BPM 时，正好是一秒一拍。"
+          },
+          {
+            "name": "Hip-hop",
+            "example": "85–100 BPM",
+            "text": "轻松的律动。由于踩镲演奏的是八分音符或十六分音符，许多音轨听起来会快一倍。"
+          },
+          {
+            "name": "流行与摇滚",
+            "example": "100–130 BPM",
+            "text": "绝大多数电台流行乐和摇滚乐都在这个区间。120 BPM 是录音软件中常见的默认速度。"
+          },
+          {
+            "name": "House 与 Techno",
+            "example": "120–135 BPM",
+            "text": "带有稳定四四拍底鼓的俱乐部音乐，这使得点击节奏变得非常容易。"
+          },
+          {
+            "name": "Drum and bass",
+            "example": "160–180 BPM",
+            "text": "快速的碎拍。如果你只点击重拍，你可能会得到一半的数值：比如 85 而不是 170。"
+          },
+          {
+            "name": "跑步步频",
+            "example": "150–180 steps/min",
+            "text": "跑步者通常会根据每分钟的步数（或其一半）来匹配歌曲。"
+          }
+        ]
+      },
+      "app": {
+        "title": "使用 TempoLab Pro 以任意速度练习",
+        "text": "找到 BPM 了？TempoLab Pro 助你跟着原曲练习：",
+        "items": [
+          "点击测速与 BPM 检测",
+          "变速不变调",
+          "片段循环与添加标记",
+          "节拍器",
+          "导出为 MP3、WAV 或 M4A"
+        ],
+        "cta": "可在 iPhone 和 Android 上免费下载。"
+      },
+      "faq": {
+        "title": "点击测速常见问题",
+        "items": [
+          {
+            "question": "如何查找一首歌的 BPM？",
+            "answer": "播放歌曲，并在每个节拍时点击上方按钮。BPM 会从第二次点击开始显示，并在 8 到 16 次点击后稳定下来。BPM 意为每分钟节拍数。"
+          },
+          {
+            "question": "我需要点击多少次？",
+            "answer": "点击两次即可获得初步读数，但 8 到 16 次点击能提供稳定的结果。系统仅计算最近的 16 次点击，因此如果歌曲速度发生变化，读数也会随之调整。停止 2 秒钟即可开始新的计数。"
+          },
+          {
+            "question": "为什么我的 BPM 是预期的一半或两倍？",
+            "answer": "你可能点的是每隔一个拍子，或者是八分音符。这两种情况都很常见，尤其是在嘻哈和鼓打贝斯音乐中。BPM 下方的半速和倍速数值显示了其他读数。"
+          },
+          {
+            "question": "如何根据 BPM 计算延迟时间？",
+            "answer": "用 60,000 除以 BPM 即可得出单拍（四分音符）的毫秒数：在 120 BPM 下，一拍为 500 毫秒。八分音符是其一半（250 毫秒），附点八分音符是四分之三（375 毫秒）。上方的延迟表格已为你完成此计算。"
+          },
+          {
+            "question": "像 Andante 和 Allegro 这样的速度标记是什么意思？",
+            "answer": "它们是乐谱中使用的意大利语术语：Andante 表示行板（步行速度），Allegro 表示快板。不同的资料来源给出的 BPM 范围略有不同，因此速度标记仅供参考。"
+          },
+          {
+            "question": "我点击的任何内容会被发送到别处吗？",
+            "answer": "不会。计数在你的浏览器中运行，没有任何内容被发送或存储。"
+          }
+        ]
+      },
+      "cardTitle": "免费的点击测速 BPM 计数器",
+      "cardText": "在浏览器中跟随任意歌曲点击即可获取其 BPM。"
     }
   }
 }

@@ -352,6 +352,139 @@
           "description": "Due produttori, due numeri. Tocca il groove e fai dondolare le bugie sulla griglia. Usa il metronomo dopo aver concordato la sensazione. ---"
         }
       ]
+    },
+    "tapTempo": {
+      "metaTitle": "Tap Tempo: Contatore BPM, Gratuito Online | TempoLab Pro",
+      "metaDescription": "Contatore BPM tap tempo online gratuito. Tieni il tempo di qualsiasi canzone per trovare i BPM, poi ottieni l'indicazione del tempo e i tempi di delay in millisecondi. Funziona nel tuo browser.",
+      "breadcrumb": "Tap tempo",
+      "title": "Tap tempo: contatore BPM",
+      "intro": "Trova il tempo di qualsiasi canzone: tocca il pulsante a ritmo e leggi i BPM. Ottieni anche l'indicazione del tempo, metà e doppio tempo, e i tempi di delay in millisecondi per ogni valore di nota. Funziona nel tuo browser, quindi non viene inviato nulla da nessuna parte.",
+      "openApp": "App TempoLab Pro",
+      "tool": {
+        "tap": "Tocca",
+        "tapHint": "Tocca il pulsante a ritmo, oppure premi T o la barra spaziatrice.",
+        "keepTapping": "Continua a toccare…",
+        "taps": "{count} tocchi",
+        "paused": "In pausa. Tocca di nuovo per avviare un nuovo conteggio.",
+        "bpm": "BPM",
+        "exact": "{bpm} BPM esatti",
+        "halfDouble": "Metà tempo {half} · Doppio tempo {double}",
+        "reset": "Reset",
+        "markings": {
+          "larghissimo": "Larghissimo: estremamente lento",
+          "grave": "Grave: molto lento",
+          "largo": "Largo: ampio e lento",
+          "adagio": "Adagio: lento",
+          "andante": "Andante: a passo di cammino",
+          "moderato": "Moderato: moderato",
+          "allegro": "Allegro: veloce",
+          "vivace": "Vivace: vivace e veloce",
+          "presto": "Presto: molto veloce",
+          "prestissimo": "Prestissimo: estremamente veloce"
+        },
+        "delaysTitle": "Tempi di delay",
+        "bpmInput": "BPM",
+        "delaysHint": "Tocca a tempo o digita dei BPM per vedere il tempo di delay per ogni valore di nota.",
+        "bpmRange": "Digita un valore BPM tra 20 e 400.",
+        "ms": "ms",
+        "delays": {
+          "whole": "Semibreve",
+          "half": "Minima",
+          "quarter": "Semiminima (1 battito)",
+          "dottedEighth": "Croma col punto",
+          "eighth": "Croma",
+          "eighthTriplet": "Terzina di crome",
+          "sixteenth": "Semicroma"
+        },
+        "privacy": "Conteggio effettuato nel tuo browser. Nulla viene inviato o memorizzato."
+      },
+      "howTo": {
+        "title": "Come trovare i BPM di una canzone",
+        "steps": [
+          "Riproduci la canzone e ascolta il battito: la cassa della batteria, o dove batteresti le mani o il piede.",
+          "Tocca il pulsante, oppure premi T o la barra spaziatrice, su ogni battito. Dopo 8-16 tocchi, il valore dei BPM si stabilizza.",
+          "Leggi i BPM. Se sembrano la metà o il doppio di quanto ti aspettavi, usa il valore di metà o doppio tempo.",
+          "Per ricominciare, fermati per 2 secondi e tocca di nuovo, oppure premi Reset."
+        ]
+      },
+      "guide": {
+        "title": "Tempi tipici per genere",
+        "items": [
+          {
+            "name": "Ballate e canzoni lente",
+            "example": "60–80 BPM",
+            "text": "Pop lento, soul e molte canzoni d'amore. A 60 BPM c'è esattamente un battito al secondo."
+          },
+          {
+            "name": "Hip-hop",
+            "example": "85–100 BPM",
+            "text": "Un groove rilassato. Molti brani sembrano due volte più veloci perché gli hi-hat suonano crome o semicrome."
+          },
+          {
+            "name": "Pop e rock",
+            "example": "100–130 BPM",
+            "text": "La maggior parte del pop e rock radiofonico rientra qui. 120 BPM è un valore predefinito comune nei software di registrazione."
+          },
+          {
+            "name": "House e techno",
+            "example": "120–135 BPM",
+            "text": "Musica da club con una cassa dritta in quattro quarti, che rende facile tenere il tempo."
+          },
+          {
+            "name": "Drum and bass",
+            "example": "160–180 BPM",
+            "text": "Breakbeat veloci. Se tocchi solo i battiti pesanti potresti ottenere la metà: 85 invece di 170."
+          },
+          {
+            "name": "Cadenza di corsa",
+            "example": "150–180 passi/min",
+            "text": "I corridori spesso sincronizzano i brani ai propri passi al minuto, o alla loro metà."
+          }
+        ]
+      },
+      "app": {
+        "title": "Esercitati a qualsiasi tempo con TempoLab Pro",
+        "text": "Hai trovato i BPM? TempoLab Pro ti aiuta a esercitarti direttamente sul brano:",
+        "items": [
+          "Tap tempo e rilevamento BPM",
+          "Cambia il tempo senza modificare l'intonazione",
+          "Crea loop di sezioni e aggiungi marcatori",
+          "Metronomo",
+          "Esporta in MP3, WAV o M4A"
+        ],
+        "cta": "Download gratuito su iPhone e Android."
+      },
+      "faq": {
+        "title": "FAQ sul Tap tempo",
+        "items": [
+          {
+            "question": "Come trovo i BPM di una canzone?",
+            "answer": "Riproduci il brano e tocca il pulsante qui sopra a ogni battito. I BPM appaiono dal secondo tocco e si stabilizzano dopo 8-16 tocchi. BPM significa battiti per minuto."
+          },
+          {
+            "question": "Quanti tocchi servono?",
+            "answer": "Due tocchi forniscono una prima lettura, ma da 8 a 16 tocchi ne garantiscono una precisa. Vengono contati solo gli ultimi 16 tocchi, così la lettura segue il brano se il tempo cambia. Fermati per 2 secondi per iniziare un nuovo conteggio."
+          },
+          {
+            "question": "Perché i BPM sono la metà o il doppio di quanto mi aspettavo?",
+            "answer": "Potresti aver toccato a ogni secondo battito o a ogni ottavo. Sono casi comuni, specialmente nell'hip-hop e nella drum and bass. I valori di half-time e double-time sotto i BPM mostrano le altre letture."
+          },
+          {
+            "question": "Come calcolo il tempo di delay dai BPM?",
+            "answer": "Dividi 60.000 per i BPM per ottenere la durata di un battito (un quarto) in millisecondi: a 120 BPM, un battito è di 500 ms. Un ottavo è la metà (250 ms), e un ottavo col punto è tre quarti (375 ms). La tabella del delay qui sopra esegue il calcolo per te."
+          },
+          {
+            "question": "Cosa significano termini come Andante e Allegro?",
+            "answer": "Sono termini musicali italiani usati negli spartiti: Andante indica un passo da camminata, Allegro indica velocità. Fonti diverse possono indicare intervalli di BPM leggermente differenti, quindi considera queste indicazioni come una guida."
+          },
+          {
+            "question": "Ciò che digito viene inviato da qualche parte?",
+            "answer": "No. Il conteggio avviene localmente nel tuo browser e nessun dato viene inviato o memorizzato."
+          }
+        ]
+      },
+      "cardTitle": "Contatore BPM tap tempo gratuito",
+      "cardText": "Tocca a ritmo di qualsiasi brano per scoprirne i BPM, direttamente nel tuo browser."
     }
   }
 }

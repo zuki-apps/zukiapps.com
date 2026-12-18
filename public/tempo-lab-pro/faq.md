@@ -49,3 +49,7 @@ Yes. You set start speed, end speed, and step size; the app ramps speed during t
 ## Is there a metronome?
 
 Yes — use it alongside your track or with tap tempo to match BPM.
+
+## Is there a free online tap tempo / BPM counter?
+
+Yes: https://zukiapps.com/tempo-lab-pro/tap-tempo — tap along to any song to find its BPM in the browser. It also shows the tempo marking (Andante, Allegro…), half and double time, and delay times in milliseconds for each note value (60,000 ÷ BPM = one beat; 120 BPM = 500 ms). Nothing is sent or stored. Available in 12 languages.

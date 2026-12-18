@@ -100,7 +100,7 @@ Written 2026-12-17, last updated 2026-12-17 (evening). We walk through it top to
 A free web tool ranks for searches with high volume ("coordinate converter", "tap tempo", "decibel chart") and earns links on its own. Each tool page then says: *want this on your phone, offline, with history? Get the app.* Everything runs in the browser and fits the static export.
 
 - [x] **2.1 Coordinate converter** (GEO Calc; built 2026-12-17 at /geo-calc/coordinate-converter, DD/DMS/DDM/UTM, 12 languages; map pin and MGRS left to the app) [C, M]: decimal ↔ DMS ↔ UTM, with a map pin, in it/es/pt/en first, since that's where the impressions are. Target queries: *calcolo coordinate wgs84*, *conversor de coordenadas*, *calculadora de coordenadas*.
-- [ ] **2.2 Tap tempo / BPM finder + metronome** (TempoLab Pro) [C, M]
+- [x] **2.2 Tap tempo / BPM finder + metronome** (TempoLab Pro) [C, M] *Built 2026-12-18:* `/tempo-lab-pro/tap-tempo` (tap tempo, tempo marking, half/double time, delay times per note value), 12 languages, on `/tools`. Metronome sound not built.
 - [x] **2.3 Binary / hex / decimal converter** (Bit Scope; built 2026-12-17 at /bit-scope/binary-hex-converter: 8–64 bit, signed/unsigned, bit grid, byte order, 12 languages. Matches what the app does; a KB/MB data-size converter would not) [C, S]
 - [ ] **2.4 Interval timer: Tabata, HIIT, EMOM presets** (Power Interval Timer) [C, M]
 - [x] **2.5 "How many days since…" calculator** (Time Since) and **countdown to a date** (EventTick) [C, S] (built 2026-12-17: /timesince/days-since-calculator and /eventtick/countdown-calculator, one shared calculator; live counter, next milestone, opens on New Year; 12 languages)

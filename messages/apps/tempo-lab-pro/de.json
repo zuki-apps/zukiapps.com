@@ -352,6 +352,139 @@
           "description": "Zwei Produzenten, zwei Nummern. Tippen Sie auf die Rille – schwingen Sie Lügen zum Raster. Verwenden Sie das Metronom, nachdem Sie sich auf das Gefühl geeinigt haben. ---"
         }
       ]
+    },
+    "tapTempo": {
+      "metaTitle": "Tap Tempo: BPM-Zähler, kostenlos online | TempoLab Pro",
+      "metaDescription": "Kostenloser Online-Tap-Tempo-BPM-Zähler. Tippen Sie im Takt eines Songs, um dessen Tempo zu finden, und erhalten Sie die Tempobezeichnung sowie Delay-Zeiten in Millisekunden. Läuft in Ihrem Browser.",
+      "breadcrumb": "Tap Tempo",
+      "title": "Tap Tempo: BPM-Zähler",
+      "intro": "Ermitteln Sie das Tempo eines beliebigen Songs: Tippen Sie im Rhythmus auf den Button und lesen Sie die BPM ab. Sie erhalten außerdem die Tempobezeichnung, Halb- und Doppeltempo sowie Delay-Zeiten in Millisekunden für jeden Notenwert. Das Tool läuft in Ihrem Browser, daher werden keine Daten übertragen.",
+      "openApp": "TempoLab Pro app",
+      "tool": {
+        "tap": "Tippen",
+        "tapHint": "Tippen Sie im Takt auf den Button oder drücken Sie T oder die Leertaste.",
+        "keepTapping": "Weiter tippen…",
+        "taps": "{count} Taps",
+        "paused": "Pausiert. Tippen Sie erneut, um eine neue Zählung zu starten.",
+        "bpm": "BPM",
+        "exact": "Exakt {bpm} BPM",
+        "halfDouble": "Halbes Tempo {half} · Doppeltes Tempo {double}",
+        "reset": "Zurücksetzen",
+        "markings": {
+          "larghissimo": "Larghissimo: extrem langsam",
+          "grave": "Grave: sehr langsam",
+          "largo": "Largo: breit und langsam",
+          "adagio": "Adagio: langsam",
+          "andante": "Andante: in gehobener Schrittgeschwindigkeit",
+          "moderato": "Moderato: mäßiges Tempo",
+          "allegro": "Allegro: schnell",
+          "vivace": "Vivace: lebhaft und schnell",
+          "presto": "Presto: sehr schnell",
+          "prestissimo": "Prestissimo: extrem schnell"
+        },
+        "delaysTitle": "Delay-Zeiten",
+        "bpmInput": "BPM",
+        "delaysHint": "Tippen Sie ein Tempo oder geben Sie die BPM ein, um die Delay-Zeit für jeden Notenwert zu sehen.",
+        "bpmRange": "Geben Sie einen BPM-Wert zwischen 20 und 400 ein.",
+        "ms": "ms",
+        "delays": {
+          "whole": "Ganze Note",
+          "half": "Halbe Note",
+          "quarter": "Viertelnote (1 Takt)",
+          "dottedEighth": "Punktierte Achtel",
+          "eighth": "Achtelnote",
+          "eighthTriplet": "Achtel-Triole",
+          "sixteenth": "Sechzehntelnote"
+        },
+        "privacy": "Die Zählung erfolgt in Ihrem Browser. Es werden keine Daten gesendet oder gespeichert."
+      },
+      "howTo": {
+        "title": "So ermitteln Sie die BPM eines Songs",
+        "steps": [
+          "Spielen Sie den Song ab und achten Sie auf den Beat: die Bassdrum oder der Punkt, an dem Sie klatschen oder mit dem Fuß wippen würden.",
+          "Tippen Sie auf den Button oder drücken Sie T oder die Leertaste im Takt. Nach 8 bis 16 Taps stabilisiert sich der BPM-Wert.",
+          "Lesen Sie die BPM ab. Wenn das Ergebnis doppelt so hoch oder halb so schnell wie erwartet erscheint, nutzen Sie den Halb- oder Doppeltempo-Wert.",
+          "Um neu zu beginnen, halten Sie 2 Sekunden inne und tippen Sie erneut oder drücken Sie auf Zurücksetzen."
+        ]
+      },
+      "guide": {
+        "title": "Typische Tempi nach Stilrichtung",
+        "items": [
+          {
+            "name": "Balladen und langsame Songs",
+            "example": "60–80 BPM",
+            "text": "Langsamer Pop, Soul und viele Liebeslieder. Bei 60 BPM entspricht ein Schlag genau einer Sekunde."
+          },
+          {
+            "name": "Hip-Hop",
+            "example": "85–100 BPM",
+            "text": "Ein entspannter Groove. Viele Titel fühlen sich doppelt so schnell an, da die Hi-Hats Achtel- oder Sechzehntelnoten spielen."
+          },
+          {
+            "name": "Pop und Rock",
+            "example": "100–130 BPM",
+            "text": "Die meisten Radio-Pop- und Rock-Songs liegen in diesem Bereich. 120 BPM ist ein gängiger Standard in Musik-Software."
+          },
+          {
+            "name": "House und Techno",
+            "example": "120–135 BPM",
+            "text": "Clubmusik mit einem konstanten Four-on-the-Floor-Beat, der sich leicht antippen lässt."
+          },
+          {
+            "name": "Drum and Bass",
+            "example": "160–180 BPM",
+            "text": "Schnelle Breakbeats. Wenn Sie nur die schweren Beats tippen, erhalten Sie möglicherweise die Hälfte: 85 statt 170."
+          },
+          {
+            "name": "Laufkadenz",
+            "example": "150–180 Schritte/Min.",
+            "text": "Läufer passen ihre Musik oft an ihre Schritte pro Minute an, oder an die Hälfte davon."
+          }
+        ]
+      },
+      "app": {
+        "title": "Üben Sie in jedem Tempo mit TempoLab Pro",
+        "text": "BPM gefunden? TempoLab Pro hilft Ihnen beim Üben mit dem Song selbst:",
+        "items": [
+          "Tap-Tempo und BPM-Erkennung",
+          "Tempo ändern, ohne die Tonhöhe zu beeinflussen",
+          "Abschnitte loopen und Marker setzen",
+          "Metronom",
+          "Export als MP3, WAV oder M4A"
+        ],
+        "cta": "Kostenloser Download für iPhone und Android."
+      },
+      "faq": {
+        "title": "Tap-Tempo FAQ",
+        "items": [
+          {
+            "question": "Wie finde ich die BPM eines Songs?",
+            "answer": "Spielen Sie den Song ab und tippen Sie bei jedem Schlag auf die obige Schaltfläche. Die BPM werden ab dem zweiten Tippen angezeigt und stabilisieren sich nach 8 bis 16 Tippern. BPM steht für Beats per Minute (Schläge pro Minute)."
+          },
+          {
+            "question": "Wie oft muss ich tippen?",
+            "answer": "Zwei Tipper liefern einen ersten Messwert, aber 8 bis 16 Tipper ergeben einen stabilen Wert. Nur die letzten 16 Tipper zählen, sodass der Wert dem Song folgt, falls sich das Tempo ändert. Pausieren Sie 2 Sekunden, um eine neue Messung zu starten."
+          },
+          {
+            "question": "Warum sind meine BPM halb oder doppelt so hoch wie erwartet?",
+            "answer": "Möglicherweise tippen Sie jeden zweiten Schlag oder jede Achtelnote. Beides ist üblich, besonders bei Hip-Hop sowie Drum and Bass. Die Werte für Half-Time und Double-Time unter den BPM zeigen die anderen Lesarten an."
+          },
+          {
+            "question": "Wie berechne ich die Delay-Zeit aus den BPM?",
+            "answer": "Teilen Sie 60.000 durch die BPM, um einen Schlag (Viertelnote) in Millisekunden zu erhalten: Bei 120 BPM entspricht ein Schlag 500 ms. Eine Achtelnote ist die Hälfte davon (250 ms), eine punktierte Achtelnote entspricht drei Vierteln (375 ms). Die Delay-Tabelle oben erledigt dies für Sie."
+          },
+          {
+            "question": "Was bedeuten Tempobezeichnungen wie Andante und Allegro?",
+            "answer": "Es handelt sich um italienische Begriffe aus der Notenschrift: Andante steht für ein Gehtempo, Allegro bedeutet schnell. Da verschiedene Quellen leicht abweichende BPM-Bereiche angeben, sollten Sie die Bezeichnung als Orientierungshilfe betrachten."
+          },
+          {
+            "question": "Wird das, was ich tippe, irgendwohin gesendet?",
+            "answer": "Nein. Die Zählung erfolgt direkt in Ihrem Browser, und es werden keine Daten gesendet oder gespeichert."
+          }
+        ]
+      },
+      "cardTitle": "Kostenloser Tap-Tempo BPM-Zähler",
+      "cardText": "Tippen Sie im Takt jedes Songs, um die BPM direkt in Ihrem Browser zu ermitteln."
     }
   }
 }

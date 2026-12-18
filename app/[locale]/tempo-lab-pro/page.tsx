@@ -4,7 +4,7 @@ import { localePrefix, localePath } from '@/lib/localePath';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useTranslations, useLocale } from 'next-intl';
-import { ArrowLeft, Music, Activity, Download, Mail, ExternalLink, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, Music, Activity, Download, Mail, ExternalLink, CheckCircle2, Hand } from 'lucide-react';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Logo from '@/components/Logo';
 import AppIconFrame from '@/components/AppIconFrame';
@@ -66,9 +66,19 @@ export default function TempoLabProPage() {
             <p className="text-xl md:text-2xl mb-4 text-gray-300 max-w-3xl mx-auto">
               {t('hero.subtitle')}
             </p>
-            <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">
+            <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">
               {t('hero.description')}
             </p>
+            <Link
+              href={`${localePrefix(locale)}/tempo-lab-pro/tap-tempo`}
+              className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-violet-500/40 bg-violet-950/40 px-5 py-4 text-start hover:bg-violet-900/40 transition-colors"
+            >
+              <Hand className="w-6 h-6 shrink-0 text-violet-300" aria-hidden />
+              <span>
+                <span className="block font-semibold text-violet-200">{t('tapTempo.cardTitle')}</span>
+                <span className="block text-sm text-gray-400">{t('tapTempo.cardText')}</span>
+              </span>
+            </Link>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
               <Link
                 href={`${localePrefix(locale)}/tempo-lab-pro/privacy`}

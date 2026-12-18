@@ -352,6 +352,139 @@
           "description": "Two producers, two numbers. Tap the groove — swing lies to the grid. Use metronome after you agree on feel. ---"
         }
       ]
+    },
+    "tapTempo": {
+      "metaTitle": "Tap Tempo: BPM Counter, Free Online | TempoLab Pro",
+      "metaDescription": "Free online tap tempo BPM counter. Tap along to any song to find its tempo, then get the tempo marking and delay times in milliseconds. Runs in your browser.",
+      "breadcrumb": "Tap tempo",
+      "title": "Tap tempo: BPM counter",
+      "intro": "Find the tempo of any song: tap the button in time with the beat and read the BPM. You also get the tempo marking, half and double time, and delay times in milliseconds for each note value. It runs in your browser, so nothing is sent anywhere.",
+      "openApp": "TempoLab Pro app",
+      "tool": {
+        "tap": "Tap",
+        "tapHint": "Tap the button in time with the beat, or press T or the Space bar.",
+        "keepTapping": "Keep tapping…",
+        "taps": "{count} taps",
+        "paused": "Paused. Tap again to start a new count.",
+        "bpm": "BPM",
+        "exact": "{bpm} BPM exactly",
+        "halfDouble": "Half time {half} · Double time {double}",
+        "reset": "Reset",
+        "markings": {
+          "larghissimo": "Larghissimo: extremely slow",
+          "grave": "Grave: very slow",
+          "largo": "Largo: broad and slow",
+          "adagio": "Adagio: slow",
+          "andante": "Andante: at a walking pace",
+          "moderato": "Moderato: moderate",
+          "allegro": "Allegro: fast",
+          "vivace": "Vivace: lively and fast",
+          "presto": "Presto: very fast",
+          "prestissimo": "Prestissimo: extremely fast"
+        },
+        "delaysTitle": "Delay times",
+        "bpmInput": "BPM",
+        "delaysHint": "Tap a tempo or type a BPM to see the delay time for each note value.",
+        "bpmRange": "Type a BPM from 20 to 400.",
+        "ms": "ms",
+        "delays": {
+          "whole": "Whole note",
+          "half": "Half note",
+          "quarter": "Quarter note (1 beat)",
+          "dottedEighth": "Dotted eighth",
+          "eighth": "Eighth note",
+          "eighthTriplet": "Eighth-note triplet",
+          "sixteenth": "Sixteenth note"
+        },
+        "privacy": "Counted in your browser. Nothing is sent or stored."
+      },
+      "howTo": {
+        "title": "How to find the BPM of a song",
+        "steps": [
+          "Play the song and listen for the beat: the kick drum, or where you would clap or tap your foot.",
+          "Tap the button, or press T or the Space bar, on every beat. After 8 to 16 taps the BPM settles.",
+          "Read the BPM. If it looks twice or half what you expected, use the half or double time value.",
+          "To start again, stop for 2 seconds and tap again, or press Reset."
+        ]
+      },
+      "guide": {
+        "title": "Typical tempos by style",
+        "items": [
+          {
+            "name": "Ballads and slow songs",
+            "example": "60–80 BPM",
+            "text": "Slow pop, soul and many love songs. At 60 BPM there is exactly one beat per second."
+          },
+          {
+            "name": "Hip-hop",
+            "example": "85–100 BPM",
+            "text": "A relaxed groove. Many tracks feel twice as fast because the hi-hats play eighth or sixteenth notes."
+          },
+          {
+            "name": "Pop and rock",
+            "example": "100–130 BPM",
+            "text": "Most radio pop and rock sits here. 120 BPM is a common default in recording software."
+          },
+          {
+            "name": "House and techno",
+            "example": "120–135 BPM",
+            "text": "Club music with a steady four-on-the-floor kick, which makes it easy to tap."
+          },
+          {
+            "name": "Drum and bass",
+            "example": "160–180 BPM",
+            "text": "Fast breakbeats. If you tap only the heavy beats you may get half: 85 instead of 170."
+          },
+          {
+            "name": "Running cadence",
+            "example": "150–180 steps/min",
+            "text": "Runners often match songs to their steps per minute, or to half of it."
+          }
+        ]
+      },
+      "app": {
+        "title": "Practice at any tempo with TempoLab Pro",
+        "text": "Found the BPM? TempoLab Pro helps you practice with the song itself:",
+        "items": [
+          "Tap tempo and BPM detection",
+          "Change tempo without changing pitch",
+          "Loop sections and add markers",
+          "Metronome",
+          "Export to MP3, WAV or M4A"
+        ],
+        "cta": "Free to download on iPhone and Android."
+      },
+      "faq": {
+        "title": "Tap tempo FAQ",
+        "items": [
+          {
+            "question": "How do I find the BPM of a song?",
+            "answer": "Play the song and tap the button above on every beat. The BPM shows from the second tap and settles after 8 to 16 taps. BPM means beats per minute."
+          },
+          {
+            "question": "How many taps do I need?",
+            "answer": "Two taps give a first reading, but 8 to 16 taps give a steady one. Only the last 16 taps count, so the reading follows the song if the tempo changes. Stop for 2 seconds to start a new count."
+          },
+          {
+            "question": "Why is my BPM half or double what I expected?",
+            "answer": "You may be tapping every other beat, or every eighth note. Both are common, especially in hip-hop and drum and bass. The half time and double time values under the BPM show the other readings."
+          },
+          {
+            "question": "How do I calculate delay time from BPM?",
+            "answer": "Divide 60,000 by the BPM to get one beat (a quarter note) in milliseconds: at 120 BPM, a beat is 500 ms. An eighth note is half of that (250 ms), and a dotted eighth is three quarters (375 ms). The delay table above does this for you."
+          },
+          {
+            "question": "What do tempo markings like Andante and Allegro mean?",
+            "answer": "They are Italian terms used in sheet music: Andante is a walking pace, Allegro is fast. Different sources give slightly different BPM ranges, so treat the marking as a guide."
+          },
+          {
+            "question": "Is anything I tap sent anywhere?",
+            "answer": "No. The counting runs in your browser, and nothing is sent or stored."
+          }
+        ]
+      },
+      "cardTitle": "Free tap tempo BPM counter",
+      "cardText": "Tap along to any song to find its BPM, in your browser."
     }
   }
 }

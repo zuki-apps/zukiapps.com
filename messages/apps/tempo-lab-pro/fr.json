@@ -352,6 +352,139 @@
           "description": "Deux producteurs, deux numéros. Appuyez sur le groove - balancez-vous vers la grille. Utilisez le métronome après vous être mis d'accord sur la sensation. ---"
         }
       ]
+    },
+    "tapTempo": {
+      "metaTitle": "Tap Tempo : Compteur de BPM, gratuit en ligne | TempoLab Pro",
+      "metaDescription": "Compteur de BPM Tap Tempo gratuit en ligne. Tapotez au rythme d'une chanson pour trouver son tempo, puis obtenez l'indication métronomique et les temps de délai en millisecondes. Fonctionne dans votre navigateur.",
+      "breadcrumb": "Tap tempo",
+      "title": "Tap tempo : compteur de BPM",
+      "intro": "Déterminez le tempo de n'importe quelle chanson : appuyez sur le bouton en rythme et lisez le nombre de BPM. Vous obtenez également l'indication métronomique, le mi-temps, le double-temps et les délais en millisecondes pour chaque valeur de note. L'outil fonctionne directement dans votre navigateur, aucune donnée n'est envoyée.",
+      "openApp": "Application TempoLab Pro",
+      "tool": {
+        "tap": "Appuyez",
+        "tapHint": "Appuyez sur le bouton en rythme, ou utilisez la touche T ou la barre d'espace.",
+        "keepTapping": "Continuez à appuyer…",
+        "taps": "{count} appuis",
+        "paused": "En pause. Appuyez à nouveau pour recommencer un comptage.",
+        "bpm": "BPM",
+        "exact": "{bpm} BPM exactement",
+        "halfDouble": "Mi-temps {half} · Double-temps {double}",
+        "reset": "Réinitialiser",
+        "markings": {
+          "larghissimo": "Larghissimo : extrêmement lent",
+          "grave": "Grave : très lent",
+          "largo": "Largo : large et lent",
+          "adagio": "Adagio : lent",
+          "andante": "Andante : allure d'une marche",
+          "moderato": "Moderato : modéré",
+          "allegro": "Allegro : rapide",
+          "vivace": "Vivace : vif et rapide",
+          "presto": "Presto : très rapide",
+          "prestissimo": "Prestissimo : extrêmement rapide"
+        },
+        "delaysTitle": "Temps de délai",
+        "bpmInput": "BPM",
+        "delaysHint": "Appuyez sur un tempo ou saisissez un BPM pour voir le temps de délai pour chaque valeur de note.",
+        "bpmRange": "Saisissez un BPM compris entre 20 et 400.",
+        "ms": "ms",
+        "delays": {
+          "whole": "Ronde",
+          "half": "Blanche",
+          "quarter": "Noire (1 temps)",
+          "dottedEighth": "Croche pointée",
+          "eighth": "Croche",
+          "eighthTriplet": "Triolet de croches",
+          "sixteenth": "Double-croche"
+        },
+        "privacy": "Calculé dans votre navigateur. Rien n'est envoyé ni stocké."
+      },
+      "howTo": {
+        "title": "Comment trouver le BPM d'une chanson",
+        "steps": [
+          "Écoutez la chanson et repérez le rythme : la grosse caisse, ou là où vous battriez la mesure avec le pied.",
+          "Appuyez sur le bouton, la touche T ou la barre d'espace sur chaque temps. Après 8 à 16 appuis, le BPM se stabilise.",
+          "Lisez le BPM. S'il semble être le double ou la moitié de ce que vous attendiez, utilisez les valeurs de mi-temps ou de double-temps.",
+          "Pour recommencer, arrêtez pendant 2 secondes et appuyez de nouveau, ou cliquez sur Réinitialiser."
+        ]
+      },
+      "guide": {
+        "title": "Tempos typiques par style",
+        "items": [
+          {
+            "name": "Ballades et chansons lentes",
+            "example": "60–80 BPM",
+            "text": "Pop lente, soul et nombreuses chansons d'amour. À 60 BPM, il y a exactement un temps par seconde."
+          },
+          {
+            "name": "Hip-hop",
+            "example": "85–100 BPM",
+            "text": "Un groove détendu. Beaucoup de morceaux paraissent deux fois plus rapides car les charleys jouent des croches ou des doubles-croches."
+          },
+          {
+            "name": "Pop et rock",
+            "example": "100–130 BPM",
+            "text": "La plupart des titres pop et rock passent par ici. 120 BPM est une valeur par défaut courante dans les logiciels d'enregistrement."
+          },
+          {
+            "name": "House et techno",
+            "example": "120–135 BPM",
+            "text": "Musique de club avec un kick régulier « four-on-the-floor », ce qui le rend facile à suivre en tapotant."
+          },
+          {
+            "name": "Drum and bass",
+            "example": "160–180 BPM",
+            "text": "Breakbeats rapides. Si vous ne tapez que les temps forts, vous pourriez obtenir la moitié du tempo : 85 au lieu de 170."
+          },
+          {
+            "name": "Cadence de course",
+            "example": "150–180 pas/min",
+            "text": "Les coureurs accordent souvent leurs chansons à leur nombre de pas par minute, ou à la moitié."
+          }
+        ]
+      },
+      "app": {
+        "title": "Pratiquez à n'importe quel tempo avec TempoLab Pro",
+        "text": "Vous avez trouvé le BPM ? TempoLab Pro vous aide à pratiquer avec le morceau lui-même :",
+        "items": [
+          "Tap tempo et détection de BPM",
+          "Changez le tempo sans modifier la hauteur",
+          "Bouclez des sections et ajoutez des marqueurs",
+          "Métronome",
+          "Exportez en MP3, WAV ou M4A"
+        ],
+        "cta": "Téléchargement gratuit sur iPhone et Android."
+      },
+      "faq": {
+        "title": "FAQ sur le Tap tempo",
+        "items": [
+          {
+            "question": "Comment trouver le BPM d'une chanson ?",
+            "answer": "Lancez la chanson et tapotez le bouton ci-dessus à chaque temps. Le BPM s'affiche dès le deuxième tap et se stabilise après 8 à 16 taps. BPM signifie battements par minute."
+          },
+          {
+            "question": "Combien de taps sont nécessaires ?",
+            "answer": "Deux taps donnent une première lecture, mais 8 à 16 taps permettent d'obtenir une mesure stable. Seuls les 16 derniers taps sont comptabilisés, afin que la lecture suive le morceau si le tempo change. Arrêtez-vous pendant 2 secondes pour commencer un nouveau compte."
+          },
+          {
+            "question": "Pourquoi mon BPM est-il la moitié ou le double de ce que j'attendais ?",
+            "answer": "Il est possible que vous tapiez sur un temps sur deux, ou sur chaque croche. Ces deux méthodes sont courantes, en particulier dans le hip-hop et la drum and bass. Les valeurs de demi-temps et double-temps sous le BPM indiquent les autres mesures possibles."
+          },
+          {
+            "question": "Comment calculer le temps de delay à partir du BPM ?",
+            "answer": "Divisez 60 000 par le BPM pour obtenir la durée d'un temps (une noire) en millisecondes : à 120 BPM, un temps vaut 500 ms. Une croche vaut la moitié (250 ms), et une croche pointée vaut les trois quarts (375 ms). Le tableau de delay ci-dessus effectue ces calculs pour vous."
+          },
+          {
+            "question": "Que signifient les indications de tempo comme Andante et Allegro ?",
+            "answer": "Ce sont des termes italiens utilisés dans les partitions : Andante correspond à un rythme de marche, Allegro signifie rapide. Les sources peuvent varier légèrement quant aux plages de BPM, considérez donc ces indications comme des repères."
+          },
+          {
+            "question": "Ce que je tape est-il envoyé quelque part ?",
+            "answer": "Non. Le comptage s'effectue dans votre navigateur, et aucune donnée n'est envoyée ou stockée."
+          }
+        ]
+      },
+      "cardTitle": "Compteur de BPM tap tempo gratuit",
+      "cardText": "Tapotez en rythme sur n'importe quelle chanson pour trouver son BPM, directement dans votre navigateur."
     }
   }
 }

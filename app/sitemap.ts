@@ -76,6 +76,7 @@ const routes: SitemapRouteMeta[] = [
   { path: '/sudoku-puzzle/terms', priority: 0.5, changefreq: 'monthly' },
   { path: '/sudoku-puzzle/support', priority: 0.7, changefreq: 'monthly' },
   { path: '/tempo-lab-pro', priority: 0.9, changefreq: 'weekly' },
+  { path: '/tempo-lab-pro/tap-tempo', priority: 0.8, changefreq: 'monthly' },
   { path: '/tempo-lab-pro/privacy', priority: 0.5, changefreq: 'monthly' },
   { path: '/tempo-lab-pro/terms', priority: 0.5, changefreq: 'monthly' },
   { path: '/tempo-lab-pro/support', priority: 0.7, changefreq: 'monthly' },
