@@ -264,6 +264,7 @@ export default function ProductMarketingSections({
   const premiumFreeItems = asArray<string>(safeRaw(t, 'premium.freeItems'));
   const premiumPaidItems = asArray<string>(safeRaw(t, 'premium.premiumItems'));
 
+  const showFacts = hasMessage(t, 'facts.title') && hasMessage(t, 'facts.body');
   const showFeatures = hasMessage(t, 'features.title') && featureBlocks.length > 0;
   const showModes =
     hasMessage(t, 'modes.title') &&
@@ -335,6 +336,17 @@ export default function ProductMarketingSections({
       {showPromoMascot && hasPromoMascot(slug) && (
         <section className="px-4 pb-4 relative z-10" aria-label="Promo">
           <PromoMascotStill slug={slug} alt={hasMessage(t, 'hero.title') ? t('hero.title') : slug} />
+        </section>
+      )}
+
+      {showFacts && (
+        <section className="py-8 px-4 relative z-10" id="facts" aria-labelledby="facts-heading">
+          <div className={`max-w-4xl mx-auto rounded-xl border-2 ${a.border} bg-gray-900/70 p-6 md:p-8`}>
+            <h2 id="facts-heading" className={`text-2xl font-bold mb-3 ${a.heading}`}>
+              {t('facts.title')}
+            </h2>
+            <p className="text-lg text-gray-200 leading-relaxed">{t('facts.body')}</p>
+          </div>
         </section>
       )}
 

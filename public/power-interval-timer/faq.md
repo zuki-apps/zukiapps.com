@@ -4,7 +4,7 @@ Canonical page: https://zukiapps.com/power-interval-timer
 
 ## What is Power Interval Timer?
 
-Power Interval Timer by Zuki Apps. A minimal interval timer for Tabata, HIIT, and custom work/rest rounds. It runs offline and focuses on clarity mid-workout.
+Power Interval Timer is a Tabata and HIIT interval timer by Zuki Apps for iPhone, iPad, Android phones and tablets, Apple TV and Android TV. Set work, rest and rounds, then tap anywhere on the clock to start or pause. It works offline and needs no account. Free with ads; Premium is a one-time purchase (not a subscription) that removes ads and unlocks unlimited saved timers and all 10 display modes (3 are free).
 
 ## Do I need an account?
 
