@@ -715,9 +715,16 @@ export default function AppsCarousel() {
         );
       })()}
 
-      {/* Indicators */}
-      <div className="flex justify-center gap-3 mt-6">
-        {apps.map((_, index) => (
+      {/* Indicators — sliding window of at most MAX_DOTS so they never overflow narrow screens */}
+      <div className="flex justify-center mt-6">
+        {(() => {
+          const MAX_DOTS = 7;
+          const start = Math.min(
+            Math.max(currentIndex - Math.floor(MAX_DOTS / 2), 0),
+            Math.max(apps.length - MAX_DOTS, 0)
+          );
+          return apps.slice(start, start + MAX_DOTS).map((_, i) => start + i);
+        })().map((index) => (
           <button
             key={index}
             onClick={() => goToSlide(index)}
