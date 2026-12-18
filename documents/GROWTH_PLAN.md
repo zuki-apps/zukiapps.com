@@ -1,6 +1,6 @@
 # Zuki Apps growth plan: get the site and the apps found
 
-Written 2026-12-17, last updated 2026-12-17 (evening). We walk through it top to bottom and tick items off as they ship.
+Written 2026-12-17, last updated 2026-12-18. We walk through it top to bottom and tick items off as they ship.
 
 **Who does what:** **[C]** = Claude in this repo or the app repos · **[You]** = needs your accounts, your face or your voice · **[AI]** = bulk work for Gemini or another engine, checked by Claude.
 **Effort:** S = under an hour · M = a session · L = several sessions.
@@ -21,6 +21,36 @@ Written 2026-12-17, last updated 2026-12-17 (evening). We walk through it top to
 | App Store ratings | 3 ratings across 26 iOS apps | The biggest single gap: ratings drive store ranking, clicks and AI recommendations |
 | Smart App Banner | 4 of ~26 product pages → **all 26 (fixed 2026-12-17)** | iPhone visitors now get a one-tap install on every product page |
 | App Store "website" links | Power Interval Timer → 404 → **fixed** | 4 iOS and 9 Play listings still point at a redirect or the home page (see 1.2) |
+| Free web tools | 0 → **7 live (2026-12-18)**, hub at `/tools` | Coordinates, binary/hex, tap tempo, interval timer, decibel chart, days since, countdown; 12 languages each |
+| AI answers (Gemini, no search) | **1 of 40** questions name a Zuki app (2026-12-18) | Gemini doesn't know the brand: it calls Zuki Apps an LLM proxy. Fix with facts on our pages (4.1–4.3) and mentions elsewhere (Phase 5) |
+
+## What's left (2026-12-18)
+
+**Done so far:** setup and quick wins (0.1, 0.4, 0.5, 1.1, 1.3, 1.6), all free tools except the ZTL checker (2.1–2.6, 2.8), internal links (3.7), the New Year page (3.6). All live on zukiapps.com.
+
+**For you (accounts, your voice):**
+1. **Search Console:** request indexing when the daily quota resets, in this order: `/tools`, `/tempo-lab-pro/tap-tempo`, `/power-interval-timer/interval-timer`, `/noise-meter-shusher/decibel-chart`, then any of `/geo-calc/coordinate-converter`, `/bit-scope/binary-hex-converter`, `/timesince/days-since-calculator`, `/eventtick/countdown-calculator` not requested yet. Resubmit `sitemap.xml` (no quota).
+2. **Post the New Year posts** (3.6): Dec 26 – Jan 7, texts in `documents/NEW_YEAR_POSTS.md`. On Jan 8, ask Claude for the `new-year-2027` numbers.
+3. **Store website URLs** (1.2): 4 in App Store Connect, 9 in Play Console.
+4. **Play Console, legacy apps:** send the Whistle Camera – Legacy Data safety change for review (Tricky Rooms – Legacy is done); submit the Hush Gallery – Legacy trader declaration. The target-API and Billing Library policy issues need new builds; leave them unless you decide to rebuild.
+5. **GA4:** mark `store_click` as a key event (Admin → Events).
+6. **Honest first ratings** (1.5) and **Hush Gallery screenshots** (1.7), which unblock the Product Hunt launch (5.2).
+7. **Bing Webmaster import** (0.3) and the **Perplexity / Firecrawl connectors** (0.2).
+8. **Housekeeping:** remove zukiapps.com from the old Firebase Hosting project; optional minimum TLS 1.2; add "Account Analytics: Read" to `CF_TOKEN`; Gemini billing or quota if you want the AI check to use Google Search.
+9. **In-App Event** for Time Since (6.3), deep link `timesince://editor`.
+
+**For Claude (next, in order):**
+1. **4.1–4.2 Brand and app facts for AI engines:** a clear "What is Zuki Apps?" answer on About, in `llms.txt`, `ai.txt` and Organization markup, then answer-shaped FAQs from the 0.5 questions. Needs a few facts from you first (guiding questions, no guessing).
+2. **1.4 Review-prompt fixes in the apps:** call the system review prompt after a success moment; needs your OK to write in the app repos.
+3. **3.1 Keyword research → 3.2 ZTL Florence guide → 3.4 guides** (Noise Meter "how loud is too loud" can link the decibel chart; Power Interval Timer "Tabata vs HIIT" can link the interval timer).
+4. **5.4 Press kit page** `/press`, and texts for **5.1 directories**.
+5. **6.1 Store keyword sets** and **6.4 localized listings**.
+6. **7.1 Store buttons above the fold**, **7.3 page speed**, **7.5 store-click funnel**.
+7. Monthly: `npm run report:growth -- --save` (Mondays) and `npm run report:ai -- --save` (4.5).
+
+Not planned unless you ask: 2.7 ZTL zone checker (needs official city data), a metronome sound on the tap tempo page, a browser sound meter.
+
+---
 
 **Strategy in one line:** stop depending on people who already know the app names. Win **generic searches** (free web tools + guides), **AI answers** (facts + third-party mentions) and **store search** (ratings + keywords). Then make sure each visit ends in a download.
 
@@ -64,7 +94,7 @@ Written 2026-12-17, last updated 2026-12-17 (evening). We walk through it top to
     - Optional: set minimum TLS to 1.2.
     - Resubmit the sitemap in Search Console.
     - ~~Request indexing for the 8 pages above~~ (done by you, 2026-12-17).
-    - Request indexing for the new free tools: /geo-calc/coordinate-converter (plus /it, /es, /pt) and /bit-scope/binary-hex-converter.
+    - Request indexing for the new free tools (quota was full on 2026-12-18; order in "What's left" above).
     - Mark `store_click` as a key event in GA4 Admin → Events.
   - **Search Console** [C]: which pages are indexed and why others are not; sitemap status; Core Web Vitals; FAQ and breadcrumb markup errors; manual actions.
   - **GA4** [C]: `store_click` set as a key event; no double page views (stray `/en/` paths); bot traffic; AI referrals (ChatGPT, Perplexity, Gemini, Copilot) as their own channel group.
@@ -106,7 +136,7 @@ A free web tool ranks for searches with high volume ("coordinate converter", "ta
 - [x] **2.5 "How many days since…" calculator** (Time Since) and **countdown to a date** (EventTick) [C, S] (built 2026-12-17: /timesince/days-since-calculator and /eventtick/countdown-calculator, one shared calculator; live counter, next milestone, opens on New Year; 12 languages)
 - [x] **2.6 Decibel reference chart + browser sound meter** (Noise Meter) [C, M]: honest note that phone readings are estimates. *Built 2026-12-18:* `/noise-meter-shusher/decibel-chart`: interactive chart 0–140 dB, comparison with conversation, NIOSH safe time per day; 12 languages, on `/tools`. Browser sound meter not built: a browser mic level can't be turned into real dB without per-device calibration, so it would show false precision.
 - [ ] **2.7 ZTL zone checker for Italian cities** (ZTL Guard) [C, L]: only with official municipal data; otherwise the guides (3.2) cover it.
-- [x] **2.8 Tools hub** `/tools` [C, S]: links all tools, in the sitemap, llms.txt and the home page. *Built 2026-12-18:* lists the 4 tools in 12 languages, with CollectionPage + FAQ markup; linked from the site-wide footer strip (every page, home included). New tools: add one line to `TOOLS` in `app/[locale]/tools/page.tsx`.
+- [x] **2.8 Tools hub** `/tools` [C, S]: links all tools, in the sitemap, llms.txt and the home page. *Built 2026-12-18:* lists all 7 tools in 12 languages, with CollectionPage + FAQ markup; linked from the site-wide footer strip (every page, home included). New tools: add one line to `FREE_TOOLS` in `lib/freeTools.ts` (feeds `/tools` and each tool's "More free tools").
 - Each tool needs: a clear H1, a short "how it works" section, an FAQ (JSON-LD), `WebApplication` schema, a link to the app, and translations [AI].
 
 ## Phase 3: Guides that answer real questions
@@ -192,10 +222,11 @@ AI engines repeat what they find in two places: the site's own clear facts, and 
 
 ## Suggested order
 
-1. Phase 0 + Phase 1: setup and quick wins, about 1 week.
-2. 3.6 New Year hooks: time-sensitive, before Jan 1.
-3. 2.1 coordinate converter + 3.2 ZTL Florence guide: proven demand.
+1. ~~Phase 0 + Phase 1 setup~~ (mostly done; your items are in "What's left").
+2. 3.6 New Year posts: time-sensitive, Dec 26 – Jan 7.
+3. 4.1–4.2 brand facts for AI engines: Gemini describes Zuki Apps wrongly today.
 4. 1.4 ratings fixes in the apps: unlocks store ranking for all 26 apps.
-5. Then Phases 2–6 in parallel, one tool + one guide set + one launch a month.
+5. 3.2 ZTL Florence guide: proven demand, before the spring travel season.
+6. Then Phases 3–6 in parallel: one guide set + one launch a month.
 
 **Rules for every item:** no invented ratings, reviews, store IDs or facts; no automated posting or voting; disclose that you made the app wherever you mention it; commit only when you say so.
