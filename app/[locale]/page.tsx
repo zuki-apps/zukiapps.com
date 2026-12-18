@@ -245,7 +245,7 @@ export default async function Home({
                     href="https://fitness-pulse.com/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-gray-400 hover:text-blue-400 transition-colors no-underline"
+                    className="text-blue-300 hover:text-blue-200 underline underline-offset-2 transition-colors"
                   >
                     {chunks}
                   </a>
