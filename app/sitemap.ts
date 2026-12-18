@@ -51,6 +51,7 @@ const routes: SitemapRouteMeta[] = [
   { path: '/whistle-camera/terms', priority: 0.5, changefreq: 'monthly' },
   { path: '/whistle-camera/support', priority: 0.7, changefreq: 'monthly' },
   { path: '/power-interval-timer', priority: 0.9, changefreq: 'weekly' },
+  { path: '/power-interval-timer/interval-timer', priority: 0.8, changefreq: 'monthly' },
   { path: '/power-interval-timer/privacy', priority: 0.5, changefreq: 'monthly' },
   { path: '/power-interval-timer/terms', priority: 0.5, changefreq: 'monthly' },
   { path: '/power-interval-timer/support', priority: 0.7, changefreq: 'monthly' },

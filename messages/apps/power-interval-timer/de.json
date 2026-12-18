@@ -465,6 +465,124 @@
           "answer": "Der Preis wird in der App von Ihrem lokalen App Store oder Google Play angezeigt (variiert je nach Land)."
         }
       ]
+    },
+    "intervalTimer": {
+      "metaTitle": "Online Intervall-Timer: Tabata, HIIT und EMOM, kostenlos | Power Interval Timer",
+      "metaDescription": "Kostenloser Online-Intervall-Timer mit Vorlagen für Tabata, HIIT und EMOM. Stellen Sie Belastung, Pause und Runden ein, mit Signaltönen und einer großen Uhr zum Pausieren per Fingertipp. Läuft direkt in Ihrem Browser.",
+      "breadcrumb": "Intervall-Timer",
+      "title": "Online-Intervall-Timer: Tabata, HIIT und EMOM",
+      "intro": "Wählen Sie Tabata, HIIT oder EMOM, oder legen Sie eigene Zeiten für Belastung, Pause und Runden fest und drücken Sie Start. Die große Uhr gibt bei jedem Wechsel und in den letzten 3 Sekunden Signaltöne ab und kann durch Tippen pausiert werden. Der Timer läuft in Ihrem Browser, daher werden keine Daten gesendet oder gespeichert.",
+      "openApp": "Power Interval Timer App",
+      "tool": {
+        "presets": "Vorlagen",
+        "presetNames": {
+          "tabata": "Tabata",
+          "hiit": "HIIT",
+          "emom": "EMOM"
+        },
+        "fields": {
+          "prepare": "Vorbereitung (s)",
+          "work": "Belastung (s)",
+          "rest": "Pause (s)",
+          "rounds": "Runden",
+          "cooldown": "Cool-down (s)"
+        },
+        "total": "Gesamtzeit: {time}",
+        "start": "Start",
+        "pause": "Pause",
+        "resume": "Weiter",
+        "reset": "Zurücksetzen",
+        "skip": "Überspringen",
+        "sound": "Ton",
+        "phases": {
+          "prepare": "Vorbereitung",
+          "work": "Belastung",
+          "rest": "Pause",
+          "cooldown": "Cool down"
+        },
+        "round": "Runde {round} von {rounds}",
+        "rounds": "{rounds} Runden",
+        "done": "Geschafft! Gute Arbeit.",
+        "tapHint": "Tippen Sie auf die Uhr oder drücken Sie die Leertaste zum Starten und Pausieren.",
+        "keepOpen": "Lassen Sie diesen Tab geöffnet. Wenn der Browser es unterstützt, bleibt der Bildschirm während des Timers aktiv.",
+        "privacy": "Läuft in Ihrem Browser. Es werden keine Daten gesendet oder gespeichert."
+      },
+      "howTo": {
+        "title": "Anwendung des Intervall-Timers",
+        "steps": [
+          "Wählen Sie eine Vorlage (Tabata, HIIT oder EMOM) oder geben Sie Ihre eigenen Zeiten in Sekunden sowie die Anzahl der Runden ein.",
+          "Drücken Sie Start oder tippen Sie auf die Uhr. Ein langer Signalton markiert den Phasenwechsel, kurze Signaltöne ertönen in den letzten 3 Sekunden.",
+          "Tippen Sie auf die Uhr oder drücken Sie die Leertaste zum Pausieren. Überspringen springt zur nächsten Phase, Zurücksetzen startet den Timer neu."
+        ]
+      },
+      "guide": {
+        "title": "Intervall-Formate",
+        "items": [
+          {
+            "name": "Tabata",
+            "example": "20 s / 10 s × 8",
+            "text": "Acht Runden mit 20 Sekunden intensiver Belastung und 10 Sekunden Pause: insgesamt 4 Minuten. Kurz und bei maximalem Einsatz sehr intensiv."
+          },
+          {
+            "name": "HIIT",
+            "example": "40 s / 20 s × 10",
+            "text": "Beliebt für Zirkeltraining: lang genug für mehrere Wiederholungen, mit ausreichend Zeit für den Wechsel zur nächsten Übung."
+          },
+          {
+            "name": "EMOM",
+            "example": "1 Min × 10",
+            "text": "Every minute on the minute: Beginnen Sie zu Beginn jeder Minute einen Satz und ruhen Sie sich für die verbleibende Zeit innerhalb dieser Minute aus. Je schneller Sie fertig sind, desto länger ist die Pause."
+          },
+          {
+            "name": "Individuell",
+            "example": "Beliebige Zeiten",
+            "text": "Stellen Sie Belastung, Pause, Rundenzahl sowie Vorbereitung und Cool-down nach Wunsch ein, von 1 Sekunde bis zu einer Stunde."
+          }
+        ]
+      },
+      "app": {
+        "title": "Ihre Timer für unterwegs",
+        "text": "Power Interval Timer bietet auf Ihrem Smartphone dieselben Funktionen – auch offline:",
+        "items": [
+          "Gespeicherte Timer mit Ihren eigenen Belastungs-, Pausen- und Rundeneinstellungen",
+          "Tippen Sie zum Starten und Pausieren einfach auf das Display",
+          "Akustische Signale",
+          "10 Anzeige-Modi (3 davon kostenlos)",
+          "Apple TV, Android TV und Screen-Casting"
+        ],
+        "cta": "Kostenlos für iPhone und Android."
+      },
+      "faq": {
+        "title": "Häufige Fragen zum Intervall-Timer",
+        "items": [
+          {
+            "question": "Was ist ein Tabata-Timer?",
+            "answer": "Ein Timer für Tabata-Intervalle: 20 Sekunden harte Belastung, gefolgt von 10 Sekunden Pause, über 8 Runden – also insgesamt 4 Minuten. Die obige Tabata-Vorlage ist entsprechend voreingestellt, inklusive 10 Sekunden Vorbereitungszeit."
+          },
+          {
+            "question": "Was bedeutet EMOM?",
+            "answer": "EMOM steht für 'Every minute on the minute'. Sie beginnen zu Beginn jeder Minute eine Übungseinheit und nutzen die verbleibende Zeit der Minute als Pause. Die EMOM-Vorlage bietet Ihnen standardmäßig 10 einminütige Runden."
+          },
+          {
+            "question": "Wie richte ich meine eigenen Intervalle ein?",
+            "answer": "Geben Sie die Dauer für Vorbereitung, Belastung, Erholung und Cool-down in Sekunden sowie die Anzahl der Runden ein. Die Gesamtzeit aktualisiert sich während der Eingabe. Eine Ruhezeit von 0 bedeutet, dass es keine Pausen zwischen den Runden gibt."
+          },
+          {
+            "question": "Läuft der Timer weiter, wenn ich den Tab wechsele oder mein Handy sperre?",
+            "answer": "Die Zeit läuft korrekt weiter, da sie über die Systemuhr gemessen wird. Browser können jedoch Aktualisierungen und Töne in Hintergrund-Tabs verzögern oder stoppen, wenn das Telefon gesperrt ist. Lassen Sie den Tab daher bitte geöffnet. Für Workouts bei ausgeschaltetem Bildschirm ist unsere App die bessere Wahl."
+          },
+          {
+            "question": "Was bedeuten die Signaltöne?",
+            "answer": "Ein langer Signalton beim Start jeder Phase (höher bei Belastung), kurze Signaltöne in den letzten 3 Sekunden einer Phase und drei Signaltöne am Ende. Sie können diese über die Sound-Schaltfläche ausschalten."
+          },
+          {
+            "question": "Werden Daten gespeichert oder übertragen?",
+            "answer": "Nein. Der Timer läuft direkt in Ihrem Browser und Ihre Einstellungen werden weder gespeichert noch an einen Server gesendet."
+          }
+        ]
+      },
+      "cardTitle": "Kostenloser Online-Intervall-Timer",
+      "cardText": "Tabata-, HIIT- und EMOM-Timer mit Signaltönen direkt in Ihrem Browser."
     }
   }
 }

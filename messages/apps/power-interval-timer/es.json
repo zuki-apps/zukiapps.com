@@ -465,6 +465,124 @@
           "answer": "El precio se muestra en la aplicación desde tu App Store o Google Play local (varía según el país)."
         }
       ]
+    },
+    "intervalTimer": {
+      "metaTitle": "Cronómetro de intervalos online: Tabata, HIIT y EMOM, gratis | Power Interval Timer",
+      "metaDescription": "Cronómetro de intervalos online gratuito con ajustes preestablecidos de Tabata, HIIT y EMOM. Configure el tiempo de trabajo, descanso y rondas, con avisos sonoros y un reloj grande que puede tocar para pausar. Funciona en su navegador.",
+      "breadcrumb": "Cronómetro de intervalos",
+      "title": "Cronómetro de intervalos online: Tabata, HIIT y EMOM",
+      "intro": "Seleccione Tabata, HIIT o EMOM, o defina sus propios tiempos de trabajo, descanso y rondas, y pulse Iniciar. El reloj grande emite un sonido en cada cambio y durante los últimos 3 segundos; puede tocarlo para pausar. Se ejecuta en su navegador, por lo que no se envía ni almacena nada.",
+      "openApp": "App Power Interval Timer",
+      "tool": {
+        "presets": "Ajustes preestablecidos",
+        "presetNames": {
+          "tabata": "Tabata",
+          "hiit": "HIIT",
+          "emom": "EMOM"
+        },
+        "fields": {
+          "prepare": "Preparación (s)",
+          "work": "Trabajo (s)",
+          "rest": "Descanso (s)",
+          "rounds": "Rondas",
+          "cooldown": "Enfriamiento (s)"
+        },
+        "total": "Tiempo total: {time}",
+        "start": "Iniciar",
+        "pause": "Pausar",
+        "resume": "Reanudar",
+        "reset": "Reiniciar",
+        "skip": "Saltar",
+        "sound": "Sonido",
+        "phases": {
+          "prepare": "Preparación",
+          "work": "Trabajo",
+          "rest": "Descanso",
+          "cooldown": "Enfriamiento"
+        },
+        "round": "Ronda {round} de {rounds}",
+        "rounds": "{rounds} rondas",
+        "done": "¡Terminado! Buen trabajo.",
+        "tapHint": "Toque el reloj o pulse la barra espaciadora para iniciar y pausar.",
+        "keepOpen": "Mantenga esta pestaña abierta en primer plano. Siempre que el navegador lo permita, la pantalla permanecerá encendida mientras el cronómetro esté funcionando.",
+        "privacy": "Se ejecuta en su navegador. No se envía ni almacena ningún dato."
+      },
+      "howTo": {
+        "title": "Cómo utilizar el cronómetro de intervalos",
+        "steps": [
+          "Seleccione un ajuste preestablecido, Tabata, HIIT o EMOM, o introduzca sus propios tiempos en segundos y el número de rondas.",
+          "Pulse Iniciar o toque el reloj. Escuchará un sonido largo al inicio de cada fase y sonidos cortos durante los últimos 3 segundos.",
+          "Toque el reloj o pulse la barra espaciadora para pausar. Con el botón Saltar pasará a la siguiente fase y con Reiniciar comenzará desde el principio."
+        ]
+      },
+      "guide": {
+        "title": "Formatos de intervalos",
+        "items": [
+          {
+            "name": "Tabata",
+            "example": "20 s / 10 s × 8",
+            "text": "Ocho rondas de 20 segundos de trabajo intenso y 10 segundos de descanso: 4 minutos en total. Es corto y muy exigente si se realiza al máximo esfuerzo."
+          },
+          {
+            "name": "HIIT",
+            "example": "40 s / 20 s × 10",
+            "text": "Un bloque popular para circuitos: lo suficientemente largo para varias repeticiones, con tiempo para pasar al siguiente ejercicio."
+          },
+          {
+            "name": "EMOM",
+            "example": "1 min × 10",
+            "text": "Every minute on the minute (cada minuto en el minuto): comience una serie al inicio de cada minuto y descanse durante el tiempo restante. Cuanto más rápido termine, más descansará."
+          },
+          {
+            "name": "Personalizado",
+            "example": "Cualquier tiempo",
+            "text": "Configure cualquier tiempo de trabajo, descanso y número de rondas, además de preparación y enfriamiento, desde 1 segundo hasta una hora."
+          }
+        ]
+      },
+      "app": {
+        "title": "Lleve sus cronómetros a todas partes",
+        "text": "Power Interval Timer hace lo mismo en su teléfono, sin conexión:",
+        "items": [
+          "Cronómetros guardados con su propio trabajo, descanso y rondas",
+          "Toque cualquier lugar del cronómetro para iniciar y pausar",
+          "Alertas sonoras",
+          "10 modos de visualización (3 gratuitos)",
+          "Apple TV, Android TV y transmisión de pantalla"
+        ],
+        "cta": "Gratis en iPhone y Android."
+      },
+      "faq": {
+        "title": "Preguntas frecuentes sobre el cronómetro de intervalos",
+        "items": [
+          {
+            "question": "¿Qué es un cronómetro Tabata?",
+            "answer": "Un cronómetro para intervalos Tabata: 20 segundos de trabajo intenso seguidos de 10 segundos de descanso, durante 8 rondas, lo que suma 4 minutos. El ajuste preestablecido de Tabata configura esto automáticamente con 10 segundos de preparación."
+          },
+          {
+            "question": "¿Qué significa EMOM?",
+            "answer": "Significa 'Every minute on the minute' (cada minuto en el minuto). Usted comienza una serie de ejercicios al inicio de cada minuto y descansa durante el resto de dicho minuto. El ajuste preestablecido EMOM le ofrece 10 rondas de un minuto cada una."
+          },
+          {
+            "question": "¿Cómo configuro mis propios intervalos?",
+            "answer": "Introduzca los tiempos de preparación, trabajo, descanso y enfriamiento en segundos, además del número de rondas. El tiempo total se actualizará a medida que escriba. Un descanso de 0 significa que no habrá descanso entre rondas."
+          },
+          {
+            "question": "¿El temporizador sigue funcionando si cambio de pestaña o bloqueo el teléfono?",
+            "answer": "El tiempo se mantiene correcto porque se mide desde el reloj. Sin embargo, los navegadores pueden retrasar las actualizaciones y los sonidos en pestañas en segundo plano, o detenerlos al bloquear el teléfono, por lo que le recomendamos mantener esta pestaña abierta. Para entrenamientos con la pantalla bloqueada, nuestra app es la mejor opción."
+          },
+          {
+            "question": "¿Qué significan los pitidos?",
+            "answer": "Un pitido largo al inicio de cada fase (más agudo para el trabajo), pitidos cortos en los últimos 3 segundos de una fase y tres pitidos al finalizar. Utilice el botón Sonido para desactivarlos."
+          },
+          {
+            "question": "¿Se almacena o envía algún dato?",
+            "answer": "No. El temporizador funciona en su navegador y sus ajustes no se guardan ni se envían a ningún lugar."
+          }
+        ]
+      },
+      "cardTitle": "Temporizador de intervalos gratuito online",
+      "cardText": "Temporizador para Tabata, HIIT y EMOM con sonidos, directamente en su navegador."
     }
   }
 }

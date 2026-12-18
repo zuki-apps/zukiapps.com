@@ -465,6 +465,124 @@
           "answer": "Le prix est affiché dans l'application à partir de votre App Store ou Google Play local (varie selon les pays)."
         }
       ]
+    },
+    "intervalTimer": {
+      "metaTitle": "Chronomètre d'intervalles en ligne : Tabata, HIIT et EMOM, gratuit | Power Interval Timer",
+      "metaDescription": "Chronomètre d'intervalles en ligne gratuit avec préréglages Tabata, HIIT et EMOM. Définissez le travail, le repos et les tours, avec des bips et une grande horloge sur laquelle vous pouvez appuyer pour mettre en pause. Fonctionne dans votre navigateur.",
+      "breadcrumb": "Chronomètre d'intervalles",
+      "title": "Chronomètre d'intervalles en ligne : Tabata, HIIT et EMOM",
+      "intro": "Choisissez Tabata, HIIT ou EMOM, ou configurez votre propre temps de travail, repos et nombre de tours, puis appuyez sur Démarrer. La grande horloge émet un bip à chaque changement et lors des 3 dernières secondes, et vous pouvez appuyer dessus pour mettre en pause. Il fonctionne dans votre navigateur, donc aucune donnée n'est envoyée ou stockée.",
+      "openApp": "Application Power Interval Timer",
+      "tool": {
+        "presets": "Préréglages",
+        "presetNames": {
+          "tabata": "Tabata",
+          "hiit": "HIIT",
+          "emom": "EMOM"
+        },
+        "fields": {
+          "prepare": "Préparation (s)",
+          "work": "Travail (s)",
+          "rest": "Repos (s)",
+          "rounds": "Tours",
+          "cooldown": "Récupération (s)"
+        },
+        "total": "Temps total : {time}",
+        "start": "Démarrer",
+        "pause": "Pause",
+        "resume": "Reprendre",
+        "reset": "Réinitialiser",
+        "skip": "Passer",
+        "sound": "Son",
+        "phases": {
+          "prepare": "Préparez-vous",
+          "work": "Travail",
+          "rest": "Repos",
+          "cooldown": "Récupération"
+        },
+        "round": "Tour {round} sur {rounds}",
+        "rounds": "{rounds} tours",
+        "done": "Terminé ! Excellent travail.",
+        "tapHint": "Appuyez sur l'horloge ou sur la touche Espace pour démarrer et mettre en pause.",
+        "keepOpen": "Gardez cet onglet ouvert au premier plan. Lorsque le navigateur le permet, l'écran reste allumé pendant que le minuteur fonctionne.",
+        "privacy": "Fonctionne dans votre navigateur. Rien n'est envoyé ou stocké."
+      },
+      "howTo": {
+        "title": "Comment utiliser le chronomètre d'intervalles",
+        "steps": [
+          "Choisissez un préréglage (Tabata, HIIT ou EMOM), ou saisissez vos propres durées en secondes ainsi que le nombre de tours.",
+          "Appuyez sur Démarrer ou sur l'horloge. Vous entendrez un long bip au début de chaque phase et des bips courts durant les 3 dernières secondes.",
+          "Appuyez sur l'horloge ou sur Espace pour mettre en pause. « Passer » permet de sauter à la phase suivante, et « Réinitialiser » recommence depuis le début."
+        ]
+      },
+      "guide": {
+        "title": "Formats d'intervalles",
+        "items": [
+          {
+            "name": "Tabata",
+            "example": "20 s / 10 s × 8",
+            "text": "Huit tours de 20 secondes d'effort intense et 10 secondes de repos : 4 minutes au total. Court, et très éprouvant si vous donnez le maximum."
+          },
+          {
+            "name": "HIIT",
+            "example": "40 s / 20 s × 10",
+            "text": "Un format populaire pour les circuits : assez long pour plusieurs répétitions, avec du temps pour passer à l'exercice suivant."
+          },
+          {
+            "name": "EMOM",
+            "example": "1 min × 10",
+            "text": "« Every Minute on the Minute » : démarrez une série au début de chaque minute et reposez-vous pendant le temps restant. Plus vous finissez rapidement, plus vous avez de temps de repos."
+          },
+          {
+            "name": "Personnalisé",
+            "example": "N'importe quelle durée",
+            "text": "Définissez le travail, le repos, le nombre de tours, ainsi que la préparation et la récupération, de 1 seconde à une heure."
+          }
+        ]
+      },
+      "app": {
+        "title": "Emportez vos minuteurs avec vous",
+        "text": "Power Interval Timer propose les mêmes fonctions sur votre téléphone, en mode hors ligne :",
+        "items": [
+          "Minuteurs enregistrés avec vos propres paramètres",
+          "Appuyez n'importe où sur le minuteur pour démarrer et mettre en pause",
+          "Alertes sonores",
+          "10 modes d'affichage (3 gratuits)",
+          "Apple TV, Android TV et diffusion sur écran"
+        ],
+        "cta": "Gratuit sur iPhone et Android."
+      },
+      "faq": {
+        "title": "FAQ du chronomètre d'intervalles",
+        "items": [
+          {
+            "question": "Qu'est-ce qu'un minuteur Tabata ?",
+            "answer": "Un minuteur pour les intervalles Tabata : 20 secondes d'effort intense suivies de 10 secondes de repos, pendant 8 tours, soit 4 minutes au total. Le préréglage Tabata ci-dessus configure cela automatiquement, avec 10 secondes de préparation."
+          },
+          {
+            "question": "Que signifie EMOM ?",
+            "answer": "« Every Minute on the Minute ». Vous commencez une série d'exercices au début de chaque minute et vous vous reposez pendant le temps restant. Le préréglage EMOM propose 10 tours d'une minute."
+          },
+          {
+            "question": "Comment configurer mes propres intervalles ?",
+            "answer": "Saisissez les temps de préparation, de travail, de repos et de récupération en secondes, ainsi que le nombre de tours. La durée totale se met à jour au fur et à mesure. Un repos de 0 signifie aucune pause entre les tours."
+          },
+          {
+            "question": "Le minuteur continue-t-il de fonctionner si je change d'onglet ou si je verrouille mon téléphone ?",
+            "answer": "Le temps reste précis car il est mesuré par l'horloge. Cependant, les navigateurs peuvent retarder les mises à jour et les sons dans les onglets en arrière-plan et les arrêter lorsque le téléphone est verrouillé. Veuillez donc garder cet onglet ouvert au premier plan. Pour des entraînements avec l'écran éteint, l'app est le meilleur choix."
+          },
+          {
+            "question": "Que signifient les bips ?",
+            "answer": "Un bip long au début de chaque phase (plus aigu pour le travail), des bips courts pour les 3 dernières secondes d'une phase, et trois bips à la fin. Utilisez le bouton Son pour les désactiver."
+          },
+          {
+            "question": "Des données sont-elles stockées ou envoyées ?",
+            "answer": "Non. Le minuteur fonctionne dans votre navigateur et vos paramètres ne sont ni enregistrés ni envoyés nulle part."
+          }
+        ]
+      },
+      "cardTitle": "Minuteur d'intervalle en ligne gratuit",
+      "cardText": "Minuteur Tabata, HIIT et EMOM avec bips, directement dans votre navigateur."
     }
   }
 }

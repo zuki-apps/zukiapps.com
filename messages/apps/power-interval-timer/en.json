@@ -458,6 +458,124 @@
           "answer": "Price is shown in the app from your local App Store or Google Play (varies by country)."
         }
       ]
+    },
+    "intervalTimer": {
+      "metaTitle": "Online Interval Timer: Tabata, HIIT and EMOM, Free | Power Interval Timer",
+      "metaDescription": "Free online interval timer with Tabata, HIIT and EMOM presets. Set work, rest and rounds, with beeps and a big clock you can tap to pause. Runs in your browser.",
+      "breadcrumb": "Interval timer",
+      "title": "Online interval timer: Tabata, HIIT and EMOM",
+      "intro": "Pick Tabata, HIIT or EMOM, or set your own work, rest and rounds, and press Start. The big clock beeps at each change and on the last 3 seconds, and you can tap it to pause. It runs in your browser, so nothing is sent or stored.",
+      "openApp": "Power Interval Timer app",
+      "tool": {
+        "presets": "Presets",
+        "presetNames": {
+          "tabata": "Tabata",
+          "hiit": "HIIT",
+          "emom": "EMOM"
+        },
+        "fields": {
+          "prepare": "Get ready (s)",
+          "work": "Work (s)",
+          "rest": "Rest (s)",
+          "rounds": "Rounds",
+          "cooldown": "Cool-down (s)"
+        },
+        "total": "Total time: {time}",
+        "start": "Start",
+        "pause": "Pause",
+        "resume": "Resume",
+        "reset": "Reset",
+        "skip": "Skip",
+        "sound": "Sound",
+        "phases": {
+          "prepare": "Get ready",
+          "work": "Work",
+          "rest": "Rest",
+          "cooldown": "Cool down"
+        },
+        "round": "Round {round} of {rounds}",
+        "rounds": "{rounds} rounds",
+        "done": "Done! Great work.",
+        "tapHint": "Tap the clock or press Space to start and pause.",
+        "keepOpen": "Keep this tab open in front. Where the browser allows it, the screen stays on while the timer runs.",
+        "privacy": "Runs in your browser. Nothing is sent or stored."
+      },
+      "howTo": {
+        "title": "How to use the interval timer",
+        "steps": [
+          "Pick a preset, Tabata, HIIT or EMOM, or type your own times in seconds and the number of rounds.",
+          "Press Start or tap the clock. You get a long beep when each phase starts and short beeps on the last 3 seconds.",
+          "Tap the clock or press Space to pause. Skip jumps to the next phase, and Reset starts over."
+        ]
+      },
+      "guide": {
+        "title": "Interval formats",
+        "items": [
+          {
+            "name": "Tabata",
+            "example": "20 s / 10 s × 8",
+            "text": "Eight rounds of 20 seconds of hard work and 10 seconds of rest: 4 minutes in all. Short, and very hard when done all-out."
+          },
+          {
+            "name": "HIIT",
+            "example": "40 s / 20 s × 10",
+            "text": "A popular block for circuits: long enough for several reps, with time to move to the next exercise."
+          },
+          {
+            "name": "EMOM",
+            "example": "1 min × 10",
+            "text": "Every minute on the minute: start a set at the top of each minute, and rest for whatever is left of it. The faster you finish, the more you rest."
+          },
+          {
+            "name": "Your own",
+            "example": "Any times",
+            "text": "Set any work, rest and number of rounds, plus a get-ready and a cool-down, from 1 second to an hour."
+          }
+        ]
+      },
+      "app": {
+        "title": "Take your timers with you",
+        "text": "Power Interval Timer does the same on your phone, offline:",
+        "items": [
+          "Saved timers with your own work, rest and rounds",
+          "Tap anywhere on the timer to start and pause",
+          "Sound alerts",
+          "10 display modes (3 free)",
+          "Apple TV, Android TV and screen casting"
+        ],
+        "cta": "Free on iPhone and Android."
+      },
+      "faq": {
+        "title": "Interval timer FAQ",
+        "items": [
+          {
+            "question": "What is a Tabata timer?",
+            "answer": "A timer for Tabata intervals: 20 seconds of hard work, then 10 seconds of rest, for 8 rounds, which is 4 minutes. The Tabata preset above sets this up, with 10 seconds to get ready."
+          },
+          {
+            "question": "What does EMOM mean?",
+            "answer": "Every minute on the minute. You start a set of exercises at the start of each minute and rest for the rest of that minute. The EMOM preset gives you 10 one-minute rounds."
+          },
+          {
+            "question": "How do I set up my own intervals?",
+            "answer": "Type the get-ready, work, rest and cool-down times in seconds, and the number of rounds. The total time updates as you type. A rest of 0 means no rest between rounds."
+          },
+          {
+            "question": "Does the timer keep running if I switch tabs or lock my phone?",
+            "answer": "The time stays right, because it is measured from the clock. But browsers can delay updates and sounds in background tabs and stop them when the phone is locked, so keep this tab open in front. For workouts with the screen off, the app is the better choice."
+          },
+          {
+            "question": "What do the beeps mean?",
+            "answer": "A long beep when each phase starts (higher for work), short beeps on the last 3 seconds of a phase, and three beeps at the end. Use the Sound button to turn them off."
+          },
+          {
+            "question": "Is anything stored or sent?",
+            "answer": "No. The timer runs in your browser, and your settings are not saved or sent anywhere."
+          }
+        ]
+      },
+      "cardTitle": "Free online interval timer",
+      "cardText": "Tabata, HIIT and EMOM timer with beeps, in your browser."
     }
   }
 }

@@ -5,7 +5,7 @@ import NewYearResolutionsLink from '@/components/NewYearResolutionsLink';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useTranslations, useLocale } from 'next-intl';
-import { ArrowLeft, Timer, Settings, Tv, Cast, Palette, Mail, ExternalLink, CheckCircle2, Download, Smartphone } from 'lucide-react';
+import { ArrowLeft, Timer, Settings, Tv, Cast, Palette, Mail, ExternalLink, CheckCircle2, Download, Smartphone, AlarmClock } from 'lucide-react';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Logo from '@/components/Logo';
 import AppIconFrame from '@/components/AppIconFrame';
@@ -69,9 +69,19 @@ export default function PowerIntervalTimerPage() {
             <p className="text-xl md:text-2xl mb-4 text-gray-300 max-w-3xl mx-auto">
               {t('hero.subtitle')}
             </p>
-            <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">
+            <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">
               {t('hero.description')}
             </p>
+            <Link
+              href={`${localePrefix(locale)}/power-interval-timer/interval-timer`}
+              className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-orange-500/40 bg-orange-950/40 px-5 py-4 text-start hover:bg-orange-900/40 transition-colors"
+            >
+              <AlarmClock className="w-6 h-6 shrink-0 text-orange-300" aria-hidden />
+              <span>
+                <span className="block font-semibold text-orange-200">{t('intervalTimer.cardTitle')}</span>
+                <span className="block text-sm text-gray-400">{t('intervalTimer.cardText')}</span>
+              </span>
+            </Link>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
               <Link
                 href={`${localePrefix(locale)}/power-interval-timer/privacy`}

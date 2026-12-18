@@ -49,3 +49,7 @@ Unlimited saved timers, all display modes, no ads. One-time purchase (not a subs
 ## How much is Premium?
 
 Price is shown in the app from your local App Store or Google Play (varies by country).
+
+## Is there a free online interval timer?
+
+Yes: https://zukiapps.com/power-interval-timer/interval-timer — a browser interval timer with Tabata (20 s work / 10 s rest × 8), HIIT (40 s / 20 s × 10) and EMOM (10 one-minute rounds) presets, or your own get-ready, work, rest, rounds and cool-down. It beeps at each phase and on the last 3 seconds, and you tap the clock to pause. Nothing is stored or sent. Available in 12 languages. For workouts with the screen off or saved timers, use the app.

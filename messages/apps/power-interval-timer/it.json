@@ -465,6 +465,124 @@
           "answer": "Il prezzo è mostrato nell'app dal tuo locale App Store o Google Play (varia in base al Paese)."
         }
       ]
+    },
+    "intervalTimer": {
+      "metaTitle": "Timer per intervalli online: Tabata, HIIT ed EMOM, gratuito | Power Interval Timer",
+      "metaDescription": "Timer per intervalli online gratuito con preset Tabata, HIIT ed EMOM. Imposta lavoro, riposo e round, con segnali acustici e un grande orologio su cui puoi toccare per mettere in pausa. Funziona nel browser.",
+      "breadcrumb": "Timer per intervalli",
+      "title": "Timer per intervalli online: Tabata, HIIT ed EMOM",
+      "intro": "Scegli Tabata, HIIT o EMOM, oppure imposta a tuo piacimento lavoro, riposo e round, quindi premi Start. Il grande orologio emette un segnale acustico a ogni cambio e negli ultimi 3 secondi; puoi toccarlo per mettere in pausa. Funziona nel browser, quindi non viene inviato o memorizzato nulla.",
+      "openApp": "App Power Interval Timer",
+      "tool": {
+        "presets": "Preset",
+        "presetNames": {
+          "tabata": "Tabata",
+          "hiit": "HIIT",
+          "emom": "EMOM"
+        },
+        "fields": {
+          "prepare": "Preparazione (s)",
+          "work": "Lavoro (s)",
+          "rest": "Riposo (s)",
+          "rounds": "Round",
+          "cooldown": "Defaticamento (s)"
+        },
+        "total": "Tempo totale: {time}",
+        "start": "Start",
+        "pause": "Pausa",
+        "resume": "Riprendi",
+        "reset": "Reset",
+        "skip": "Salta",
+        "sound": "Suono",
+        "phases": {
+          "prepare": "Preparati",
+          "work": "Lavoro",
+          "rest": "Riposo",
+          "cooldown": "Defaticamento"
+        },
+        "round": "Round {round} di {rounds}",
+        "rounds": "{rounds} round",
+        "done": "Fatto! Ottimo lavoro.",
+        "tapHint": "Tocca l'orologio o premi Spazio per avviare e mettere in pausa.",
+        "keepOpen": "Tieni questa scheda in primo piano. Dove consentito dal browser, lo schermo rimane attivo mentre il timer è in funzione.",
+        "privacy": "Funziona nel browser. Nulla viene inviato o memorizzato."
+      },
+      "howTo": {
+        "title": "Come usare il timer per intervalli",
+        "steps": [
+          "Scegli un preset, Tabata, HIIT o EMOM, oppure inserisci i tuoi tempi in secondi e il numero di round.",
+          "Premi Start o tocca l'orologio. Riceverai un segnale acustico lungo all'inizio di ogni fase e segnali brevi negli ultimi 3 secondi.",
+          "Tocca l'orologio o premi Spazio per mettere in pausa. Salta passa alla fase successiva, mentre Reset ricomincia da capo."
+        ]
+      },
+      "guide": {
+        "title": "Formati degli intervalli",
+        "items": [
+          {
+            "name": "Tabata",
+            "example": "20 s / 10 s × 8",
+            "text": "Otto round di 20 secondi di lavoro intenso e 10 secondi di riposo: 4 minuti in totale. Breve e molto duro se eseguito al massimo."
+          },
+          {
+            "name": "HIIT",
+            "example": "40 s / 20 s × 10",
+            "text": "Un blocco popolare per i circuiti: abbastanza lungo per diverse ripetizioni, con il tempo necessario per passare all'esercizio successivo."
+          },
+          {
+            "name": "EMOM",
+            "example": "1 min × 10",
+            "text": "Every minute on the minute: inizia una serie all'inizio di ogni minuto e riposa per il tempo rimanente. Più velocemente finisci, più riposi."
+          },
+          {
+            "name": "Personalizzato",
+            "example": "Qualsiasi tempo",
+            "text": "Imposta lavoro, riposo e numero di round, oltre a preparazione e defaticamento, da 1 secondo a un'ora."
+          }
+        ]
+      },
+      "app": {
+        "title": "Porta i tuoi timer sempre con te",
+        "text": "Power Interval Timer fa lo stesso sul tuo telefono, offline:",
+        "items": [
+          "Timer salvati con i tuoi tempi di lavoro, riposo e round",
+          "Tocca un punto qualsiasi sul timer per avviare e mettere in pausa",
+          "Avvisi sonori",
+          "10 modalità di visualizzazione (3 gratuite)",
+          "Apple TV, Android TV e casting dello schermo"
+        ],
+        "cta": "Gratuito su iPhone e Android."
+      },
+      "faq": {
+        "title": "FAQ del timer per intervalli",
+        "items": [
+          {
+            "question": "Cos'è un timer Tabata?",
+            "answer": "Un timer per intervalli Tabata: 20 secondi di lavoro intenso, seguiti da 10 secondi di riposo, per 8 round, che equivalgono a 4 minuti. Il preset Tabata sopra riportato configura questo formato, con 10 secondi di preparazione."
+          },
+          {
+            "question": "Cosa significa EMOM?",
+            "answer": "Every minute on the minute. Inizi una serie di esercizi all'inizio di ogni minuto e riposi per il tempo restante di quel minuto. Il preset EMOM ti offre 10 round da un minuto ciascuno."
+          },
+          {
+            "question": "Come imposto i miei intervalli?",
+            "answer": "Inserisci in secondi i tempi di preparazione, lavoro, riposo e defaticamento, oltre al numero di round. Il tempo totale si aggiorna mentre scrivi. Un riposo di 0 significa nessuna pausa tra i round."
+          },
+          {
+            "question": "Il timer continua a funzionare se cambio scheda o blocco il telefono?",
+            "answer": "Il tempo rimane preciso perché viene misurato dall'orologio di sistema. Tuttavia, i browser possono ritardare gli aggiornamenti e i suoni nelle schede in background o sospenderli quando il telefono è bloccato, quindi tieni questa scheda aperta in primo piano. Per allenamenti a schermo spento, l'app è la scelta migliore."
+          },
+          {
+            "question": "Cosa significano i segnali acustici?",
+            "answer": "Un segnale lungo all'inizio di ogni fase (più acuto per il lavoro), brevi segnali negli ultimi 3 secondi di una fase e tre segnali alla fine. Usa il pulsante Suono per disattivarli."
+          },
+          {
+            "question": "Viene memorizzato o inviato qualcosa?",
+            "answer": "No. Il timer funziona nel tuo browser e le tue impostazioni non vengono salvate né inviate da nessuna parte."
+          }
+        ]
+      },
+      "cardTitle": "Timer a intervalli online gratuito",
+      "cardText": "Timer Tabata, HIIT ed EMOM con avvisi sonori, direttamente nel tuo browser."
     }
   }
 }
