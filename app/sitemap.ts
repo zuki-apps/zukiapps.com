@@ -28,6 +28,7 @@ const routes: SitemapRouteMeta[] = [
   { path: '', priority: 1.0, changefreq: 'weekly' },
   { path: '/about', priority: 0.7, changefreq: 'monthly' },
   { path: '/new-year-resolutions', priority: 0.7, changefreq: 'yearly' },
+  { path: '/tools', priority: 0.8, changefreq: 'monthly' },
   { path: '/privacy', priority: 0.55, changefreq: 'yearly' },
   { path: '/accessibility', priority: 0.55, changefreq: 'yearly' },
   { path: '/zulist', priority: 0.9, changefreq: 'weekly' },

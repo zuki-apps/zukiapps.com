@@ -29,6 +29,14 @@ export default async function SiteLegalStrip({ locale }: { locale: string }) {
           |
         </li>
         <li>
+          <Link href={`${localePrefix(locale)}/tools`} prefetch={false} className={linkClass}>
+            {t('freeTools')}
+          </Link>
+        </li>
+        <li className="text-slate-500" aria-hidden>
+          |
+        </li>
+        <li>
           <Link href={`${localePrefix(locale)}/privacy`} prefetch={false} className={linkClass}>
             {t('privacyShort')}
           </Link>

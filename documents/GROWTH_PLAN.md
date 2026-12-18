@@ -106,7 +106,7 @@ A free web tool ranks for searches with high volume ("coordinate converter", "ta
 - [x] **2.5 "How many days since…" calculator** (Time Since) and **countdown to a date** (EventTick) [C, S] (built 2026-12-17: /timesince/days-since-calculator and /eventtick/countdown-calculator, one shared calculator; live counter, next milestone, opens on New Year; 12 languages)
 - [ ] **2.6 Decibel reference chart + browser sound meter** (Noise Meter) [C, M]: honest note that phone readings are estimates.
 - [ ] **2.7 ZTL zone checker for Italian cities** (ZTL Guard) [C, L]: only with official municipal data; otherwise the guides (3.2) cover it.
-- [ ] **2.8 Tools hub** `/tools` [C, S]: links all tools, in the sitemap, llms.txt and the home page.
+- [x] **2.8 Tools hub** `/tools` [C, S]: links all tools, in the sitemap, llms.txt and the home page. *Built 2026-12-18:* lists the 4 tools in 12 languages, with CollectionPage + FAQ markup; linked from the site-wide footer strip (every page, home included). New tools: add one line to `TOOLS` in `app/[locale]/tools/page.tsx`.
 - Each tool needs: a clear H1, a short "how it works" section, an FAQ (JSON-LD), `WebApplication` schema, a link to the app, and translations [AI].
 
 ## Phase 3: Guides that answer real questions
