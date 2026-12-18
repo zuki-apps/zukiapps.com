@@ -13,6 +13,8 @@ import { ZUKI_IN_DEVELOPMENT_APPS, ZUKI_SITE_APPS } from '@/lib/siteCatalog';
 import {
   PUBLISHER_PHONES,
   PUBLISHER_POSTAL_ADDRESS,
+  PUBLISHER_FOUNDER,
+  PUBLISHER_FOUNDING_YEAR,
   PUBLISHER_SAME_AS,
 } from '@/lib/publisherContact';
 
@@ -61,6 +63,9 @@ export default async function AboutPage({
     telephone: PUBLISHER_PHONES.map((phone) => phone.e164),
     address: PUBLISHER_POSTAL_ADDRESS,
     sameAs: [...PUBLISHER_SAME_AS],
+    description: t('whatIsBody'),
+    foundingDate: PUBLISHER_FOUNDING_YEAR,
+    founder: PUBLISHER_FOUNDER,
   };
 
   return (
@@ -97,6 +102,12 @@ export default async function AboutPage({
           <article className={isRtl ? 'text-right' : 'text-left'}>
             <h1 className="text-4xl md:text-5xl font-extrabold mb-2">{t('title')}</h1>
             <p className="text-indigo-200 mb-8 text-lg">{t('subtitle')}</p>
+            <section className="mb-8" aria-labelledby="about-what-is-heading">
+              <h2 id="about-what-is-heading" className="text-2xl font-bold text-white mb-3">
+                {t('whatIsTitle')}
+              </h2>
+              <p className="text-gray-200 text-lg leading-relaxed">{t('whatIsBody')}</p>
+            </section>
             <p className="text-gray-300 mb-4 leading-relaxed">{t('p1')}</p>
             <p className="text-gray-300 mb-4 leading-relaxed">{t('p2')}</p>
             <p className="text-gray-300 mb-10 leading-relaxed">{t('p3')}</p>

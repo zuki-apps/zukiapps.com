@@ -12,6 +12,8 @@ import { pickSharedClientMessages } from '@/lib/loadAppMessages';
 import { buildCanonical, buildLanguageAlternates, getSiteUrl, openGraphLocale } from '@/lib/hreflang';
 import { buildSoftwareCatalogItemList } from '@/lib/siteCatalog';
 import {
+  PUBLISHER_FOUNDER,
+  PUBLISHER_FOUNDING_YEAR,
   PUBLISHER_PHONES,
   PUBLISHER_POSTAL_ADDRESS,
   PUBLISHER_SAME_AS,
@@ -183,7 +185,9 @@ export default async function LocaleLayout({
     url: baseUrl,
     logo: logoUrl,
     description:
-      'Independent mobile software publisher (Zuki Apps). Developer based in Israel; consumer apps on iOS and Android (Flutter). Product pages list each app, support contact, and legal policies.',
+      'Zuki Apps is a one-person mobile app studio in Israel, founded in 2021 by developer Lior Zukman. It publishes consumer apps for iPhone, iPad and Android (built with Flutter) on the App Store and Google Play, plus free browser tools at zukiapps.com/tools. Formerly DreamBit Apps (2012–2016).',
+    foundingDate: PUBLISHER_FOUNDING_YEAR,
+    founder: PUBLISHER_FOUNDER,
     areaServed: 'Worldwide',
     email: 'zuki.apps.dev@gmail.com',
     telephone: PUBLISHER_PHONES.map((phone) => phone.e164),

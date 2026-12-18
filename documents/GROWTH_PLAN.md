@@ -33,14 +33,14 @@ Written 2026-12-17, last updated 2026-12-18. We walk through it top to bottom an
 2. **Post the New Year posts** (3.6): Dec 26 – Jan 7, texts in `documents/NEW_YEAR_POSTS.md`. On Jan 8, ask Claude for the `new-year-2027` numbers.
 3. **Store website URLs** (1.2): 4 in App Store Connect, 9 in Play Console.
 4. **Play Console, legacy apps:** send the Whistle Camera – Legacy Data safety change for review (Tricky Rooms – Legacy is done); submit the Hush Gallery – Legacy trader declaration. The target-API and Billing Library policy issues need new builds; leave them unless you decide to rebuild.
-5. **GA4:** mark `store_click` as a key event (Admin → Events).
+5. ~~**GA4:** mark `store_click` as a key event~~ (done by you, 2026-12-18; counts from that day on).
 6. **Honest first ratings** (1.5) and **Hush Gallery screenshots** (1.7), which unblock the Product Hunt launch (5.2).
 7. **Bing Webmaster import** (0.3) and the **Perplexity / Firecrawl connectors** (0.2).
 8. **Housekeeping:** remove zukiapps.com from the old Firebase Hosting project; optional minimum TLS 1.2; add "Account Analytics: Read" to `CF_TOKEN`; Gemini billing or quota if you want the AI check to use Google Search.
 9. **In-App Event** for Time Since (6.3), deep link `timesince://editor`.
 
 **For Claude (next, in order):**
-1. **4.1–4.2 Brand and app facts for AI engines:** a clear "What is Zuki Apps?" answer on About, in `llms.txt`, `ai.txt` and Organization markup, then answer-shaped FAQs from the 0.5 questions. Needs a few facts from you first (guiding questions, no guessing).
+1. **4.1–4.2 App facts for AI engines:** the brand answer is done (2026-12-18); next, a quotable fact block per app page and answer-shaped FAQs from the 0.5 questions.
 2. **1.4 Review-prompt fixes in the apps:** call the system review prompt after a success moment; needs your OK to write in the app repos.
 3. **3.1 Keyword research → 3.2 ZTL Florence guide → 3.4 guides** (Noise Meter "how loud is too loud" can link the decibel chart; Power Interval Timer "Tabata vs HIIT" can link the interval timer).
 4. **5.4 Press kit page** `/press`, and texts for **5.1 directories**.
@@ -95,7 +95,7 @@ Not planned unless you ask: 2.7 ZTL zone checker (needs official city data), a m
     - Resubmit the sitemap in Search Console.
     - ~~Request indexing for the 8 pages above~~ (done by you, 2026-12-17).
     - Request indexing for the new free tools (quota was full on 2026-12-18; order in "What's left" above).
-    - Mark `store_click` as a key event in GA4 Admin → Events.
+    - ~~Mark `store_click` as a key event in GA4 Admin → Events~~ (done 2026-12-18).
   - **Search Console** [C]: which pages are indexed and why others are not; sitemap status; Core Web Vitals; FAQ and breadcrumb markup errors; manual actions.
   - **GA4** [C]: `store_click` set as a key event; no double page views (stray `/en/` paths); bot traffic; AI referrals (ChatGPT, Perplexity, Gemini, Copilot) as their own channel group.
   - **Cloudflare** [C, needs `wrangler login`]: share of bot traffic; 404 and 5xx by URL; AI crawlers (GPTBot, ClaudeBot, PerplexityBot) allowed; cache hit rate.
@@ -161,7 +161,7 @@ Same model as the Hush Gallery guides. Each guide answers one question people se
 
 AI engines repeat what they find in two places: the site's own clear facts, and what other sites say about it.
 
-- [ ] **4.1 Fact blocks on every app page** [C, M]: one paragraph an AI can quote, covering what the app is, who it's for, price model, platforms and what makes it different. Keep `faq.md`, `llms.txt` and `site-facts.json` in sync (already the pattern).
+- [ ] **4.1 Fact blocks on every app page** [C, M]: *Brand part done 2026-12-18:* "What is Zuki Apps?" on About in 12 languages (one-person studio, founded 2021 by Lior Zukman, formerly DreamBit Apps), plus founder and founding year in the Organization markup, `llms.txt`, `ai.txt` and `site-facts.json`. Still to do, per app: one paragraph an AI can quote, covering what the app is, who it's for, price model, platforms and what makes it different. Keep `faq.md`, `llms.txt` and `site-facts.json` in sync (already the pattern).
 - [ ] **4.2 Answer-shaped FAQs** [C + AI, M]: from the questions in 0.5, write a direct 1–2 sentence answer to each on the matching page.
 - [ ] **4.3 Wikidata entries** [C + You, S]: an item for Zuki Apps (developer) and the bigger apps, linked to the store IDs. A neutral, factual entry is allowed; Wikipedia articles are not, until there is independent press.
 - [ ] **4.4 Third-party mentions** → Phase 5. These matter more than anything on our own site.
