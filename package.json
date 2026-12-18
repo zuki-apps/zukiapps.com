@@ -46,6 +46,7 @@
     "messages:report": "node scripts/sync-messages-report.mjs",
     "translate:gemini": "node scripts/translate-with-gemini.mjs",
     "report:growth": "node scripts/growth-report.mjs",
+    "report:ai": "node scripts/ai-visibility.mjs",
     "messages:apply-fun-facts": "node scripts/apply-fun-facts-translations.mjs",
     "images:compress": "node scripts/compress-public-images.mjs",
     "prepare": "husky"
