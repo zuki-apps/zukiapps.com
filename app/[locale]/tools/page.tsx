@@ -7,6 +7,7 @@ import { routing } from '@/routing';
 import { buildCanonical, buildLanguageAlternates, openGraphLocale } from '@/lib/hreflang';
 import { localePath, localePrefix } from '@/lib/localePath';
 import { HOME_APP_ICON_WEBP } from '@/lib/homeAppIcons';
+import { FREE_TOOLS, FREE_TOOLS_PATH } from '@/lib/freeTools';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import { FaqStructuredData } from '@/components/FaqHowToStructuredData';
 import StarBackground from '@/components/StarBackground';
@@ -14,17 +15,8 @@ import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Logo from '@/components/Logo';
 
 /** Hub for the free web tools (growth plan 2.8). Tool copy is reused from each app's namespace. */
-const PATH = '/tools';
+const PATH = FREE_TOOLS_PATH;
 const OG_IMAGE = '/opengraph-image';
-
-/** Add new tools here. `namespace` must have cardTitle, cardText, metaDescription. */
-const TOOLS = [
-  { path: '/geo-calc/coordinate-converter', namespace: 'geoCalc.converter', app: 'GEO Calc', appPath: '/geo-calc', icon: 'geo-calc' },
-  { path: '/bit-scope/binary-hex-converter', namespace: 'bitScope.converter', app: 'Bit Scope', appPath: '/bit-scope', icon: 'bit-scope' },
-  { path: '/tempo-lab-pro/tap-tempo', namespace: 'tempoLabPro.tapTempo', app: 'TempoLab Pro', appPath: '/tempo-lab-pro', icon: 'tempo-lab-pro' },
-  { path: '/timesince/days-since-calculator', namespace: 'timeSince.calculator', app: 'Time Since', appPath: '/timesince', icon: 'timesince' },
-  { path: '/eventtick/countdown-calculator', namespace: 'eventTick.calculator', app: 'EventTick', appPath: '/eventtick', icon: 'eventtick' },
-] as const;
 
 type Params = Promise<{ locale: string }>;
 type FaqItem = { question: string; answer: string };
@@ -59,7 +51,7 @@ export default async function ToolsPage({ params }: { params: Params }) {
   const tCommon = await getTranslations({ locale, namespace: 'common' });
   const rtl = locale === 'he' || locale === 'ar';
   const faqItems = t.raw('faq.items') as FaqItem[];
-  const tools = TOOLS.map((tool) => ({
+  const tools = FREE_TOOLS.map((tool) => ({
     ...tool,
     href: `${localePrefix(locale)}${tool.path}`,
     appHref: `${localePrefix(locale)}${tool.appPath}`,

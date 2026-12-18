@@ -11,6 +11,7 @@ import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import { FaqStructuredData } from '@/components/FaqHowToStructuredData';
 import NumberBaseConverter from '@/components/NumberBaseConverter';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
+import RelatedTools from '@/components/RelatedTools';
 import StarBackground from '@/components/StarBackground';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Logo from '@/components/Logo';
@@ -192,6 +193,8 @@ export default async function BinaryHexConverterPage({ params }: { params: Param
               Bit Scope
             </Link>
           </section>
+
+          <RelatedTools locale={locale} currentPath={PATH} />
 
           <section className="mt-14" aria-labelledby="converter-faq">
             <h2 id="converter-faq" className="text-2xl md:text-3xl font-bold text-white mb-5">

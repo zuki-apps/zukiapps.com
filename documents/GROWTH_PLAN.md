@@ -125,7 +125,7 @@ Same model as the Hush Gallery guides. Each guide answers one question people se
   - ZuList: shared shopping lists for families
 - [ ] **3.5 Honest comparison pages** [C, M]: "Hush Gallery vs. the iPhone Hidden album" and "free alternatives to X". Facts only, no attacks on competitors.
 - [ ] **3.6 Season hooks, now** [C, S] (page /new-year-resolutions built 2026-12-17, English; 5 social posts ready in `documents/NEW_YEAR_POSTS.md`, Dec 26 – Jan 7, campaign `new-year-2027`; to do: you post them, pull the campaign numbers from GA on Jan 8, translations): January resolutions → Time Since (quit habits), TallyNudge (habit counting), Power Interval Timer (workouts). A New Year landing section and social posts before Jan 1.
-- [ ] **3.7 Internal links** (2026-12-17: "More from Zuki Apps" now shows 4 apps on a related topic on all 26 product pages, `RELATED_APPS` in `lib/homeApps.ts`; duplicate section removed from GEO Calc, Time Since and Zuli Collage. Still to do: guides ↔ tools links) [C, S]: "Related apps" on every product page; guides link to tools and tools to guides.
+- [x] **3.7 Internal links** (2026-12-17: "More from Zuki Apps" now shows 4 apps on a related topic on all 26 product pages, `RELATED_APPS` in `lib/homeApps.ts`; duplicate section removed from GEO Calc, Time Since and Zuli Collage. 2026-12-18: every tool page has "More free tools" linking the other tools and `/tools`, from one list in `lib/freeTools.ts`. Guides ↔ tools skipped: the only guides are Hush Gallery's, and no tool matches their topic.) [C, S]: "Related apps" on every product page; guides link to tools and tools to guides.
 
 ## Phase 4: AI engines (ChatGPT, Perplexity, Gemini, Claude, AI Overviews)
 
