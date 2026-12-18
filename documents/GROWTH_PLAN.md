@@ -40,7 +40,7 @@ Written 2026-12-17, last updated 2026-12-18. We walk through it top to bottom an
 9. **In-App Event** for Time Since (6.3), deep link `timesince://editor`.
 
 **For Claude (next, in order):**
-1. **4.1–4.2 App facts for AI engines:** the brand answer is done (2026-12-18); next, a quotable fact block per app page and answer-shaped FAQs from the 0.5 questions.
+1. **4.1–4.2 App facts for AI engines:** the brand answer and fact blocks for Power Interval Timer, Hush Gallery and Whistle Camera are done (2026-12-18); next, fact blocks for the other app pages, then answer-shaped FAQs from the 0.5 questions.
 2. **1.4 Review-prompt fixes in the apps:** call the system review prompt after a success moment; needs your OK to write in the app repos.
 3. **3.1 Keyword research → 3.2 ZTL Florence guide → 3.4 guides** (Noise Meter "how loud is too loud" can link the decibel chart; Power Interval Timer "Tabata vs HIIT" can link the interval timer).
 4. **5.4 Press kit page** `/press`, and texts for **5.1 directories**.
@@ -161,7 +161,7 @@ Same model as the Hush Gallery guides. Each guide answers one question people se
 
 AI engines repeat what they find in two places: the site's own clear facts, and what other sites say about it.
 
-- [ ] **4.1 Fact blocks on every app page** [C, M]: *Brand part done 2026-12-18:* "What is Zuki Apps?" on About in 12 languages (one-person studio, founded 2021 by Lior Zukman, formerly DreamBit Apps), plus founder and founding year in the Organization markup, `llms.txt`, `ai.txt` and `site-facts.json`. Still to do, per app: one paragraph an AI can quote, covering what the app is, who it's for, price model, platforms and what makes it different. Keep `faq.md`, `llms.txt` and `site-facts.json` in sync (already the pattern).
+- [ ] **4.1 Fact blocks on every app page** [C, M]: *Brand part done 2026-12-18:* "What is Zuki Apps?" on About in 12 languages (one-person studio, founded 2021 by Lior Zukman, formerly DreamBit Apps), plus founder and founding year in the Organization markup, `llms.txt`, `ai.txt` and `site-facts.json`. *App fact blocks done 2026-12-18:* Power Interval Timer, Hush Gallery, Whistle Camera (an "at a glance" section after the hero, 12 languages, facts only from existing site copy; `faq.md` and `llms.txt` updated). Still to do, for the other apps: one paragraph an AI can quote, covering what the app is, who it's for, price model, platforms and what makes it different. Keep `faq.md`, `llms.txt` and `site-facts.json` in sync (already the pattern).
 - [ ] **4.2 Answer-shaped FAQs** [C + AI, M]: from the questions in 0.5, write a direct 1–2 sentence answer to each on the matching page.
 - [ ] **4.3 Wikidata entries** [C + You, S]: an item for Zuki Apps (developer) and the bigger apps, linked to the store IDs. A neutral, factual entry is allowed; Wikipedia articles are not, until there is independent press.
 - [ ] **4.4 Third-party mentions** → Phase 5. These matter more than anything on our own site.
