@@ -7,7 +7,7 @@
 
 ## What is Whistle Camera?
 
-Whistle Camera by Zuki Apps. Hands-free camera app for iOS and Android. Whistle to take a photo or (with Pro) start and stop video. Practice mode calibrates detection to your whistle. Works offline for core capture.
+Whistle Camera is a hands-free camera app by Zuki Apps for iPhone and Android. Whistle and the phone takes the photo, for selfies, group shots and pet photos. Detection runs on the device and audio is never saved as a recording; Practice mode calibrates it to your whistle, and core capture works offline. A 3, 5 or 10 second countdown is also available. Free with ads; Pro is a one-time purchase that removes ads and adds whistle start and stop for video and premium capture modes.
 
 ## How do I take hands-free selfies?
 

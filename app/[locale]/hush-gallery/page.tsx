@@ -162,6 +162,15 @@ export default function HushGalleryPage() {
           </div>
         </section>
 
+        <section className="py-8 px-4 relative z-10" id="facts" aria-labelledby="facts-heading">
+          <div className="max-w-4xl mx-auto rounded-xl border-2 border-purple-600/30 bg-gray-900/70 p-6 md:p-8">
+            <h2 id="facts-heading" className="text-2xl font-bold mb-3 text-purple-300">
+              {t('facts.title')}
+            </h2>
+            <p className="text-lg text-gray-200 leading-relaxed">{t('facts.body')}</p>
+          </div>
+        </section>
+
         {/* Features Section */}
         <section className="py-12 px-4 relative z-10" id="features">
           <div className="max-w-7xl mx-auto">

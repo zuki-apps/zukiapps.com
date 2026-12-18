@@ -8,7 +8,7 @@
 
 ## What is Hush Gallery?
 
-Hush Gallery by Zuki Apps. Private photo and video gallery. Media stored in app-private storage, organized with tags, optional Premium App Lock (PIN/biometric), optional cloud backup (iCloud / Google Drive).
+Hush Gallery is a private photo and video vault by Zuki Apps for iPhone and Android. Import from the camera roll, or share straight from WhatsApp, Telegram, Photos or any app that shares files, then organize with tags. Media stays in the app's private storage on the device; the gallery, import, tags and export work offline without an account. Free with ads; Premium is a one-time purchase (not a subscription) that removes ads and adds PIN and biometric App Lock, a decoy PIN, intruder photos, unlimited tags (5 free) and backup to iCloud or Google Drive.
 
 ## Has Hush Gallery been covered in the press?
 

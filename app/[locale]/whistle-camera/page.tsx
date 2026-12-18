@@ -179,6 +179,15 @@ export default function WhistleCameraPage() {
           </div>
         </section>
 
+        <section className="py-8 px-4 relative z-10" id="facts" aria-labelledby="facts-heading">
+          <div className="max-w-4xl mx-auto rounded-xl border-2 border-amber-600/30 bg-gray-900/70 p-6 md:p-8">
+            <h2 id="facts-heading" className="text-2xl font-bold mb-3 text-amber-300">
+              {t('facts.title')}
+            </h2>
+            <p className="text-lg text-gray-200 leading-relaxed">{t('facts.body')}</p>
+          </div>
+        </section>
+
         <section className="py-12 px-4 relative z-10" id="features">
           <div className="max-w-7xl mx-auto">
             <h2 className="text-4xl font-bold text-center mb-12 text-white">{t('features.title')}</h2>
