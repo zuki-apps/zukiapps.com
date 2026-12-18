@@ -64,6 +64,7 @@ const routes: SitemapRouteMeta[] = [
   { path: '/track-ledger/terms', priority: 0.5, changefreq: 'monthly' },
   { path: '/track-ledger/support', priority: 0.7, changefreq: 'monthly' },
   { path: '/noise-meter-shusher', priority: 0.9, changefreq: 'weekly' },
+  { path: '/noise-meter-shusher/decibel-chart', priority: 0.8, changefreq: 'monthly' },
   { path: '/noise-meter-shusher/privacy', priority: 0.5, changefreq: 'monthly' },
   { path: '/noise-meter-shusher/terms', priority: 0.5, changefreq: 'monthly' },
   { path: '/noise-meter-shusher/support', priority: 0.7, changefreq: 'monthly' },

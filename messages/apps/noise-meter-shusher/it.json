@@ -350,6 +350,133 @@
         "title": "Hai bisogno di ulteriore aiuto?",
         "description": "Se non sei riuscito a trovare la risposta che cercavi o se riscontri un problema tecnico, non esitare a contattarci. Siamo qui per aiutarti e in genere rispondiamo entro 24-48 ore."
       }
+    },
+    "decibelChart": {
+      "metaTitle": "Tabella decibel: quanto sono forti 60, 85 o 100 dB? Gratis | Noise Meter",
+      "metaDescription": "Tabella decibel interattiva gratuita. Scegli un livello per scoprire come suona, come si confronta con una conversazione e il tempo di ascolto sicuro NIOSH al giorno. Non serve il microfono.",
+      "breadcrumb": "Tabella decibel",
+      "title": "Tabella decibel: quanto rumore fa?",
+      "intro": "Scopri quanto sono forti i suoni comuni, da un sussurro ai fuochi d'artificio. Scegli un livello in decibel per sentire a cosa corrisponde, quanto è più forte di una conversazione normale e per quanto tempo puoi ascoltarlo in sicurezza ogni giorno. Funziona nel tuo browser e non usa mai il tuo microfono.",
+      "openApp": "App Noise Meter",
+      "tool": {
+        "levelLabel": "Livello sonoro (dB)",
+        "range": "Digita un livello da 0 a 140 dB.",
+        "bands": {
+          "quiet": "Silenzioso",
+          "moderate": "Moderato",
+          "loud": "Forte",
+          "veryLoud": "Molto forte: limita il tempo",
+          "dangerous": "Pericoloso: proteggi l'udito",
+          "painful": "Doloroso"
+        },
+        "soundsLike": "Suona come: {sound}",
+        "same": "Questo è il livello di una conversazione normale (60 dB).",
+        "louder": "Suona circa {times}× più forte di una conversazione normale (60 dB), con {energy}× l'energia sonora.",
+        "quieter": "Suona circa {times}× più piano di una conversazione normale (60 dB).",
+        "safeNone": "Sotto gli 85 dB: nessun limite di tempo giornaliero secondo le linee guida NIOSH.",
+        "safe": "Tempo sicuro NIOSH: circa {time} al giorno.",
+        "hours": "{h} h",
+        "minutes": "{m} min",
+        "seconds": "{s} s",
+        "chartTitle": "Tabella decibel",
+        "chartHint": "Tocca una riga per vedere quel livello.",
+        "levels": {
+          "db0": "Soglia di udibilità",
+          "db10": "Respiro",
+          "db20": "Fruscio di foglie, ticchettio di un orologio",
+          "db30": "Sussurro leggero",
+          "db40": "Biblioteca silenziosa, ronzio del frigorifero",
+          "db50": "Ufficio silenzioso, pioggia moderata",
+          "db60": "Conversazione normale",
+          "db70": "Aspirapolvere, lavatrice",
+          "db80": "Traffico cittadino intenso, sveglia",
+          "db85": "Traffico pesante, frullatore: il limite NIOSH di 8 ore",
+          "db90": "Tosaerba, motocicletta",
+          "db100": "Discoteca, martello pneumatico",
+          "db110": "Concerto rock, motosega",
+          "db120": "Tuono, sirena dell'ambulanza da vicino",
+          "db130": "Decollo di un aereo vicino: la soglia del dolore",
+          "db140": "Fuochi d'artificio, colpo di pistola"
+        },
+        "note": "Livelli tipici in dBA. I suoni reali variano in base alla distanza e alla fonte. Queste sono informazioni generali, non consigli medici.",
+        "privacy": "Calcolato nel tuo browser. La pagina non utilizza mai il tuo microfono."
+      },
+      "howTo": {
+        "title": "Come usare la tabella decibel",
+        "steps": [
+          "Sposta il cursore o digita un livello in decibel.",
+          "Leggi la fascia, un suono a quel livello, quanto è forte rispetto a una conversazione normale e il tempo sicuro NIOSH al giorno.",
+          "Tocca una riga qualsiasi della tabella per passare a quel livello."
+        ]
+      },
+      "guide": {
+        "title": "Come funzionano i decibel",
+        "items": [
+          {
+            "name": "+10 dB",
+            "example": "60 → 70 dB",
+            "text": "Suona circa due volte più forte e trasporta 10 volte l'energia sonora."
+          },
+          {
+            "name": "+3 dB",
+            "example": "85 → 88 dB",
+            "text": "Doppia energia sonora. Ecco perché il tempo di ascolto sicuro si dimezza ogni 3 dB."
+          },
+          {
+            "name": "Due suoni uguali",
+            "example": "60 + 60 = 63 dB",
+            "text": "I decibel non si sommano come i numeri normali: due fonti ugualmente forti insieme sono 3 dB più alte, non il doppio."
+          },
+          {
+            "name": "Distanza",
+            "example": "2× più lontano ≈ −6 dB",
+            "text": "All'aperto, raddoppiare la distanza da una fonte sonora abbassa il livello di circa 6 dB."
+          }
+        ]
+      },
+      "app": {
+        "title": "Misura il rumore attorno a te",
+        "text": "Noise Meter — Shusher stima il livello sonoro con il microfono del tuo telefono:",
+        "items": [
+          "Letture dB in tempo reale",
+          "Sessioni a tempo e punteggi del rumore",
+          "Avvisi Shusher nell'app quando il rumore supera il tuo limite",
+          "Cronologia salvata sul tuo dispositivo",
+          "Grafici ed esportazione CSV con Premium"
+        ],
+        "cta": "Gratis su iPhone e Android. Le letture dello smartphone sono stime, non misurazioni calibrate."
+      },
+      "faq": {
+        "title": "FAQ tabella decibel",
+        "items": [
+          {
+            "question": "Quanto è forte 60 dB?",
+            "answer": "Circa il livello di una normale conversazione a un metro di distanza. È un livello quotidiano confortevole senza rischi per l'udito."
+          },
+          {
+            "question": "Quanti decibel sono troppo forti?",
+            "answer": "Le linee guida NIOSH (USA) raccomandano non più di 85 dBA per 8 ore al giorno, dimezzando il tempo per ogni 3 dB in più: 1 ora a 94 dBA, 15 minuti a 100 dBA. Suoni pari o superiori a 120 dB possono causare dolore e danni immediati all'udito."
+          },
+          {
+            "question": "70 dB è forte?",
+            "answer": "70 dB corrispondono circa a un aspirapolvere. Il volume è percepito come doppio rispetto a una conversazione e può stancare nel tempo, ma è al di sotto del limite NIOSH di 85 dBA, quindi non ha un limite di tempo giornaliero."
+          },
+          {
+            "question": "Come si sommano i decibel?",
+            "answer": "Due suoni di uguale intensità sommati aumentano di 3 dB, non raddoppiano: 60 dB più 60 dB equivalgono a circa 63 dB. Dieci sorgenti uguali aggiungono 10 dB."
+          },
+          {
+            "question": "Il mio telefono può misurare i decibel?",
+            "answer": "Sì, come stima. I microfoni degli smartphone non sono calibrati, quindi le letture possono differire di diversi decibel rispetto a un fonometro professionale. Per misurazioni legali o in ambito lavorativo, utilizzare uno strumento calibrato."
+          },
+          {
+            "question": "Questa pagina usa il mio microfono?",
+            "answer": "No. La tabella e i calcoli vengono eseguiti nel tuo browser; nulla viene registrato o inviato."
+          }
+        ]
+      },
+      "cardTitle": "Tabella decibel gratuita",
+      "cardText": "Scopri quanto sono forti i suoni comuni e quali sono i tempi di sicurezza, direttamente nel tuo browser."
     }
   }
 }

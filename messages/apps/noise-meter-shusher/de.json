@@ -350,6 +350,133 @@
         "title": "Benötigen Sie weitere Hilfe?",
         "description": "Wenn Sie die gesuchte Antwort nicht finden konnten oder ein technisches Problem auftritt, zögern Sie bitte nicht, uns zu kontaktieren. Wir sind für Sie da und antworten in der Regel innerhalb von 24–48 Stunden."
       }
+    },
+    "decibelChart": {
+      "metaTitle": "Dezibel-Tabelle: Wie laut sind 60, 85 oder 100 dB? Kostenlos | Noise Meter",
+      "metaDescription": "Kostenlose interaktive Dezibel-Tabelle. Wählen Sie einen Pegel, um zu sehen, wie er klingt, wie er im Vergleich zu einem Gespräch ist und wie lange die tägliche, sichere Hördauer laut NIOSH ist. Kein Mikrofon erforderlich.",
+      "breadcrumb": "Dezibel-Tabelle",
+      "title": "Dezibel-Tabelle: Wie laut ist es?",
+      "intro": "Sehen Sie, wie laut alltägliche Geräusche sind, vom Flüstern bis zum Feuerwerk. Wählen Sie einen Dezibel-Pegel, um zu erfahren, wie er klingt, wie viel lauter er im Vergleich zu einem normalen Gespräch ist und wie lange Sie sich diesem Geräusch täglich sicher aussetzen können. Das Tool läuft in Ihrem Browser und verwendet niemals Ihr Mikrofon.",
+      "openApp": "Noise Meter App",
+      "tool": {
+        "levelLabel": "Schallpegel (dB)",
+        "range": "Geben Sie einen Wert von 0 bis 140 dB ein.",
+        "bands": {
+          "quiet": "Leise",
+          "moderate": "Mäßig",
+          "loud": "Laut",
+          "veryLoud": "Sehr laut: Zeit begrenzen",
+          "dangerous": "Gefährlich: Ohren schützen",
+          "painful": "Schmerzhaft"
+        },
+        "soundsLike": "Klingt wie: {sound}",
+        "same": "Dies entspricht dem Pegel eines normalen Gesprächs (60 dB).",
+        "louder": "Klingt etwa {times}× so laut wie ein normales Gespräch (60 dB), mit {energy}× der Schallenergie.",
+        "quieter": "Klingt etwa {times}× leiser als ein normales Gespräch (60 dB).",
+        "safeNone": "Unter 85 dB: kein tägliches Zeitlimit gemäß NIOSH-Richtlinie.",
+        "safe": "Sichere Dauer laut NIOSH: etwa {time} pro Tag.",
+        "hours": "{h} h",
+        "minutes": "{m} Min.",
+        "seconds": "{s} s",
+        "chartTitle": "Dezibel-Tabelle",
+        "chartHint": "Tippen Sie auf eine Zeile, um diesen Pegel anzuzeigen.",
+        "levels": {
+          "db0": "Hörschwelle",
+          "db10": "Atmung",
+          "db20": "Raschelnde Blätter, tickende Uhr",
+          "db30": "Leises Flüstern",
+          "db40": "Leise Bibliothek, Kühlschranksummen",
+          "db50": "Ruhiges Büro, mäßiger Regen",
+          "db60": "Normales Gespräch",
+          "db70": "Staubsauger, Waschmaschine",
+          "db80": "Starker Stadtverkehr, Wecker",
+          "db85": "Dichter Verkehr, Standmixer: das 8-Stunden-Limit nach NIOSH",
+          "db90": "Rasenmäher, Motorrad",
+          "db100": "Nachtclub, Presslufthammer",
+          "db110": "Rockkonzert, Kettensäge",
+          "db120": "Donnerschlag, Krankenwagensirene aus der Nähe",
+          "db130": "Startendes Flugzeug in der Nähe: die Schmerzschwelle",
+          "db140": "Feuerwerk, Schusswaffe"
+        },
+        "note": "Typische Werte in dBA. Echte Geräusche variieren je nach Entfernung und Quelle. Dies sind allgemeine Informationen, keine medizinische Beratung.",
+        "privacy": "Die Berechnung erfolgt in Ihrem Browser. Die Seite verwendet niemals Ihr Mikrofon."
+      },
+      "howTo": {
+        "title": "Verwendung der Dezibel-Tabelle",
+        "steps": [
+          "Bewegen Sie den Regler oder geben Sie einen Dezibel-Wert ein.",
+          "Lesen Sie den Bereich, ein Geräusch auf diesem Pegel, die Lautstärke im Vergleich zum Gespräch und die tägliche, sichere Dauer laut NIOSH ab.",
+          "Tippen Sie auf eine beliebige Zeile der Tabelle, um zu diesem Wert zu springen."
+        ]
+      },
+      "guide": {
+        "title": "Wie Dezibel funktionieren",
+        "items": [
+          {
+            "name": "+10 dB",
+            "example": "60 → 70 dB",
+            "text": "Klingt etwa doppelt so laut und trägt die zehnfache Schallenergie."
+          },
+          {
+            "name": "+3 dB",
+            "example": "85 → 88 dB",
+            "text": "Doppelte Schallenergie. Deshalb halbiert sich die sichere Hördauer alle 3 dB."
+          },
+          {
+            "name": "Zwei gleiche Geräusche",
+            "example": "60 + 60 = 63 dB",
+            "text": "Dezibel addieren sich nicht wie normale Zahlen: Zwei gleich laute Quellen zusammen ergeben 3 dB mehr, nicht den doppelten Wert."
+          },
+          {
+            "name": "Entfernung",
+            "example": "2× weiter entfernt ≈ −6 dB",
+            "text": "Im Freien verringert eine Verdopplung des Abstands von einer Schallquelle den Pegel um etwa 6 dB."
+          }
+        ]
+      },
+      "app": {
+        "title": "Messen Sie den Lärm um Sie herum",
+        "text": "Noise Meter — Shusher schätzt den Schallpegel mit dem Mikrofon Ihres Smartphones:",
+        "items": [
+          "Echtzeit-Dezibelmessungen",
+          "Zeitgesteuerte Sitzungen und Lärmwerte",
+          "Shusher-Benachrichtigungen in der App, wenn der Lärm Ihr Limit überschreitet",
+          "Auf Ihrem Gerät gespeicherter Verlauf",
+          "Diagramme und CSV-Export mit Premium"
+        ],
+        "cta": "Kostenlos für iPhone und Android. Telefonmessungen sind Schätzwerte, keine kalibrierten Messungen."
+      },
+      "faq": {
+        "title": "Dezibel-Tabelle FAQ",
+        "items": [
+          {
+            "question": "Wie laut sind 60 dB?",
+            "answer": "Etwa auf dem Niveau einer normalen Unterhaltung in einem Meter Entfernung. Dies ist ein angenehmer Alltagspegel ohne Gehörrisiko."
+          },
+          {
+            "question": "Wie viele Dezibel sind zu laut?",
+            "answer": "Die US-amerikanische NIOSH-Richtlinie empfiehlt nicht mehr als 85 dBA für 8 Stunden am Tag und die Hälfte der Zeit für jeweils 3 dB mehr: 1 Stunde bei 94 dBA, 15 Minuten bei 100 dBA. Geräusche ab 120 dB können schmerzen und das Gehör sofort schädigen."
+          },
+          {
+            "question": "Sind 70 dB laut?",
+            "answer": "70 dB entsprechen in etwa einem Staubsauger. Es klingt etwa doppelt so laut wie eine Unterhaltung und kann mit der Zeit anstrengend sein, liegt jedoch unter dem NIOSH-Grenzwert von 85 dBA und hat daher kein tägliches Zeitlimit."
+          },
+          {
+            "question": "Wie addieren sich Dezibel?",
+            "answer": "Zwei gleich laute Geräusche zusammen sind 3 dB lauter, nicht doppelt so laut: 60 dB plus 60 dB sind etwa 63 dB. Zehn gleiche Quellen addieren 10 dB."
+          },
+          {
+            "question": "Kann mein Telefon Dezibel messen?",
+            "answer": "Ja, als Schätzwert. Telefonmikrofone sind nicht kalibriert, daher können die Messwerte von einem professionellen Schallpegelmesser um mehrere Dezibel abweichen. Verwenden Sie für rechtliche oder arbeitsplatzbezogene Messungen ein kalibriertes Messgerät."
+          },
+          {
+            "question": "Verwendet diese Seite mein Mikrofon?",
+            "answer": "Nein. Die Tabelle und die Berechnungen laufen in Ihrem Browser ab, und es wird nichts aufgezeichnet oder gesendet."
+          }
+        ]
+      },
+      "cardTitle": "Kostenlose Dezibel-Tabelle",
+      "cardText": "Sehen Sie in Ihrem Browser, wie laut alltägliche Geräusche sind und wie lange sie sicher sind."
     }
   }
 }

@@ -49,3 +49,7 @@ No. They appear inside the app while the live meter is active.
 ## Shusher doesn’t alert me
 
 Check: Shusher enabled in Settings · threshold not set too high · meter tab open and mic running · live level actually exceeds threshold.
+
+## Is there a free decibel chart?
+
+Yes: https://zukiapps.com/noise-meter-shusher/decibel-chart — an interactive chart of common sounds from 0 to 140 dB (60 dB ≈ normal conversation, 85 dB ≈ heavy traffic, 120 dB ≈ thunderclap). Pick a level to see how it compares with conversation and the NIOSH safe time per day (85 dBA for 8 hours, halved for every 3 dB more: 15 minutes at 100 dBA). It runs in the browser and never uses the microphone. Available in 12 languages.

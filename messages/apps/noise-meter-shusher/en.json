@@ -351,6 +351,133 @@
         "title": "Need More Help?",
         "description": "If you couldn't find the answer you're looking for, or if you're experiencing a technical issue, please don't hesitate to contact us. We're here to help and typically respond within 24-48 hours."
       }
+    },
+    "decibelChart": {
+      "metaTitle": "Decibel Chart: How Loud Is 60, 85 or 100 dB? Free | Noise Meter",
+      "metaDescription": "Free interactive decibel chart. Pick a level to see what it sounds like, how it compares with conversation, and the NIOSH safe listening time per day. No microphone needed.",
+      "breadcrumb": "Decibel chart",
+      "title": "Decibel chart: how loud is it?",
+      "intro": "See how loud common sounds are, from a whisper to fireworks. Pick a level in decibels to see what it sounds like, how much louder it is than normal conversation, and how long you can safely hear it each day. It runs in your browser and never uses your microphone.",
+      "openApp": "Noise Meter app",
+      "tool": {
+        "levelLabel": "Sound level (dB)",
+        "range": "Type a level from 0 to 140 dB.",
+        "bands": {
+          "quiet": "Quiet",
+          "moderate": "Moderate",
+          "loud": "Loud",
+          "veryLoud": "Very loud: limit the time",
+          "dangerous": "Dangerous: protect your ears",
+          "painful": "Painful"
+        },
+        "soundsLike": "Sounds like: {sound}",
+        "same": "This is the level of normal conversation (60 dB).",
+        "louder": "Sounds about {times}× as loud as normal conversation (60 dB), with {energy}× the sound energy.",
+        "quieter": "Sounds about {times}× quieter than normal conversation (60 dB).",
+        "safeNone": "Under 85 dB: no daily time limit in the NIOSH guideline.",
+        "safe": "NIOSH safe time: about {time} a day.",
+        "hours": "{h} h",
+        "minutes": "{m} min",
+        "seconds": "{s} s",
+        "chartTitle": "Decibel chart",
+        "chartHint": "Tap a row to see that level.",
+        "levels": {
+          "db0": "Threshold of hearing",
+          "db10": "Breathing",
+          "db20": "Rustling leaves, a ticking watch",
+          "db30": "Soft whisper",
+          "db40": "Quiet library, refrigerator hum",
+          "db50": "Quiet office, moderate rain",
+          "db60": "Normal conversation",
+          "db70": "Vacuum cleaner, washing machine",
+          "db80": "Busy city traffic, alarm clock",
+          "db85": "Heavy traffic, food blender: the NIOSH 8-hour limit",
+          "db90": "Lawn mower, motorcycle",
+          "db100": "Nightclub, jackhammer",
+          "db110": "Rock concert, chainsaw",
+          "db120": "Thunderclap, ambulance siren up close",
+          "db130": "Jet take-off nearby: the pain threshold",
+          "db140": "Fireworks, gunshot"
+        },
+        "note": "Typical levels in dBA. Real sounds vary with distance and source. This is general information, not medical advice.",
+        "privacy": "Calculated in your browser. The page never uses your microphone."
+      },
+      "howTo": {
+        "title": "How to use the decibel chart",
+        "steps": [
+          "Move the slider or type a level in decibels.",
+          "Read the band, a sound at that level, how loud it is next to normal conversation, and the NIOSH safe time per day.",
+          "Tap any row of the chart to jump to that level."
+        ]
+      },
+      "guide": {
+        "title": "How decibels work",
+        "items": [
+          {
+            "name": "+10 dB",
+            "example": "60 → 70 dB",
+            "text": "Sounds about twice as loud, and carries 10 times the sound energy."
+          },
+          {
+            "name": "+3 dB",
+            "example": "85 → 88 dB",
+            "text": "Twice the sound energy. That is why the safe listening time halves for every 3 dB."
+          },
+          {
+            "name": "Two equal sounds",
+            "example": "60 + 60 = 63 dB",
+            "text": "Decibels don't add up like normal numbers: two equally loud sources together are 3 dB louder, not twice the number."
+          },
+          {
+            "name": "Distance",
+            "example": "2× farther ≈ −6 dB",
+            "text": "In open air, doubling your distance from a sound source lowers the level by about 6 dB."
+          }
+        ]
+      },
+      "app": {
+        "title": "Measure the noise around you",
+        "text": "Noise Meter — Shusher estimates the sound level with your phone's microphone:",
+        "items": [
+          "Live dB readings",
+          "Timed sessions and noise scores",
+          "Shusher alerts in the app when noise passes your limit",
+          "History saved on your device",
+          "Charts and CSV export with Premium"
+        ],
+        "cta": "Free on iPhone and Android. Phone readings are estimates, not calibrated measurements."
+      },
+      "faq": {
+        "title": "Decibel chart FAQ",
+        "items": [
+          {
+            "question": "How loud is 60 dB?",
+            "answer": "About the level of normal conversation at a distance of one meter. It is a comfortable everyday level with no hearing risk."
+          },
+          {
+            "question": "How many decibels is too loud?",
+            "answer": "The US NIOSH guideline recommends no more than 85 dBA for 8 hours a day, and half the time for every 3 dB more: 1 hour at 94 dBA, 15 minutes at 100 dBA. Sounds of 120 dB and above can hurt and can damage hearing at once."
+          },
+          {
+            "question": "Is 70 dB loud?",
+            "answer": "70 dB is about a vacuum cleaner. It sounds about twice as loud as conversation and can be tiring over time, but it is below the NIOSH 85 dBA limit, so it has no daily time limit."
+          },
+          {
+            "question": "How do decibels add up?",
+            "answer": "Two equally loud sounds together are 3 dB louder, not double: 60 dB plus 60 dB is about 63 dB. Ten equal sources add 10 dB."
+          },
+          {
+            "question": "Can my phone measure decibels?",
+            "answer": "Yes, as an estimate. Phone microphones aren't calibrated, so readings can differ from a professional sound level meter by several decibels. For legal or workplace measurements, use a calibrated meter."
+          },
+          {
+            "question": "Does this page use my microphone?",
+            "answer": "No. The chart and the calculations run in your browser, and nothing is recorded or sent."
+          }
+        ]
+      },
+      "cardTitle": "Free decibel chart",
+      "cardText": "See how loud common sounds are and how long is safe, in your browser."
     }
   }
 }

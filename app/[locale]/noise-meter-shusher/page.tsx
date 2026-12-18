@@ -4,7 +4,7 @@ import { localePrefix, localePath } from '@/lib/localePath';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useTranslations, useLocale } from 'next-intl';
-import { ArrowLeft, Volume2, History, LineChart, Mail, ExternalLink, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, Volume2, History, LineChart, Mail, ExternalLink, CheckCircle2, BarChart3 } from 'lucide-react';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Logo from '@/components/Logo';
 import AppIconFrame from '@/components/AppIconFrame';
@@ -67,7 +67,17 @@ export default function NoiseMeterShusherPage() {
               {t('hero.title')}
             </h1>
             <p className="text-xl md:text-2xl mb-4 text-gray-300 max-w-3xl mx-auto">{t('hero.subtitle')}</p>
-            <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">{t('hero.description')}</p>
+            <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">{t('hero.description')}</p>
+            <Link
+              href={`${localePrefix(locale)}/noise-meter-shusher/decibel-chart`}
+              className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-fuchsia-500/40 bg-fuchsia-950/40 px-5 py-4 text-start hover:bg-fuchsia-900/40 transition-colors"
+            >
+              <BarChart3 className="w-6 h-6 shrink-0 text-fuchsia-300" aria-hidden />
+              <span>
+                <span className="block font-semibold text-fuchsia-200">{t('decibelChart.cardTitle')}</span>
+                <span className="block text-sm text-gray-400">{t('decibelChart.cardText')}</span>
+              </span>
+            </Link>
             <div className="flex justify-center gap-4 text-sm flex-wrap">
               <Link
                 href={`${localePrefix(locale)}/noise-meter-shusher/privacy`}

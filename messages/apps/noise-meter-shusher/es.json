@@ -350,6 +350,133 @@
         "title": "¿Necesita más ayuda?",
         "description": "Si no pudo encontrar la respuesta que busca o si tiene un problema técnico, no dude en contactarnos. Estamos aquí para ayudar y normalmente respondemos dentro de 24 a 48 horas."
       }
+    },
+    "decibelChart": {
+      "metaTitle": "Tabla de decibelios: ¿Qué tan fuerte es 60, 85 o 100 dB? Gratis | Noise Meter",
+      "metaDescription": "Tabla de decibelios interactiva y gratuita. Elija un nivel para ver cómo suena, cómo se compara con una conversación y el tiempo de escucha seguro diario según el NIOSH. No requiere micrófono.",
+      "breadcrumb": "Tabla de decibelios",
+      "title": "Tabla de decibelios: ¿qué tan fuerte es?",
+      "intro": "Vea qué tan fuerte son los sonidos cotidianos, desde un susurro hasta fuegos artificiales. Elija un nivel en decibelios para saber cómo suena, qué tanto más fuerte es que una conversación normal y cuánto tiempo puede escucharlo de forma segura al día. Se ejecuta en su navegador y nunca utiliza su micrófono.",
+      "openApp": "App Noise Meter",
+      "tool": {
+        "levelLabel": "Nivel de sonido (dB)",
+        "range": "Escriba un nivel de 0 a 140 dB.",
+        "bands": {
+          "quiet": "Silencioso",
+          "moderate": "Moderado",
+          "loud": "Fuerte",
+          "veryLoud": "Muy fuerte: limite el tiempo",
+          "dangerous": "Peligroso: proteja sus oídos",
+          "painful": "Doloroso"
+        },
+        "soundsLike": "Suena como: {sound}",
+        "same": "Este es el nivel de una conversación normal (60 dB).",
+        "louder": "Suena aproximadamente {times}× más fuerte que una conversación normal (60 dB), con {energy}× la energía sonora.",
+        "quieter": "Suena aproximadamente {times}× más silencioso que una conversación normal (60 dB).",
+        "safeNone": "Menos de 85 dB: no hay límite de tiempo diario en las directrices del NIOSH.",
+        "safe": "Tiempo seguro según NIOSH: aproximadamente {time} al día.",
+        "hours": "{h} h",
+        "minutes": "{m} min",
+        "seconds": "{s} s",
+        "chartTitle": "Tabla de decibelios",
+        "chartHint": "Toque una fila para ver ese nivel.",
+        "levels": {
+          "db0": "Umbral de audición",
+          "db10": "Respiración",
+          "db20": "Hojas crujiendo, el tic-tac de un reloj",
+          "db30": "Susurro suave",
+          "db40": "Biblioteca silenciosa, zumbido de refrigerador",
+          "db50": "Oficina tranquila, lluvia moderada",
+          "db60": "Conversación normal",
+          "db70": "Aspiradora, lavadora",
+          "db80": "Tráfico urbano intenso, despertador",
+          "db85": "Tráfico pesado, licuadora: el límite de 8 horas del NIOSH",
+          "db90": "Cortadora de césped, motocicleta",
+          "db100": "Discoteca, martillo neumático",
+          "db110": "Concierto de rock, motosierra",
+          "db120": "Trueno, sirena de ambulancia de cerca",
+          "db130": "Despegue de avión cerca: el umbral del dolor",
+          "db140": "Fuegos artificiales, disparo"
+        },
+        "note": "Niveles típicos en dBA. Los sonidos reales varían según la distancia y la fuente. Esta es información general, no un consejo médico.",
+        "privacy": "Calculado en su navegador. La página nunca utiliza su micrófono."
+      },
+      "howTo": {
+        "title": "Cómo usar la tabla de decibelios",
+        "steps": [
+          "Mueva el control deslizante o escriba un nivel en decibelios.",
+          "Lea la banda, un sonido a ese nivel, qué tan fuerte es respecto a una conversación normal y el tiempo seguro diario según el NIOSH.",
+          "Toque cualquier fila de la tabla para ir a ese nivel."
+        ]
+      },
+      "guide": {
+        "title": "Cómo funcionan los decibelios",
+        "items": [
+          {
+            "name": "+10 dB",
+            "example": "60 → 70 dB",
+            "text": "Suena aproximadamente el doble de fuerte y conlleva 10 veces la energía sonora."
+          },
+          {
+            "name": "+3 dB",
+            "example": "85 → 88 dB",
+            "text": "El doble de energía sonora. Por eso el tiempo de escucha seguro se reduce a la mitad por cada 3 dB."
+          },
+          {
+            "name": "Dos sonidos iguales",
+            "example": "60 + 60 = 63 dB",
+            "text": "Los decibelios no se suman como números normales: dos fuentes igualmente ruidosas juntas son 3 dB más fuertes, no el doble del número."
+          },
+          {
+            "name": "Distancia",
+            "example": "2× más lejos ≈ −6 dB",
+            "text": "Al aire libre, duplicar la distancia desde una fuente de sonido reduce el nivel en unos 6 dB."
+          }
+        ]
+      },
+      "app": {
+        "title": "Mida el ruido a su alrededor",
+        "text": "Noise Meter — Shusher estima el nivel de sonido con el micrófono de su teléfono:",
+        "items": [
+          "Lecturas de dB en tiempo real",
+          "Sesiones temporizadas y puntuaciones de ruido",
+          "Alertas de Shusher en la app cuando el ruido supera su límite",
+          "Historial guardado en su dispositivo",
+          "Gráficos y exportación CSV con Premium"
+        ],
+        "cta": "Gratis en iPhone y Android. Las lecturas del teléfono son estimaciones, no mediciones calibradas."
+      },
+      "faq": {
+        "title": "Preguntas frecuentes sobre la tabla de decibelios",
+        "items": [
+          {
+            "question": "¿Qué tan fuerte es 60 dB?",
+            "answer": "Aproximadamente el nivel de una conversación normal a una distancia de un metro. Es un nivel cotidiano cómodo sin riesgo auditivo."
+          },
+          {
+            "question": "¿Cuántos decibelios son demasiado?",
+            "answer": "La directriz NIOSH de EE. UU. recomienda no superar los 85 dBA durante 8 horas al día, y reducir el tiempo a la mitad por cada 3 dB adicionales: 1 hora a 94 dBA, 15 minutos a 100 dBA. Los sonidos de 120 dB o más pueden causar dolor y daño auditivo inmediato."
+          },
+          {
+            "question": "¿70 dB es fuerte?",
+            "answer": "70 dB es aproximadamente el nivel de una aspiradora. Suena cerca del doble de fuerte que una conversación y puede ser agotador con el tiempo, pero está por debajo del límite de 85 dBA de NIOSH, por lo que no tiene un límite de tiempo diario."
+          },
+          {
+            "question": "¿Cómo se suman los decibelios?",
+            "answer": "Dos sonidos igualmente fuertes juntos son 3 dB más altos, no el doble: 60 dB más 60 dB equivalen a unos 63 dB. Diez fuentes iguales suman 10 dB."
+          },
+          {
+            "question": "¿Puede mi teléfono medir decibelios?",
+            "answer": "Sí, como una estimación. Los micrófonos de los teléfonos no están calibrados, por lo que las lecturas pueden diferir de un sonómetro profesional por varios decibelios. Para mediciones legales o en el lugar de trabajo, utilice un medidor calibrado."
+          },
+          {
+            "question": "¿Esta página utiliza mi micrófono?",
+            "answer": "No. El gráfico y los cálculos se ejecutan en su navegador, y nada se graba ni se envía."
+          }
+        ]
+      },
+      "cardTitle": "Tabla de decibelios gratuita",
+      "cardText": "Vea qué tan fuertes son los sonidos comunes y cuánto tiempo es seguro, directamente en su navegador."
     }
   }
 }
