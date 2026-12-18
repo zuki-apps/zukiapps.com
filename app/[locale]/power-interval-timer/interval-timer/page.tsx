@@ -13,6 +13,7 @@ import IntervalTimer from '@/components/IntervalTimer';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import RelatedTools from '@/components/RelatedTools';
 import StarBackground from '@/components/StarBackground';
+import AndroidAppBanner from '@/components/AndroidAppBanner';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Logo from '@/components/Logo';
 
@@ -93,6 +94,14 @@ export default async function IntervalTimerPage({ params }: { params: Params }) 
       />
       <div className="min-h-screen relative overflow-hidden">
         <StarBackground />
+        <AndroidAppBanner
+          appName="Power Interval Timer"
+          iconSrc={HOME_APP_ICON_WEBP['power-interval-timer']}
+          googlePlayUrl={tApp('download.googlePlayUrl')}
+          ctaLabel={tCommon('appBanner.cta')}
+          closeLabel={tCommon('appBanner.close')}
+          utmContent="interval-timer"
+        />
 
         <div className="max-w-7xl mx-auto px-4 pt-4 flex justify-end relative z-50">
           <LanguageSwitcher />

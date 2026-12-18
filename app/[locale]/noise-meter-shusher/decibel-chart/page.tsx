@@ -13,6 +13,7 @@ import DecibelChart from '@/components/DecibelChart';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import RelatedTools from '@/components/RelatedTools';
 import StarBackground from '@/components/StarBackground';
+import AndroidAppBanner from '@/components/AndroidAppBanner';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Logo from '@/components/Logo';
 
@@ -93,6 +94,14 @@ export default async function DecibelChartPage({ params }: { params: Params }) {
       />
       <div className="min-h-screen relative overflow-hidden">
         <StarBackground />
+        <AndroidAppBanner
+          appName="Noise Meter — Shusher"
+          iconSrc={HOME_APP_ICON_WEBP['noise-meter-shusher']}
+          googlePlayUrl={tApp('download.googlePlayUrl')}
+          ctaLabel={tCommon('appBanner.cta')}
+          closeLabel={tCommon('appBanner.close')}
+          utmContent="decibel-chart"
+        />
 
         <div className="max-w-7xl mx-auto px-4 pt-4 flex justify-end relative z-50">
           <LanguageSwitcher />
