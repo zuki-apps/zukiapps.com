@@ -23,7 +23,19 @@ function findOverflow() {
       bad.push(`<${el.tagName.toLowerCase()}> "${el.textContent.trim().slice(0, 50)}" ${Math.round(box.left)}..${Math.round(box.right)} of ${width}`);
     }
   }
-  return bad.slice(0, 4);
+  if (bad.length) {
+    // Name the widest element that sticks out and has no child sticking out further: usually the real cause.
+    const leaves = [...document.querySelectorAll('body *')].filter((el) => {
+      const r = el.getBoundingClientRect();
+      if (!r.width || r.right <= width + 1 || inScroller(el)) return false;
+      return ![...el.children].some((c) => c.getBoundingClientRect().right >= r.right - 1);
+    });
+    for (const el of leaves.slice(0, 2)) {
+      const r = el.getBoundingClientRect();
+      bad.push(`cause? <${el.tagName.toLowerCase()} class="${String(el.className).slice(0, 80)}"> ${Math.round(r.left)}..${Math.round(r.right)}`);
+    }
+  }
+  return bad.slice(0, 6);
 }
 
 for (const locale of LOCALES) {
@@ -94,10 +106,15 @@ for (const path of ['/', '/he', '/ar']) {
     const dots = carousel.locator('button[aria-label]').filter({ has: page.locator('span[aria-hidden]') });
     // Dots are a sliding window (at most 7) around a random start slide: read the slide number from the label.
     const slideOf = (label) => Number(label.replace(/[٠-٩]/g, (d) => d.charCodeAt(0) - 0x660).match(/\d+/)[0]) - 1;
+    // Wait until the carousel has jumped to its random start slide, so the dots no longer change under the click.
+    const settled = async () => {
+      const current = await carousel.locator('button[aria-current="true"]').getAttribute('aria-label').catch(() => null);
+      return current !== null && slideOf(current) === (await slideInView());
+    };
+    await expect.poll(settled, { timeout: 10_000 }).toBe(true);
     for (const pick of ['last', 'first']) {
-      const dot = pick === 'last' ? dots.last() : dots.first();
-      const label = await dot.getAttribute('aria-label');
-      await dot.click();
+      const label = await (pick === 'last' ? dots.last() : dots.first()).getAttribute('aria-label');
+      await carousel.locator(`button[aria-label="${label}"]`).click();
       await expect.poll(slideInView).toBe(slideOf(label));
       await page.waitForTimeout(700);
       await expect(carousel.locator(`button[aria-label="${label}"]`)).toHaveAttribute('aria-current', 'true');
