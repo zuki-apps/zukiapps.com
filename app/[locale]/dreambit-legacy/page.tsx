@@ -158,7 +158,7 @@ export default function DreambitLegacyPage() {
             </div>
             <div className="mx-auto mb-8 w-full max-w-xl">
               <Image
-                src="/images/dreambit-applications-logo.png"
+                src="/images/dreambit-applications-logo.webp"
                 alt={t('hero.logoAlt')}
                 width={1024}
                 height={500}
@@ -193,7 +193,7 @@ export default function DreambitLegacyPage() {
             />
             <figure className="mt-8 mb-2">
               <Image
-                src="/images/zuki-apps-facebook-cover.png"
+                src="/images/zuki-apps-facebook-cover.webp"
                 alt={t('hero.coverAlt')}
                 width={1640}
                 height={624}
