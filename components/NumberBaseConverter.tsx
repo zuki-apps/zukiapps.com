@@ -105,13 +105,13 @@ export default function NumberBaseConverter() {
           return (
             <div key={base}>
               <div className="flex items-center justify-between gap-3 mb-1">
-                <label htmlFor={id} className="text-sm font-semibold text-cyan-300">
+                <label htmlFor={id} className="min-w-0 break-words text-sm font-semibold text-cyan-300">
                   {t(`names.${base}`)}
                 </label>
                 <button
                   type="button"
                   onClick={() => copy(base, formatNumber(bits, base, width, signed))}
-                  className="inline-flex items-center gap-1.5 rounded-md border border-cyan-500/40 px-3 py-1 text-sm text-cyan-200 hover:bg-cyan-500/10"
+                  className="inline-flex shrink-0 items-center gap-1.5 rounded-md border border-cyan-500/40 px-3 py-1 text-sm text-cyan-200 hover:bg-cyan-500/10"
                 >
                   {copied === base ? <Check className="w-4 h-4" aria-hidden /> : <Copy className="w-4 h-4" aria-hidden />}
                   {copied === base ? t('copied') : t('copy')}

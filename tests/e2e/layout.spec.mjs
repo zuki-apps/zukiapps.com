@@ -92,11 +92,15 @@ for (const path of ['/', '/he', '/ar']) {
         return slides.findIndex((s) => Math.abs(s.getBoundingClientRect().left - mid.left) < 5);
       });
     const dots = carousel.locator('button[aria-label]').filter({ has: page.locator('span[aria-hidden]') });
-    for (const n of [3, 1]) {
-      await dots.nth(n).click();
-      await expect.poll(slideInView).toBe(n);
+    // Dots are a sliding window (at most 7) around a random start slide: read the slide number from the label.
+    const slideOf = (label) => Number(label.replace(/[٠-٩]/g, (d) => d.charCodeAt(0) - 0x660).match(/\d+/)[0]) - 1;
+    for (const pick of ['last', 'first']) {
+      const dot = pick === 'last' ? dots.last() : dots.first();
+      const label = await dot.getAttribute('aria-label');
+      await dot.click();
+      await expect.poll(slideInView).toBe(slideOf(label));
       await page.waitForTimeout(700);
-      await expect(dots.nth(n)).toHaveAttribute('aria-current', 'true');
+      await expect(carousel.locator(`button[aria-label="${label}"]`)).toHaveAttribute('aria-current', 'true');
     }
   });
 }
