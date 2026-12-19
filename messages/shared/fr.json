@@ -379,7 +379,7 @@
     "drawingPilot": {
       "title": "DrawingPilot — Photo Tracer",
       "subtitle": "Décalquez une photo sur papier",
-      "description": "Superposez une photo à l’image de la caméra et décalquez-la à la main. Gratuit sur l’App Store. Le dessin au trait reste sur votre appareil.",
+      "description": "Superposez une photo à l’image de la caméra et décalquez-la à la main. Gratuit sur l’App Store et Google Play. Le dessin au trait reste sur votre appareil.",
       "learnMore": "En savoir plus sur DrawingPilot →",
       "features": {
         "trace": "Calque par caméra",
@@ -580,6 +580,93 @@
       "title": "Contact",
       "body": "Questions sur la confidentialité de ce site : zuki.apps.dev@gmail.com ou +972-50-6566393, +972-50-6823501."
     }
+  },
+  "newYear": {
+    "metaTitle": "Résolutions du Nouvel An 2027 : 4 apps gratuites pour les tenir | Zuki Apps",
+    "metaDescription": "Arrêtez une mauvaise habitude, gardez une routine quotidienne, comptez vos répétitions ou votre consommation d'eau, et entraînez-vous par blocs HIIT rapides. Quatre applications gratuites sur iPhone et Android pour faciliter vos résolutions 2027.",
+    "title": "Des résolutions pour 2027 qui tiennent vraiment",
+    "intro": "La plupart des résolutions échouent car l'objectif est trop ambitieux et n'est pas suivi. Choisissez un objectif simple et précis, suivez-le quotidiennement et gardez votre progression sous les yeux. Ces quatre applications gratuites de Zuki Apps permettent chacune de gérer un aspect de votre défi, sur iPhone et Android.",
+    "labels": {
+      "updated": "Mis à jour",
+      "plan": "Un plan simple qui fonctionne",
+      "apps": "Choisissez l'app adaptée à votre résolution",
+      "faq": "Questions fréquentes",
+      "appPage": "Voir la page de l'app",
+      "ctaTitle": "Commencez le 1er janvier, ou dès aujourd'hui",
+      "ctaText": "Les quatre applications sont gratuites au téléchargement. Chacune propose un achat Premium unique optionnel, sans aucun abonnement."
+    },
+    "plan": [
+      "Choisissez une seule résolution plutôt que cinq, et soyez précis : \"marcher 20 minutes par jour\" au lieu de \"me remettre en forme\".",
+      "Décidez de la manière dont vous allez mesurer vos progrès : nombre de jours consécutifs, compteur quotidien, entraînement ou date butoir.",
+      "Suivez votre avancée à la même heure chaque jour, via une application que vous consultez régulièrement ou un widget sur votre écran d'accueil.",
+      "Acceptez de pouvoir manquer une journée. Reprenez dès le lendemain au lieu d'abandonner tout l'objectif.",
+      "Fixez des étapes clés, comme 30, 66 et 100 jours, et comptez le temps qu'il reste jusqu'à ces paliers."
+    ],
+    "apps": [
+      {
+        "key": "timeSince",
+        "path": "/timesince",
+        "heading": "Arrêter quelque chose ou créer une habitude : Time Since",
+        "text": "Comptez les jours depuis que vous avez arrêté de fumer, l'alcool, le sucre ou le défilement nocturne sur votre téléphone, ou maintenez une série pour une nouvelle habitude comme la lecture ou la marche quotidienne.",
+        "bullets": [
+          "Des anneaux d'objectifs indiquent votre progression vers la prochaine étape",
+          "Des widgets pour écran d'accueil gardent votre série en vue",
+          "Partagez des cartes pour chaque étape franchie",
+          "Gratuit : jusqu'à 3 séries. Premium (achat unique) débloque les séries illimitées et supprime les publicités"
+        ]
+      },
+      {
+        "key": "tallyNudge",
+        "path": "/tally-nudge",
+        "heading": "Comptez chaque jour : TallyNudge",
+        "text": "Pour toutes les résolutions que vous pouvez dénombrer : verres d'eau, pompes, pages lues, longueurs de piscine.",
+        "bullets": [
+          "Un bouton géant : appuyez pour compter",
+          "Objectifs optionnels, comme 8 verres par jour",
+          "Gratuit : 4 compteurs avec publicités. Premium (achat unique) ajoute l'historique et supprime les publicités"
+        ]
+      },
+      {
+        "key": "powerIntervalTimer",
+        "path": "/power-interval-timer",
+        "heading": "Faites plus de sport par courtes sessions : Power Interval Timer",
+        "text": "Un cycle Tabata, c'est 20 secondes d'effort et 10 secondes de repos, répété 8 fois : 4 minutes qui s'intègrent à n'importe quel matin.",
+        "bullets": [
+          "Prêt pour le Tabata, le HIIT et vos propres intervalles",
+          "Fonctionne hors ligne, avec alertes sonores",
+          "Gratuit : jusqu'à 2 minuteurs sauvegardés et 3 modes d'affichage. Premium (achat unique) débloque les minuteurs illimités, les 10 modes d'affichage et supprime les publicités"
+        ]
+      },
+      {
+        "key": "eventTick",
+        "path": "/eventtick",
+        "heading": "Donnez une date à votre objectif : EventTick",
+        "text": "Faites le compte à rebours jusqu'au 100ème jour, votre premier 5 km, un voyage pour lequel vous économisez, ou la date limite d'un projet.",
+        "bullets": [
+          "Comptes à rebours en temps réel et widgets pour écran d'accueil",
+          "Aucun compte requis",
+          "Gratuit : 3 événements avec publicités. Premium (achat unique) débloque les événements illimités et tous les designs"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Combien de temps faut-il pour prendre une nouvelle habitude ?",
+        "answer": "Plus de 21 jours, et cela varie considérablement. Une étude menée en 2009 à l'University College London a révélé qu'une habitude quotidienne prend en moyenne 66 jours pour devenir automatique, avec une plage allant de 18 à 254 jours. Planifiez sur plusieurs mois et suivez vos jours pour visualiser vos progrès."
+      },
+      {
+        "question": "Que faire si je manque une journée ?",
+        "answer": "Reprenez le jour suivant. Dans la même étude, rater une seule journée n'a pas ralenti les participants de manière significative. Ce qui nuit à une résolution, c'est de considérer qu'un jour manqué signifie la fin de l'objectif."
+      },
+      {
+        "question": "Quelle application utiliser pour arrêter de fumer ou de boire ?",
+        "answer": "Time Since. Ajoutez une série avec votre date d'arrêt, et elle comptera les jours avec des anneaux d'objectifs et des widgets sur l'écran d'accueil pour chaque étape. C'est un outil de suivi, pas une aide médicale : pour obtenir du soutien lors de l'arrêt, parlez-en à un médecin ou contactez une ligne d'aide locale."
+      },
+      {
+        "question": "Ces applications sont-elles gratuites ?",
+        "answer": "Oui. Time Since, TallyNudge, Power Interval Timer et EventTick sont gratuits au téléchargement sur iPhone et Android, avec des publicités. Chacune propose un achat Premium unique optionnel qui supprime les publicités et lève les limites de la version gratuite. Aucune ne fonctionne par abonnement."
+      }
+    ]
   },
   "tools": {
     "metaTitle": "Outils en ligne gratuits : convertisseurs, calculateurs et minuteurs | Zuki Apps",

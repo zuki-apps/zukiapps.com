@@ -103,7 +103,7 @@ export const TRICKYROOMS_PILOT = true;
 export const TRICKYROOMS_PUBLISHED = true;
 export const TRICKYROOMS_APP_PATH = '/trickyrooms' as const;
 
-/** DrawingPilot — live on the App Store. Google Play is not listed yet. */
+/** DrawingPilot — live on the App Store and Google Play. */
 export const DRAWINGPILOT_UNDER_CONSTRUCTION = false;
 export const DRAWINGPILOT_PILOT = true;
 export const DRAWINGPILOT_PUBLISHED = true;

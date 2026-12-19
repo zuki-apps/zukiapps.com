@@ -108,7 +108,7 @@ export const ZUKI_SITE_APPS: SiteCatalogEntry[] = [
     path: '/drawingpilot',
     name: 'DrawingPilot',
     description:
-      'Photo tracing: float a photo over the live camera and trace it onto paper. Free on the App Store (id6840308228). Google Play is not listed yet. com.zuki.apps.drawingpilot.',
+      'Photo tracing: float a photo over the live camera and trace it onto paper. Free on the App Store (id6840308228) and Google Play. com.zuki.apps.drawingpilot.',
   },
   {
     path: '/trickyrooms',

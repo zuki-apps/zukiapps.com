@@ -19,7 +19,7 @@ const UNPUBLISHED = new Set([
   'triggerlab',
 ]);
 
-const IOS_ONLY = new Set(['drawingpilot', 'trickyrooms']);
+const IOS_ONLY = new Set(['trickyrooms']);
 const ANDROID_ONLY = new Set(['roamguard']);
 
 function fail(msg) {

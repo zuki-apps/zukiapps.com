@@ -170,6 +170,7 @@ async function analytics(token) {
     }
   }
   const ch = split(channels);
+  const funnel = await storeFunnel(url, token);
   const total = Object.values(ch).reduce((s, v) => ({ cur: s.cur + v.cur, prev: s.prev + v.prev }), { cur: 0, prev: 0 });
   return {
     channels: ch,
@@ -180,7 +181,30 @@ async function analytics(token) {
     landings: Object.entries(split(landings))
       .sort((a, b) => b[1].cur - a[1].cur)
       .slice(0, 10),
+    funnel,
   };
+}
+
+/** Plan 7.5: which landing pages and sources end in a store click (last 28 days, one range for volume). */
+async function storeFunnel(url, token) {
+  const dateRanges = [{ startDate: '28daysAgo', endDate: 'yesterday' }];
+  const run = (body) => post(url, { dateRanges, ...body }, { Authorization: `Bearer ${token}` }).then((r) => r.rows || []);
+  const clicksOnly = { filter: { fieldName: 'eventName', stringFilter: { value: 'store_click' } } };
+  const by = async (dim) => {
+    const [sessions, clicks] = await Promise.all([
+      run({ dimensions: [{ name: dim }], metrics: [{ name: 'sessions' }], limit: 200 }),
+      run({ dimensions: [{ name: dim }], metrics: [{ name: 'eventCount' }], dimensionFilter: clicksOnly, limit: 200 }),
+    ]);
+    const rows = new Map();
+    for (const r of sessions) rows.set(r.dimensionValues[0].value, { sessions: num(r.metricValues[0].value), clicks: 0 });
+    for (const r of clicks) {
+      const k = r.dimensionValues[0].value;
+      rows.set(k, { sessions: rows.get(k)?.sessions ?? 0, clicks: num(r.metricValues[0].value) });
+    }
+    return [...rows].sort((a, b) => b[1].sessions - a[1].sessions).slice(0, 15);
+  };
+  const [pages, sources] = await Promise.all([by('landingPage'), by('sessionSource')]);
+  return { pages, sources };
 }
 
 async function cloudflare() {
@@ -331,6 +355,23 @@ async function main() {
       table(['Page', 'This week', 'Week before'], ga.landings.map(([k, v]) => [k || '/', fmt(v.cur), fmt(v.prev)])),
       '',
       'GA counts only visitors who accept cookies. About 20% of sessions are Facebook link-preview bots (0% engaged).',
+      '',
+    );
+    const rate = (v) => (v.sessions ? `${((v.clicks / v.sessions) * 100).toFixed(0)}%` : '–');
+    const funnelTable = (label, rows) =>
+      table([label, 'Sessions', 'store_click', 'Clicks per session'], rows.map(([k, v]) => [k || '/', fmt(v.sessions), fmt(v.clicks), rate(v)]));
+    out.push(
+      '## Store-click funnel (GA4, last 28 days)',
+      '',
+      'Landing page or source → `store_click`. A page with many sessions and few clicks collects visits without converting.',
+      '',
+      '**By landing page**',
+      '',
+      funnelTable('Landing page', ga.funnel.pages),
+      '',
+      '**By source**',
+      '',
+      funnelTable('Source', ga.funnel.sources),
       '',
     );
   }

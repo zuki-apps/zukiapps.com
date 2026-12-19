@@ -379,7 +379,7 @@
     "drawingPilot": {
       "title": "DrawingPilot — Photo Tracer",
       "subtitle": "Ein Foto auf Papier abzeichnen",
-      "description": "Legen Sie ein Foto über das Live-Kamerabild und zeichnen Sie es von Hand nach. Kostenlos im App Store. Die Strichzeichnung bleibt auf Ihrem Gerät.",
+      "description": "Legen Sie ein Foto über das Live-Kamerabild und zeichnen Sie es von Hand nach. Kostenlos im App Store und bei Google Play. Die Strichzeichnung bleibt auf Ihrem Gerät.",
       "learnMore": "Mehr über DrawingPilot →",
       "features": {
         "trace": "Abzeichnen per Kamera",
@@ -580,6 +580,93 @@
       "title": "Kontakt",
       "body": "Fragen zum Datenschutz dieser Website: zuki.apps.dev@gmail.com oder +972-50-6566393, +972-50-6823501."
     }
+  },
+  "newYear": {
+    "metaTitle": "Neujahrsvorsätze 2027: 4 kostenlose Apps zum Einhalten | Zuki Apps",
+    "metaDescription": "Gewohnheiten ablegen, den täglichen Fortschritt messen, Wiederholungen oder Wasser zählen und HIIT-Workouts absolvieren. Vier kostenlose iPhone- und Android-Apps, mit denen Sie Ihre Vorsätze für 2027 leichter einhalten.",
+    "title": "Neujahrsvorsätze für 2027, die wirklich funktionieren",
+    "intro": "Die meisten Vorsätze scheitern, weil das Ziel zu groß ist und niemand den Fortschritt verfolgt. Wählen Sie ein kleines, spezifisches Ziel, erfassen Sie es täglich und halten Sie Ihren Fortschritt sichtbar fest. Diese vier kostenlosen Apps von Zuki Apps unterstützen Sie dabei auf iPhone und Android.",
+    "labels": {
+      "updated": "Aktualisiert",
+      "plan": "Ein einfacher Plan, der funktioniert",
+      "apps": "Wählen Sie die passende App für Ihr Vorhaben",
+      "faq": "Häufig gestellte Fragen",
+      "appPage": "Zur App-Seite",
+      "ctaTitle": "Starten Sie am 1. Januar – oder heute",
+      "ctaText": "Alle vier Apps sind kostenlos erhältlich. Jede bietet optional einen einmaligen Premium-Kauf an – keine Abonnements."
+    },
+    "plan": [
+      "Wählen Sie einen Vorsatz, nicht fünf, und fassen Sie ihn konkret: „20 Minuten täglich gehen“ statt „fit werden“.",
+      "Legen Sie fest, wie Sie den Fortschritt messen: durch aufeinanderfolgende Tage, eine tägliche Zählung, Workouts oder ein Zieldatum.",
+      "Erfassen Sie Ihre Daten jeden Tag zur gleichen Zeit – in einer App, die Sie ohnehin nutzen, oder über ein Widget auf Ihrem Home-Bildschirm.",
+      "Rechnen Sie damit, einen Tag zu verpassen. Starten Sie am nächsten Morgen einfach neu, anstatt das gesamte Ziel aufzugeben.",
+      "Setzen Sie Meilensteine, z. B. bei 30, 66 oder 100 Tagen, und zählen Sie den Countdown bis dahin."
+    ],
+    "apps": [
+      {
+        "key": "timeSince",
+        "path": "/timesince",
+        "heading": "Gewohnheiten ablegen oder aufbauen: Time Since",
+        "text": "Zählen Sie die Tage seit dem Rauchstopp, seit Sie auf Alkohol, Zucker oder spätabendliches Scrollen verzichten, oder führen Sie eine Erfolgssträhne für neue Gewohnheiten wie Lesen oder tägliche Spaziergänge.",
+        "bullets": [
+          "Zielringe zeigen, wie nah Sie dem nächsten Meilenstein sind",
+          "Home-Bildschirm-Widgets halten den Fortschritt im Blick",
+          "Teilen Sie Ihre erreichten Meilensteine als Karte",
+          "Kostenlos: bis zu 3 Einträge. Premium (einmalig) schaltet unbegrenzte Einträge frei und entfernt Werbung"
+        ]
+      },
+      {
+        "key": "tallyNudge",
+        "path": "/tally-nudge",
+        "heading": "Täglich zählen: TallyNudge",
+        "text": "Für alles, was Sie zählen können: Gläser Wasser, Liegestütze, gelesene Seiten oder geschwommene Bahnen.",
+        "bullets": [
+          "Ein großer Button: einfach tippen zum Zählen",
+          "Optionale Zielvorgaben, z. B. 8 Gläser am Tag",
+          "Kostenlos: 4 Zähler mit Werbung. Premium (einmalig) ergänzt die Historie und entfernt Werbung"
+        ]
+      },
+      {
+        "key": "powerIntervalTimer",
+        "path": "/power-interval-timer",
+        "heading": "Mehr Bewegung in kurzen Einheiten: Power Interval Timer",
+        "text": "Eine Tabata-Runde besteht aus 8 Zyklen mit jeweils 20 Sekunden Belastung und 10 Sekunden Pause: 4 Minuten, die in jeden Morgen passen.",
+        "bullets": [
+          "Bereit für Tabata, HIIT und eigene Intervalle",
+          "Funktioniert offline mit akustischen Signalen",
+          "Kostenlos: bis zu 2 gespeicherte Timer und 3 Anzeige-Modi. Premium (einmalig) schaltet unbegrenzte Timer, alle 10 Anzeige-Modi und Werbefreiheit frei"
+        ]
+      },
+      {
+        "key": "eventTick",
+        "path": "/eventtick",
+        "heading": "Setzen Sie ein Zieldatum: EventTick",
+        "text": "Zählen Sie die Tage bis zum 100-Tage-Meilenstein, dem ersten 5-km-Lauf, einer Reise, für die Sie sparen, oder dem Projekt-Deadline-Tag.",
+        "bullets": [
+          "Echtzeit-Countdowns und Home-Bildschirm-Widgets",
+          "Kein Account erforderlich",
+          "Kostenlos: 3 Events mit Werbung. Premium (einmalig) schaltet unbegrenzte Events und alle Designs frei"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wie lange dauert es, eine neue Gewohnheit aufzubauen?",
+        "answer": "Länger als 21 Tage und es ist sehr individuell. Eine Studie des University College London aus dem Jahr 2009 ergab, dass es im Median 66 Tage dauert, bis eine tägliche Handlung automatisch abläuft, mit einer Spanne von 18 bis 254 Tagen. Planen Sie in Monaten und erfassen Sie Ihre Tage, um Fortschritte sichtbar zu machen."
+      },
+      {
+        "question": "Was soll ich tun, wenn ich einen Tag verpasse?",
+        "answer": "Machen Sie am nächsten Tag einfach weiter. Derselben Studie zufolge hat ein einmaliges Aussetzen keinen nennenswerten negativen Effekt. Was dem Vorsatz wirklich schadet, ist, einen verpassten Tag als Scheitern des ganzen Vorhabens zu betrachten."
+      },
+      {
+        "question": "Welche App sollte ich nutzen, um mit dem Rauchen oder Trinken aufzuhören?",
+        "answer": "Time Since. Erstellen Sie einen Eintrag mit Ihrem Startdatum, um die Tage zu zählen, inklusive Zielringen und Widgets für jeden Meilenstein. Dies ist ein Tracker und keine medizinische Hilfe: Wenn Sie Unterstützung beim Aufhören benötigen, wenden Sie sich bitte an einen Arzt oder eine Suchtberatungsstelle."
+      },
+      {
+        "question": "Sind diese Apps kostenlos?",
+        "answer": "Ja. Time Since, TallyNudge, Power Interval Timer und EventTick sind kostenlos für iPhone und Android erhältlich und werbefinanziert. Für jede App gibt es einen optionalen, einmaligen Premium-Kauf, der die Werbung entfernt und die kostenlosen Nutzungsgrenzen aufhebt. Es handelt sich bei keiner dieser Apps um ein Abonnement."
+      }
+    ]
   },
   "tools": {
     "metaTitle": "Kostenlose Online-Tools: Umrechner, Rechner und Timer | Zuki Apps",

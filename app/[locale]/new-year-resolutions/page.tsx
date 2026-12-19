@@ -5,10 +5,11 @@ import { getTranslations } from 'next-intl/server';
 import { HelpCircle } from 'lucide-react';
 import { routing } from '@/routing';
 import { buildCanonical, buildLanguageAlternates } from '@/lib/hreflang';
+import { localePrefix } from '@/lib/localePath';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 
-/** English-only (lib/appLocales.ts). Seasonal: refresh the year in the copy each December. */
+/** All 12 locales. Seasonal: refresh the year in the copy each December. */
 const PATH = '/new-year-resolutions';
 const PUBLISHED = '2026-12-17';
 const OG_IMAGE = '/images/timesince/promo-google-1200x628.png';
@@ -137,7 +138,7 @@ export default async function NewYearResolutionsPage({ params }: { params: Param
                   fallbackBorderClass="border-sky-600/30"
                   utmContent={`new-year-${app.path.slice(1)}`}
                 />
-                <Link href={app.path} className="mt-4 inline-block text-sky-700 hover:underline">
+                <Link href={`${localePrefix(locale)}${app.path}`} className="mt-4 inline-block text-sky-700 hover:underline">
                   {t('labels.appPage')}
                 </Link>
               </section>

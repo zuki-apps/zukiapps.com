@@ -6,7 +6,6 @@
  */
 export const LIMITED_LOCALE_APPS: Record<string, readonly string[]> = {
   '/hush-gallery/guides': ['en'],
-  '/new-year-resolutions': ['en'],
 };
 
 /** Locales that have real copy for `pathname` (e.g. "/blockiva/privacy"). The longest listed prefix wins. */

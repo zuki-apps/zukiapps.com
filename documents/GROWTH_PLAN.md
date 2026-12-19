@@ -1,6 +1,6 @@
 # Zuki Apps growth plan: get the site and the apps found
 
-Written 2026-12-17, last updated 2026-12-18. We walk through it top to bottom and tick items off as they ship.
+Written 2026-12-17, last updated 2026-12-19. We walk through it top to bottom and tick items off as they ship.
 
 **Who does what:** **[C]** = Claude in this repo or the app repos · **[You]** = needs your accounts, your face or your voice · **[AI]** = bulk work for Gemini or another engine, checked by Claude.
 **Effort:** S = under an hour · M = a session · L = several sessions.
@@ -35,7 +35,7 @@ Written 2026-12-17, last updated 2026-12-18. We walk through it top to bottom an
 4. **Play Console, legacy apps:** send the Whistle Camera – Legacy Data safety change for review (Tricky Rooms – Legacy is done); submit the Hush Gallery – Legacy trader declaration. The target-API and Billing Library policy issues need new builds; leave them unless you decide to rebuild.
 5. ~~**GA4:** mark `store_click` as a key event~~ (done by you, 2026-12-18; counts from that day on).
 6. **Honest first ratings** (1.5) and **Hush Gallery screenshots** (1.7), which unblock the Product Hunt launch (5.2).
-7. **Bing Webmaster import** (0.3) and the **Perplexity / Firecrawl connectors** (0.2).
+7. **Bing Webmaster import** (0.3), the **Perplexity / Firecrawl connectors** (0.2) and the **Wikidata batch** (4.3, `documents/WIKIDATA.md`).
 8. **Housekeeping:** remove zukiapps.com from the old Firebase Hosting project; optional minimum TLS 1.2; add "Account Analytics: Read" to `CF_TOKEN`; Gemini billing or quota if you want the AI check to use Google Search.
 9. **In-App Event** for Time Since (6.3), deep link `timesince://editor`.
 
@@ -45,7 +45,7 @@ Written 2026-12-17, last updated 2026-12-18. We walk through it top to bottom an
 3. **3.1 Keyword research → 3.2 ZTL Florence guide → 3.4 guides** (Noise Meter "how loud is too loud" can link the decibel chart; Power Interval Timer "Tabata vs HIIT" can link the interval timer).
 4. **5.4 Press kit page** `/press`, and texts for **5.1 directories**.
 5. **6.1 Store keyword sets** and **6.4 localized listings**.
-6. **7.1 Store buttons above the fold**, **7.3 page speed**, **7.5 store-click funnel**.
+6. **7.1 Store buttons above the fold** (13 older pages have no hero badges, only the floating button), **7.3 page speed**.
 7. Monthly: `npm run report:growth -- --save` (Mondays) and `npm run report:ai -- --save` (4.5).
 
 Not planned unless you ask: 2.7 ZTL zone checker (needs official city data), a metronome sound on the tap tempo page, a browser sound meter.
@@ -154,7 +154,7 @@ Same model as the Hush Gallery guides. Each guide answers one question people se
   - Whistle Camera: hands-free selfies and group photos
   - ZuList: shared shopping lists for families
 - [ ] **3.5 Honest comparison pages** [C, M]: "Hush Gallery vs. the iPhone Hidden album" and "free alternatives to X". Facts only, no attacks on competitors.
-- [ ] **3.6 Season hooks, now** [C, S] (page /new-year-resolutions built 2026-12-17, English; 5 social posts ready in `documents/NEW_YEAR_POSTS.md`, Dec 26 – Jan 7, campaign `new-year-2027`; to do: you post them, pull the campaign numbers from GA on Jan 8, translations): January resolutions → Time Since (quit habits), TallyNudge (habit counting), Power Interval Timer (workouts). A New Year landing section and social posts before Jan 1.
+- [ ] **3.6 Season hooks, now** [C, S] (page /new-year-resolutions built 2026-12-17, English; 5 social posts ready in `documents/NEW_YEAR_POSTS.md`, Dec 26 – Jan 7, campaign `new-year-2027`; 2026-12-19: page translated into all 12 languages (Gemini, checked), card on the four app pages now shows in every language; to do: you post them, pull the campaign numbers from GA on Jan 8): January resolutions → Time Since (quit habits), TallyNudge (habit counting), Power Interval Timer (workouts). A New Year landing section and social posts before Jan 1.
 - [x] **3.7 Internal links** (2026-12-17: "More from Zuki Apps" now shows 4 apps on a related topic on all 26 product pages, `RELATED_APPS` in `lib/homeApps.ts`; duplicate section removed from GEO Calc, Time Since and Zuli Collage. 2026-12-18: every tool page has "More free tools" linking the other tools and `/tools`, from one list in `lib/freeTools.ts`. Guides ↔ tools skipped: the only guides are Hush Gallery's, and no tool matches their topic.) [C, S]: "Related apps" on every product page; guides link to tools and tools to guides.
 
 ## Phase 4: AI engines (ChatGPT, Perplexity, Gemini, Claude, AI Overviews)
@@ -163,7 +163,7 @@ AI engines repeat what they find in two places: the site's own clear facts, and 
 
 - [ ] **4.1 Fact blocks on every app page** [C, M]: *Brand part done 2026-12-18:* "What is Zuki Apps?" on About in 12 languages (one-person studio, founded 2021 by Lior Zukman, formerly DreamBit Apps), plus founder and founding year in the Organization markup, `llms.txt`, `ai.txt` and `site-facts.json`. *App fact blocks done 2026-12-18:* Power Interval Timer, Hush Gallery, Whistle Camera (an "at a glance" section after the hero, 12 languages, facts only from existing site copy; `faq.md` and `llms.txt` updated). Still to do, for the other apps: one paragraph an AI can quote, covering what the app is, who it's for, price model, platforms and what makes it different. Keep `faq.md`, `llms.txt` and `site-facts.json` in sync (already the pattern).
 - [ ] **4.2 Answer-shaped FAQs** [C + AI, M]: from the questions in 0.5, write a direct 1–2 sentence answer to each on the matching page.
-- [ ] **4.3 Wikidata entries** [C + You, S]: an item for Zuki Apps (developer) and the bigger apps, linked to the store IDs. A neutral, factual entry is allowed; Wikipedia articles are not, until there is independent press.
+- [ ] **4.3 Wikidata entries** [C + You, S] (*prepared 2026-12-19:* QuickStatements for Zuki Apps + 10 apps in `documents/WIKIDATA.md`; you submit): an item for Zuki Apps (developer) and the bigger apps, linked to the store IDs. A neutral, factual entry is allowed; Wikipedia articles are not, until there is independent press.
 - [ ] **4.4 Third-party mentions** → Phase 5. These matter more than anything on our own site.
 - [ ] **4.5 Monthly re-test** [C]: rerun the 0.5 tracker and add facts where an engine got something wrong or left us out.
 
@@ -210,7 +210,7 @@ AI engines repeat what they find in two places: the site's own clear facts, and 
 - [ ] **7.2 Smart App Banner** → 1.3.
 - [ ] **7.3 Page speed** [C, M]: Lighthouse on the 10 most visited pages; cut page weight (images, JavaScript) where it hurts mobile.
 - [ ] **7.4 Real ratings on the pages** [C, S]: once an app has real ratings, show them and add `aggregateRating` schema. Never before, and never invented.
-- [ ] **7.5 Store-click funnel** [C, S]: a GA4 exploration from landing page → store_click, by source, to see which pages convert and which only collect visits.
+- [x] **7.5 Store-click funnel** [C, S] (2026-12-19: "Store-click funnel" section in `npm run report:growth`, last 28 days by landing page and by source; first run: home 16%, /timesince 22%, Facebook and ChatGPT 0 clicks): a GA4 exploration from landing page → store_click, by source, to see which pages convert and which only collect visits.
 
 ## Phase 8: Keep it running
 

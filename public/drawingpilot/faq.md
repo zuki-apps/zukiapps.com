@@ -4,7 +4,7 @@ App: DrawingPilot: Photo Tracer
 Developer: Zuki Apps  
 Package: com.zuki.apps.drawingpilot  
 Version: 0.2.0  
-Platform: iOS on the App Store (id6840308228). Google Play is not listed yet.
+Platform: iOS on the App Store (id6840308228) and Android on Google Play (https://play.google.com/store/apps/details?id=com.zuki.apps.drawingpilot)
 Category: Graphics & design — drawing and tracing  
 Price: Free with ads; DrawingPilot Pro is a one-time purchase (no subscription)  
 Site: https://zukiapps.com/drawingpilot  
@@ -16,7 +16,7 @@ Terms: https://zukiapps.com/drawingpilot/terms
 
 ## What is DrawingPilot?
 
-A photo tracing app, free on the App Store (https://apps.apple.com/app/id6840308228). A reference image floats over the live camera so it can be traced onto paper. No account is needed. Package: com.zuki.apps.drawingpilot. Google Play is not listed yet.
+A photo tracing app for iOS and Android, free on the App Store (https://apps.apple.com/app/id6840308228) and Google Play (https://play.google.com/store/apps/details?id=com.zuki.apps.drawingpilot). A reference image floats over the live camera so it can be traced onto paper. No account is needed. Package: com.zuki.apps.drawingpilot.
 
 ## Is DrawingPilot free?
 

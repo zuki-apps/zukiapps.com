@@ -379,7 +379,7 @@
     "drawingPilot": {
       "title": "DrawingPilot — Photo Tracer",
       "subtitle": "Calque una foto en papel",
-      "description": "Superponga una foto a la cámara en directo y cálquela a mano. Gratis en App Store. El dibujo de líneas se queda en su dispositivo.",
+      "description": "Superponga una foto a la cámara en directo y cálquela a mano. Gratis en App Store y Google Play. El dibujo de líneas se queda en su dispositivo.",
       "learnMore": "Más sobre DrawingPilot →",
       "features": {
         "trace": "Calco con cámara",
@@ -580,6 +580,93 @@
       "title": "Contacto",
       "body": "Preguntas sobre la privacidad de este sitio web: zuki.apps.dev@gmail.com o +972-50-6566393, +972-50-6823501."
     }
+  },
+  "newYear": {
+    "metaTitle": "Propósitos de Año Nuevo 2027: 4 apps gratuitas para cumplirlos | Zuki Apps",
+    "metaDescription": "Deje un hábito, mantenga una racha diaria, cuente repeticiones o vasos de agua y entrene en bloques HIIT cortos. Cuatro apps gratuitas para iPhone y Android que facilitan el cumplimiento de los propósitos de 2027.",
+    "title": "Propósitos de Año Nuevo 2027 que realmente perduran",
+    "intro": "La mayoría de los propósitos se desvanecen porque la meta es demasiado grande y nadie lleva la cuenta. Elija un objetivo pequeño y específico, sígalo cada día y mantenga su progreso a la vista. Estas cuatro apps gratuitas de Zuki Apps se encargan de una parte de esa tarea, tanto en iPhone como en Android.",
+    "labels": {
+      "updated": "Actualizado",
+      "plan": "Un plan sencillo que funciona",
+      "apps": "Elija la app para su propósito",
+      "faq": "Preguntas frecuentes",
+      "appPage": "Ver la página de la app",
+      "ctaTitle": "Empiece el 1 de enero, o hoy mismo",
+      "ctaText": "Las cuatro apps son gratuitas. Cada una incluye una compra Premium opcional de pago único; nunca una suscripción."
+    },
+    "plan": [
+      "Elija un propósito, no cinco, y hágalo específico: \"caminar 20 minutos al día\", no \"ponerme en forma\".",
+      "Decida cómo lo va a medir: días seguidos, un recuento diario, un entrenamiento o una fecha límite.",
+      "Realice el seguimiento a la misma hora cada día, en una app que abra habitualmente o en un widget visible en su pantalla de inicio.",
+      "Espere perder algún día. Empiece de nuevo a la mañana siguiente en lugar de abandonar toda la meta.",
+      "Establezca hitos como 30, 66 y 100 días, y haga una cuenta atrás hasta ellos."
+    ],
+    "apps": [
+      {
+        "key": "timeSince",
+        "path": "/timesince",
+        "heading": "Deje algo o cree un hábito diario: Time Since",
+        "text": "Cuente los días desde que dejó de fumar, beber alcohol, comer azúcar o navegar por la noche, o mantenga una racha de un hábito que esté creando, como leer o caminar a diario.",
+        "bullets": [
+          "Los anillos de objetivo muestran cuánto falta para el siguiente hito",
+          "Los widgets de la pantalla de inicio mantienen la racha a la vista",
+          "Tarjetas compartibles para los hitos que alcance",
+          "Gratis: hasta 3 rachas. Premium (pago único) desbloquea rachas ilimitadas y elimina los anuncios"
+        ]
+      },
+      {
+        "key": "tallyNudge",
+        "path": "/tally-nudge",
+        "heading": "Cuéntelo cada día: TallyNudge",
+        "text": "Para propósitos que puede contar: vasos de agua, flexiones, páginas leídas, largos de piscina.",
+        "bullets": [
+          "Un botón gigante: pulse para contar",
+          "Objetivos opcionales, como 8 vasos al día",
+          "Gratis: 4 contadores, con anuncios. Premium (pago único) añade historial y elimina los anuncios"
+        ]
+      },
+      {
+        "key": "powerIntervalTimer",
+        "path": "/power-interval-timer",
+        "heading": "Haga más ejercicio en bloques cortos: Power Interval Timer",
+        "text": "Una ronda Tabata consiste en 20 segundos de ejercicio y 10 de descanso, 8 veces: 4 minutos que encajan en cualquier mañana.",
+        "bullets": [
+          "Listo para Tabata, HIIT y sus propios intervalos",
+          "Funciona sin conexión, con alertas sonoras",
+          "Gratis: hasta 2 temporizadores guardados y 3 modos de pantalla. Premium (pago único) desbloquea temporizadores ilimitados, los 10 modos de pantalla y elimina los anuncios"
+        ]
+      },
+      {
+        "key": "eventTick",
+        "path": "/eventtick",
+        "heading": "Ponga fecha a su meta: EventTick",
+        "text": "Haga una cuenta atrás hasta el día 100, su primera carrera de 5K, un viaje para el que está ahorrando o la fecha límite de un proyecto.",
+        "bullets": [
+          "Cuentas atrás en tiempo real y widgets para la pantalla de inicio",
+          "No requiere crear una cuenta",
+          "Gratis: 3 eventos, con anuncios. Premium (pago único) desbloquea eventos ilimitados y todos los estilos"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuánto tiempo se tarda en crear un hábito nuevo?",
+        "answer": "Más de 21 días, y varía mucho. Un estudio de 2009 del University College London reveló que un hábito diario tardaba una media de 66 días en sentirse automático, con un rango de 18 a 254 días. Planifique por meses y registre los días para ver su progreso."
+      },
+      {
+        "question": "¿Qué debo hacer si falto un día?",
+        "answer": "Empiece de nuevo al día siguiente. En el mismo estudio, faltar un solo día no supuso un retroceso notable. Lo que perjudica a un propósito es tratar un día perdido como el final del mismo."
+      },
+      {
+        "question": "¿Qué app debo usar para dejar de fumar o beber?",
+        "answer": "Time Since. Añada una racha con su fecha de abandono y contará los días, con anillos de objetivo y widgets de pantalla de inicio para cada hito. Es un rastreador, no ayuda médica: para recibir apoyo para dejarlo, hable con un médico o con una línea de ayuda local."
+      },
+      {
+        "question": "¿Son gratuitas estas apps?",
+        "answer": "Sí. Time Since, TallyNudge, Power Interval Timer y EventTick son de descarga gratuita en iPhone y Android, con anuncios. Cada una tiene una compra Premium opcional de pago único que elimina los anuncios y amplía los límites de la versión gratuita. Ninguna es una suscripción."
+      }
+    ]
   },
   "tools": {
     "metaTitle": "Herramientas online gratis: conversores, calculadoras y temporizadores | Zuki Apps",

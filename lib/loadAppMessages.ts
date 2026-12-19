@@ -9,6 +9,9 @@ export function pickSharedClientMessages(
   for (const key of ['home', 'common', 'dsa'] as const) {
     if (all[key] !== undefined) picked[key] = all[key];
   }
+  // Only what NewYearResolutionsLink shows, not the whole page.
+  const newYear = all.newYear as { title?: string; metaDescription?: string } | undefined;
+  if (newYear) picked.newYear = { title: newYear.title, metaDescription: newYear.metaDescription };
   return picked;
 }
 
