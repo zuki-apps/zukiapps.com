@@ -51,10 +51,3 @@ export const PUBLISHER_SAME_AS = [
 /** Year the Zuki Apps name started (DreamBit Apps ran 2012–2016). */
 export const PUBLISHER_FOUNDING_YEAR = '2021';
 
-/** schema.org Person for Organization.founder. One-person studio. */
-export const PUBLISHER_FOUNDER = {
-  '@type': 'Person' as const,
-  name: 'Lior Zukman',
-  jobTitle: 'Founder and developer',
-  sameAs: ['https://apps.apple.com/us/developer/lior-zukman/id1845410217'],
-};

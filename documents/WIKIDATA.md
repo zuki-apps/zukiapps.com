@@ -20,14 +20,13 @@ Properties used: P31 instance of · P17 country · P571 inception · P856 offici
 CREATE
 LAST|Len|"Zuki Apps"
 LAST|Den|"Israeli mobile app developer"
-LAST|Aen|"DreamBit Apps"
 LAST|P31|Q1058914
 LAST|P17|Q801
 LAST|P571|+2021-00-00T00:00:00Z/9
 LAST|P856|"https://zukiapps.com"
 ```
 
-"DreamBit Apps" is listed as an alias because the same developer published under that name from 2012 to 2016 (site-facts `formerName`).
+No founder or former name: the site names neither (decision 2026-12-19). DreamBit Apps was a separate team, not an earlier name of Zuki Apps.
 
 ## Step 2: the ten biggest apps (both stores live)
 

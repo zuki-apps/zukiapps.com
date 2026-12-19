@@ -13,7 +13,6 @@ import { ZUKI_IN_DEVELOPMENT_APPS, ZUKI_SITE_APPS } from '@/lib/siteCatalog';
 import {
   PUBLISHER_PHONES,
   PUBLISHER_POSTAL_ADDRESS,
-  PUBLISHER_FOUNDER,
   PUBLISHER_FOUNDING_YEAR,
   PUBLISHER_SAME_AS,
 } from '@/lib/publisherContact';
@@ -65,7 +64,6 @@ export default async function AboutPage({
     sameAs: [...PUBLISHER_SAME_AS],
     description: t('whatIsBody'),
     foundingDate: PUBLISHER_FOUNDING_YEAR,
-    founder: PUBLISHER_FOUNDER,
   };
 
   return (
