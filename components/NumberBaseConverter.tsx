@@ -103,7 +103,7 @@ export default function NumberBaseConverter() {
           const value = active ? edit.text : formatNumber(bits, base, width, signed);
           const id = `base-${base}`;
           return (
-            <div key={base}>
+            <div key={base} className="min-w-0">
               <div className="flex items-center justify-between gap-3 mb-1">
                 <label htmlFor={id} className="min-w-0 break-words text-sm font-semibold text-cyan-300">
                   {t(`names.${base}`)}
@@ -132,7 +132,7 @@ export default function NumberBaseConverter() {
                 }}
                 aria-invalid={active && edit.error !== null && edit.error !== 'empty'}
                 aria-describedby={active && edit.error ? `${id}-error` : undefined}
-                className="w-full rounded-lg bg-gray-950 border border-gray-700 focus:border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400/40 px-4 py-2.5 text-base md:text-lg text-white font-mono"
+                className="w-full min-w-0 rounded-lg bg-gray-950 border border-gray-700 focus:border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400/40 px-4 py-2.5 text-base md:text-lg text-white font-mono"
               />
               {active && edit.error && edit.error !== 'empty' ? (
                 <p id={`${id}-error`} role="alert" className="mt-1 text-sm text-rose-300">
