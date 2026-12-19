@@ -38,15 +38,6 @@ const COMPLIANCE_SEGMENTS = new Set([
   'delete-data',
 ]);
 
-const RSC_TXT_ARTIFACTS = new Set([
-  'privacy.txt',
-  'terms.txt',
-  'support.txt',
-  'child-safety.txt',
-  'delete-account.txt',
-  'delete-data.txt',
-]);
-
 export function mirrorDefaultLocaleToRoot(outDir = OUT) {
   const enDir = join(outDir, 'en');
   if (!existsSync(enDir)) {
@@ -315,28 +306,6 @@ export function emitComplianceHtmlFiles(outDir = OUT) {
   return emitExtensionlessHtmlFiles(outDir);
 }
 
-export function removeRscTxtArtifacts(outDir = OUT) {
-  let removed = 0;
-
-  function walk(dir) {
-    for (const ent of readdirSync(dir, { withFileTypes: true })) {
-      const full = join(dir, ent.name);
-      if (ent.isDirectory()) {
-        walk(full);
-        continue;
-      }
-      if (!RSC_TXT_ARTIFACTS.has(ent.name)) continue;
-      rmSync(full);
-      removed++;
-    }
-  }
-
-  walk(outDir);
-  if (removed) {
-    console.log(`post-static-export: removed ${removed} RSC .txt artifacts`);
-  }
-}
-
 export function mirrorAasaToWellKnown(outDir = OUT) {
   const src = join(outDir, 'apple-app-site-association');
   if (!existsSync(src)) {
@@ -433,6 +402,10 @@ export function runPostStaticExport(outDir = OUT) {
   if (existsSync(join(outDir, 'en.html'))) {
     copyFileSync(join(outDir, 'en.html'), join(outDir, 'index.html'));
   }
+  // Client-side navigation to "/" fetches the RSC payload at /index.txt.
+  if (existsSync(join(outDir, 'en.txt'))) {
+    copyFileSync(join(outDir, 'en.txt'), join(outDir, 'index.txt'));
+  }
 
   mirrorDefaultLocaleToRoot(outDir);
   promoteLocaleHomePages(outDir);
@@ -442,7 +415,6 @@ export function runPostStaticExport(outDir = OUT) {
   emitExtensionlessHtmlFiles(outDir);
   dropUntranslatedLocalePages(outDir);
   writeLlmsFull(outDir);
-  removeRscTxtArtifacts(outDir);
   mirrorAasaToWellKnown(outDir);
   writeRedirectsFile(outDir);
   setLocaleHtmlAttributes(outDir);

@@ -29,7 +29,7 @@ const PROMO_V2_SLUGS = new Set(['track-ledger', 'zulist', 'geo-calc', 'fun-facts
 
 export default function PromoMascotStill({ slug, alt }: { slug: string; alt: string }) {
   if (!PROMO_SLUGS.has(slug)) return null;
-  const file = PROMO_V2_SLUGS.has(slug) ? 'promo-mascot-theme-v2.png' : 'promo-mascot-theme.png';
+  const file = PROMO_V2_SLUGS.has(slug) ? 'promo-mascot-theme-v2.webp' : 'promo-mascot-theme.webp';
   return (
     <div className="mx-auto mt-10 w-full max-w-md px-2">
       <Image
