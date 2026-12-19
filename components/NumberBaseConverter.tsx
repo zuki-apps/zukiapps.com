@@ -64,7 +64,7 @@ export default function NumberBaseConverter() {
   return (
     <div className="bg-gray-900/80 border-2 border-cyan-500/30 rounded-xl p-5 md:p-8 backdrop-blur-sm">
       <div className="flex flex-wrap items-center gap-x-6 gap-y-3 mb-6">
-        <fieldset className="flex items-center gap-2">
+        <fieldset className="flex min-w-0 flex-wrap items-center gap-2">
           <legend className="sr-only">{t('width')}</legend>
           <span className="text-sm text-gray-400" aria-hidden>
             {t('width')}
