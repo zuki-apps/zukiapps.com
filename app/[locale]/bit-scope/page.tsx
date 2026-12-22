@@ -71,6 +71,17 @@ export default function BitScopePage() {
             <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">
               {t('hero.description')}
             </p>
+            <div className="mb-8">
+              <StoreDownloadBadges
+                appStoreUrl={t('download.appStoreUrl')}
+                googlePlayUrl={t('download.googlePlayUrl')}
+                appStoreAlt={t('download.appStoreAlt')}
+                googlePlayAlt={t('download.googlePlayAlt')}
+                soonLabel={t('download.soon')}
+                fallbackBorderClass="border-cyan-600/30"
+                utmContent="bit-scope"
+              />
+            </div>
             <Link
               href={`${localePrefix(locale)}/bit-scope/binary-hex-converter`}
               className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-cyan-500/40 bg-cyan-950/40 px-5 py-4 text-start hover:bg-cyan-900/40 transition-colors"

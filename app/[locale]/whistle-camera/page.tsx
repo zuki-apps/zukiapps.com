@@ -128,6 +128,16 @@ export default function WhistleCameraPage() {
             <p className="text-xl md:text-2xl mb-4 text-gray-300 max-w-3xl mx-auto">{t('hero.subtitle')}</p>
             <StoreRatingBadge appPath="/whistle-camera" className="mb-4" />
             <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">{t('hero.description')}</p>
+            <div className="mb-8">
+              <StoreDownloadBadges
+                appStoreUrl={t('download.appStoreUrl')}
+                googlePlayUrl={t('download.googlePlayUrl')}
+                appStoreAlt={t('download.appStoreAlt')}
+                googlePlayAlt={t('download.googlePlayAlt')}
+                fallbackBorderClass="border-amber-600/30"
+                utmContent="whistle-camera"
+              />
+            </div>
             <p className="text-sm text-amber-400/90 mb-6">{t('hero.socialProof')}</p>
             <PressMentions
               className="mb-6"

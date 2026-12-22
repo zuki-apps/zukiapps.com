@@ -67,6 +67,17 @@ export default function FunFactsTriviaPage() {
             </h1>
             <p className="text-xl md:text-2xl mb-4 text-gray-300 max-w-3xl mx-auto">{t('hero.subtitle')}</p>
             <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">{t('hero.description')}</p>
+            <div className="mb-8">
+              <StoreDownloadBadges
+                appStoreUrl={t('download.appStoreUrl')}
+                googlePlayUrl={t('download.googlePlayUrl')}
+                appStoreAlt={t('download.appStoreAlt') || 'Download on App Store'}
+                googlePlayAlt={t('download.googlePlayAlt') || 'Get it on Google Play'}
+                soonLabel={t('download.soon')}
+                fallbackBorderClass="border-amber-600/30"
+                utmContent="fun-facts-trivia"
+              />
+            </div>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
               <Link
                 href={`${localePrefix(locale)}/fun-facts-trivia/privacy`}

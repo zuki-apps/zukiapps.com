@@ -63,6 +63,16 @@ export default function FootballTriviaPage() {
             <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">
               {t('hero.description')}
             </p>
+            <div className="mb-8">
+              <StoreDownloadBadges
+                appStoreUrl={t('download.appStoreUrl')}
+                googlePlayUrl={t('download.googlePlayUrl')}
+                appStoreAlt={t('download.appStoreAlt')}
+                googlePlayAlt={t('download.googlePlayAlt')}
+                fallbackBorderClass="border-sky-600/30"
+                utmContent="football-trivia"
+              />
+            </div>
             <StoreRatingBadge appPath="/football-trivia" className="mb-6" />
             <ProductPageNav namespace="footballTrivia" accent="sky" />
             {(t.raw('statsBar.items') as Array<{ label: string; value: string }>).length > 0 && (

@@ -68,6 +68,17 @@ export default function NoiseMeterShusherPage() {
             </h1>
             <p className="text-xl md:text-2xl mb-4 text-gray-300 max-w-3xl mx-auto">{t('hero.subtitle')}</p>
             <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">{t('hero.description')}</p>
+            <div className="mb-8">
+              <StoreDownloadBadges
+                appStoreUrl={t('download.appStoreUrl')}
+                googlePlayUrl={t('download.googlePlayUrl')}
+                appStoreAlt={t('download.appStoreAlt')}
+                googlePlayAlt={t('download.googlePlayAlt')}
+                soonLabel={t('download.soon')}
+                fallbackBorderClass="border-violet-600/30"
+                utmContent="noise-meter-shusher"
+              />
+            </div>
             <Link
               href={`${localePrefix(locale)}/noise-meter-shusher/decibel-chart`}
               className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-fuchsia-500/40 bg-fuchsia-950/40 px-5 py-4 text-start hover:bg-fuchsia-900/40 transition-colors"

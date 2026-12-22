@@ -72,6 +72,16 @@ export default function PowerIntervalTimerPage() {
             <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">
               {t('hero.description')}
             </p>
+            <div className="mb-8">
+              <StoreDownloadBadges
+                appStoreUrl={t('download.appStoreUrl')}
+                googlePlayUrl={t('download.googlePlayUrl')}
+                appStoreAlt={t('download.appStoreAlt') || 'Download on App Store'}
+                googlePlayAlt={t('download.googlePlayAlt') || 'Get it on Google Play'}
+                fallbackBorderClass="border-orange-600/30"
+                utmContent="power-interval-timer"
+              />
+            </div>
             <Link
               href={`${localePrefix(locale)}/power-interval-timer/interval-timer`}
               className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-orange-500/40 bg-orange-950/40 px-5 py-4 text-start hover:bg-orange-900/40 transition-colors"

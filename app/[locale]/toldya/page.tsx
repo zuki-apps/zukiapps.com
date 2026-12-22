@@ -62,6 +62,15 @@ export default function ToldyaPage() {
             </h1>
             <p className="text-xl text-gray-300 mb-2">{t('hero.subtitle')}</p>
             <p className="text-gray-400 mb-8 leading-relaxed">{t('hero.description')}</p>
+            <div className="mb-8">
+              <StoreDownloadBadges
+                appStoreUrl={t('download.appStoreUrl')}
+                googlePlayUrl={t('download.googlePlayUrl')}
+                appStoreAlt={t('download.appStoreAlt')}
+                googlePlayAlt={t('download.googlePlayAlt')}
+                utmContent="toldya"
+              />
+            </div>
             <PromoMascotStill slug="toldya" alt={t('hero.title')} />
 
             <div className="card-twilight text-start mb-8">

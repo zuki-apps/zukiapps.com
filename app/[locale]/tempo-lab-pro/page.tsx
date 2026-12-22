@@ -69,6 +69,17 @@ export default function TempoLabProPage() {
             <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">
               {t('hero.description')}
             </p>
+            <div className="mb-8">
+              <StoreDownloadBadges
+                appStoreUrl={t('download.appStoreUrl')}
+                googlePlayUrl={t('download.googlePlayUrl')}
+                appStoreAlt={t('download.appStoreAlt') || 'Download on App Store'}
+                googlePlayAlt={t('download.googlePlayAlt') || 'Get it on Google Play'}
+                soonLabel={t('download.soon')}
+                fallbackBorderClass="border-violet-600/30"
+                utmContent="tempo-lab-pro"
+              />
+            </div>
             <Link
               href={`${localePrefix(locale)}/tempo-lab-pro/tap-tempo`}
               className="mb-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-violet-500/40 bg-violet-950/40 px-5 py-4 text-start hover:bg-violet-900/40 transition-colors"

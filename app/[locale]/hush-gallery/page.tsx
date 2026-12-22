@@ -105,6 +105,16 @@ export default function HushGalleryPage() {
             <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">
               {t('hero.description')}
             </p>
+            <div className="mb-8">
+              <StoreDownloadBadges
+                appStoreUrl={t('download.appStoreUrl')}
+                googlePlayUrl={t('download.googlePlayUrl')}
+                appStoreAlt={t('download.appStoreAlt')}
+                googlePlayAlt={t('download.googlePlayAlt')}
+                fallbackBorderClass="border-purple-600/30"
+                utmContent="hush-gallery"
+              />
+            </div>
             <PressMentions
               className="mb-8"
               heading={t('press.heading')}

@@ -10,6 +10,7 @@ import Logo from '@/components/Logo';
 import AppIconFrame from '@/components/AppIconFrame';
 import StarBackground from '@/components/StarBackground';
 import StoreRatingBadge from '@/components/StoreRatingBadge';
+import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import { ProductMarketingSections, ProductPageNav, DownloadStoreFab } from '@/lib/lazyProductComponents';
 
 export default function ZuListPage() {
@@ -72,6 +73,16 @@ export default function ZuListPage() {
           <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">
             {t('hero.description')}
           </p>
+          <div className="mb-8">
+            <StoreDownloadBadges
+              appStoreUrl={t('download.appStoreUrl')}
+              googlePlayUrl={t('download.googlePlayUrl')}
+              appStoreAlt={t('download.appStoreAlt')}
+              googlePlayAlt={t('download.googlePlayAlt')}
+              fallbackBorderClass="border-blue-600/30"
+              utmContent="zulist"
+            />
+          </div>
           <div className="flex flex-wrap justify-center gap-4 text-sm">
             <Link
               href={`${localePrefix(locale)}/zulist/privacy`}

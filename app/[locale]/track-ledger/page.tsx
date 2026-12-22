@@ -68,6 +68,17 @@ export default function TrackLedgerPage() {
             </h1>
             <p className="text-xl md:text-2xl mb-4 text-gray-300 max-w-3xl mx-auto">{t('hero.subtitle')}</p>
             <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">{t('hero.description')}</p>
+            <div className="mb-8">
+              <StoreDownloadBadges
+                appStoreUrl={t('download.appStoreUrl')}
+                googlePlayUrl={t('download.googlePlayUrl')}
+                appStoreAlt={t('download.appStoreAlt')}
+                googlePlayAlt={t('download.googlePlayAlt')}
+                soonLabel={t('download.soon')}
+                fallbackBorderClass="border-cyan-600/30"
+                utmContent="track-ledger"
+              />
+            </div>
             <div className="flex justify-center gap-4 text-sm flex-wrap">
               <Link
                 href={`${localePrefix(locale)}/track-ledger/privacy`}
