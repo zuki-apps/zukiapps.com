@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -36,8 +37,8 @@ export async function generateMetadata({
   const tHero = await getTranslations({ locale, namespace: 'drawingPilot' });
 
   return {
-    title: `${t('title')} — ${appShortName(tHero, 'hero.')} | Zuki Apps`,
-    description: t('metaDescription'),
+    title: seoTitle(`${t('title')} — ${appShortName(tHero, 'hero.')} | Zuki Apps`),
+    description: seoDescription(t('metaDescription')),
     robots: { index: true, follow: true },
     alternates: {
       canonical: buildCanonical(locale, '/drawingpilot/privacy'),
@@ -84,7 +85,7 @@ export default async function DrawingPilotPrivacyPage({
               <p className="text-4xl font-bold text-cyan-800">{brandName}</p>
               <Link
                 href={`${localePrefix(locale)}/drawingpilot`}
-                className="px-4 py-2 border-2 border-cyan-600 bg-white text-cyan-800 rounded-lg hover:bg-cyan-600 hover:text-white transition-colors text-sm"
+                className="px-4 py-2 border-2 border-cyan-600 bg-white text-cyan-800 rounded-lg hover:bg-cyan-700 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
               </Link>
@@ -92,7 +93,7 @@ export default async function DrawingPilotPrivacyPage({
 
             <div className={rtl ? 'text-right' : 'text-left'}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-4">{t('lastUpdated')}</p>
+              <p className="text-gray-600 mb-4">{t('lastUpdated')}</p>
               <p className="text-gray-700 leading-relaxed mb-8">{t('intro')}</p>
 
               <LegalSections

@@ -87,8 +87,8 @@ const ACCENT: Record<string, AccentClasses> = {
     stepNumber: 'text-cyan-400',
     faqBorder: 'border-cyan-600/30',
     faqToggle: 'text-cyan-400',
-    cta: 'bg-cyan-600',
-    ctaHover: 'hover:bg-cyan-500',
+    cta: 'bg-cyan-700',
+    ctaHover: 'hover:bg-cyan-800',
   },
   emerald: {
     navHover: 'hover:text-emerald-300',
@@ -100,8 +100,8 @@ const ACCENT: Record<string, AccentClasses> = {
     stepNumber: 'text-emerald-400',
     faqBorder: 'border-emerald-600/30',
     faqToggle: 'text-emerald-400',
-    cta: 'bg-emerald-600',
-    ctaHover: 'hover:bg-emerald-500',
+    cta: 'bg-emerald-700',
+    ctaHover: 'hover:bg-emerald-800',
   },
   green: {
     navHover: 'hover:text-green-300',
@@ -113,8 +113,8 @@ const ACCENT: Record<string, AccentClasses> = {
     stepNumber: 'text-green-400',
     faqBorder: 'border-green-600/30',
     faqToggle: 'text-green-400',
-    cta: 'bg-green-600',
-    ctaHover: 'hover:bg-green-500',
+    cta: 'bg-green-700',
+    ctaHover: 'hover:bg-green-800',
   },
   orange: {
     navHover: 'hover:text-orange-300',
@@ -126,8 +126,8 @@ const ACCENT: Record<string, AccentClasses> = {
     stepNumber: 'text-orange-400',
     faqBorder: 'border-orange-600/30',
     faqToggle: 'text-orange-400',
-    cta: 'bg-orange-600',
-    ctaHover: 'hover:bg-orange-500',
+    cta: 'bg-orange-700',
+    ctaHover: 'hover:bg-orange-800',
   },
   blue: {
     navHover: 'hover:text-blue-300',
@@ -165,8 +165,8 @@ const ACCENT: Record<string, AccentClasses> = {
     stepNumber: 'text-teal-400',
     faqBorder: 'border-teal-600/30',
     faqToggle: 'text-teal-400',
-    cta: 'bg-teal-600',
-    ctaHover: 'hover:bg-teal-500',
+    cta: 'bg-teal-700',
+    ctaHover: 'hover:bg-teal-800',
   },
   amber: {
     navHover: 'hover:text-amber-300',
@@ -178,8 +178,8 @@ const ACCENT: Record<string, AccentClasses> = {
     stepNumber: 'text-amber-400',
     faqBorder: 'border-amber-600/30',
     faqToggle: 'text-amber-400',
-    cta: 'bg-amber-600',
-    ctaHover: 'hover:bg-amber-500',
+    cta: 'bg-amber-700',
+    ctaHover: 'hover:bg-amber-800',
   },
   sky: {
     navHover: 'hover:text-sky-300',
@@ -191,8 +191,8 @@ const ACCENT: Record<string, AccentClasses> = {
     stepNumber: 'text-sky-400',
     faqBorder: 'border-sky-600/30',
     faqToggle: 'text-sky-400',
-    cta: 'bg-sky-600',
-    ctaHover: 'hover:bg-sky-500',
+    cta: 'bg-sky-700',
+    ctaHover: 'hover:bg-sky-800',
   },
 };
 
@@ -202,6 +202,8 @@ type Props = {
   accent?: string;
   hasSupportPage?: boolean;
   showPromoMascot?: boolean;
+  /** Set when the page already has its own #features section. */
+  featuresId?: string;
 };
 
 export function ProductPageNav({ namespace, accent = 'purple' }: { namespace: string; accent?: string }) {
@@ -248,6 +250,7 @@ export default function ProductMarketingSections({
   accent = 'purple',
   hasSupportPage,
   showPromoMascot = true,
+  featuresId = 'features',
 }: Props) {
   const t = useTranslations(namespace);
   const locale = useLocale();
@@ -318,7 +321,7 @@ export default function ProductMarketingSections({
         />
       </button>
       <figcaption className="p-4">
-        <h4 className="font-bold text-white mb-2">{item.title}</h4>
+        <h3 className="font-bold text-white mb-2">{item.title}</h3>
         <p className="text-sm text-gray-400">{item.description}</p>
       </figcaption>
     </figure>
@@ -351,7 +354,7 @@ export default function ProductMarketingSections({
       )}
 
       {showFeatures && (
-        <section className="py-12 px-4 relative z-10" id="features">
+        <section className="py-12 px-4 relative z-10" id={featuresId}>
           <div className="max-w-7xl mx-auto">
             <h2 className="text-4xl font-bold text-center mb-12 text-white">{t('features.title')}</h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

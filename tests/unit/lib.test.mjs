@@ -33,10 +33,15 @@ describe('appLocales', () => {
     assert.deepEqual(getPathLocales('/roamguard-two', all), all);
   });
   it('limits a section without limiting the rest of its app', () => {
-    assert.deepEqual(getPathLocales('/hush-gallery/guides/hide-whatsapp-photos', all), ['en']);
-    assert.deepEqual(getPathLocales('/hush-gallery', all), all);
-    assert.deepEqual(getPathLocales('/hush-gallery/support', all), all);
-    assert.deepEqual(getPathLocales('/hush-gallery/guidesx', all), all);
+    withEnglishOnly('/hush-gallery/guides', () => {
+      assert.deepEqual(getPathLocales('/hush-gallery/guides/hide-whatsapp-photos', all), ['en']);
+      assert.deepEqual(getPathLocales('/hush-gallery', all), all);
+      assert.deepEqual(getPathLocales('/hush-gallery/support', all), all);
+      assert.deepEqual(getPathLocales('/hush-gallery/guidesx', all), all);
+    });
+  });
+  it('offers the Hush Gallery guides in every locale', () => {
+    assert.deepEqual(getPathLocales('/hush-gallery/guides/hide-whatsapp-photos', all), all);
   });
 });
 

@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Disponibilidade",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "Para iOS e Android. ID do aplicativo no Android: com.zuki.apps.paratrooperblitz. Os links das lojas estão abaixo.",
       "version": "Versão",
       "status": "Plataforma",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Download",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Baixe o Paratrooper Blitz na App Store e no Google Play.",
+      "soon": "Use os botões abaixo para abrir as páginas das lojas.",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "Baixe no App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -144,39 +144,39 @@
           "description": "Escolha Arcade ou Clássico e veja suas melhores pontuações.",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "Menu principal — blitz de pára-quedistas",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "clássico",
+          "id": "classic",
           "title": "Modo clássico",
           "description": "Ação de paraquedista mirar e atirar com pontuação na tela.",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "Modo clássico – blitz de pára-quedistas",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "arcada",
+          "id": "arcade",
           "title": "Modo arcade",
           "description": "Ondas de aviões e chutes deslizam e disparam.",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "Modo Arcade – blitz de pára-quedistas",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "rampa",
+          "id": "chute",
           "title": "Tiros de rampa",
           "description": "Cronometre seus tiros antes que os pára-quedistas pousem.",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "Tiros de pára-quedas - blitz de pára-quedistas",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "aceno",
+          "id": "wave",
           "title": "Pressão das ondas",
           "description": "Sobreviva a ondas crescentes para obter uma pontuação alta.",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "Pressão das ondas – blitz de pára-quedistas",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "question": "Como posso perder?",
-          "answer": "Quatro pára-quedistas pousam no **mesmo lado** da sua torre ou uma bomba atinge o solo."
+          "answer": "Quatro pára-quedistas pousam no mesmo lado da sua torre ou uma bomba atinge o solo."
         },
         {
           "question": "Por que minha pontuação caiu quando atirei?",
@@ -266,7 +266,7 @@
         },
         {
           "question": "Por que minha pontuação não apareceu na tabela de classificação?",
-          "answer": "Você deve entrar em Google Play Games (Android) ou Game Center (iOS). Abra **Classificações Globais** no menu inicial uma vez para concluir o login e depois jogue uma rodada completa."
+          "answer": "Você deve entrar em Google Play Games (Android) ou Game Center (iOS). Abra Classificações Globais no menu inicial uma vez para concluir o login e depois jogue uma rodada completa."
         },
         {
           "question": "As pontuações do Arcade e do Classic são separadas?",
@@ -327,7 +327,7 @@
         },
         "q6": {
           "question": "Como posso perder?",
-          "answer": "Quatro pára-quedistas pousam no **mesmo lado** da sua torre ou uma bomba atinge o solo."
+          "answer": "Quatro pára-quedistas pousam no mesmo lado da sua torre ou uma bomba atinge o solo."
         }
       },
       "additionalHelp": {

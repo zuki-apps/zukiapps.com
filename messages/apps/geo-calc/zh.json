@@ -108,67 +108,67 @@
       "featuresTitle": "应用程序屏幕",
       "items": [
         {
-          "id": "家",
+          "id": "home",
           "title": "三个工具，一个应用程序",
           "description": "从一个主屏幕即可进行坐标转换器、距离和方位以及地图测量。",
           "image": "/images/geo-calc/screenshot-home.webp",
           "alt": "GEO Calc 主屏幕，带有转换器、距离和地图工具",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "转换器",
+          "id": "converter",
           "title": "各坐标格式",
           "description": "DD、DMS、UTM 和 MGRS 在 WGS84 上并排结果。",
           "image": "/images/geo-calc/screenshot-converter.webp",
           "alt": "GEO Calc 坐标转换器显示 UTM 和十进制",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "距离",
+          "id": "distance",
           "title": "测地距离和方位角",
           "description": "Vincenty 具有方位读数的两点之间的倒数。",
           "image": "/images/geo-calc/screenshot-distance.webp",
           "alt": "GEO Calc 距离和方位计算器",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "地图",
+          "id": "map",
           "title": "测量路径和区域",
           "description": "离线在地图上绘制 — 椭圆体上的路径长度和多边形面积。",
           "image": "/images/geo-calc/screenshot-map.webp",
           "alt": "GEO Calc 离线地图测量多边形面积",
-          "category": "特征"
+          "category": "features"
         },
         {
           "id": "navigate",
-          "title": "Walk to any point",
-          "description": "Live compass arrow and arrival alert for field navigation.",
+          "title": "步行前往任意地点",
+          "description": "实时罗盘箭头和到达提醒,适合野外导航。",
           "image": "/images/geo-calc/screenshot-navigate.webp",
-          "alt": "GEO Calc navigator with compass arrow to waypoint",
-          "category": "特征"
+          "alt": "GEO Calc: 步行前往任意地点",
+          "category": "features"
         },
         {
           "id": "live-gps",
-          "title": "Know where you stand",
-          "description": "Live GPS coordinates in DD, DMS, UTM, and MGRS.",
+          "title": "了解您的位置",
+          "description": "以 DD、DMS、UTM 和 MGRS 显示实时 GPS 坐标。",
           "image": "/images/geo-calc/screenshot-live-gps.webp",
-          "alt": "GEO Calc live GPS coordinate readout",
+          "alt": "GEO Calc: 了解您的位置",
           "category": "features"
         },
         {
           "id": "direct",
-          "title": "Find the destination",
-          "description": "Bearing plus distance to a precise coordinate using Vincenty direct.",
+          "title": "找到目的地",
+          "description": "用 Vincenty 方法,由方位角和距离求出精确坐标。",
           "image": "/images/geo-calc/screenshot-direct.webp",
-          "alt": "GEO Calc geodesic direct coordinate calculator",
+          "alt": "GEO Calc: 找到目的地",
           "category": "features"
         },
         {
           "id": "satellite",
-          "title": "See the terrain",
-          "description": "Satellite imagery for map context in the field.",
+          "title": "查看地形",
+          "description": "卫星图像帮助您在野外辨认位置。",
           "image": "/images/geo-calc/screenshot-satellite.webp",
-          "alt": "GEO Calc map with satellite imagery",
+          "alt": "GEO Calc: 查看地形",
           "category": "features"
         }
       ]

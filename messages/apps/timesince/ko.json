@@ -40,7 +40,7 @@
       "faq": "FAQ",
       "premium": "Premium",
       "download": "다운로드",
-      "modes": "Modes"
+      "modes": "모드"
     },
     "features": {
       "title": "당신이 볼 수있는 진행 상황",
@@ -123,67 +123,67 @@
       "featuresTitle": "앱 화면",
       "items": [
         {
-          "id": "집",
+          "id": "home",
           "title": "당신의 모든 줄무늬를 한 눈에",
           "description": "홈 화면에 여러 줄이 표시됩니다. 종료 모드와 빌드 모드가 나란히 표시됩니다.",
           "image": "/images/timesince/screenshot-home.webp",
           "alt": "Time Since 여러 개의 연속 카드가 있는 홈 화면",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "위젯",
+          "id": "widget",
           "title": "당신의 행진은 항상 눈에 띕니다",
           "description": "iOS 및 Android의 홈 화면 위젯은 매일 업데이트됩니다.",
           "image": "/images/timesince/screenshot-widget.webp",
           "alt": "Time Since 홈 화면 위젯 미리보기",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "세부 사항",
+          "id": "detail",
           "title": "큰 숫자. 명확한 진행 상황.",
           "description": "실시간 일수 및 골 링을 통한 연속 세부 정보.",
           "image": "/images/timesince/screenshot-detail.webp",
           "alt": "Time Since 일일 카운터 및 골 링이 포함된 연속 세부 정보",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "기록",
+          "id": "records",
           "title": "당신의 명예의 전당",
           "description": "개인 최고 기록, 총계, 연속 기록 순위표.",
           "image": "/images/timesince/screenshot-records.webp",
           "alt": "Time Since 기록 및 개인 최고 기록 화면",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "공유하다",
+          "id": "share",
           "title": "이정표를 축하하세요",
           "description": "친구와 소셜 미디어에 게시할 가치가 있는 공유 가능한 연속 카드입니다.",
           "image": "/images/timesince/screenshot-share.webp",
           "alt": "Time Since 공유 가능한 연속 카드",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "편집자",
+          "id": "editor",
           "title": "몇 초 만에 설정",
           "description": "연속 기록의 이름을 지정하고, 모드를 선택하고, 목표를 설정하세요. 계정이 필요하지 않습니다.",
           "image": "/images/timesince/screenshot-editor.webp",
           "alt": "Time Since 새로운 연속 편집자",
-          "category": "특징"
+          "category": "features"
         },
         {
           "id": "modes",
-          "title": "Quit or build — your way",
-          "description": "Two tracking modes with language that fits quitting or building habits.",
+          "title": "끊기든 만들기든, 나만의 방식으로",
+          "description": "습관을 끊을 때와 만들 때에 맞는 문구를 갖춘 두 가지 모드.",
           "image": "/images/timesince/screenshot-modes.webp",
-          "alt": "Time Since quit and build mode selection",
+          "alt": "Time Since: 끊기든 만들기든, 나만의 방식으로",
           "category": "features"
         },
         {
           "id": "trust",
-          "title": "Yours alone",
-          "description": "Streak data stays on your device. Premium removes ads — one-time purchase.",
+          "title": "나만의 기록",
+          "description": "기록은 기기에 남습니다. 프리미엄은 1회 구매로 광고를 제거합니다.",
           "image": "/images/timesince/screenshot-trust.webp",
-          "alt": "Time Since privacy and Premium settings",
+          "alt": "Time Since: 나만의 기록",
           "category": "features"
         }
       ]
@@ -385,7 +385,7 @@
       "description": "Time Since: Streak Tracker는 App Store와 Google Play에서 이용할 수 있습니다.",
       "version": "대상 버전",
       "status": "유효성",
-      "versionValue": "1.0.0",
+      "versionValue": "1.0.3+6",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {

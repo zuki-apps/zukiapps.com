@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Verfügbarkeit",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "Für iOS und Android. Android-App-ID: com.zuki.apps.paratrooperblitz. Die Store-Links finden Sie unten.",
       "version": "Version",
       "status": "Plattform",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Herunterladen",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Paratrooper Blitz gibt es im App Store und bei Google Play.",
+      "soon": "Über die Schaltflächen unten öffnen Sie die Store-Seiten.",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "Download auf der App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -139,44 +139,44 @@
       "featuresTitle": "App-Bildschirme",
       "items": [
         {
-          "id": "Speisekarte",
+          "id": "menu",
           "title": "Hauptmenü",
           "description": "Wählen Sie Arcade oder Classic und sehen Sie sich Ihre besten Ergebnisse an.",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "Hauptmenü – Fallschirmjäger-Blitz",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Klassiker",
+          "id": "classic",
           "title": "Klassischer Modus",
           "description": "Ziel- und Feuer-Fallschirmjäger-Action mit Wertung auf dem Bildschirm.",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "Klassischer Modus – Fallschirmjäger-Blitz",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Arkade",
+          "id": "arcade",
           "title": "Arcade-Modus",
           "description": "Gleiten und schießen Sie Wellen von Flugzeugen und Rutschen.",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "Arcade-Modus – Fallschirmjäger-Blitz",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Rutsche",
+          "id": "chute",
           "title": "Rutschenschüsse",
           "description": "Planen Sie Ihre Schüsse, bevor Fallschirmjäger landen.",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "Fallschirmschüsse – Fallschirmjäger-Blitz",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Welle",
+          "id": "wave",
           "title": "Wellendruck",
           "description": "Überlebe eskalierende Wellen, um eine hohe Punktzahl zu erzielen.",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "Wellendruck – Fallschirmjäger-Blitz",
-          "category": "Merkmale"
+          "category": "features"
         }
       ]
     },
@@ -266,7 +266,7 @@
         },
         {
           "question": "Warum wurde meine Punktzahl nicht in der Bestenliste angezeigt?",
-          "answer": "Sie müssen sich bei Google Play Games (Android) oder Game Center (iOS) anmelden. Öffnen Sie **Global Rankings** einmal im Startmenü, um die Anmeldung abzuschließen, und spielen Sie dann eine komplette Runde."
+          "answer": "Sie müssen sich bei Google Play Games (Android) oder Game Center (iOS) anmelden. Öffnen Sie Global Rankings einmal im Startmenü, um die Anmeldung abzuschließen, und spielen Sie dann eine komplette Runde."
         },
         {
           "question": "Sind Arcade- und Classic-Partituren getrennt?",

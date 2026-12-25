@@ -40,7 +40,7 @@
       "faq": "שאלות נפוצות",
       "premium": "Premium",
       "download": "הורד",
-      "modes": "Modes"
+      "modes": "מצבים"
     },
     "features": {
       "title": "התקדמות אתה יכול לראות",
@@ -123,67 +123,67 @@
       "featuresTitle": "מסכי אפליקציה",
       "items": [
         {
-          "id": "בַּיִת",
+          "id": "home",
           "title": "כל הפסים שלך, מבט אחד",
           "description": "פסים מרובים במסך הבית - צא ובנה מצבים זה לצד זה.",
           "image": "/images/timesince/screenshot-home.webp",
           "alt": "Time Since מסך בית עם מספר כרטיסי רצף",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "יישומון",
+          "id": "widget",
           "title": "הרצף שלך, תמיד גלוי",
           "description": "ווידג'טים של מסך הבית ב-iOS וAndroid מתעדכנים כל יום.",
           "image": "/images/timesince/screenshot-widget.webp",
           "alt": "Time Since תצוגה מקדימה של ווידג'ט מסך הבית",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "פְּרָט",
+          "id": "detail",
           "title": "מספרים גדולים. התקדמות ברורה.",
           "description": "פירוט רצף עם ספירת ימים חיה וטבעת שערים.",
           "image": "/images/timesince/screenshot-detail.webp",
           "alt": "Time Since פירוט רצף עם מונה יום וטבעת שערים",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "רשומות",
+          "id": "records",
           "title": "היכל התהילה שלך",
           "description": "שיאים אישיים, סיכומים וטבלת הישגים של הרצפים שלך.",
           "image": "/images/timesince/screenshot-records.webp",
           "alt": "מסך שיאים Time Since ושיאים אישיים",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "לַחֲלוֹק",
+          "id": "share",
           "title": "לחגוג אבני דרך",
           "description": "כרטיסי רצף ניתנים לשיתוף שכדאי לפרסם לחברים ולחברים.",
           "image": "/images/timesince/screenshot-share.webp",
           "alt": "כרטיס רצף Time Since ניתן לשיתוף",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "עוֹרֵך",
+          "id": "editor",
           "title": "הגדר תוך שניות",
           "description": "תן שם לרצף שלך, בחר מצב, הגדר יעד - אין צורך בחשבון.",
           "image": "/images/timesince/screenshot-editor.webp",
           "alt": "Time Since עורך רצף חדש",
-          "category": "תכונות"
+          "category": "features"
         },
         {
           "id": "modes",
-          "title": "Quit or build — your way",
-          "description": "Two tracking modes with language that fits quitting or building habits.",
+          "title": "להפסיק או לבנות, בדרך שלכם",
+          "description": "שני מצבי מעקב, עם ניסוח שמתאים לגמילה מהרגל או לבנייתו.",
           "image": "/images/timesince/screenshot-modes.webp",
-          "alt": "Time Since quit and build mode selection",
+          "alt": "Time Since: להפסיק או לבנות, בדרך שלכם",
           "category": "features"
         },
         {
           "id": "trust",
-          "title": "Yours alone",
-          "description": "Streak data stays on your device. Premium removes ads — one-time purchase.",
+          "title": "רק שלכם",
+          "description": "נתוני הרצפים נשארים במכשיר. Premium מסיר את הפרסומות ברכישה חד-פעמית.",
           "image": "/images/timesince/screenshot-trust.webp",
-          "alt": "Time Since privacy and Premium settings",
+          "alt": "Time Since: רק שלכם",
           "category": "features"
         }
       ]
@@ -385,7 +385,7 @@
       "description": "Time Since: Streak Tracker זמין ב‑App Store וב‑Google Play.",
       "version": "גרסת היעד",
       "status": "זְמִינוּת",
-      "versionValue": "1.0.0",
+      "versionValue": "1.0.3+6",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
@@ -447,7 +447,7 @@
         },
         "q3": {
           "question": "כיצד אוכל להוסיף ווידג'ט למסך הבית?",
-          "answer": "ב-iOS או Android, לחץ לחיצה ארוכה על מסך הבית → ווידג'טים → Time Since → בחר את הרצף והסגנון שלך. Premium פותח עד 5 ווידג'טים."
+          "answer": "ב-iOS או Android, לחץ לחיצה ארוכה על מסך הבית ← ווידג'טים ← Time Since ← בחר את הרצף והסגנון שלך. Premium פותח עד 5 ווידג'טים."
         },
         "q4": {
           "question": "Premium לא הופעל לאחר הרכישה",

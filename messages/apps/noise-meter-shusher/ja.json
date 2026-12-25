@@ -43,16 +43,16 @@
     },
     "status": {
       "title": "可用性",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.noisemeter. Store links appear when listings are public.",
+      "description": "iOS・Android 対応。Android アプリ ID:com.zuki.apps.noisemeter。ストアへのリンクは下にあります。",
       "version": "バージョン",
       "status": "プラットフォーム",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.4+14",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "ダウンロード",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Noise Meter — Shusher は App Store と Google Play で入手できます。",
+      "soon": "下のバッジからストアのページを開けます。",
       "appStoreUrl": "https://apps.apple.com/il/app/noise-meter-shusher/id6763019075",
       "appStoreAlt": "App Store からダウンロードしてください",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.noisemeter",
@@ -140,36 +140,36 @@
       "featuresTitle": "アプリ画面",
       "items": [
         {
-          "id": "ライブメーター",
+          "id": "live-meter",
           "title": "ライブサウンドメーター",
           "description": "測定中のリアルタイムのdBゲージと波形。",
           "image": "/images/noise-meter-shusher/screenshot-live-meter.webp",
           "alt": "ライブサウンドメーター — 騒音計シャッシャー",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "結果",
+          "id": "results",
           "title": "セッション結果",
           "description": "各セッション後の平均、最小、最大、ノイズ カテゴリ、およびヒント。",
           "image": "/images/noise-meter-shusher/screenshot-results.webp",
           "alt": "セッション結果 — 騒音計シャッシャー",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "シャッシャー",
+          "id": "shusher",
           "title": "シャッシャーアラート",
           "description": "しきい値を設定すると、ノイズが一線を越えたときにアプリ内でナッジが行われます。",
           "image": "/images/noise-meter-shusher/screenshot-shusher.webp",
           "alt": "シャッシャーアラート — 騒音計シャッシャー",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "歴史",
+          "id": "history",
           "title": "歴史",
           "description": "部屋と時間を比較します。データはデバイスに残ります。",
           "image": "/images/noise-meter-shusher/screenshot-history.webp",
           "alt": "歴史 — 騒音計シャッシャー",
-          "category": "特徴"
+          "category": "features"
         },
         {
           "id": "premium",
@@ -177,7 +177,7 @@
           "description": "より長いセッション、チャート、CSV エクスポート、テーマ、広告なし。",
           "image": "/images/noise-meter-shusher/screenshot-premium.webp",
           "alt": "Premium — 騒音計シャッシャー",
-          "category": "特徴"
+          "category": "features"
         }
       ]
     },
@@ -271,31 +271,31 @@
         },
         {
           "title": "短いセッションと長いセッションをいつ使用するか",
-          "description": "|目標 |提案 | |------|-----------| |クイックスナップショット | 5 秒 (デフォルト) | |空調サイクル | 15 ～ 30 秒 (Premium) | |会話レベル |人々が自然に話している間の 10 ～ 15 秒 | |街路騒音 |ピークを捉えるまで 30 ～ 60 秒 (Premium) | ---"
+          "description": "クイックスナップショット: 5 秒 (デフォルト) · 空調サイクル: 15 ～ 30 秒 (Premium) · 会話レベル: 人々が自然に話している間の 10 ～ 15 秒 · 街路騒音: ピークを捉えるまで 30 ～ 60 秒 (Premium)"
         },
         {
           "title": "単純平均とエネルギー平均 (Leq)",
-          "description": "安定したハム音 (ファン、AC 一定) → 単純な平均で問題ありません。 - 爆発的な騒音 (食器、交通、教室のチャンネルatter) → より公平なスコアを得るために、設定でエネルギー平均 (Leq) に切り替えます。 ---"
+          "description": "安定したハム音 (ファン、AC 一定) → 単純な平均で問題ありません。 - 爆発的な騒音 (食器、交通、教室のチャンネルatter) → より公平なスコアを得るために、設定でエネルギー平均 (Leq) に切り替えます。"
         },
         {
           "title": "シャッシャーの使用例",
-          "description": "|シナリオ |開始しきい値 | |----------|---------------------| |図書館・書斎 | 45～55dB | |オープンオフィスの焦点 | 55～65dB | |子供がいるリビングルーム | 写真65～75dB | |ワークショップ/ガレージ | 75～85dB |アラートがほとんど発生しない場合は、しきい値を下げます。敏感すぎる場合は上げてください。 ---"
+          "description": "図書館・書斎: 45～55dB · オープンオフィスの焦点: 55～65dB · 子供がいるリビングルーム: 写真65～75dB · ワークショップ/ガレージ: 75～85dB. アラートがほとんど発生しない場合は、しきい値を下げます。敏感すぎる場合は上げてください。"
         },
         {
           "title": "前後を比較してみる",
-          "description": "1. 変更する前に測定します (敷物、カーテン、ドアのシール、「静かな時間」の標識)。 2. 変更を適用します。 3. 後で同じ時間帯に測定します。 4. 両方を明確な名前で履歴に保存します。 dB の低下が小さいと、空間が著しく静かになる可能性があります。 ---"
+          "description": "1. 変更する前に測定します (敷物、カーテン、ドアのシール、「静かな時間」の標識)。 2. 変更を適用します。 3. 後で同じ時間帯に測定します。 4. 両方を明確な名前で履歴に保存します。 dB の低下が小さいと、空間が著しく静かになる可能性があります。"
         },
         {
           "title": "ドラマなしで結果を共有",
-          "description": "「近隣騒音防止」ではなく、「火曜日午後 8 時のアパート」という中立的なラベルを使用してください。 - ライブ引数メーターではなく、単一のスナップショットの結果グラフィックを共有します。 - 覚えておいてください: 電話での測定値はおおよそのものであり、法的証拠ではありません。 ---"
+          "description": "「近隣騒音防止」ではなく、「火曜日午後 8 時のアパート」という中立的なラベルを使用してください。 - ライブ引数メーターではなく、単一のスナップショットの結果グラフィックを共有します。 - 覚えておいてください: 電話での測定値はおおよそのものであり、法的証拠ではありません。"
         },
         {
           "title": "偽高値を減らす",
-          "description": "周囲の騒音を測定している間は、マイクに向かって直接話さないでください。 - テレビのスピーカーや電話の通知から離れてください。 - 屋外の風により測定値が急上昇する可能性があります。マイクをシールドするか、屋内で測定してください。 ---"
+          "description": "周囲の騒音を測定している間は、マイクに向かって直接話さないでください。 - テレビのスピーカーや電話の通知から離れてください。 - 屋外の風により測定値が急上昇する可能性があります。マイクをシールドするか、屋内で測定してください。"
         },
         {
           "title": "Premiumそれだけの価値はありますか？",
-          "description": "次のような場合は、Premium を検討してください。 - 家主、学校、または内部レポート用に CSV をエクスポート - 会議中のスパイクを確認するためにセッション グラフが必要 - 毎日の繰り返しチェック中に、より長いサンプルと広告を表示しないことが必要 1 回限りの購入 - サブスクリプションなし。 ---"
+          "description": "次のような場合は、Premium を検討してください。 - 家主、学校、または内部レポート用に CSV をエクスポート - 会議中のスパイクを確認するためにセッション グラフが必要 - 毎日の繰り返しチェック中に、より長いサンプルと広告を表示しないことが必要 1 回限りの購入 - サブスクリプションなし。"
         }
       ]
     },

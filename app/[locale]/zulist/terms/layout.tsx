@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { legalCopy } from '@/lib/legalMeta';
 import { getTranslations } from 'next-intl/server';
 import { routing } from '@/routing';
 import { buildCanonical, buildLanguageAlternates, openGraphLocale } from '@/lib/hreflang';
@@ -17,9 +18,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'zulist.terms' });
   
   const title = `${t('title')} - ZuList | Zuki Apps`;
-  const description = locale === 'he' 
-    ? 'תנאי השימוש של ZuList - אפליקציית רשימת קניות חכמה. קרא את התנאים וההגבלות לשימוש באפליקציה.'
-    : 'Terms of Service for ZuList - Smart shopping list application. Read the terms and conditions for using the app.';
+  const description = legalCopy(locale, 'terms', 'ZuList');
   
   return {
     title,

@@ -4,9 +4,7 @@
  * canonical → default-locale URL, hreflang + sitemap list only these locales.
  * Keep in sync with the message folders (checked by scripts/verify-product-pages.mjs).
  */
-export const LIMITED_LOCALE_APPS: Record<string, readonly string[]> = {
-  '/hush-gallery/guides': ['en'],
-};
+export const LIMITED_LOCALE_APPS: Record<string, readonly string[]> = {};
 
 /** Locales that have real copy for `pathname` (e.g. "/blockiva/privacy"). The longest listed prefix wins. */
 export function getPathLocales<T extends string>(

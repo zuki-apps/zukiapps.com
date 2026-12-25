@@ -175,7 +175,7 @@
       "version": "버전",
       "tests": "테스트",
       "status": "상태",
-      "versionValue": "1.0.9+74",
+      "versionValue": "1.0.19+102",
       "testsValue": "1062+ 테스트",
       "statusValue": "App Store 및 Google Play에서 사용 가능"
     },
@@ -279,7 +279,7 @@
           "Google AdMob, Google User Messaging Platform: 무료 버전의 광고 및 광고 동의",
           "Google Sign-In, Sign in with Apple: 로그인",
           "Apple App Store, Google Play: 구매 및 구독 확인",
-          "Twilio SendGrid: 사용자가 보내는 초대 이메일 전달"
+          "Resend: 사용자가 보내는 초대 이메일 전달"
         ]
       },
       "ads": {
@@ -425,7 +425,7 @@
           "item6": "Zuli Monsters 이미지 또는 문자에서 저작권 표시 또는 att비판을 제거하세요."
         },
         "content2c": "모든 권리 보유. Zuli Monsters 이미지 또는 캐릭터의 무단 사용, 복제, 배포 또는 상업적 이용은 저작권 침해에 해당하며 법적 조치를 받을 수 있습니다.",
-        "content2d": "For licensing inquiries or permission to use Zuli Monsters images or characters, please contact us at zuki.apps.dev@gmail.com.",
+        "content2d": "Zuli Monsters 이미지나 캐릭터의 라이선스 문의 또는 사용 허가는 zuki.apps.dev@gmail.com 으로 연락해 주세요.",
         "subtitle3": "6.3. 제한된 라이센스",
         "content3": "당사는 본 약관에 따라 개인적, 비상업적 목적으로 서비스에 액세스하고 사용할 수 있는 제한적이고 비독점적이며 양도 불가능하고 취소 가능한 라이센스를 귀하에게 부여합니다."
       },
@@ -523,7 +523,7 @@
         "subtitle1": "15.1. 준거법",
         "content1": "본 약관은 법률 조항의 충돌과 상관없이 이스라엘 법률에 따라 규율되고 해석됩니다.",
         "subtitle2": "15.2. 분쟁 해결 프로세스",
-        "content2": "If you have any concerns or disputes regarding the Service, please contact us first at zuki.apps.dev@gmail.com. We will attempt to resolve any disputes in good faith."
+        "content2": "서비스에 관한 우려나 분쟁이 있으면 먼저 zuki.apps.dev@gmail.com 으로 연락해 주세요. 모든 분쟁을 성실하게 해결하도록 노력하겠습니다."
       },
       "section16": {
         "title": "16. 약관 변경",
@@ -806,36 +806,36 @@
       "featuresTitle": "앱 화면",
       "items": [
         {
-          "id": "기울기",
+          "id": "lists",
           "title": "귀하의 목록",
           "description": "여러 쇼핑 목록을 만들고 관리하세요.",
           "image": "/images/zulist/screenshot-lists.webp",
           "alt": "귀하의 목록 — zulist",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "공유됨",
+          "id": "shared",
           "title": "공유 목록",
           "description": "가족이나 룸메이트와 실시간으로 공동작업하세요.",
           "image": "/images/zulist/screenshot-shared.webp",
           "alt": "공유 목록 — zulist",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "초대하다",
+          "id": "invite",
           "title": "초대 및 공유",
           "description": "초대 링크 보내기 — 게스트에게는 계정이 필요하지 않습니다.",
           "image": "/images/zulist/screenshot-invite.webp",
           "alt": "초대 및 공유 — zulist",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "위젯",
+          "id": "widget",
           "title": "홈 위젯",
           "description": "홈 화면에서 항목을 살펴보세요.",
           "image": "/images/zulist/screenshot-widget.webp",
           "alt": "홈 위젯 — zulist",
-          "category": "특징"
+          "category": "features"
         }
       ]
     },
@@ -937,11 +937,11 @@
         },
         {
           "question": "위젯이 내가 보고 있는 목록과 일치하지 않는 이유는 무엇입니까?",
-          "answer": "위젯에는 항상 설정의 **기본 목록**이 표시됩니다."
+          "answer": "위젯에는 항상 설정의 기본 목록이 표시됩니다."
         },
         {
           "question": "위젯을 어떻게 추가하나요?",
-          "answer": "[사용방법: 홈 화면 위젯](./how-to-home-widget.md)을 참조하세요."
+          "answer": "사용방법: 홈 화면 위젯을 참조하세요."
         },
         {
           "question": "Premium에는 무엇이 포함되나요?",

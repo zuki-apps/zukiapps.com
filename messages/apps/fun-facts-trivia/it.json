@@ -52,7 +52,7 @@
       "description": "Fun Facts! Trivia è disponibile su App Store e Google Play.",
       "version": "Versione",
       "status": "Stato",
-      "versionValue": "1.0.0 (2)",
+      "versionValue": "1.0.3+16",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
@@ -204,44 +204,44 @@
       "featuresTitle": "Schermate dell'app",
       "items": [
         {
-          "id": "casa",
+          "id": "home",
           "title": "Casa e gioco",
           "description": "Scegli una categoria e lanciati in un round a tempo.",
           "image": "/images/fun-facts-trivia/screenshot-home.webp",
           "alt": "Casa e gioco: curiosità e curiosità",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "domanda",
+          "id": "question",
           "title": "Giro di curiosità",
           "description": "Rispondi prima che scada il tempo.",
           "image": "/images/fun-facts-trivia/screenshot-question.webp",
           "alt": "Trivia round: curiosità su fatti divertenti",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "risultati",
+          "id": "results",
           "title": "Risultati",
           "description": "Visualizza il punteggio, le serie consecutive e ciò che hai imparato.",
           "image": "/images/fun-facts-trivia/screenshot-results.webp",
           "alt": "Risultati: curiosità e curiosità",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "categorie",
+          "id": "categories",
           "title": "Categorie",
           "description": "Scienza, storia, sport e altro ancora.",
           "image": "/images/fun-facts-trivia/screenshot-categories.webp",
           "alt": "Categorie: curiosità e fatti divertenti",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "classifiche",
+          "id": "leaderboards",
           "title": "Classifiche",
           "description": "Confronta i punteggi con i giocatori di tutto il mondo.",
           "image": "/images/fun-facts-trivia/screenshot-leaderboards.webp",
           "alt": "Classifiche: curiosità e curiosità",
-          "category": "caratteristiche"
+          "category": "features"
         }
       ]
     },
@@ -305,7 +305,7 @@
         },
         {
           "question": "Come funziona il punteggio?",
-          "answer": "I punti provengono dal valore base × difficoltà, più bonus di tempo, più bonus di serie (fino a +50%), più un bonus di +150 per il round perfetto se ottieni 10/10. Per i dettagli consultare il [manuale utente](../how-to/user_manual.md)."
+          "answer": "I punti provengono dal valore base × difficoltà, più bonus di tempo, più bonus di serie (fino a +50%), più un bonus di +150 per il round perfetto se ottieni 10/10. Per i dettagli consultare il manuale utente."
         },
         {
           "question": "Cosa succede quando scade il tempo?",
@@ -343,7 +343,7 @@
         },
         {
           "title": "4. Abbina la difficoltà al tuo obiettivo",
-          "description": "Facile: impara le categorie, sviluppa la memoria muscolare - Medio: il miglior equilibrio per avanzare in classifica - Difficile: moltiplicatore ×2.0; risultati come la vittoria in modalità Difficile premiano questo ---"
+          "description": "Facile: impara le categorie, sviluppa la memoria muscolare - Medio: il miglior equilibrio per avanzare in classifica - Difficile: moltiplicatore ×2.0; risultati come la vittoria in modalità Difficile premiano questo"
         },
         {
           "title": "5. Riscaldarsi con il gioco misto",
@@ -359,7 +359,7 @@
         },
         {
           "title": "8. Utilizzare il processo di eliminazione",
-          "description": "Quattro opzioni ogni volta. Cancella due scelte ovviamente sbagliate prima che il tempo scada. ---"
+          "description": "Quattro opzioni ogni volta. Cancella due scelte ovviamente sbagliate prima che il tempo scada."
         }
       ]
     }

@@ -195,7 +195,7 @@ export default function IntervalTimer() {
             onClick={() => applyPreset(key)}
             aria-pressed={preset === key}
             className={`rounded-lg border px-4 py-2 text-sm font-semibold transition-colors ${
-              preset === key ? 'bg-orange-500 border-orange-400 text-white' : 'border-gray-700 text-gray-300 hover:border-orange-400'
+              preset === key ? 'bg-orange-700 border-orange-400 text-white' : 'border-gray-700 text-gray-300 hover:border-orange-400'
             }`}
           >
             {t(`presetNames.${key}`)}
@@ -252,7 +252,7 @@ export default function IntervalTimer() {
           type="button"
           onClick={toggle}
           disabled={state.done}
-          className="inline-flex items-center gap-2 rounded-lg bg-orange-500 hover:bg-orange-400 disabled:opacity-40 px-5 py-2.5 font-semibold text-white"
+          className="inline-flex items-center gap-2 rounded-lg bg-orange-700 hover:bg-orange-800 disabled:opacity-40 px-5 py-2.5 font-semibold text-white"
         >
           {running ? <Pause className="w-4 h-4" aria-hidden /> : <Play className="w-4 h-4 rtl:rotate-180" aria-hidden />}
           {running ? t('pause') : started ? t('resume') : t('start')}

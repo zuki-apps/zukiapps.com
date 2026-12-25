@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
@@ -30,20 +31,20 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const t = await getTranslations({ locale, namespace: 'powerIntervalTimer.intervalTimer' });
   const url = buildCanonical(locale, PATH);
   return {
-    title: t('metaTitle'),
-    description: t('metaDescription'),
+    title: seoTitle(t('metaTitle')),
+    description: seoDescription(t('metaDescription')),
     alternates: { canonical: url, languages: buildLanguageAlternates(PATH) },
     openGraph: {
       type: 'website',
       url,
       siteName: 'Zuki Apps',
       locale: openGraphLocale(locale),
-      title: t('metaTitle'),
-      description: t('metaDescription'),
+      title: seoTitle(t('metaTitle')),
+      description: seoDescription(t('metaDescription')),
       // Setting openGraph here replaces the inherited Power Interval Timer card, so name it again.
       images: [{ url: '/power-interval-timer/opengraph-image', width: 1200, height: 630, type: 'image/png' }],
     },
-    twitter: { card: 'summary_large_image', title: t('metaTitle'), description: t('metaDescription') },
+    twitter: { card: 'summary_large_image', title: seoTitle(t('metaTitle')), description: t('metaDescription') },
   };
 }
 

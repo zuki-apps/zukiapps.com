@@ -43,16 +43,16 @@
     },
     "status": {
       "title": "유효성",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.noisemeter. Store links appear when listings are public.",
+      "description": "iOS 및 Android용. Android 앱 ID: com.zuki.apps.noisemeter. 스토어 링크는 아래에 있습니다.",
       "version": "버전",
       "status": "플랫폼",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.4+14",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "다운로드",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "App Store와 Google Play에서 Noise Meter — Shusher을(를) 받으세요.",
+      "soon": "아래 배지를 눌러 스토어 페이지를 여세요.",
       "appStoreUrl": "https://apps.apple.com/il/app/noise-meter-shusher/id6763019075",
       "appStoreAlt": "App Store에서 다운로드하세요.",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.noisemeter",
@@ -140,36 +140,36 @@
       "featuresTitle": "앱 화면",
       "items": [
         {
-          "id": "라이브 미터",
+          "id": "live-meter",
           "title": "라이브 사운드 미터",
           "description": "측정하는 동안 실시간 dB 게이지 및 파형.",
           "image": "/images/noise-meter-shusher/screenshot-live-meter.webp",
           "alt": "라이브 사운드 미터 - 소음 측정기 슈셔",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "결과",
+          "id": "results",
           "title": "세션 결과",
           "description": "각 세션 후 평균, 최소, 최대, 소음 범주 및 팁.",
           "image": "/images/noise-meter-shusher/screenshot-results.webp",
           "alt": "세션 결과 — 소음 측정기 슈셔",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "슈셔",
+          "id": "shusher",
           "title": "슈셔 알림",
           "description": "임계값을 설정하고 노이즈가 선을 넘을 때 인앱 넛지를 받으세요.",
           "image": "/images/noise-meter-shusher/screenshot-shusher.webp",
           "alt": "Shusher 경고 - 소음 측정기 Shusher",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "역사",
+          "id": "history",
           "title": "역사",
           "description": "객실과 시간을 비교하세요. 데이터는 기기에 보관됩니다.",
           "image": "/images/noise-meter-shusher/screenshot-history.webp",
           "alt": "역사 - 소음 측정기 슈셔",
-          "category": "특징"
+          "category": "features"
         },
         {
           "id": "premium",
@@ -177,7 +177,7 @@
           "description": "더 긴 세션, 차트, CSV 내보내기, 테마, 광고 없음.",
           "image": "/images/noise-meter-shusher/screenshot-premium.webp",
           "alt": "Premium — 소음 측정기 슈셔",
-          "category": "특징"
+          "category": "features"
         }
       ]
     },
@@ -271,31 +271,31 @@
         },
         {
           "title": "짧은 세션과 긴 세션을 사용하는 경우",
-          "description": "| 목표 | 제안 | |------|------------| | 빠른 스냅샷 | 5초(기본값) | | HVAC 사이클 | 15~30초(Premium) | | 대화 수준 | 사람들이 자연스럽게 이야기하는 10~15초 | | 거리 소음 | 최고점을 포착하려면 30~60초(Premium) | ---"
+          "description": "빠른 스냅샷: 5초(기본값) · HVAC 사이클: 15~30초(Premium) · 대화 수준: 사람들이 자연스럽게 이야기하는 10~15초 · 거리 소음: 최고점을 포착하려면 30~60초(Premium)"
         },
         {
           "title": "단순 평균 대 에너지 평균(Leq)",
-          "description": "꾸준한 윙윙거림(팬, AC 상수) → 단순 평균이면 괜찮습니다. - 폭발적인 소음(요리, 교통, 교실 chatter) → 더 공정한 점수를 얻으려면 설정에서 에너지 평균(Leq)으로 전환하세요. ---"
+          "description": "꾸준한 윙윙거림(팬, AC 상수) → 단순 평균이면 괜찮습니다. - 폭발적인 소음(요리, 교통, 교실 chatter) → 더 공정한 점수를 얻으려면 설정에서 에너지 평균(Leq)으로 전환하세요."
         },
         {
           "title": "Shusher 사용 사례",
-          "description": "| 시나리오 | 시작 임계값 | |------------|------| | 도서관/학습 | 45~55dB | | 오픈 오피스 포커스 | 55~65dB | | 아이들과 함께하는 거실 | 65~75dB | | 작업장/차고 | 75~85dB | 경고가 거의 발생하지 않으면 임계값을 낮추십시오. 너무 민감하면 올리세요. ---"
+          "description": "도서관/학습: 45~55dB · 오픈 오피스 포커스: 55~65dB · 아이들과 함께하는 거실: 65~75dB · 작업장/차고: 75~85dB. 경고가 거의 발생하지 않으면 임계값을 낮추십시오. 너무 민감하면 올리세요."
         },
         {
           "title": "전후 비교",
-          "description": "1. 교체 전 측정하십시오(러그, 커튼, 도어 씰, \"조용한 시간\" 표시). 2. 변경 사항을 적용합니다. 3. 같은 시간에 측정한 후 측정하세요. 4. 둘 다 명확한 이름으로 기록에 저장합니다. 작은 dB 감소는 눈에 띄게 조용한 공간을 의미할 수 있습니다. ---"
+          "description": "1. 교체 전 측정하십시오(러그, 커튼, 도어 씰, \"조용한 시간\" 표시). 2. 변경 사항을 적용합니다. 3. 같은 시간에 측정한 후 측정하세요. 4. 둘 다 명확한 이름으로 기록에 저장합니다. 작은 dB 감소는 눈에 띄게 조용한 공간을 의미할 수 있습니다."
         },
         {
           "title": "드라마 없이 결과를 공유하다",
-          "description": "중립 라벨을 사용하세요. '이웃 소음 방지'가 아닌 '화요일 오후 8시 아파트'입니다. - 실시간 인수 측정기가 아닌 단일 스냅샷에 대한 결과 그래픽을 공유합니다. - 기억하세요: 전화 판독값은 대략적인 수치이며 법적 증거가 아닙니다. ---"
+          "description": "중립 라벨을 사용하세요. '이웃 소음 방지'가 아닌 '화요일 오후 8시 아파트'입니다. - 실시간 인수 측정기가 아닌 단일 스냅샷에 대한 결과 그래픽을 공유합니다. - 기억하세요: 전화 판독값은 대략적인 수치이며 법적 증거가 아닙니다."
         },
         {
           "title": "거짓 최고치 감소",
-          "description": "주변 소음을 측정하는 동안 마이크에 직접 말하지 마세요. - TV 스피커와 전화 알림에서 벗어나세요. - 실외에서 바람이 불면 판독값이 급증할 수 있습니다. 마이크를 보호하거나 실내에서 측정하세요. ---"
+          "description": "주변 소음을 측정하는 동안 마이크에 직접 말하지 마세요. - TV 스피커와 전화 알림에서 벗어나세요. - 실외에서 바람이 불면 판독값이 급증할 수 있습니다. 마이크를 보호하거나 실내에서 측정하세요."
         },
         {
           "title": "Premium 그럴만한 가치가 있나요?",
-          "description": "다음과 같은 경우 Premium을 고려하세요. - 집주인, 학교 또는 내부 보고서를 위해 CSV 내보내기 - 회의 중 급증을 확인하기 위해 세션 차트가 필요 - 반복되는 일일 확인 중에 더 긴 샘플을 원하고 광고가 없음 일회성 구매 - 구독 없음. ---"
+          "description": "다음과 같은 경우 Premium을 고려하세요. - 집주인, 학교 또는 내부 보고서를 위해 CSV 내보내기 - 회의 중 급증을 확인하기 위해 세션 차트가 필요 - 반복되는 일일 확인 중에 더 긴 샘플을 원하고 광고가 없음 일회성 구매 - 구독 없음."
         }
       ]
     },

@@ -11,17 +11,17 @@
       "subtitle": "プライベートフォトギャラリー",
       "description": "個人の写真を安全に整理して保管できる、安全でプライベートなフォトギャラリーアプリケーション。高度なプライバシー機能と直感的なデザインにより、思い出を保護するための完璧なソリューションです。",
       "structuredDataDescription": "Hush Gallery — iOS と Android のプライベート写真とビデオ保管庫。 WhatsApp と共有経由の写真からメディアを非表示にし、タグで整理し、PIN/生体認証アプリ ロック (Premium)、オプションで iCloud/Google ドライブのバックアップを実行します。 Zuki Apps によるパッケージ com.zuki.apps.hushGallery。",
-      "seoTitle": "Hush Gallery — プライベート写真保管庫 | Zuki Apps",
-      "metaDescription": "写真とビデオをプライベート保管庫に隠します。 PIN ロック、タグ、WhatsApp インポート。 iOS と Android で無料 — 今すぐダウンロードしてください。"
+      "seoTitle": "Hush Gallery：写真・動画を隠すアプリ | Zuki Apps",
+      "metaDescription": "プライベートな写真や動画を、スマホ内の保管庫に隠せます。WhatsApp、Telegram、写真アプリから追加でき、アカウント登録は不要。iPhone と Android で無料。"
     },
     "features": {
       "title": "主な機能",
       "privacy": {
         "title": "プライバシー第一",
-        "description": "高度な暗号化で写真を安全に保存",
+        "description": "写真はアプリ専用の非公開フォルダに保存されます",
         "items": [
           "アプリのプライベートディレクトリでのローカル優先ストレージ",
-          "オプションの暗号化クラウドバックアップ",
+          "任意のクラウドバックアップ(暗号化は近日対応)",
           "PIN/パスワードと生体認証",
           "他のアプリからのアクセスなし"
         ]
@@ -31,7 +31,7 @@
         "description": "オプションのクラウド同期でローカルに保存されたすべてのメディア",
         "items": [
           "プライベートアプリストレージ",
-          "クラウドバックアップ用のクライアント側暗号化",
+          "任意のクラウドバックアップ(暗号化は近日対応)",
           "システムギャラリーからのインポート",
           "メタデータ保持付きエクスポート"
         ]
@@ -41,11 +41,11 @@
         "description": "写真とビデオを効率的に管理",
         "items": [
           "カスタムフォルダ管理",
-          "メディア整理ツール",
-          "検索とフィルタ機能",
-          "メタデータ保持",
-          "検索およびフィルター機能",
-          "メタデータの保存"
+          "タグ無制限(プレミアム)または 5 個まで(無料)",
+          "複数選択による一括操作",
+          "写真と動画の個別表示",
+          "検索とフィルタ",
+          "メタデータの保持"
         ]
       },
       "security": {
@@ -62,23 +62,23 @@
       },
       "backup": {
         "title": "クラウドバックアップ",
-        "description": "メディア用のオプションの暗号化クラウドバックアップ",
+        "description": "任意のクラウドバックアップ(暗号化は近日対応)",
         "items": [
-          "クライアント側暗号化",
-          "FirebaseまたはiCloud/Google Driveサポート",
-          "選択的バックアップ",
-          "自動同期"
+          "iCloud(iOS)または Google ドライブ(Android)へのバックアップ",
+          "選択バックアップ",
+          "自動同期",
+          "ファイルの暗号化は近日対応"
         ]
       },
       "import": {
         "title": "インポート/エクスポート",
         "description": "簡単なメディア管理",
         "items": [
-          "システムギャラリーからのインポート",
-          "メタデータ付きエクスポート",
-          "バッチ操作",
-          "フォーマット保持",
-          "フォーマットの保存"
+          "共有機能:WhatsApp、メッセージ、ギャラリーなどの写真を隠せます",
+          "システムのギャラリーから読み込み",
+          "メタデータ付きで書き出し",
+          "一括操作",
+          "ファイル形式の保持"
         ]
       }
     },
@@ -122,8 +122,8 @@
         },
         {
           "number": "3",
-          "title": "Auto-Hide & Encrypt",
-          "description": "Your photos are automatically hidden and encrypted"
+          "title": "非公開で保存",
+          "description": "メディアはデバイス内の Hush Gallery 専用の保管庫にコピーされます"
         },
         {
           "number": "4",
@@ -143,7 +143,7 @@
     },
     "privacyGuarantee": {
       "title": "🔒 プライバシー保証",
-      "description": "Your privacy is our top priority.すべてのファイルはアプリのプライベート ディレクトリに安全に保存され、当社があなたのファイルにアクセスすることはなく、データが第三者に販売されることはありません。 Encryption feature coming soon."
+      "description": "プライバシーは最優先です。すべてのファイルはアプリ専用の非公開フォルダに保存されます。当社がファイルにアクセスすることはなく、データを第三者に販売することもありません。暗号化機能は近日対応予定です。"
     },
     "premium": {
       "title": "プレミアム機能",
@@ -179,7 +179,7 @@
       "description": "App StoreとGoogle Playで利用可能",
       "version": "バージョン",
       "status": "ステータス",
-      "versionValue": "1.0.13+14",
+      "versionValue": "1.0.18+21",
       "statusValue": "App StoreとGoogle Playで利用可能"
     },
     "download": {
@@ -327,8 +327,8 @@
     },
     "faq": {
       "title": "よくある質問",
-      "subtitle": "Answers for users and search assistants about Hush Gallery features, privacy, and troubleshooting.",
-      "viewAllSupport": "Full support page",
+      "subtitle": "プライバシー、読み込み、共有機能、タグ、アプリロック、バックアップ、プレミアム、トラブル対処についてお答えします。全項目はサポートページでもご覧いただけます。",
+      "viewAllSupport": "サポートページを見る",
       "items": [
         {
           "question": "Hush Galleryとは何ですか?",
@@ -356,7 +356,7 @@
         },
         {
           "question": "Hush Gallery ではタグはどのように機能しますか?",
-          "answer": "Create custom tags from the tags bar (Manage Tags).すべて、タグなし、または任意のタグを使用してグリッドをフィルターします。 In selection mode, assign tags to multiple items at once.無料ユーザー: 最大 5 つのタグ。 Premium: 無制限のタグ。編集モードでタグを並べ替えます。"
+          "answer": "タグバー(タグの管理)でカスタムタグを作成します。「すべて」「タグなし」または任意のタグでグリッドを絞り込めます。選択モードでは、複数の項目に一度にタグを付けられます。無料版は 5 個まで、プレミアムは無制限です。編集モードでタグを並べ替えられます。"
         },
         {
           "question": "無料とPremiumの違いは何ですか?",
@@ -420,7 +420,7 @@
         },
         {
           "question": "サポートに連絡するにはどうすればよいですか?",
-          "answer": "Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/hush-gallery/support. Privacy: https://zukiapps.com/hush-gallery/privacy. Terms: https://zukiapps.com/hush-gallery/terms."
+          "answer": "zuki.apps.dev@gmail.com にメールするか、https://zukiapps.com/hush-gallery/support をご覧ください。プライバシー: https://zukiapps.com/hush-gallery/privacy 利用規約: https://zukiapps.com/hush-gallery/terms"
         },
         {
           "question": "Zuki Apps は私の写真にアクセスできますか?",
@@ -474,119 +474,123 @@
     },
     "screenshots": {
       "title": "スクリーンショットとガイド",
-      "subtitle": "Visual overview of Hush Gallery features and step-by-step flows.",
-      "featuresTitle": "Features",
-      "howToTitle": "How-to",
+      "subtitle": "Hush Gallery の実際の画面です。ギャラリー、タグ、セキュリティ、バックアップ、初回ガイドを紹介します。",
+      "featuresTitle": "アプリの画面",
+      "howToTitle": "写真を非表示にする方法",
       "onboardingTitle": "初の打ち上げツアー",
       "onboardingSubtitle": "インポートする前に、プライバシー、タグ、およびオプションのクラウド バックアップについて説明します。",
       "items": [
         {
-          "id": "ギャラリー",
+          "id": "gallery",
           "title": "プライベートギャラリーグリッド",
-          "description": "Browse photos and videos in a secure grid. Filter by tags, sort by date or size, and swipe to delete with undo.",
+          "description": "安全なグリッドで写真と動画を閲覧できます。「すべて」「タグなし」またはカスタムタグで絞り込み、スワイプで削除(取り消し可能)できます。",
           "image": "/images/hush-gallery/screenshot-gallery.webp",
-          "alt": "Hush Gallery main photo grid with tag filters",
-          "category": "特徴"
+          "alt": "サムネイルが並ぶ Hush Gallery の写真グリッド",
+          "category": "features"
+        },
+        {
+          "id": "sort",
+          "title": "ライブラリを並べ替え",
+          "description": "並べ替えアイコンをタップすると、日付、サイズ、読み込み日、名前、メディアの種類で並べ替えられます。",
+          "image": "/images/hush-gallery/screenshot-sort.webp",
+          "alt": "Hush Gallery の並べ替えメニュー",
+          "category": "features"
         },
         {
           "id": "tags",
-          "title": "Organize with tags",
-          "description": "Create tags like Business, Personal, or Family. Filter instantly and assign tags in batch selection mode.",
+          "title": "タグで絞り込み",
+          "description": "「旅行」や「家族」などのタグを作成できます。タップで絞り込み、長押しで名前の変更や並べ替えができます。",
           "image": "/images/hush-gallery/screenshot-tags.webp",
-          "alt": "Hush Gallery tag management and filter chips",
-          "category": "特徴"
+          "alt": "Hush Gallery のタグフィルターバー",
+          "category": "features"
         },
         {
           "id": "lock",
-          "title": "App Lock (Premium)",
-          "description": "Protect your vault with PIN and Face ID / Touch ID. Auto-lock after inactivity.",
+          "title": "アプリロック",
+          "description": "PIN(4 桁または 6 桁)と Face ID または Touch ID に対応。操作がないと自動でロックします(プレミアム)。",
           "image": "/images/hush-gallery/screenshot-lock.webp",
-          "alt": "Hush Gallery PIN lock screen",
-          "category": "特徴"
+          "alt": "Hush Gallery の PIN ロック画面",
+          "category": "features"
         },
         {
           "id": "backup",
-          "title": "Cloud backup (Premium)",
-          "description": "Backup Now, auto backup, and restore from iCloud or Google Drive.",
-          "image": "/images/hush-gallery/screenshot-backup.webp",
-          "alt": "Hush Gallery backup and restore settings",
-          "category": "特徴"
-        },
-        {
-          "id": "settings",
-          "title": "Settings",
-          "description": "Security, backup, Premium, language, theme, and account in one place.",
-          "image": "/images/hush-gallery/screenshot-settings.webp",
-          "alt": "Hush Gallery settings screen",
-          "category": "特徴"
+          "title": "クラウドバックアップ",
+          "description": "iCloud(iOS)または Google Drive(Android)への任意のバックアップ。手動バックアップ、復元、リマインダーに対応(プレミアム)。",
+          "image": "/images/hush-gallery/screenshot-backup-2026.webp",
+          "alt": "Hush Gallery のクラウドバックアップ画面",
+          "category": "features"
         },
         {
           "id": "premium",
           "title": "Premium",
           "description": "1 回限りの購入: 広告の削除、無制限のタグ、アプリのロック、クラウド バックアップ アクセス。",
+          "image": "/images/hush-gallery/screenshot-premium.webp",
           "alt": "Hush Gallery Premium アップグレード画面",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "設定",
+          "id": "settings",
           "title": "設定",
           "description": "セキュリティ、暗号化、バックアップ、Premium、言語、テーマ、アカウント、バージョン情報を 1 つのハブにまとめました。",
+          "image": "/images/hush-gallery/screenshot-settings.webp",
           "alt": "Hush Gallery設定画面",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "オンボーディング-プライベート",
+          "id": "onboarding-private",
           "title": "プライベートかつ安全",
           "description": "初回起動オンボーディング: バックアップを有効にしない限り、メディアはデバイス上に残ります。",
+          "image": "/images/hush-gallery/onboarding-private.webp",
           "alt": "Hush Gallery プライベート ストレージのオンボーディング",
-          "category": "オンボーディング"
+          "category": "onboarding"
         },
         {
-          "id": "オンボーディングタグ",
+          "id": "onboarding-tags",
           "title": "タグで整理する",
           "description": "オンボーディングでは、写真やビデオをフィルタリングおよびグループ化するためのカスタム タグについて説明します。",
+          "image": "/images/hush-gallery/onboarding-tags.webp",
           "alt": "Hush Gallery オンボーディングタグ",
-          "category": "オンボーディング"
+          "category": "onboarding"
         }
       ]
     },
     "manual": {
-      "title": "User Manual",
-      "subtitle": "Quick reference for common tasks.",
+      "title": "ユーザーマニュアル",
+      "subtitle": "読み込み、タグ、セキュリティ、バックアップ、共有の手順ガイド。",
       "sections": [
         {
-          "title": "Import from gallery",
+          "title": "1. はじめに",
           "steps": [
-            "Open Hush Gallery → tap + → Import from Gallery.",
-            "Select photos/videos → confirm import.",
-            "Optional: delete originals when prompted.",
+            "App Store または Google Play から Hush Gallery をインストールします。",
+            "初回起動時にプライバシーに関するお知らせに同意します。メディアは初期設定でデバイス内に残ります。",
+            "案内(プライベート保存、タグ、任意のバックアップ)を確認するか、スキップします。",
             "ギャラリーで [+] をタップして、最初の写真またはビデオをインポートします。"
           ]
         },
         {
-          "title": "Share from another app",
+          "title": "2. ギャラリーとフィルタ",
           "steps": [
-            "Select media in Photos, WhatsApp, etc.",
-            "Tap Share → Hush Gallery.",
-            "Open Hush Gallery and complete import.",
+            "ギャラリーの一覧を開いてサムネイルを確認します。",
+            "すべて、タグなし、または自分のタグで絞り込みます。",
+            "⇅(並べ替え)をタップし、日付、サイズ、読み込み日、名前、種類から選びます。",
             "行を左にスワイプして削除します。永久に削除する前に「元に戻す」が表示されます。"
           ]
         },
         {
-          "title": "Enable App Lock (Premium)",
+          "title": "3. メディアの読み込み",
           "steps": [
-            "Upgrade to Premium if needed.",
-            "Settings → Security → App Lock → set PIN.",
-            "Enable biometric unlock and auto-lock timeout.",
+            "+ をタップし、写真ライブラリまたはカメラを選びます。",
+            "ファイルは Hush Gallery 専用のストレージにコピーされます。",
+            "読み込み時に確認が表示されたら、必要に応じて元のファイルを削除します。",
             "他のアプリから: 共有 → Hush Gallery を選択し、Hush Gallery を開いて完了します。"
           ]
         },
         {
-          "title": "Backup and restore",
+          "title": "4. 表示と選択",
           "steps": [
-            "Settings → Backup → Backup Now (Premium).",
-            "Enable Auto Backup for scheduled sync.",
-            "On new device: Restore from Backup after sign-in.",
+            "サムネイルをタップすると全画面で表示され、ピンチで拡大できます。",
+            "サムネイルを長押しすると選択モードになります。",
+            "複数の項目を選択して、書き出し、共有、タグ付け、削除ができます。",
             "ギャラリーにエクスポートすると、アイテムがシステムの写真アプリにコピーされます。"
           ]
         },
@@ -611,9 +615,7 @@
         {
           "title": "7. 暗号化",
           "steps": [
-            "[設定] → [暗号化] を選択して、オプションのディスク上の暗号化を有効にします。",
-            "暗号化キーはデバイスのセキュア エンクレーブ/キーストアに保存されます。",
-            "有効にすると、メディア ファイルはローカルに書き込まれる前に暗号化されます。"
+            "デバイス上のファイルはまだ暗号化されません。今後のバージョンで対応予定です。"
           ]
         },
         {
@@ -735,7 +737,7 @@
         },
         {
           "title": "アプリ内でフィードバックを送信",
-          "description": "Settings → About → Send feedback, or email zuki.apps.dev@gmail.com before leaving a store review."
+          "description": "ストアにレビューを書く前に、「設定」→「情報」→「フィードバックを送信」、または zuki.apps.dev@gmail.com までお知らせください。"
         }
       ]
     },
@@ -747,6 +749,265 @@
       "tips": "ヒント",
       "faq": "FAQ",
       "download": "ダウンロード"
+    },
+    "guides": {
+      "metaTitle": "Hush Gallery ガイド:写真と動画を隠す方法 | Zuki Apps",
+      "metaDescription": "iPhone と Android で写真や動画を隠す手順を紹介します。WhatsApp、Telegram、写真アプリなど、共有ボタンのあるアプリから使えます。",
+      "title": "Hush Gallery ガイド",
+      "intro": "プライベートな写真や動画をギャラリーに残さないための、短く実用的なガイドです。iPhone と Android の手順を紹介します。",
+      "labels": {
+        "guides": "ガイド",
+        "more": "その他のガイド",
+        "faq": "よくある質問",
+        "updated": "更新日",
+        "read": "ガイドを読む",
+        "ctaTitle": "Hush Gallery を入手",
+        "ctaText": "iPhone と Android で無料。アカウント不要。",
+        "appPage": "Hush Gallery について"
+      },
+      "items": {
+        "hide-photos-from-any-app": {
+          "metaTitle": "どのアプリの写真も隠す方法(iPhone・Android) | Zuki Apps",
+          "metaDescription": "WhatsApp、Telegram、Google フォト、ファイル、メールの写真や動画を、共有ボタンでプライベートな保管庫へ。アカウントは不要です。",
+          "title": "どのアプリからでも写真や動画を隠す方法",
+          "intro": "写真や動画を表示するアプリの多くには共有ボタンがあります。Hush Gallery はそのメニューに追加されるため、チャット、ダウンロード、メールの画像を、先にギャラリーへ保存しなくても、数回のタップでプライベートな保管庫に移せます。",
+          "sections": [
+            {
+              "heading": "必要なもの",
+              "paragraphs": [
+                "iPhone または Android スマートフォンの Hush Gallery。無料で、アカウントもサインインも不要です。保管庫はデバイス上で動作します。"
+              ]
+            },
+            {
+              "heading": "iPhone の場合",
+              "steps": [
+                "写真や動画があるアプリで開きます。写真、WhatsApp、Telegram、ファイル、メールなど、どのアプリでもかまいません。",
+                "共有ボタンをタップします。複数を一度に送るには、先に選択しておきます。",
+                "共有メニューで Hush Gallery を選びます。表示されない場合は、アプリの列の最後までスクロールし、「その他」をタップして Hush Gallery を追加します。",
+                "Hush Gallery が開き、ファイルを読み込みます。初回はプライバシーに関するお知らせに同意してから、読み込みを確認してください。",
+                "元の写真を写真アプリから削除するか尋ねられたら、「削除」を選ぶと保管庫のコピーだけが残ります。"
+              ],
+              "paragraphs": [
+                "iPhone では、一度に写真 50 枚と動画 50 本まで共有できます。"
+              ]
+            },
+            {
+              "heading": "Android の場合",
+              "steps": [
+                "写真や動画があるアプリで開きます。Google フォト、ギャラリー、WhatsApp、Telegram、Files など、どのアプリでもかまいません。",
+                "「共有」をタップします。複数を一度に送るには、先に選択しておきます。",
+                "Hush Gallery を選びます。求められたら写真へのアクセスを許可してください。",
+                "Hush Gallery がファイルを専用のストレージに読み込みます。",
+                "元のファイルを消すには、削除の確認に同意するか、Hush Gallery の「設定」→「削除」で元ファイルの自動削除をオンにします。"
+              ]
+            },
+            {
+              "heading": "元のファイルはどうなりますか?",
+              "paragraphs": [
+                "共有すると、ファイルが Hush Gallery にコピーされます。元のファイルは、削除するまでギャラリー、チャット、ダウンロードフォルダなど元の場所に残ります。",
+                "写真ライブラリの画像については、Hush Gallery が元の写真の削除を提案します。チャット内のファイルが不要な場合は、チャットアプリで削除してください。",
+                "削除した写真は通常、まず「最近削除した項目」やゴミ箱に入ります。完全に消すには、そこを空にしてください。"
+              ]
+            },
+            {
+              "heading": "ファイルの保存場所",
+              "paragraphs": [
+                "読み込んだファイルは、スマートフォン内の Hush Gallery 専用ストレージに保存されます。ギャラリーには表示されず、他のアプリから閲覧することもできません。ご自身の iCloud または Google アカウントへのクラウドバックアップをオンにしない限り、何もアップロードされません。",
+                "PIN、Face ID、指紋で保管庫をロックするには、アプリロックをオンにします(買い切りのプレミアムに含まれます)。アプリロックがないと、ロック解除されたスマートフォンでアプリを開ける人は誰でも中身を見られます。"
+              ]
+            },
+            {
+              "heading": "読み込みが表示されない場合",
+              "paragraphs": [
+                "Hush Gallery を自分で開いてください。待機中の読み込みはアプリの起動時に実行されます。共有メニューにエラーが出た場合は、もう一度共有してください。"
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "どのアプリから共有できますか?",
+              "answer": "共有ボタンで写真や動画をファイルとして送れるアプリなら使えます。写真、Google フォト、WhatsApp、Telegram、Signal、ファイル、メール、Gmail などです。メディアをファイルとして共有できないアプリには、Hush Gallery は表示されません。"
+            },
+            {
+              "question": "一度に何枚の写真を共有できますか?",
+              "answer": "iPhone では 1 回の共有につき写真 50 枚と動画 50 本までです。Android では、送信元のアプリで選択できる数までです。"
+            },
+            {
+              "question": "共有すると写真がどこかにアップロードされますか?",
+              "answer": "いいえ。ファイルはスマートフォン内でアプリからアプリへ渡されます。Hush Gallery がアップロードするのはクラウドバックアップをオンにした場合だけで、送り先はご自身の iCloud または Google アカウントです。"
+            },
+            {
+              "question": "Hush Gallery は無料ですか?",
+              "answer": "はい。プライベートギャラリー、読み込み、書き出し、5 個までのタグは無料で、バナー広告が表示されます。プレミアムは買い切りで、アプリロック、クラウドバックアップ、無制限のタグが追加され、広告が消えます。"
+            }
+          ]
+        },
+        "hide-whatsapp-photos": {
+          "metaTitle": "WhatsApp の写真をギャラリーから隠す方法 | Zuki Apps",
+          "metaDescription": "WhatsApp の写真がギャラリーにたまるのを防ぎ、プライベートな写真や動画を共有ボタンで別の保管庫へ。iPhone と Android の手順。",
+          "title": "WhatsApp の写真や動画をギャラリーから隠す方法",
+          "intro": "WhatsApp は、受け取った写真や動画をすべてギャラリーに保存することがあります。それを止める方法と、非公開にしたい画像を Hush Gallery に移す方法を紹介します。",
+          "sections": [
+            {
+              "heading": "手順 1:WhatsApp のギャラリー保存を止める",
+              "bullets": [
+                "iPhone:WhatsApp で「設定」→「チャット」を開き、写真アプリへの保存をオフにします。",
+                "Android:WhatsApp で「設定」→「チャット」を開き、「メディアの表示」をオフにします。"
+              ],
+              "paragraphs": [
+                "1 つのチャットだけ変更することもできます。チャットを開き、名前をタップして、そこで設定を変えます。",
+                "対象は新しい写真と動画だけです。すでに保存されたものはギャラリーに残ります。手順 3 で対処します。"
+              ]
+            },
+            {
+              "heading": "手順 2:プライベートな写真を Hush Gallery に移す",
+              "steps": [
+                "チャットを開き、写真または動画をタップします。",
+                "共有アイコンをタップします。Android では ⋮ メニューの中にあることがあります。",
+                "共有メニューで Hush Gallery を選びます。",
+                "Hush Gallery が開きます。読み込みを確認してください。"
+              ],
+              "paragraphs": [
+                "複数をまとめて移すには、チャットのメディアを開き(チャット名をタップし、「メディア」を選択)、選択して一緒に共有します。"
+              ]
+            },
+            {
+              "heading": "手順 3:すでにギャラリーにある WhatsApp の写真を整理する",
+              "paragraphs": [
+                "保存がオンだった場合、WhatsApp の写真は通常、iPhone では「WhatsApp」アルバム、Android では「WhatsApp Images」フォルダにまとまっています。",
+                "そのアルバムを開き、非公開にしたいものを選んで Hush Gallery に共有し、元の写真を削除させます。その後、「最近削除した項目」またはゴミ箱を空にします。"
+              ]
+            },
+            {
+              "heading": "手順 4:必要ならチャットのコピーを削除する",
+              "paragraphs": [
+                "写真を保管庫に移しても、チャットからは消えません。チャットにも残したくない場合は、WhatsApp でメッセージを削除してください。"
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "写真を移したことは送信者に分かりますか?",
+              "answer": "いいえ。Hush Gallery への共有はスマートフォン内だけで行われ、WhatsApp が誰かに通知することはありません。"
+            },
+            {
+              "question": "1 回だけ表示できる写真でも使えますか?",
+              "answer": "いいえ。WhatsApp では、1 回だけ表示できる写真や動画の保存や共有はできません。"
+            },
+            {
+              "question": "音声メッセージや書類も移せますか?",
+              "answer": "いいえ。Hush Gallery が対応しているのは写真と動画だけです。"
+            },
+            {
+              "question": "先に WhatsApp のバックアップが必要ですか?",
+              "answer": "いいえ。Hush Gallery は共有したファイルをコピーします。WhatsApp のチャットやバックアップは変わりません。"
+            }
+          ]
+        },
+        "hide-telegram-photos": {
+          "metaTitle": "Telegram の写真と動画を隠す方法 | Zuki Apps",
+          "metaDescription": "Telegram がギャラリーにメディアを保存しないようにし、プライベートな写真や動画を共有ボタンで Hush Gallery へ。iPhone・Android 対応。",
+          "title": "Telegram の写真や動画を隠す方法",
+          "intro": "Telegram は、受け取ったメディアをギャラリーに保存することがあります。それをオフにする方法と、非公開にしたい写真や動画を Hush Gallery に保管する方法を紹介します。",
+          "sections": [
+            {
+              "heading": "手順 1:Telegram の自動保存をオフにする",
+              "paragraphs": [
+                "Telegram で「設定」→「データとストレージ」を開き、ギャラリーへの保存をオフにします。英語表示では、iPhone は「Save to Photos」、Android は「Save to Gallery」です。正確な名称は Telegram のバージョンによって変わることがあります。",
+                "対象は新しいメディアだけです。すでに保存された写真や動画はギャラリーに残ります。"
+              ]
+            },
+            {
+              "heading": "手順 2:Hush Gallery に共有する",
+              "steps": [
+                "チャットを開き、写真または動画をタップします。",
+                "共有を開きます。共有アイコン、または ⋯ か ⋮ のメニューから「共有」を選びます。",
+                "スマートフォンの共有メニューで Hush Gallery を選びます。",
+                "Hush Gallery が開きます。読み込みを確認してください。"
+              ],
+              "paragraphs": [
+                "Telegram で別のチャットへの転送しか選べない場合は、先にギャラリーに保存し、そこから Hush Gallery に共有して、元のファイルを削除させます。"
+              ]
+            },
+            {
+              "heading": "手順 3:コピーを整理する",
+              "paragraphs": [
+                "すでに保存された Telegram のメディアは、通常「Telegram」アルバムまたはフォルダにあります。非公開にしたいものを選んで Hush Gallery に共有し、元のファイルを削除します。その後、「最近削除した項目」またはゴミ箱を空にします。",
+                "チャットのコピーは、Telegram でメッセージを削除するまで残ります。"
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "シークレットチャットや保護されたチャンネルのメディアも読み込めますか?",
+              "answer": "通常はできません。Telegram は、シークレットチャットや、コンテンツの保存を制限しているグループ・チャンネルでの保存と共有を制限しています。"
+            },
+            {
+              "question": "写真を共有すると、Telegram から誰かに通知されますか?",
+              "answer": "いいえ。Hush Gallery への共有はスマートフォン内だけで行われます。"
+            },
+            {
+              "question": "写真や動画以外のファイルも移せますか?",
+              "answer": "いいえ。Hush Gallery が対応しているのは写真と動画だけです。"
+            }
+          ]
+        },
+        "hide-photos-iphone-without-hidden-album": {
+          "metaTitle": "「非表示」アルバムを使わず iPhone の写真を隠す | Zuki Apps",
+          "metaDescription": "iPhone の「非表示」アルバムは Face ID やパスコードで開き、iCloud にも残ります。写真を別の保管庫で管理する方法を紹介します。",
+          "title": "「非表示」アルバムを使わずに iPhone の写真を隠す方法",
+          "intro": "写真アプリの「非表示」アルバムは、画像をライブラリからすばやく隠せる機能です。ただし制限もあり、スマートフォンを誰が使うかによっては、別の保管庫のほうが合うことがあります。",
+          "sections": [
+            {
+              "heading": "「非表示」アルバムの仕組み",
+              "bullets": [
+                "iOS 16 以降は Face ID、Touch ID、またはパスコードで開きます。つまり、パスコードを知っている人なら誰でも開けます。",
+                "iCloud 写真がオンの場合、非表示の写真も iCloud に残り、他の Apple デバイスの「非表示」アルバムにも表示されます。",
+                "写真の設定でアルバム自体を隠せますが、写真はライブラリに残ったままです。"
+              ]
+            },
+            {
+              "heading": "「非表示」アルバムと別の保管庫、どちらを選ぶ?",
+              "bullets": [
+                "「非表示」アルバム:標準機能で無料。スマートフォンのロックを使い、写真ライブラリと iCloud 写真に残ります。",
+                "Hush Gallery:写真はライブラリから出て、アプリ専用のストレージに保存されるため、iCloud 写真には同期されません。バックアップは任意で、ご自身の iCloud アカウントに保存されます。独自の PIN を使うアプリロックはプレミアムの機能です。"
+              ]
+            },
+            {
+              "heading": "写真アプリから Hush Gallery に移す",
+              "steps": [
+                "写真アプリを開き、「選択」をタップして写真や動画を選びます。",
+                "「共有」をタップし、Hush Gallery を選びます。",
+                "Hush Gallery で読み込みを確認します。",
+                "確認が表示されたら、Hush Gallery に元の写真を写真アプリから削除させます。",
+                "「アルバム」→「最近削除した項目」を開き、そこからも削除します。削除しないと、iPhone に 30 日間残ります。"
+              ],
+              "paragraphs": [
+                "アプリ内から読み込むこともできます。+ をタップし、ギャラリーからの読み込みを選びます。",
+                "すでに「非表示」アルバムを使っている場合は、アルバムを開いて写真を選び、同じ方法で Hush Gallery に共有してください。"
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "Hush Gallery は「非表示」アルバムより安全ですか?",
+              "answer": "あらゆる面で強力というより、仕組みが異なります。Hush Gallery は写真をライブラリと iCloud 写真の外に置き、プレミアムではスマートフォンのパスコードとは別の PIN で保護します。デバイス上のファイルの暗号化にはまだ対応しておらず、今後のバージョンで対応予定です。"
+            },
+            {
+              "question": "保管庫の写真は引き続きバックアップされますか?",
+              "answer": "iCloud 写真ではバックアップされません。Hush Gallery のクラウドバックアップ(プレミアム)をオンにするか、アプリを削除する前に写真を書き出してください。アンインストールすると保管庫も消えます。"
+            },
+            {
+              "question": "後で写真をライブラリに戻せますか?",
+              "answer": "はい。写真を開いてギャラリーへの書き出しを選ぶか、複数選択してまとめて書き出せます。"
+            }
+          ]
+        }
+      }
+    },
+    "press": {
+      "heading": "メディア掲載(2014年)",
+      "disclaimer": "Android Authority は、初代の Android 版 Hush Gallery を「今日のインディーアプリ」に選びました。記事の内容は 2014 年の DreamBit Apps 版についてのもので、現在の Zuki Apps 版ではありません。"
     }
   }
 }

@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -22,8 +23,8 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'funFactsTrivia.privacy' });
   const tHero = await getTranslations({ locale, namespace: 'funFactsTrivia.hero' });
   return {
-    title: `${t('title')} — ${tHero('title')} | Zuki Apps`,
-    description: t('metaDescription'),
+    title: seoTitle(`${t('title')} — ${tHero('title')} | Zuki Apps`),
+    description: seoDescription(t('metaDescription')),
     robots: {
       index: true,
       follow: true,
@@ -79,7 +80,7 @@ export default async function FunFactsTriviaPrivacyPage({
               <div className="flex gap-2">
                 <Link
                   href={`${localePrefix(locale)}/fun-facts-trivia`}
-                  className="px-4 py-2 border-2 border-amber-600 bg-white text-amber-700 rounded-lg hover:bg-amber-600 hover:text-white transition-colors text-sm"
+                  className="px-4 py-2 border-2 border-amber-600 bg-white text-amber-700 rounded-lg hover:bg-amber-700 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
                 </Link>
@@ -88,7 +89,7 @@ export default async function FunFactsTriviaPrivacyPage({
 
             <div className={`${locale === 'he' || locale === 'ar' ? 'text-right' : 'text-left'}`}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-8">{t('lastUpdated')}</p>
+              <p className="text-gray-600 mb-8">{t('lastUpdated')}</p>
 
               <div className="space-y-6">
                 {(['section1', 'section2', 'section3', 'section4', 'section5', 'section6'] as const).map((key) => (
@@ -112,7 +113,7 @@ export default async function FunFactsTriviaPrivacyPage({
                   </p>
                   <p className="text-gray-700 text-sm">
                     <Link href={`${localePrefix(locale)}/fun-facts-trivia/terms`} className="text-amber-700 hover:underline">
-                      {locale === 'he' || locale === 'ar' ? 'קרא את תנאי השימוש' : 'Read the Terms of Service'}
+                      {locale === 'he' ? 'קרא את תנאי השימוש' : locale === 'en' ? 'Read the Terms of Service' : tCommon('termsOfService')}
                     </Link>
                   </p>
                 </section>

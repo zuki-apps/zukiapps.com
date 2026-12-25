@@ -175,7 +175,7 @@
       "version": "Version",
       "tests": "Tests",
       "status": "Status",
-      "versionValue": "1.0.9+74",
+      "versionValue": "1.0.19+102",
       "testsValue": "1062+ Tests",
       "statusValue": "Im App Store & Google Play verfügbar"
     },
@@ -279,7 +279,7 @@
           "Google AdMob, Google User Messaging Platform: Werbung und Werbeeinwilligung in der kostenlosen Version",
           "Google Sign-In, Sign in with Apple: Anmeldung",
           "Apple App Store, Google Play: Käufe und Abo-Prüfung",
-          "Twilio SendGrid: Zustellung der Einladungs-E-Mails, die du sendest"
+          "Resend: Zustellung der Einladungs-E-Mails, die du sendest"
         ]
       },
       "ads": {
@@ -806,36 +806,36 @@
       "featuresTitle": "App-Bildschirme",
       "items": [
         {
-          "id": "Listen",
+          "id": "lists",
           "title": "Ihre Listen",
           "description": "Erstellen und verwalten Sie mehrere Einkaufslisten.",
           "image": "/images/zulist/screenshot-lists.webp",
           "alt": "Ihre Listen – zulist",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "geteilt",
+          "id": "shared",
           "title": "Geteilte Liste",
           "description": "Arbeiten Sie in Echtzeit mit Familie oder Mitbewohnern zusammen.",
           "image": "/images/zulist/screenshot-shared.webp",
           "alt": "Geteilte Liste – zulist",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "einladen",
+          "id": "invite",
           "title": "Einladen und teilen",
           "description": "Senden Sie einen Einladungslink – für Gäste ist kein Konto erforderlich.",
           "image": "/images/zulist/screenshot-invite.webp",
           "alt": "Einladen und teilen – zulist",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Widget",
+          "id": "widget",
           "title": "Home-Widget",
           "description": "Werfen Sie einen Blick auf die Elemente auf Ihrem Startbildschirm.",
           "image": "/images/zulist/screenshot-widget.webp",
           "alt": "Home-Widget – zulist",
-          "category": "Merkmale"
+          "category": "features"
         }
       ]
     },
@@ -933,11 +933,11 @@
         },
         {
           "question": "Warum stimmt das Widget nicht mit der Liste überein, die ich gerade anschaue?",
-          "answer": "Das Widget zeigt immer Ihre **primäre Liste** aus den Einstellungen an."
+          "answer": "Das Widget zeigt immer Ihre primäre Liste aus den Einstellungen an."
         },
         {
           "question": "Wie füge ich das Widget hinzu?",
-          "answer": "Siehe [Anleitung: Startbildschirm-Widget](./how-to-home-widget.md)."
+          "answer": "Siehe Anleitung: Startbildschirm-Widget."
         },
         {
           "question": "Was beinhaltet Premium?",

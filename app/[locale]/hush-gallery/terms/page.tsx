@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { legalCopy } from '@/lib/legalMeta';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -23,9 +24,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'hushGallery.terms' });
   
   const title = `${t('title')} - Hush Gallery | Zuki Apps`;
-  const description = locale === 'he' || locale === 'ar' 
-    ? 'תנאי השימוש של Hush Gallery - אפליקציית גלריית תמונות פרטית. קרא את התנאים וההגבלות לשימוש באפליקציה.'
-    : 'Terms of Service for Hush Gallery - Private photo gallery application. Read the terms and conditions for using the app.';
+  const description = legalCopy(locale, 'terms', 'Hush Gallery');
   
   return {
     title,
@@ -89,7 +88,7 @@ export default async function HushGalleryTermsPage({
               <h1 className="text-3xl font-bold text-gray-900 mb-4">
                 {t('title')}
               </h1>
-              <p className="text-gray-400 mb-6">
+              <p className="text-gray-600 mb-6">
                 {t('lastUpdated')}
               </p>
 
@@ -152,7 +151,7 @@ export default async function HushGalleryTermsPage({
                       href={`${localePrefix(locale)}/hush-gallery/privacy`}
                       className="text-purple-600 hover:underline"
                     >
-                      {locale === 'he' || locale === 'ar' ? 'קרא את מדיניות הפרטיות' : 'Read the Privacy Policy'}
+                      {locale === 'he' ? 'קרא את מדיניות הפרטיות' : locale === 'en' ? 'Read the Privacy Policy' : tCommon('privacyPolicy')}
                     </Link>
                   </p>
                 </section>

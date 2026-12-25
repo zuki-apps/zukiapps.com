@@ -196,7 +196,7 @@ export default function SudokuPuzzlePage() {
 
         {/* Status Section */}
         
-        <ProductMarketingSections namespace="sudokuPuzzle" slug="sudoku-puzzle" accent="blue" hasSupportPage={true} />
+        <ProductMarketingSections featuresId="features-more" namespace="sudokuPuzzle" slug="sudoku-puzzle" accent="blue" hasSupportPage={true} />
 <section className="py-12 px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <div className="bg-gradient-to-br from-gray-900 to-gray-800 border-2 border-yellow-500/30 rounded-xl p-8 backdrop-blur-sm bg-opacity-90">

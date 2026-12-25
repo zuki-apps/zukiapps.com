@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Disponibilità",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "Per iOS e Android. ID dell'app Android: com.zuki.apps.paratrooperblitz. I link agli store sono qui sotto.",
       "version": "Versione",
       "status": "Piattaforma",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Scaricamento",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Scarica Paratrooper Blitz dall'App Store e da Google Play.",
+      "soon": "Usa i pulsanti qui sotto per aprire le pagine degli store.",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "Scarica su App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -144,39 +144,39 @@
           "description": "Scegli Arcade o Classico e visualizza i tuoi punteggi migliori.",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "Menu principale: blitz dei paracadutisti",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "classico",
+          "id": "classic",
           "title": "Modalità classica",
           "description": "Azione da paracadutista mira e spara con punteggio sullo schermo.",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "Modalità classica: blitz dei paracadutisti",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "porticato",
+          "id": "arcade",
           "title": "Modalità arcade",
           "description": "Scivola e spara ondate di aerei e scivoli.",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "Modalità arcade: blitz di paracadutisti",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "scivolo",
+          "id": "chute",
           "title": "Colpi dallo scivolo",
           "description": "Cronometra i tuoi colpi prima che i paracadutisti atterrino.",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "Colpi dallo scivolo: blitz dei paracadutisti",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "onda",
+          "id": "wave",
           "title": "Pressione delle onde",
           "description": "Sopravvivi alle ondate crescenti per ottenere un punteggio elevato.",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "Pressione delle onde: blitz dei paracadutisti",
-          "category": "caratteristiche"
+          "category": "features"
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "question": "Come perdo?",
-          "answer": "Quattro paracadutisti atterrano sullo **stesso lato** della tua torretta oppure una bomba colpisce il suolo."
+          "answer": "Quattro paracadutisti atterrano sullo stesso lato della tua torretta oppure una bomba colpisce il suolo."
         },
         {
           "question": "Perché il mio punteggio è diminuito quando ho licenziato?",
@@ -266,7 +266,7 @@
         },
         {
           "question": "Perché il mio punteggio non è apparso nella classifica?",
-          "answer": "Devi accedere a Google Play Games (Android) o Game Center (iOS). Apri le **Classifiche globali** dal menu principale una volta per completare l'accesso, quindi gioca un round completo."
+          "answer": "Devi accedere a Google Play Games (Android) o Game Center (iOS). Apri le Classifiche globali dal menu principale una volta per completare l'accesso, quindi gioca un round completo."
         },
         {
           "question": "Le partiture Arcade e Classiche sono separate?",
@@ -327,7 +327,7 @@
         },
         "q6": {
           "question": "Come perdo?",
-          "answer": "Quattro paracadutisti atterrano sullo **stesso lato** della tua torretta oppure una bomba colpisce il suolo."
+          "answer": "Quattro paracadutisti atterrano sullo stesso lato della tua torretta oppure una bomba colpisce il suolo."
         }
       },
       "additionalHelp": {

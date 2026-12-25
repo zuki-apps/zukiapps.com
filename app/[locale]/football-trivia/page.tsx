@@ -135,7 +135,7 @@ export default function FootballTriviaPage() {
           </div>
         </section>
 
-        <ProductMarketingSections namespace="footballTrivia" slug="football-trivia" accent="sky" hasSupportPage />
+        <ProductMarketingSections featuresId="features-more" namespace="footballTrivia" slug="football-trivia" accent="sky" hasSupportPage />
 
         <section id="download" className="py-12 px-4 relative z-10 scroll-mt-20">
           <div className="max-w-4xl mx-auto text-center">

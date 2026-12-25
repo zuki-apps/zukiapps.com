@@ -1,5 +1,6 @@
 'use client';
 import { localePrefix } from '@/lib/localePath';
+import { legalCopy } from '@/lib/legalMeta';
 
 import { useTranslations, useLocale } from 'next-intl';
 import Link from 'next/link';
@@ -46,7 +47,7 @@ export default function TermsOfServicePage() {
             <h1 className="text-3xl font-bold text-gray-900 mb-4">
               {t('title')}
             </h1>
-            <p className="text-gray-400 mb-6">
+            <p className="text-gray-600 mb-6">
               {t('lastUpdated')}
             </p>
 
@@ -495,7 +496,7 @@ export default function TermsOfServicePage() {
                   </a>
                 </p>
                 <p className="text-gray-700 mb-2">
-                  <strong>{locale === 'he' || locale === 'ar' ? 'אתר אינטרנט:' : 'Website:'}</strong>{' '}
+                  <strong>{legalCopy(locale, 'website')}:</strong>{' '}
                   <a
                     href={t('section19.website')}
                     target="_blank"
@@ -515,7 +516,7 @@ export default function TermsOfServicePage() {
                     href={`${localePrefix(locale)}/zulist/privacy`}
                     className="text-blue-600 hover:underline"
                   >
-                    {locale === 'he' || locale === 'ar' ? 'קרא את מדיניות הפרטיות' : 'Read the Privacy Policy'}
+                    {locale === 'he' ? 'קרא את מדיניות הפרטיות' : locale === 'en' ? 'Read the Privacy Policy' : tCommon('privacyPolicy')}
                   </Link>
                 </p>
               </section>

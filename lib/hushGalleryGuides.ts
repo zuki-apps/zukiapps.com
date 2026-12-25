@@ -1,7 +1,6 @@
 /**
- * Hush Gallery how-to guides (English only; see LIMITED_LOCALE_APPS in lib/appLocales.ts).
- * Copy: messages/apps/hush-gallery/en.json → hushGallery.guides.items.{slug}.
- * Keep in sync with LIMITED_LOCALE_SUBPAGES in scripts/post-static-export.mjs.
+ * Hush Gallery how-to guides (all locales).
+ * Copy: messages/apps/hush-gallery/{locale}.json → hushGallery.guides.items.{slug}.
  */
 export const HUSH_GALLERY_GUIDES_PATH = '/hush-gallery/guides';
 

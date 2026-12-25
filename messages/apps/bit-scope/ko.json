@@ -78,7 +78,7 @@
       "description": "앱이 현재 개발 중입니다",
       "version": "버전",
       "status": "상태",
-      "versionValue": "1.0.2+6",
+      "versionValue": "1.0.6+11",
       "statusValue": "출시 예정"
     },
     "download": {
@@ -232,44 +232,44 @@
       "featuresTitle": "앱 화면",
       "items": [
         {
-          "id": "계산자",
+          "id": "calculator",
           "title": "계산자",
           "description": "숫자 베이스와 비트 너비에 걸쳐 값을 변환하고 검사합니다.",
           "image": "/images/bit-scope/screenshot-calculator.webp",
           "alt": "계산기 — bit scope",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "캔버스",
+          "id": "canvas",
           "title": "비트 캔버스",
           "description": "탭 한 번으로 라이브 캔버스에서 비트를 뒤집고 결과를 복사할 수 있습니다.",
           "image": "/images/bit-scope/screenshot-canvas.webp",
           "alt": "비트 캔버스 — bit scope",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "변환기",
+          "id": "converters",
           "title": "변환기",
           "description": "IEEE 754, CRC, 해시 및 기타 엔지니어링 유틸리티.",
           "image": "/images/bit-scope/screenshot-converters.webp",
           "alt": "변환기 — bit scope",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "유용",
+          "id": "utilities",
           "title": "유용",
           "description": "Premium 고급 사용자를 위한 도구 — 일회성 잠금 해제.",
           "image": "/images/bit-scope/screenshot-utilities.webp",
           "alt": "유틸리티 — bit scope",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "위젯",
+          "id": "widgets",
           "title": "위젯",
           "description": "빠른 전환을 위한 홈 화면 위젯.",
           "image": "/images/bit-scope/screenshot-widgets.webp",
           "alt": "위젯 — bit scope",
-          "category": "특징"
+          "category": "features"
         }
       ]
     },
@@ -317,7 +317,7 @@
         },
         {
           "question": "어떤 플랫폼이 지원되나요?",
-          "answer": "아이폰과 아이패드(iOS). Android 이용 가능 여부는 Google Play 목록을 따릅니다. [zukiapps.com/bit-scope](https://zukiapps.com/bit-scope)에서 매장 링크를 확인하세요."
+          "answer": "iPhone 및 iPad(App Store)와 Android(Google Play)에서 사용할 수 있습니다. 링크: https://zukiapps.com/bit-scope"
         },
         {
           "question": "어떤 언어가 지원되나요?",
@@ -387,7 +387,7 @@
         },
         {
           "title": "Premium",
-          "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
+          "description": "21. 한 번만 구매: 새 휴대전화에서는 다시 구매하기 전에 구매 항목을 복원하세요. 22. 향후 도구: 프리미엄에는 나중에 추가되는 도구도 포함됩니다. 추가할 팁이 있나요? zuki.apps.dev@gmail.com"
         }
       ]
     },

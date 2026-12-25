@@ -122,7 +122,7 @@ export default function TapTempo() {
 
       <div className="mt-8 border-t border-gray-800 pt-6">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-4">
-          <h3 className="text-lg font-semibold text-violet-300">{t('delaysTitle')}</h3>
+          <h2 className="text-lg font-semibold text-violet-300">{t('delaysTitle')}</h2>
           <label className="flex items-center gap-2 text-sm text-gray-300">
             {t('bpmInput')}
             <input

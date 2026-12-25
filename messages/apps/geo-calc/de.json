@@ -108,67 +108,67 @@
       "featuresTitle": "App-Bildschirme",
       "items": [
         {
-          "id": "heim",
+          "id": "home",
           "title": "Drei Tools, eine App",
           "description": "Koordinatenkonverter, Entfernung und Peilung sowie Kartenmessung auf einem Startbildschirm.",
           "image": "/images/geo-calc/screenshot-home.webp",
           "alt": "GEO Calc-Startbildschirm mit Konverter-, Entfernungs- und Kartentools",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Konverter",
+          "id": "converter",
           "title": "Jedes Koordinatenformat",
           "description": "DD, DMS, UTM und MGRS Ergebnisse nebeneinander auf WGS84.",
           "image": "/images/geo-calc/screenshot-converter.webp",
           "alt": "GEO Calc-Koordinatenkonverter, der UTM und Dezimalgrade anzeigt",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Distanz",
+          "id": "distance",
           "title": "Geodätische Entfernung und Azimut",
           "description": "Vincenty Umkehrung zwischen zwei Punkten mit Peilungsanzeige.",
           "image": "/images/geo-calc/screenshot-distance.webp",
           "alt": "GEO Calc Entfernungs- und Peilungsrechner",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Karte",
+          "id": "map",
           "title": "Wege und Flächen vermessen",
           "description": "Zeichnen Sie offline auf der Karte – Pfadlänge und Polygonfläche auf dem Ellipsoid.",
           "image": "/images/geo-calc/screenshot-map.webp",
           "alt": "GEO Calc Offline-Kartenmaß mit Polygonfläche",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
           "id": "navigate",
-          "title": "Walk to any point",
-          "description": "Live compass arrow and arrival alert for field navigation.",
+          "title": "Zu jedem Punkt gehen",
+          "description": "Live-Kompasspfeil und Ankunftsalarm für die Navigation im Gelände.",
           "image": "/images/geo-calc/screenshot-navigate.webp",
-          "alt": "GEO Calc navigator with compass arrow to waypoint",
-          "category": "Merkmale"
+          "alt": "GEO Calc: Zu jedem Punkt gehen",
+          "category": "features"
         },
         {
           "id": "live-gps",
-          "title": "Know where you stand",
-          "description": "Live GPS coordinates in DD, DMS, UTM, and MGRS.",
+          "title": "Wissen, wo Sie sind",
+          "description": "Live-GPS-Koordinaten in DD, DMS, UTM und MGRS.",
           "image": "/images/geo-calc/screenshot-live-gps.webp",
-          "alt": "GEO Calc live GPS coordinate readout",
+          "alt": "GEO Calc: Wissen, wo Sie sind",
           "category": "features"
         },
         {
           "id": "direct",
-          "title": "Find the destination",
-          "description": "Bearing plus distance to a precise coordinate using Vincenty direct.",
+          "title": "Das Ziel finden",
+          "description": "Peilung und Distanz zu einer genauen Koordinate nach Vincenty.",
           "image": "/images/geo-calc/screenshot-direct.webp",
-          "alt": "GEO Calc geodesic direct coordinate calculator",
+          "alt": "GEO Calc: Das Ziel finden",
           "category": "features"
         },
         {
           "id": "satellite",
-          "title": "See the terrain",
-          "description": "Satellite imagery for map context in the field.",
+          "title": "Das Gelände sehen",
+          "description": "Satellitenbilder zur Orientierung im Gelände.",
           "image": "/images/geo-calc/screenshot-satellite.webp",
-          "alt": "GEO Calc map with satellite imagery",
+          "alt": "GEO Calc: Das Gelände sehen",
           "category": "features"
         }
       ]

@@ -78,7 +78,7 @@
       "description": "O aplicativo está atualmente em desenvolvimento",
       "version": "Versão",
       "status": "Status",
-      "versionValue": "1.0.2+6",
+      "versionValue": "1.0.6+11",
       "statusValue": "Em Breve"
     },
     "download": {
@@ -144,7 +144,7 @@
         },
         "q6": {
           "question": "Posso alterar o endianismo e a ordem dos bits?",
-          "answer": "Sim! Bit Scope allows you to switch between Big Endian (BE) and Little Endian (LE) byte ordering, as well as choose between MSB (Most Significant Bit) and LSB (Least Significant Bit) bit order for display."
+          "answer": "Sim! O Bit Scope permite alternar a ordem dos bytes entre Big Endian (BE) e Little Endian (LE) e escolher a ordem dos bits na exibição, MSB (bit mais significativo) ou LSB (bit menos significativo)."
         }
       },
       "additionalHelp": {
@@ -232,36 +232,36 @@
       "featuresTitle": "Telas de aplicativos",
       "items": [
         {
-          "id": "calculadora",
+          "id": "calculator",
           "title": "Calculadora",
           "description": "Converta e inspecione valores em bases numéricas e larguras de bits.",
           "image": "/images/bit-scope/screenshot-calculator.webp",
           "alt": "Calculadora — bit scope",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "tela",
+          "id": "canvas",
           "title": "Tela de bits",
           "description": "Vire bits em uma tela dinâmica e copie os resultados com um toque.",
           "image": "/images/bit-scope/screenshot-canvas.webp",
           "alt": "Tela de bits — bit scope",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "conversores",
+          "id": "converters",
           "title": "Conversores",
           "description": "IEEE 754, CRC, hash e mais utilitários de engenharia.",
           "image": "/images/bit-scope/screenshot-converters.webp",
           "alt": "Conversores — bit scope",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "utilitários",
+          "id": "utilities",
           "title": "Utilitários",
           "description": "Premium ferramentas para usuários avançados — desbloqueio único.",
           "image": "/images/bit-scope/screenshot-utilities.webp",
           "alt": "Utilitários — bit scope",
-          "category": "características"
+          "category": "features"
         },
         {
           "id": "widgets",
@@ -269,7 +269,7 @@
           "description": "Widgets da tela inicial para conversões rápidas.",
           "image": "/images/bit-scope/screenshot-widgets.webp",
           "alt": "Widgets — bit scope",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -317,7 +317,7 @@
         },
         {
           "question": "Quais plataformas são suportadas?",
-          "answer": "iPhone e iPad (iOS). A disponibilidade de Android segue sua listagem de Google Play. Veja os links das lojas em [zukiapps.com/bit-scope](https://zukiapps.com/bit-scope)."
+          "answer": "No iPhone e iPad (App Store) e no Android (Google Play). Links: https://zukiapps.com/bit-scope"
         },
         {
           "question": "Quais idiomas são suportados?",
@@ -387,7 +387,7 @@
         },
         {
           "title": "Premium",
-          "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
+          "description": "21. Uma só compra: restaure-a no celular novo antes de comprar de novo. 22. Ferramentas futuras: o Premium inclui também as que adicionarmos depois. Tem uma dica para sugerir? zuki.apps.dev@gmail.com"
         }
       ]
     },

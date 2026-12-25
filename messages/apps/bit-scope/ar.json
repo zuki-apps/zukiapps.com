@@ -78,7 +78,7 @@
       "description": "التطبيق قيد التطوير حالياً",
       "version": "الإصدار",
       "status": "الحالة",
-      "versionValue": "1.0.2+6",
+      "versionValue": "1.0.6+11",
       "statusValue": "قريباً"
     },
     "download": {
@@ -232,44 +232,44 @@
       "featuresTitle": "شاشات التطبيقات",
       "items": [
         {
-          "id": "آلة حاسبة",
+          "id": "calculator",
           "title": "آلة حاسبة",
           "description": "تحويل وفحص القيم عبر قواعد الأرقام وعرض البتات.",
           "image": "/images/bit-scope/screenshot-calculator.webp",
           "alt": "الآلة الحاسبة — bit scope",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "قماش",
+          "id": "canvas",
           "title": "قماش بت",
           "description": "اقلب البتات على لوحة قماشية مباشرة وانسخ النتائج بنقرة واحدة.",
           "image": "/images/bit-scope/screenshot-canvas.webp",
           "alt": "قطعة قماش — bit scope",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "المحولات",
+          "id": "converters",
           "title": "المحولات",
           "description": "IEEE 754، CRC، التجزئة، والمزيد من المرافق الهندسية.",
           "image": "/images/bit-scope/screenshot-converters.webp",
           "alt": "المحولات — bit scope",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "المرافق",
+          "id": "utilities",
           "title": "المرافق",
           "description": "Premium أدوات للمستخدمين المتميزين - فتح لمرة واحدة.",
           "image": "/images/bit-scope/screenshot-utilities.webp",
           "alt": "المرافق — bit scope",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "الحاجيات",
+          "id": "widgets",
           "title": "الحاجيات",
           "description": "أدوات الشاشة الرئيسية للتحويلات السريعة.",
           "image": "/images/bit-scope/screenshot-widgets.webp",
           "alt": "الحاجيات — bit scope",
-          "category": "سمات"
+          "category": "features"
         }
       ]
     },
@@ -317,7 +317,7 @@
         },
         {
           "question": "ما هي المنصات المدعومة؟",
-          "answer": "آيفون وآيباد (iOS). Android التوفر يتبع قائمة Google Play الخاصة بك. شاهد روابط المتجر على [zukiapps.com/bit-scope](https://zukiapps.com/bit-scope)."
+          "answer": "على iPhone وiPad ‏(App Store) وعلى Android ‏(Google Play). الروابط: https://zukiapps.com/bit-scope"
         },
         {
           "question": "ما هي اللغات المدعومة؟",
@@ -387,7 +387,7 @@
         },
         {
           "title": "Premium",
-          "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
+          "description": "21. شراء واحد: استعد المشتريات على الهاتف الجديد قبل الشراء مجددًا. 22. أدوات قادمة: يشمل Premium أيضًا الأدوات التي نضيفها لاحقًا. لديك نصيحة نضيفها؟ zuki.apps.dev@gmail.com"
         }
       ]
     },

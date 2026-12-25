@@ -43,16 +43,16 @@
     },
     "status": {
       "title": "Disponibilidade",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.noisemeter. Store links appear when listings are public.",
+      "description": "Para iOS e Android. ID do aplicativo no Android: com.zuki.apps.noisemeter. Os links das lojas estão abaixo.",
       "version": "Versão",
       "status": "Plataforma",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.4+14",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Download",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Baixe o Noise Meter — Shusher na App Store e no Google Play.",
+      "soon": "Use os botões abaixo para abrir as páginas das lojas.",
       "appStoreUrl": "https://apps.apple.com/il/app/noise-meter-shusher/id6763019075",
       "appStoreAlt": "Baixe no App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.noisemeter",
@@ -140,36 +140,36 @@
       "featuresTitle": "Telas de aplicativos",
       "items": [
         {
-          "id": "medidor vivo",
+          "id": "live-meter",
           "title": "Medidor de som ao vivo",
           "description": "Medidor de dB e forma de onda em tempo real enquanto você mede.",
           "image": "/images/noise-meter-shusher/screenshot-live-meter.webp",
           "alt": "Medidor de som ao vivo - silenciador do medidor de ruído",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "resultados",
+          "id": "results",
           "title": "Resultados da sessão",
           "description": "Média, mínimo, máximo, categoria de ruído e dicas após cada sessão.",
           "image": "/images/noise-meter-shusher/screenshot-results.webp",
           "alt": "Resultados da sessão — silenciador do medidor de ruído",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "silenciador",
+          "id": "shusher",
           "title": "Alertas Shusher",
           "description": "Defina um limite e receba alertas no aplicativo quando o ruído ultrapassar sua linha.",
           "image": "/images/noise-meter-shusher/screenshot-shusher.webp",
           "alt": "Alertas Shusher - silenciador do medidor de ruído",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "história",
+          "id": "history",
           "title": "História",
           "description": "Compare salas e horários – os dados permanecem no seu dispositivo.",
           "image": "/images/noise-meter-shusher/screenshot-history.webp",
           "alt": "História - silenciador do medidor de ruído",
-          "category": "características"
+          "category": "features"
         },
         {
           "id": "premium",
@@ -177,7 +177,7 @@
           "description": "Sessões mais longas, gráficos, exportação CSV, temas e sem anúncios.",
           "image": "/images/noise-meter-shusher/screenshot-premium.webp",
           "alt": "Premium — silenciador do medidor de ruído",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -271,31 +271,31 @@
         },
         {
           "title": "Quando usar uma sessão curta ou longa",
-          "description": "| Meta | Sugestão | |------|------------| | Instantâneo rápido | 5s (padrão) | | Ciclo HVAC | 15–30s (Premium) | | Nível de conversação | 10–15 segundos enquanto as pessoas falam naturalmente | | Ruído da rua | 30–60 s (Premium) para capturar picos | ---"
+          "description": "Instantâneo rápido: 5s (padrão) · Ciclo HVAC: 15–30s (Premium) · Nível de conversação: 10–15 segundos enquanto as pessoas falam naturalmente · Ruído da rua: 30–60 s (Premium) para capturar picos"
         },
         {
           "title": "Média simples vs média de energia (Leq)",
-          "description": "Zumbido constante (ventilador, AC constante) → média simples está bem. - Ruído de rajadas (pratos, trânsito, sala de aula atter) → mude para média de energia (Leq) em Configurações para uma pontuação mais justa. ---"
+          "description": "Zumbido constante (ventilador, AC constante) → média simples está bem. - Ruído de rajadas (pratos, trânsito, sala de aula atter) → mude para média de energia (Leq) em Configurações para uma pontuação mais justa."
         },
         {
           "title": "Casos de uso do Shusher",
-          "description": "| Cenário | Limiar inicial | |----------|-------------------| | Biblioteca / estudo | 45–55dB | | Foco em escritório aberto | 55–65dB | | Sala de estar com crianças | 65–75dB | | Oficina / garagem | 75–85dB | Reduza o limite se os alertas raramente dispararem; aumente se for muito sensível. ---"
+          "description": "Biblioteca / estudo: 45–55dB · Foco em escritório aberto: 55–65dB · Sala de estar com crianças: 65–75dB · Oficina / garagem: 75–85dB. Reduza o limite se os alertas raramente dispararem; aumente se for muito sensível."
         },
         {
           "title": "Compare antes e depois",
-          "description": "1. Meça antes de uma mudança (tapete, cortinas, vedação da porta, placa de “horário de silêncio”). 2. Aplique a alteração. 3. Meça depois, na mesma hora do dia. 4. Salve ambos no Histórico com nomes claros. Pequenas quedas de dB podem significar um espaço visivelmente mais calmo. ---"
+          "description": "1. Meça antes de uma mudança (tapete, cortinas, vedação da porta, placa de “horário de silêncio”). 2. Aplique a alteração. 3. Meça depois, na mesma hora do dia. 4. Salve ambos no Histórico com nomes claros. Pequenas quedas de dB podem significar um espaço visivelmente mais calmo."
         },
         {
           "title": "Compartilhando resultados sem drama",
-          "description": "Use rótulos neutros: “Terça-feira às 20h” e não “vizinho à prova de ruído”. - Compartilhe o gráfico de resultados para um único instantâneo – não um medidor de argumento ao vivo. - Lembre-se: as leituras do telefone são aproximadas e não são evidências legais. ---"
+          "description": "Use rótulos neutros: “Terça-feira às 20h” e não “vizinho à prova de ruído”. - Compartilhe o gráfico de resultados para um único instantâneo – não um medidor de argumento ao vivo. - Lembre-se: as leituras do telefone são aproximadas e não são evidências legais."
         },
         {
           "title": "Reduza falsos altos",
-          "description": "Não fale diretamente no microfone ao medir o ruído ambiente. - Afaste-se dos alto-falantes da TV e das notificações do telefone. - O vento externo pode aumentar as leituras - proteja o microfone ou meça em ambientes internos. ---"
+          "description": "Não fale diretamente no microfone ao medir o ruído ambiente. - Afaste-se dos alto-falantes da TV e das notificações do telefone. - O vento externo pode aumentar as leituras - proteja o microfone ou meça em ambientes internos."
         },
         {
           "title": "Premium vale a pena?",
-          "description": "Considere Premium se você: - Exportar CSV para um proprietário, escola ou relatório interno - Precisa de gráficos de sessão para ver picos durante uma reunião - Quer amostras mais longas e nenhum anúncio durante verificações diárias repetidas Compra única - sem assinatura. ---"
+          "description": "Considere Premium se você: - Exportar CSV para um proprietário, escola ou relatório interno - Precisa de gráficos de sessão para ver picos durante uma reunião - Quer amostras mais longas e nenhum anúncio durante verificações diárias repetidas Compra única - sem assinatura."
         }
       ]
     },

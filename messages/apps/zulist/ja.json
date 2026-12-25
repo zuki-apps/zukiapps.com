@@ -175,7 +175,7 @@
       "version": "バージョン",
       "tests": "テスト",
       "status": "ステータス",
-      "versionValue": "1.0.9+74",
+      "versionValue": "1.0.19+102",
       "testsValue": "1062+テスト",
       "statusValue": "App StoreとGoogle Playで利用可能"
     },
@@ -279,7 +279,7 @@
           "Google AdMob, Google User Messaging Platform: 無料版の広告と広告の同意管理",
           "Google Sign-In, Sign in with Apple: サインイン",
           "Apple App Store, Google Play: 購入とサブスクリプションの確認",
-          "Twilio SendGrid: お客様が送信する招待メールの配信"
+          "Resend: お客様が送信する招待メールの配信"
         ]
       },
       "ads": {
@@ -806,36 +806,36 @@
       "featuresTitle": "アプリ画面",
       "items": [
         {
-          "id": "リスト",
+          "id": "lists",
           "title": "あなたのリスト",
           "description": "複数の買い物リストを作成および管理します。",
           "image": "/images/zulist/screenshot-lists.webp",
           "alt": "あなたのリスト — zulist",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "共有",
+          "id": "shared",
           "title": "共有リスト",
           "description": "家族やルームメイトとリアルタイムで共同作業できます。",
           "image": "/images/zulist/screenshot-shared.webp",
           "alt": "共有リスト — zulist",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "招待する",
+          "id": "invite",
           "title": "招待して共有する",
           "description": "招待リンクを送信します。ゲストにはアカウントは必要ありません。",
           "image": "/images/zulist/screenshot-invite.webp",
           "alt": "招待して共有 — zulist",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "ウィジェット",
+          "id": "widget",
           "title": "ホームウィジェット",
           "description": "ホーム画面からアイテムを確認します。",
           "image": "/images/zulist/screenshot-widget.webp",
           "alt": "ホームウィジェット — zulist",
-          "category": "特徴"
+          "category": "features"
         }
       ]
     },
@@ -933,11 +933,11 @@
         },
         {
           "question": "ウィジェットが表示しているリストと一致しないのはなぜですか?",
-          "answer": "ウィジェットには、[設定] の **プライマリ リスト**が常に表示されます。"
+          "answer": "ウィジェットには、[設定] の プライマリ リストが常に表示されます。"
         },
         {
           "question": "ウィジェットを追加するにはどうすればよいですか?",
-          "answer": "[方法: ホーム画面ウィジェット](./how-to-home-widget.md) を参照してください。"
+          "answer": "方法: ホーム画面ウィジェット を参照してください。"
         },
         {
           "question": "Premiumには何が含まれますか?",

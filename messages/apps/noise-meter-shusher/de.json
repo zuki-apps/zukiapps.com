@@ -43,16 +43,16 @@
     },
     "status": {
       "title": "Verfügbarkeit",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.noisemeter. Store links appear when listings are public.",
+      "description": "Für iOS und Android. Android-App-ID: com.zuki.apps.noisemeter. Die Store-Links finden Sie unten.",
       "version": "Version",
       "status": "Plattform",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.4+14",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Herunterladen",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Noise Meter — Shusher gibt es im App Store und bei Google Play.",
+      "soon": "Über die Schaltflächen unten öffnen Sie die Store-Seiten.",
       "appStoreUrl": "https://apps.apple.com/il/app/noise-meter-shusher/id6763019075",
       "appStoreAlt": "Download auf der App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.noisemeter",
@@ -140,36 +140,36 @@
       "featuresTitle": "App-Bildschirme",
       "items": [
         {
-          "id": "Live-Meter",
+          "id": "live-meter",
           "title": "Live-Sound-Meter",
           "description": "Echtzeit-dB-Anzeige und Wellenform während der Messung.",
           "image": "/images/noise-meter-shusher/screenshot-live-meter.webp",
           "alt": "Live-Schallmessgerät – Lärmmessgerät Shusher",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Ergebnisse",
+          "id": "results",
           "title": "Sitzungsergebnisse",
           "description": "Durchschnitt, Min., Max., Geräuschkategorie und Tipps nach jeder Sitzung.",
           "image": "/images/noise-meter-shusher/screenshot-results.webp",
           "alt": "Sitzungsergebnisse – Lärmmesser-Shusher",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Shusher",
+          "id": "shusher",
           "title": "Shusher-Warnungen",
           "description": "Legen Sie einen Schwellenwert fest und erhalten Sie In-App-Anstöße, wenn Lärm Ihre Grenze überschreitet.",
           "image": "/images/noise-meter-shusher/screenshot-shusher.webp",
           "alt": "Shusher-Warnungen – Lärmmesser-Shusher",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Geschichte",
+          "id": "history",
           "title": "Geschichte",
           "description": "Vergleichen Sie Räume und Zeiten – die Daten bleiben auf Ihrem Gerät.",
           "image": "/images/noise-meter-shusher/screenshot-history.webp",
           "alt": "Geschichte – Lärmmessgerät Shusher",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
           "id": "premium",
@@ -177,7 +177,7 @@
           "description": "Längere Sitzungen, Diagramme, CSV Export, Themen und keine Werbung.",
           "image": "/images/noise-meter-shusher/screenshot-premium.webp",
           "alt": "Premium – Lärmmesser-Shusher",
-          "category": "Merkmale"
+          "category": "features"
         }
       ]
     },
@@ -271,31 +271,31 @@
         },
         {
           "title": "Wann sollte man eine kurze oder eine lange Sitzung verwenden?",
-          "description": "| Ziel | Suggestion | |------|------------| | Schneller Schnappschuss | 5 s (default) | | HVAC cycle | 15–30 s (Premium) | | Konversationsebene | 10–15 s, während die Leute natürlich reden | | Street noise | 30–60 s (Premium), um Gipfel einzufangen | ---"
+          "description": "Schneller Schnappschuss: 5 s (default) · HVAC cycle: 15–30 s (Premium) · Konversationsebene: 10–15 s, während die Leute natürlich reden · Street noise: 30–60 s (Premium), um Gipfel einzufangen"
         },
         {
           "title": "Einfacher Durchschnitt vs. Energiedurchschnitt (Leq)",
-          "description": "Ständiges Brummen (Lüfter, Wechselstrom konstant) → einfacher Durchschnitt ist in Ordnung. - Strömender Lärm (Geschirr, Verkehr, Klassenzimmer) → Wechseln Sie in den Einstellungen zum Energiedurchschnitt (Leq), um eine fairere Bewertung zu erhalten. ---"
+          "description": "Ständiges Brummen (Lüfter, Wechselstrom konstant) → einfacher Durchschnitt ist in Ordnung. - Strömender Lärm (Geschirr, Verkehr, Klassenzimmer) → Wechseln Sie in den Einstellungen zum Energiedurchschnitt (Leq), um eine fairere Bewertung zu erhalten."
         },
         {
           "title": "Shusher-Anwendungsfälle",
-          "description": "| Szenario | Startschwelle | |----------|-----| | Bibliothek / Studium | 45–55 dB | | Fokus auf Großraumbüros | 55–65 dB | | Wohnzimmer mit Kindern | 65–75 dB | | Werkstatt / Garage | 75–85 dB | Senken Sie den Schwellenwert, wenn Warnungen selten ausgelöst werden. Erhöhen Sie den Wert, wenn er zu empfindlich ist. ---"
+          "description": "Bibliothek / Studium: 45–55 dB · Fokus auf Großraumbüros: 55–65 dB · Wohnzimmer mit Kindern: 65–75 dB · Werkstatt / Garage: 75–85 dB. Senken Sie den Schwellenwert, wenn Warnungen selten ausgelöst werden. Erhöhen Sie den Wert, wenn er zu empfindlich ist."
         },
         {
           "title": "Vergleichen Sie Vorher und Nachher",
-          "description": "1. Measure before a change (rug, curtains, door seal, “quiet hours” sign). 2. Übernehmen Sie die Änderung. 3. Messen Sie danach zur gleichen Tageszeit. 4. Speichern Sie beide mit Klarnamen im Verlauf. Small dB drops can mean a noticeably calmer space. ---"
+          "description": "1. Measure before a change (rug, curtains, door seal, “quiet hours” sign). 2. Übernehmen Sie die Änderung. 3. Messen Sie danach zur gleichen Tageszeit. 4. Speichern Sie beide mit Klarnamen im Verlauf. Small dB drops can mean a noticeably calmer space."
         },
         {
           "title": "Ergebnisse ohne Drama teilen",
-          "description": "Use neutral labels: “Tuesday 8pm apartment” not “neighbor noise proof.” - Teilen Sie die Ergebnisgrafik für einen einzelnen Schnappschuss – nicht für eine Live-Argumentanzeige. - Denken Sie daran: Telefonmesswerte sind Näherungswerte und keine rechtlichen Beweise. ---"
+          "description": "Use neutral labels: “Tuesday 8pm apartment” not “neighbor noise proof.” - Teilen Sie die Ergebnisgrafik für einen einzelnen Schnappschuss – nicht für eine Live-Argumentanzeige. - Denken Sie daran: Telefonmesswerte sind Näherungswerte und keine rechtlichen Beweise."
         },
         {
           "title": "Reduzieren Sie falsche Höhen",
-          "description": "Sprechen Sie beim Messen von Umgebungsgeräuschen nicht direkt in das Mikrofon. - Vermeiden Sie Fernsehlautsprecher und Telefonbenachrichtigungen. - Wind im Freien kann zu Messwertspitzen führen – schirmen Sie das Mikrofon ab oder messen Sie es in Innenräumen. ---"
+          "description": "Sprechen Sie beim Messen von Umgebungsgeräuschen nicht direkt in das Mikrofon. - Vermeiden Sie Fernsehlautsprecher und Telefonbenachrichtigungen. - Wind im Freien kann zu Messwertspitzen führen – schirmen Sie das Mikrofon ab oder messen Sie es in Innenräumen."
         },
         {
           "title": "Premium lohnt es sich?",
-          "description": "Erwägen Sie Premium, wenn Sie: - CSV für einen Vermieter-, Schul- oder internen Bericht exportieren - Sitzungsdiagramme benötigen, um Spitzen während einer Besprechung zu erkennen - längere Proben und keine Werbung bei wiederholten täglichen Überprüfungen wünschen. Einmaliger Kauf – kein Abonnement. ---"
+          "description": "Erwägen Sie Premium, wenn Sie: - CSV für einen Vermieter-, Schul- oder internen Bericht exportieren - Sitzungsdiagramme benötigen, um Spitzen während einer Besprechung zu erkennen - längere Proben und keine Werbung bei wiederholten täglichen Überprüfungen wünschen. Einmaliger Kauf – kein Abonnement."
         }
       ]
     },

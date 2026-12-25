@@ -78,7 +78,7 @@
       "description": "Приложение находится в разработке",
       "version": "Версия",
       "status": "Статус",
-      "versionValue": "1.0.2+6",
+      "versionValue": "1.0.6+11",
       "statusValue": "Скоро"
     },
     "download": {
@@ -232,44 +232,44 @@
       "featuresTitle": "Экраны приложений",
       "items": [
         {
-          "id": "калькулятор",
+          "id": "calculator",
           "title": "Калькулятор",
           "description": "Преобразуйте и проверяйте значения в разных системах счисления и разрядности.",
           "image": "/images/bit-scope/screenshot-calculator.webp",
           "alt": "Калькулятор — bit scope",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "холст",
+          "id": "canvas",
           "title": "Битовый холст",
           "description": "Переворачивайте фрагменты на живом холсте и копируйте результаты одним касанием.",
           "image": "/images/bit-scope/screenshot-canvas.webp",
           "alt": "Битовое полотно — bit scope",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "преобразователи",
+          "id": "converters",
           "title": "Конвертеры",
           "description": "IEEE 754, CRC, хэш и другие инженерные утилиты.",
           "image": "/images/bit-scope/screenshot-converters.webp",
           "alt": "Конвертеры — bit scope",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "коммунальные услуги",
+          "id": "utilities",
           "title": "Утилиты",
           "description": "Premium инструменты для опытных пользователей — одноразовая разблокировка.",
           "image": "/images/bit-scope/screenshot-utilities.webp",
           "alt": "Коммунальные услуги — bit scope",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "виджеты",
+          "id": "widgets",
           "title": "Виджеты",
           "description": "Виджеты на главном экране для быстрого преобразования.",
           "image": "/images/bit-scope/screenshot-widgets.webp",
           "alt": "Виджеты — bit scope",
-          "category": "функции"
+          "category": "features"
         }
       ]
     },
@@ -317,7 +317,7 @@
         },
         {
           "question": "Какие платформы поддерживаются?",
-          "answer": "iPhone и iPad (iOS). Наличие Android следует за вашим объявлением в Google Play. См. ссылки на магазины на странице [zukiapps.com/bit-scope](https://zukiapps.com/bit-scope)."
+          "answer": "На iPhone и iPad (App Store) и на Android (Google Play). Ссылки: https://zukiapps.com/bit-scope"
         },
         {
           "question": "Какие языки поддерживаются?",
@@ -387,7 +387,7 @@
         },
         {
           "title": "Premium",
-          "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
+          "description": "21. Одна покупка: на новом телефоне сначала восстановите её, а не покупайте снова. 22. Будущие инструменты: Premium включает и те, что мы добавим позже. Есть совет для этого списка? zuki.apps.dev@gmail.com"
         }
       ]
     },

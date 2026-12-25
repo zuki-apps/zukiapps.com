@@ -1,3 +1,4 @@
+import { legalCopy } from '@/lib/legalMeta';
 import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
@@ -22,8 +23,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'paratrooperBlitz.terms' });
 
   const title = `${t('title')} — Paratrooper Blitz | Zuki Apps`;
-  const description =
-    'Terms of Use for Paratrooper Blitz — classic arcade-style mobile game. Read the terms and conditions for using the app.';
+  const description = legalCopy(locale, 'terms', 'Paratrooper Blitz');
 
   return {
     title,
@@ -72,11 +72,11 @@ export default async function ParatrooperBlitzTermsPage({
 
           <div className="bg-orange-50 rounded-2xl shadow-xl p-8 md:p-12">
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-orange-600">
-              <p className="text-4xl font-bold text-orange-600">{tApp('title')}</p>
+              <p className="text-4xl font-bold text-orange-700">{tApp('title')}</p>
               <div className="flex gap-2">
                 <Link
                   href={`${localePrefix(locale)}/paratrooper-blitz`}
-                  className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-600 rounded-lg hover:bg-orange-600 hover:text-white transition-colors text-sm"
+                  className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-700 rounded-lg hover:bg-orange-700 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
                 </Link>
@@ -85,7 +85,7 @@ export default async function ParatrooperBlitzTermsPage({
 
             <div className={`${locale === 'he' || locale === 'ar' ? 'text-right' : 'text-left'}`}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-6">{t('lastUpdated')}</p>
+              <p className="text-gray-600 mb-6">{t('lastUpdated')}</p>
 
               <div className="bg-yellow-50 border-s-4 border-yellow-400 p-4 mb-8 rounded">
                 <p className="text-gray-700 font-semibold">{t('intro')}</p>
@@ -93,13 +93,13 @@ export default async function ParatrooperBlitzTermsPage({
 
               <div className="space-y-8">
                 <section>
-                  <h3 className="text-2xl font-bold text-orange-600 mb-4">{t('section1.title')}</h3>
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">{t('section1.title')}</h2>
                   <p className="text-gray-700 leading-relaxed mb-4">{t('section1.content')}</p>
                   <p className="text-gray-700 leading-relaxed">{t('section1.content2')}</p>
                 </section>
 
                 <section>
-                  <h3 className="text-2xl font-bold text-orange-600 mb-4">{t('section2.title')}</h3>
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">{t('section2.title')}</h2>
                   <p className="text-gray-700 leading-relaxed mb-4">{t('section2.content')}</p>
                   <ul
                     className={`list-disc ${locale === 'he' || locale === 'ar' ? 'mr-6' : 'ml-6'} mb-4 space-y-2`}
@@ -113,11 +113,11 @@ export default async function ParatrooperBlitzTermsPage({
                 </section>
 
                 <section>
-                  <h3 className="text-2xl font-bold text-orange-600 mb-4">{t('section19.title')}</h3>
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">{t('section19.title')}</h2>
                   <p className="text-gray-700 mb-4">{t('section19.content')}</p>
                   <p className="text-gray-700 mb-2">
                     <strong>{tCommon('email')}:</strong>{' '}
-                    <a href={`mailto:${t('section19.email')}`} className="text-orange-600 hover:underline">
+                    <a href={`mailto:${t('section19.email')}`} className="text-orange-700 hover:underline">
                       {t('section19.email')}
                     </a>
                   </p>
@@ -125,7 +125,7 @@ export default async function ParatrooperBlitzTermsPage({
                     <strong>{tCommon('address')}:</strong> {t('section19.address')}
                   </p>
                   <p className="text-gray-700 text-sm">
-                    <Link href={`${localePrefix(locale)}/paratrooper-blitz/privacy`} className="text-orange-600 hover:underline">
+                    <Link href={`${localePrefix(locale)}/paratrooper-blitz/privacy`} className="text-orange-700 hover:underline">
                       {tCommon('privacyPolicy')}
                     </Link>
                   </p>

@@ -257,7 +257,7 @@ export default function WhistleCameraPage() {
                         />
                       </button>
                       <figcaption className="p-4">
-                        <h4 className="font-bold text-white mb-2">{item.title}</h4>
+                        <h3 className="font-bold text-white mb-2">{item.title}</h3>
                         <p className="text-sm text-gray-400">{item.description}</p>
                       </figcaption>
                     </figure>
@@ -385,7 +385,7 @@ export default function WhistleCameraPage() {
             <div className="text-center mt-8">
               <Link
                 href={`${localePrefix(locale)}/whistle-camera/support`}
-                className="inline-flex items-center gap-2 px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white font-semibold rounded-lg transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-amber-700 hover:bg-amber-800 text-white font-semibold rounded-lg transition-colors"
               >
                 {t('faq.viewAllSupport')}
               </Link>

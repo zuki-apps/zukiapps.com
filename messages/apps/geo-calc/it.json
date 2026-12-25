@@ -108,67 +108,67 @@
       "featuresTitle": "Schermate dell'app",
       "items": [
         {
-          "id": "casa",
+          "id": "home",
           "title": "Tre strumenti, una app",
           "description": "Convertitore di coordinate, distanza e rilevamento e misurazione della mappa da una schermata principale.",
           "image": "/images/geo-calc/screenshot-home.webp",
           "alt": "Schermata iniziale GEO Calc con strumenti convertitore, distanza e mappa",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "convertitore",
+          "id": "converter",
           "title": "Ogni formato di coordinate",
           "description": "Risultati DD, DMS, UTM e MGRS affiancati su WGS84.",
           "image": "/images/geo-calc/screenshot-converter.webp",
           "alt": "Convertitore di coordinate GEO Calc che mostra UTM e gradi decimali",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "distanza",
+          "id": "distance",
           "title": "Distanza geodetica e azimut",
           "description": "Vincenty inverso tra due punti con lettura del rilevamento.",
           "image": "/images/geo-calc/screenshot-distance.webp",
           "alt": "GEO Calc calcolatore di distanza e rilevamento",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "mappa",
+          "id": "map",
           "title": "Misurare percorsi e aree",
           "description": "Disegna sulla mappa offline: lunghezza del percorso e area del poligono sull'ellissoide.",
           "image": "/images/geo-calc/screenshot-map.webp",
           "alt": "GEO Calc misura mappa offline con area poligonale",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
           "id": "navigate",
-          "title": "Walk to any point",
-          "description": "Live compass arrow and arrival alert for field navigation.",
+          "title": "Cammina verso qualsiasi punto",
+          "description": "Freccia della bussola in tempo reale e avviso di arrivo per la navigazione sul campo.",
           "image": "/images/geo-calc/screenshot-navigate.webp",
-          "alt": "GEO Calc navigator with compass arrow to waypoint",
-          "category": "caratteristiche"
+          "alt": "GEO Calc: Cammina verso qualsiasi punto",
+          "category": "features"
         },
         {
           "id": "live-gps",
-          "title": "Know where you stand",
-          "description": "Live GPS coordinates in DD, DMS, UTM, and MGRS.",
+          "title": "Sai sempre dove sei",
+          "description": "Coordinate GPS in tempo reale in DD, DMS, UTM e MGRS.",
           "image": "/images/geo-calc/screenshot-live-gps.webp",
-          "alt": "GEO Calc live GPS coordinate readout",
+          "alt": "GEO Calc: Sai sempre dove sei",
           "category": "features"
         },
         {
           "id": "direct",
-          "title": "Find the destination",
-          "description": "Bearing plus distance to a precise coordinate using Vincenty direct.",
+          "title": "Trova la destinazione",
+          "description": "Azimut e distanza verso una coordinata precisa con il metodo di Vincenty.",
           "image": "/images/geo-calc/screenshot-direct.webp",
-          "alt": "GEO Calc geodesic direct coordinate calculator",
+          "alt": "GEO Calc: Trova la destinazione",
           "category": "features"
         },
         {
           "id": "satellite",
-          "title": "See the terrain",
-          "description": "Satellite imagery for map context in the field.",
+          "title": "Guarda il terreno",
+          "description": "Immagini satellitari per orientarti sul campo.",
           "image": "/images/geo-calc/screenshot-satellite.webp",
-          "alt": "GEO Calc map with satellite imagery",
+          "alt": "GEO Calc: Guarda il terreno",
           "category": "features"
         }
       ]

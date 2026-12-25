@@ -8,6 +8,7 @@ import Logo from '@/components/Logo';
 import AppsGrid from '@/components/AppsGrid';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import HomeFaq from '@/components/HomeFaq';
+import RelatedTools from '@/components/RelatedTools';
 import StarField from '@/components/StarField';
 import DeferredAppsCarousel from '@/components/DeferredAppsCarousel';
 
@@ -152,6 +153,10 @@ export default async function Home({
               <p className="text-gray-400">
                 {t('contact.email')}
               </p>
+            </div>
+
+            <div className="text-start">
+              <RelatedTools locale={locale} />
             </div>
 
             <HomeFaq locale={locale} />

@@ -75,11 +75,11 @@ export default async function PowerIntervalTimerPrivacyPage({
 
           <div className="bg-orange-50 rounded-2xl shadow-xl p-8 md:p-12">
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-orange-600">
-              <p className="text-4xl font-bold text-orange-600">Power Interval Timer</p>
+              <p className="text-4xl font-bold text-orange-700">Power Interval Timer</p>
               <div className="flex gap-2">
                 <Link
                   href={`${localePrefix(locale)}/power-interval-timer`}
-                  className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-600 rounded-lg hover:bg-orange-600 hover:text-white transition-colors text-sm"
+                  className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-700 rounded-lg hover:bg-orange-700 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
                 </Link>
@@ -90,13 +90,13 @@ export default async function PowerIntervalTimerPrivacyPage({
               <h1 className="text-3xl font-bold text-gray-900 mb-4">
                 {t('title')}
               </h1>
-              <p className="text-gray-400 mb-8">
+              <p className="text-gray-600 mb-8">
                 {t('lastUpdated')}
               </p>
 
               <div className="space-y-6">
                 <section>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-4">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">
                     {t('section1.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -105,7 +105,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-4">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">
                     {t('section2.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -114,7 +114,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-4">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">
                     {t('section3.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -123,7 +123,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-4">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">
                     {t('section4.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -132,7 +132,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-4">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">
                     {t('section5.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -141,7 +141,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-4">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">
                     {t('section6.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -150,7 +150,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-4">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">
                     {t('section7.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -193,7 +193,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-4">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">
                     {t('section9.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -205,7 +205,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-4">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">
                     {t('section10.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -214,7 +214,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                 </section>
 
                 <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-orange-600 mt-8">
-                  <h2 className="text-2xl font-bold text-orange-600 mb-4">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-4">
                     {t('section8.title')}
                   </h2>
                   <p className="text-gray-700 mb-4">
@@ -224,7 +224,7 @@ export default async function PowerIntervalTimerPrivacyPage({
                     <strong>{tCommon('email')}:</strong>{' '}
                     <a
                       href={`mailto:${t('section8.email')}`}
-                      className="text-orange-600 hover:underline"
+                      className="text-orange-700 hover:underline"
                     >
                       {t('section8.email')}
                     </a>
@@ -237,9 +237,9 @@ export default async function PowerIntervalTimerPrivacyPage({
                     {locale === 'he' || locale === 'ar' ? '📄 ' : '📄 '}
                     <Link
                       href={`${localePrefix(locale)}/power-interval-timer/terms`}
-                      className="text-orange-600 hover:underline"
+                      className="text-orange-700 hover:underline"
                     >
-                      {locale === 'he' || locale === 'ar' ? 'קרא את תנאי השימוש' : 'Read the Terms of Service'}
+                      {locale === 'he' ? 'קרא את תנאי השימוש' : locale === 'en' ? 'Read the Terms of Service' : tCommon('termsOfService')}
                     </Link>
                   </p>
                 </section>

@@ -108,67 +108,67 @@
       "featuresTitle": "شاشات التطبيقات",
       "items": [
         {
-          "id": "بيت",
+          "id": "home",
           "title": "ثلاث أدوات، تطبيق واحد",
           "description": "محول الإحداثيات والمسافة والاتجاه وقياس الخريطة من شاشة رئيسية واحدة.",
           "image": "/images/geo-calc/screenshot-home.webp",
           "alt": "GEO Calc الشاشة الرئيسية مع أدوات المحول والمسافة والخريطة",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "محول",
+          "id": "converter",
           "title": "كل تنسيق الإحداثيات",
           "description": "تظهر نتائج DD وDMS وUTM وMGRS جنبًا إلى جنب على WGS84.",
           "image": "/images/geo-calc/screenshot-converter.webp",
           "alt": "GEO Calc محول الإحداثيات يُظهر UTM والدرجات العشرية",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "مسافة",
+          "id": "distance",
           "title": "المسافة الجيوديسية والسمت",
           "description": "Vincenty معكوس بين نقطتين مع قراءة المحمل.",
           "image": "/images/geo-calc/screenshot-distance.webp",
           "alt": "GEO Calc حاسبة المسافة والإتجاه",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "رسم خريطة",
+          "id": "map",
           "title": "قياس المسارات والمناطق",
           "description": "ارسم على الخريطة دون الاتصال بالإنترنت - طول المسار ومنطقة المضلع على الشكل الناقص.",
           "image": "/images/geo-calc/screenshot-map.webp",
           "alt": "GEO Calc قياس الخريطة بلا اتصال بالإنترنت مع منطقة المضلع",
-          "category": "سمات"
+          "category": "features"
         },
         {
           "id": "navigate",
-          "title": "Walk to any point",
-          "description": "Live compass arrow and arrival alert for field navigation.",
+          "title": "امشِ إلى أي نقطة",
+          "description": "سهم بوصلة مباشر وتنبيه عند الوصول للملاحة الميدانية.",
           "image": "/images/geo-calc/screenshot-navigate.webp",
-          "alt": "GEO Calc navigator with compass arrow to waypoint",
-          "category": "سمات"
+          "alt": "GEO Calc: امشِ إلى أي نقطة",
+          "category": "features"
         },
         {
           "id": "live-gps",
-          "title": "Know where you stand",
-          "description": "Live GPS coordinates in DD, DMS, UTM, and MGRS.",
+          "title": "اعرف أين أنت",
+          "description": "إحداثيات GPS مباشرة بصيغ DD وDMS وUTM وMGRS.",
           "image": "/images/geo-calc/screenshot-live-gps.webp",
-          "alt": "GEO Calc live GPS coordinate readout",
+          "alt": "GEO Calc: اعرف أين أنت",
           "category": "features"
         },
         {
           "id": "direct",
-          "title": "Find the destination",
-          "description": "Bearing plus distance to a precise coordinate using Vincenty direct.",
+          "title": "اعثر على الوجهة",
+          "description": "الاتجاه والمسافة إلى إحداثية دقيقة بطريقة Vincenty.",
           "image": "/images/geo-calc/screenshot-direct.webp",
-          "alt": "GEO Calc geodesic direct coordinate calculator",
+          "alt": "GEO Calc: اعثر على الوجهة",
           "category": "features"
         },
         {
           "id": "satellite",
-          "title": "See the terrain",
-          "description": "Satellite imagery for map context in the field.",
+          "title": "شاهد التضاريس",
+          "description": "صور الأقمار الصناعية لمعرفة موقعك في الميدان.",
           "image": "/images/geo-calc/screenshot-satellite.webp",
-          "alt": "GEO Calc map with satellite imagery",
+          "alt": "GEO Calc: شاهد التضاريس",
           "category": "features"
         }
       ]
@@ -554,7 +554,7 @@
     },
     "converter": {
       "metaTitle": "محول الإحداثيات: DD، DMS وUTM (WGS84)، مجاني | GEO Calc",
-      "metaDescription": "محول إحداثيات WGS84 مجاني عبر الإنترنت. ألصق الإحداثيات بنظام الدرجات العشرية، DMS، الدرجات والدقائق العشرية، أو UTM، واحصل على كافة الصيغ دفعة واحدة. يعمل داخل متصفحك.",
+      "metaDescription": "محوّل إحداثيات WGS84 مجاني. ألصق الإحداثيات بالدرجات العشرية أو DMS أو الدرجات والدقائق العشرية أو UTM واحصل على كل الصيغ دفعة واحدة في متصفحك.",
       "breadcrumb": "محول الإحداثيات",
       "title": "محول الإحداثيات: الدرجات العشرية، DMS وUTM",
       "intro": "ألصق الإحداثيات بأي صيغة شائعة واحصل عليها بكافة الصيغ الأخرى فوراً. نستخدم نظام WGS84 المعتمد في GPS وGoogle Maps. يعمل التطبيق في متصفحك، لذا لا يتم إرسال أي بيانات تكتبها إلى أي مكان.",

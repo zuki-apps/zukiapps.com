@@ -91,7 +91,7 @@ export default async function ZuliCollageSupportPage({
 
             <div className={rtl ? 'text-right' : 'text-left'}>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h2>
-              <p className="text-gray-400 mb-8">{t('subtitle')}</p>
+              <p className="text-gray-600 mb-8">{t('subtitle')}</p>
 
               <section className="bg-white rounded-lg p-6 mb-8 border-s-4 border-rose-600">
                 <div className="flex items-start gap-4">
@@ -121,7 +121,7 @@ export default async function ZuliCollageSupportPage({
                       <Shield className="w-5 h-5 text-rose-600 flex-shrink-0 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900 mb-1">{t('quickLinks.privacy.title')}</h4>
-                        <p className="text-sm text-gray-400">{t('quickLinks.privacy.description')}</p>
+                        <p className="text-sm text-gray-600">{t('quickLinks.privacy.description')}</p>
                       </div>
                     </div>
                   </Link>
@@ -133,7 +133,7 @@ export default async function ZuliCollageSupportPage({
                       <FileText className="w-5 h-5 text-rose-600 flex-shrink-0 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900 mb-1">{t('quickLinks.terms.title')}</h4>
-                        <p className="text-sm text-gray-400">{t('quickLinks.terms.description')}</p>
+                        <p className="text-sm text-gray-600">{t('quickLinks.terms.description')}</p>
                       </div>
                     </div>
                   </Link>
@@ -146,7 +146,7 @@ export default async function ZuliCollageSupportPage({
                   {faqItems.map((item, index) => (
                   <div key={index} className="bg-white rounded-lg p-6 border border-gray-200">
                     <div className="flex items-start gap-3">
-                      <HelpCircle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-1" />
+                      <HelpCircle className="w-5 h-5 text-amber-700 flex-shrink-0 mt-1" />
                       <div>
                         <h3 className="text-xl font-semibold text-gray-900 mb-2">
                           {item.question}

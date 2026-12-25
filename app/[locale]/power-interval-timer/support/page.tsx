@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -24,8 +25,8 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'powerIntervalTimer.support' });
 
   return {
-    title: t('metaTitle'),
-    description: t('metaDescription'),
+    title: seoTitle(t('metaTitle')),
+    description: seoDescription(t('metaDescription')),
     robots: 'index, follow',
     alternates: {
       canonical: buildCanonical(locale, '/power-interval-timer/support'),
@@ -79,11 +80,11 @@ export default async function SupportPage({
 
         <div className="bg-orange-50 rounded-2xl shadow-xl p-8 md:p-12">
           <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-orange-600">
-            <p className="text-4xl font-bold text-orange-600">{tHero('title')}</p>
+            <p className="text-4xl font-bold text-orange-700">{tHero('title')}</p>
             <div className="flex gap-2">
               <Link
                 href={`${localePrefix(locale)}/power-interval-timer`}
-                className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-600 rounded-lg hover:bg-orange-600 hover:text-white transition-colors text-sm"
+                className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-700 rounded-lg hover:bg-orange-700 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
               </Link>
@@ -94,16 +95,16 @@ export default async function SupportPage({
             <h1 className="text-3xl font-bold text-gray-900 mb-4">
               {t('title')}
             </h1>
-            <p className="text-gray-400 mb-8">
+            <p className="text-gray-600 mb-8">
               {t('subtitle')}
             </p>
 
             {/* Contact Section */}
             <section className="bg-white rounded-lg p-6 mb-8 border-s-4 border-orange-600">
               <div className="flex items-start gap-4">
-                <Mail className="w-6 h-6 text-orange-600 flex-shrink-0 mt-1" />
+                <Mail className="w-6 h-6 text-orange-700 flex-shrink-0 mt-1" />
                 <div>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-3">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-3">
                     {t('contact.title')}
                   </h2>
                   <p className="text-gray-700 mb-4">
@@ -111,7 +112,7 @@ export default async function SupportPage({
                   </p>
                   <a
                     href={`mailto:${t('contact.email')}`}
-                    className="inline-flex items-center gap-2 text-orange-600 hover:text-orange-700 font-semibold"
+                    className="inline-flex items-center gap-2 text-orange-700 hover:text-orange-700 font-semibold"
                   >
                     <Mail className="w-5 h-5" />
                     {t('contact.email')}
@@ -122,7 +123,7 @@ export default async function SupportPage({
 
             {/* Quick Links */}
             <section className="mb-8">
-              <h2 className="text-2xl font-bold text-orange-600 mb-4">
+              <h2 className="text-2xl font-bold text-orange-700 mb-4">
                 {t('quickLinks.title')}
               </h2>
               <div className="grid md:grid-cols-2 gap-4">
@@ -131,12 +132,12 @@ export default async function SupportPage({
                   className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                 >
                   <div className="flex items-start gap-3">
-                    <Shield className="w-5 h-5 text-orange-600 flex-shrink-0 mt-1" />
+                    <Shield className="w-5 h-5 text-orange-700 flex-shrink-0 mt-1" />
                     <div>
                       <h3 className="font-semibold text-gray-900 mb-1">
                         {t('quickLinks.privacy.title')}
                       </h3>
-                      <p className="text-sm text-gray-400">
+                      <p className="text-sm text-gray-600">
                         {t('quickLinks.privacy.description')}
                       </p>
                     </div>
@@ -147,12 +148,12 @@ export default async function SupportPage({
                   className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                 >
                   <div className="flex items-start gap-3">
-                    <FileText className="w-5 h-5 text-orange-600 flex-shrink-0 mt-1" />
+                    <FileText className="w-5 h-5 text-orange-700 flex-shrink-0 mt-1" />
                     <div>
                       <h3 className="font-semibold text-gray-900 mb-1">
                         {t('quickLinks.terms.title')}
                       </h3>
-                      <p className="text-sm text-gray-400">
+                      <p className="text-sm text-gray-600">
                         {t('quickLinks.terms.description')}
                       </p>
                     </div>
@@ -163,14 +164,14 @@ export default async function SupportPage({
 
             {/* FAQ Section */}
             <section>
-              <h2 className="text-2xl font-bold text-orange-600 mb-6">
+              <h2 className="text-2xl font-bold text-orange-700 mb-6">
                 {t('faq.title')}
               </h2>
               <div className="space-y-6">
                 {faqItems.map((item, index) => (
                   <div key={index} className="bg-white rounded-lg p-6 border border-gray-200">
                     <div className="flex items-start gap-3">
-                      <HelpCircle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-1" />
+                      <HelpCircle className="w-5 h-5 text-amber-700 flex-shrink-0 mt-1" />
                       <div>
                         <h3 className="text-xl font-semibold text-gray-900 mb-2">
                           {item.question}
@@ -188,9 +189,9 @@ export default async function SupportPage({
             {/* Additional Help */}
             <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-orange-600 mt-8">
               <div className="flex items-start gap-3">
-                <MessageCircle className="w-6 h-6 text-orange-600 flex-shrink-0 mt-1" />
+                <MessageCircle className="w-6 h-6 text-orange-700 flex-shrink-0 mt-1" />
                 <div>
-                  <h2 className="text-2xl font-bold text-orange-600 mb-3">
+                  <h2 className="text-2xl font-bold text-orange-700 mb-3">
                     {t('additionalHelp.title')}
                   </h2>
                   <p className="text-gray-700 mb-4">
@@ -200,7 +201,7 @@ export default async function SupportPage({
                     <strong>{tCommon('email')}:</strong>{' '}
                     <a
                       href={`mailto:${t('contact.email')}`}
-                      className="text-orange-600 hover:underline"
+                      className="text-orange-700 hover:underline"
                     >
                       {t('contact.email')}
                     </a>

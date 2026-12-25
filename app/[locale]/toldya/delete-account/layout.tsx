@@ -1,3 +1,4 @@
+import { legalCopy } from '@/lib/legalMeta';
 import { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
@@ -19,8 +20,7 @@ export async function generateMetadata({
 
   return {
     title: `${t('title')} — ToldYa! | Zuki Apps`,
-    description:
-      'How to permanently delete your ToldYa! account and associated data — in-app steps and email request.',
+    description: legalCopy(locale, 'deleteAccount', 'ToldYa!'),
     robots: { index: true, follow: true },
     alternates: {
       canonical: buildCanonical(locale, '/toldya/delete-account'),

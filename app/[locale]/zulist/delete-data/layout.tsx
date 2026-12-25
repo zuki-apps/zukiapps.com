@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { legalCopy } from '@/lib/legalMeta';
 import { getTranslations } from 'next-intl/server';
 import { routing } from '@/routing';
 import { buildCanonical, buildLanguageAlternates, getSiteUrl, openGraphLocale } from '@/lib/hreflang';
@@ -17,12 +18,8 @@ export async function generateMetadata({
   const baseUrl = getSiteUrl();
   const t = await getTranslations({ locale, namespace: 'zulist.deleteData' });
   
-  const title = locale === 'he' 
-    ? 'מחיקת נתונים - ZuList | Zuki Apps'
-    : 'Delete Data - ZuList | Zuki Apps';
-  const description = locale === 'he' 
-    ? 'למד כיצד למחוק את הנתונים שלך ב-ZuList. הוראות מפורטות למחיקת נתונים וכל המידע הרלוונטי.'
-    : 'Learn how to delete your data in ZuList. Detailed instructions for data deletion and all relevant information.';
+  const title = `${legalCopy(locale, 'deleteDataTitle', 'ZuList')} | Zuki Apps`;
+  const description = legalCopy(locale, 'deleteData', 'ZuList');
   
   return {
     title,

@@ -40,7 +40,7 @@
       "faq": "よくある質問",
       "premium": "Premium",
       "download": "ダウンロード",
-      "modes": "Modes"
+      "modes": "モード"
     },
     "features": {
       "title": "目に見える進歩",
@@ -123,67 +123,67 @@
       "featuresTitle": "アプリ画面",
       "items": [
         {
-          "id": "家",
+          "id": "home",
           "title": "すべての縞模様をひと目で確認",
           "description": "ホーム画面に複数の縞模様が表示される - 終了モードとビルド モードを並べて表示します。",
           "image": "/images/timesince/screenshot-home.webp",
           "alt": "Time Since ホーム画面に複数のストリーク カードが表示される",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "ウィジェット",
+          "id": "widget",
           "title": "あなたの筋を常に目に見える",
           "description": "iOS と Android のホーム画面ウィジェットは毎日更新されます。",
           "image": "/images/timesince/screenshot-widget.webp",
           "alt": "Time Since ホーム画面ウィジェットのプレビュー",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "詳細",
+          "id": "detail",
           "title": "大きな数字。明らかな進歩。",
           "description": "ライブ日数とゴールリングを含む連続記録の詳細。",
           "image": "/images/timesince/screenshot-detail.webp",
           "alt": "Time Since デイカウンターとゴールリングを備えたストリークの詳細",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "記録",
+          "id": "records",
           "title": "あなたの殿堂",
           "description": "自己ベスト、合計、連続記録のリーダーボード。",
           "image": "/images/timesince/screenshot-records.webp",
           "alt": "Time Since 記録と自己ベスト画面",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "共有",
+          "id": "share",
           "title": "マイルストーンを祝う",
           "description": "友達やソーシャルに投稿する価値のある共有可能なストリーク カード。",
           "image": "/images/timesince/screenshot-share.webp",
           "alt": "Time Since 共有可能なストリーク カード",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "エディタ",
+          "id": "editor",
           "title": "数秒でセットアップ",
           "description": "連続記録に名前を付け、モードを選択し、目標を設定します。アカウントは必要ありません。",
           "image": "/images/timesince/screenshot-editor.webp",
           "alt": "Time Since 新しいストリークエディター",
-          "category": "特徴"
+          "category": "features"
         },
         {
           "id": "modes",
-          "title": "Quit or build — your way",
-          "description": "Two tracking modes with language that fits quitting or building habits.",
+          "title": "やめる習慣も、続ける習慣も",
+          "description": "やめたい習慣と身につけたい習慣、それぞれに合った表現の 2 つのモード。",
           "image": "/images/timesince/screenshot-modes.webp",
-          "alt": "Time Since quit and build mode selection",
+          "alt": "Time Since: やめる習慣も、続ける習慣も",
           "category": "features"
         },
         {
           "id": "trust",
-          "title": "Yours alone",
-          "description": "Streak data stays on your device. Premium removes ads — one-time purchase.",
+          "title": "あなただけのもの",
+          "description": "記録はデバイス内に残ります。プレミアムは買い切りで広告を非表示にします。",
           "image": "/images/timesince/screenshot-trust.webp",
-          "alt": "Time Since privacy and Premium settings",
+          "alt": "Time Since: あなただけのもの",
           "category": "features"
         }
       ]
@@ -385,7 +385,7 @@
       "description": "Time Since: Streak TrackerはApp StoreとGoogle Playで配信中です。",
       "version": "対象バージョン",
       "status": "可用性",
-      "versionValue": "1.0.0",
+      "versionValue": "1.0.3+6",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {

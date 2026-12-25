@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
 import { routing } from '@/routing';
 import { buildCanonical, buildLanguageAlternates } from '@/lib/hreflang';
+import { localePrefix } from '@/lib/localePath';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import { HUSH_GALLERY_GUIDES_OG_IMAGE, HUSH_GALLERY_GUIDES_PATH, HUSH_GALLERY_GUIDE_SLUGS } from '@/lib/hushGalleryGuides';
 
@@ -62,7 +63,7 @@ export default async function HushGalleryGuidesPage({ params }: { params: Params
       <div className="min-h-screen bg-gradient-to-br from-purple-50 via-purple-50 to-gray-50">
         <div className="max-w-3xl mx-auto px-4 py-8">
           <nav aria-label="Breadcrumb" className="mb-6 text-sm">
-            <Link href="/hush-gallery" className="text-purple-700 hover:underline">
+            <Link href={`${localePrefix(locale)}/hush-gallery`} className="text-purple-700 hover:underline">
               {tApp('hero.title')}
             </Link>
           </nav>
@@ -73,7 +74,7 @@ export default async function HushGalleryGuidesPage({ params }: { params: Params
               {HUSH_GALLERY_GUIDE_SLUGS.map((slug) => (
                 <li key={slug}>
                   <Link
-                    href={`${HUSH_GALLERY_GUIDES_PATH}/${slug}`}
+                    href={`${localePrefix(locale)}${HUSH_GALLERY_GUIDES_PATH}/${slug}`}
                     className="block rounded-lg border border-gray-200 p-5 hover:shadow-lg transition-shadow"
                   >
                     <h2 className="text-xl font-semibold text-purple-700 mb-1">{t(`items.${slug}.title`)}</h2>

@@ -9,19 +9,19 @@
       "badge": "现已推出",
       "title": "Hush Gallery - 隐藏照片和视频",
       "subtitle": "私人照片库",
-      "description": "A secure and private photo gallery application that allows you to keep your personal photos safe and organized. With advanced privacy features and intuitive design, it's the perfect solution for protecting your memories.",
+      "description": "Zuki Apps 出品的 Hush Gallery——在设备上隐藏并保护照片和视频。从 WhatsApp 或“照片”分享到私密保险库,用标签整理,用 PIN 码或生物识别锁定(高级版),并可选择备份到 iCloud 或 Google 云端硬盘。本地使用无需账户。",
       "structuredDataDescription": "Hush Gallery — iOS 和 Android 的私人照片和视频库。通过共享隐藏WhatsApp中的媒体和照片、使用标签、PIN/生物识别应用程序锁定 (Premium)、可选的 iCloud/Google Drive 备份进行组织。由 Zuki Apps 打包com.zuki.apps.hushGallery。",
-      "seoTitle": "Hush Gallery — 私人照片库 | Zuki Apps",
-      "metaDescription": "将照片和视频隐藏在私人保管库中。 PIN 锁、标签、WhatsApp 导入。 iOS 和 Android 免费 — 立即下载。"
+      "seoTitle": "Hush Gallery：隐藏照片和视频 | Zuki Apps",
+      "metaDescription": "把私密照片和视频藏进手机里的保管库。可从 WhatsApp、Telegram 或相册添加，无需注册账户。iPhone 和 Android 免费下载。"
     },
     "features": {
       "title": "主要特点",
       "privacy": {
         "title": "隐私第一",
-        "description": "Your photos are stored securely with advanced encryption",
+        "description": "照片保存在应用的私有目录中",
         "items": [
           "应用程序私有目录中的本地优先存储",
-          "Optional encrypted cloud backup",
+          "可选云备份(加密即将推出)",
           "PIN/密码和生物特征认证",
           "其他应用无法访问"
         ]
@@ -31,7 +31,7 @@
         "description": "所有媒体都存储在本地，并具有可选的云同步功能",
         "items": [
           "私人应用程序存储",
-          "Client-side encryption for cloud backup",
+          "可选云备份(加密即将推出)",
           "从系统图库导入",
           "导出并保留元数据"
         ]
@@ -41,11 +41,11 @@
         "description": "高效管理您的照片和视频",
         "items": [
           "自定义文件夹管理",
-          "Media organization tools",
-          "Search and filter capabilities",
-          "Metadata preservation",
-          "搜索和过滤功能",
-          "元数据保存"
+          "无限标签(高级版)或最多 5 个标签(免费)",
+          "多选批量操作",
+          "照片和视频分开查看",
+          "搜索和筛选",
+          "保留元数据"
         ]
       },
       "security": {
@@ -62,23 +62,23 @@
       },
       "backup": {
         "title": "云备份",
-        "description": "Optional encrypted cloud backup for your media",
+        "description": "可选云备份(加密即将推出)",
         "items": [
-          "Client-side encryption",
-          "Firebase or iCloud/Google Drive support",
-          "Selective backup",
-          "Automatic sync"
+          "iCloud(iOS)或 Google 云端硬盘(Android)备份",
+          "选择性备份",
+          "自动同步",
+          "文件加密即将推出"
         ]
       },
       "import": {
         "title": "导入/导出",
         "description": "轻松的媒体管理",
         "items": [
-          "Import from system gallery",
-          "Export back with metadata",
-          "Batch operations",
-          "Format preservation",
-          "格式保存"
+          "分享扩展:隐藏来自 WhatsApp、信息、图库等应用的照片",
+          "从系统图库导入",
+          "导出时保留元数据",
+          "批量操作",
+          "保留文件格式"
         ]
       }
     },
@@ -122,8 +122,8 @@
         },
         {
           "number": "3",
-          "title": "Auto-Hide & Encrypt",
-          "description": "Your photos are automatically hidden and encrypted"
+          "title": "私密保存",
+          "description": "媒体会复制到您设备上 Hush Gallery 的私密保险库"
         },
         {
           "number": "4",
@@ -171,7 +171,7 @@
       },
       "pricing": {
         "oneTime": "一次性购买",
-        "description": "Unlock all premium features forever"
+        "description": "一次付费,永久解锁所有高级功能"
       }
     },
     "status": {
@@ -179,7 +179,7 @@
       "description": "可在 App Store 和 Google Play 下载",
       "version": "版本",
       "status": "地位",
-      "versionValue": "1.0.13+14",
+      "versionValue": "1.0.18+21",
       "statusValue": "可在 App Store 和 Google Play 下载"
     },
     "download": {
@@ -327,8 +327,8 @@
     },
     "faq": {
       "title": "常见问题解答",
-      "subtitle": "Answers for users and search assistants about Hush Gallery features, privacy, and troubleshooting.",
-      "viewAllSupport": "Full support page",
+      "subtitle": "关于隐私、导入、分享扩展、标签、应用锁、备份、高级版和故障排除的解答。完整列表也可在支持页面查看。",
+      "viewAllSupport": "完整支持页面",
       "items": [
         {
           "question": "Hush Gallery是什么？",
@@ -420,7 +420,7 @@
         },
         {
           "question": "如何联系支持人员？",
-          "answer": "Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/hush-gallery/support. Privacy: https://zukiapps.com/hush-gallery/privacy. Terms: https://zukiapps.com/hush-gallery/terms."
+          "answer": "请发送邮件至 zuki.apps.dev@gmail.com 或访问 https://zukiapps.com/hush-gallery/support 。隐私: https://zukiapps.com/hush-gallery/privacy 条款: https://zukiapps.com/hush-gallery/terms"
         },
         {
           "question": "Zuki Apps 可以访问我的照片吗？",
@@ -474,119 +474,123 @@
     },
     "screenshots": {
       "title": "屏幕截图和指南",
-      "subtitle": "Visual overview of Hush Gallery features and step-by-step flows.",
-      "featuresTitle": "Features",
-      "howToTitle": "How-to",
+      "subtitle": "Hush Gallery 的真实界面:图库、标签、安全、备份和新手引导。",
+      "featuresTitle": "应用界面",
+      "howToTitle": "如何隐藏照片",
       "onboardingTitle": "首次巡演",
       "onboardingSubtitle": "导入前解释隐私、标签和可选云备份。",
       "items": [
         {
-          "id": "画廊",
+          "id": "gallery",
           "title": "私人画廊网格",
-          "description": "Browse photos and videos in a secure grid. Filter by tags, sort by date or size, and swipe to delete with undo.",
+          "description": "在安全的网格中浏览照片和视频。可按“全部”“无标签”或自定义标签筛选。滑动即可删除,并可撤销。",
           "image": "/images/hush-gallery/screenshot-gallery.webp",
-          "alt": "Hush Gallery main photo grid with tag filters",
-          "category": "特征"
+          "alt": "显示缩略图的 Hush Gallery 照片网格",
+          "category": "features"
+        },
+        {
+          "id": "sort",
+          "title": "排序图库",
+          "description": "点按排序图标,可按日期、大小、导入日期、名称或媒体类型排序。",
+          "image": "/images/hush-gallery/screenshot-sort.webp",
+          "alt": "Hush Gallery 排序菜单",
+          "category": "features"
         },
         {
           "id": "tags",
-          "title": "Organize with tags",
-          "description": "Create tags like Business, Personal, or Family. Filter instantly and assign tags in batch selection mode.",
+          "title": "按标签筛选",
+          "description": "创建“度假”或“家人”等标签。点按即可筛选,长按可重命名或调整顺序。",
           "image": "/images/hush-gallery/screenshot-tags.webp",
-          "alt": "Hush Gallery tag management and filter chips",
-          "category": "特征"
+          "alt": "Hush Gallery 标签筛选栏",
+          "category": "features"
         },
         {
           "id": "lock",
-          "title": "App Lock (Premium)",
-          "description": "Protect your vault with PIN and Face ID / Touch ID. Auto-lock after inactivity.",
+          "title": "应用锁",
+          "description": "PIN 码(4 位或 6 位)搭配面容 ID 或触控 ID。无操作时自动锁定(高级版)。",
           "image": "/images/hush-gallery/screenshot-lock.webp",
-          "alt": "Hush Gallery PIN lock screen",
-          "category": "特征"
+          "alt": "Hush Gallery PIN 码锁定界面",
+          "category": "features"
         },
         {
           "id": "backup",
-          "title": "Cloud backup (Premium)",
-          "description": "Backup Now, auto backup, and restore from iCloud or Google Drive.",
-          "image": "/images/hush-gallery/screenshot-backup.webp",
-          "alt": "Hush Gallery backup and restore settings",
-          "category": "特征"
-        },
-        {
-          "id": "settings",
-          "title": "Settings",
-          "description": "Security, backup, Premium, language, theme, and account in one place.",
-          "image": "/images/hush-gallery/screenshot-settings.webp",
-          "alt": "Hush Gallery settings screen",
-          "category": "特征"
+          "title": "云备份",
+          "description": "可选择备份到 iCloud(iOS)或 Google 云端硬盘(Android)。支持手动备份、恢复和提醒(高级版)。",
+          "image": "/images/hush-gallery/screenshot-backup-2026.webp",
+          "alt": "Hush Gallery 云备份界面",
+          "category": "features"
         },
         {
           "id": "premium",
           "title": "Premium",
           "description": "一次性购买：去除广告、无限标签、应用锁、云备份访问。",
+          "image": "/images/hush-gallery/screenshot-premium.webp",
           "alt": "Hush Gallery Premium 升级画面",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "设置",
+          "id": "settings",
           "title": "设置",
           "description": "安全、加密、备份、Premium、语言、主题、帐户和关于都集中在一个中心。",
+          "image": "/images/hush-gallery/screenshot-settings.webp",
           "alt": "Hush Gallery 设置画面",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "入职-私人",
+          "id": "onboarding-private",
           "title": "私密且安全",
           "description": "首次启动入门：除非您启用备份，否则您的媒体将保留在您的设备上。",
+          "image": "/images/hush-gallery/onboarding-private.webp",
           "alt": "Hush Gallery 加入私人存储",
-          "category": "入职"
+          "category": "onboarding"
         },
         {
-          "id": "入门标签",
+          "id": "onboarding-tags",
           "title": "用标签组织",
           "description": "入门说明了用于过滤和分组照片和视频的自定义标签。",
+          "image": "/images/hush-gallery/onboarding-tags.webp",
           "alt": "Hush Gallery 入门标签",
-          "category": "入职"
+          "category": "onboarding"
         }
       ]
     },
     "manual": {
-      "title": "User Manual",
-      "subtitle": "Quick reference for common tasks.",
+      "title": "用户手册",
+      "subtitle": "导入、标签、安全、备份和分享的分步指南。",
       "sections": [
         {
-          "title": "Import from gallery",
+          "title": "1. 开始使用",
           "steps": [
-            "Open Hush Gallery → tap + → Import from Gallery.",
-            "Select photos/videos → confirm import.",
-            "Optional: delete originals when prompted.",
+            "从 App Store 或 Google Play 安装 Hush Gallery。",
+            "首次启动时接受隐私声明。媒体默认保留在您的设备上。",
+            "完成或跳过引导(私有存储、标签、可选备份)。",
             "点击图库中的 + 导入您的第一张照片或视频。"
           ]
         },
         {
-          "title": "Share from another app",
+          "title": "2. 图库与筛选",
           "steps": [
-            "Select media in Photos, WhatsApp, etc.",
-            "Tap Share → Hush Gallery.",
-            "Open Hush Gallery and complete import.",
+            "打开图库网格浏览缩略图。",
+            "按全部、无标签或自定义标签筛选。",
+            "点按 ⇅(排序),可按日期、大小、导入日期、名称或类型排序。",
             "向左滑动一行即可删除；撤消出现在永久删除之前。"
           ]
         },
         {
-          "title": "Enable App Lock (Premium)",
+          "title": "3. 导入媒体",
           "steps": [
-            "Upgrade to Premium if needed.",
-            "Settings → Security → App Lock → set PIN.",
-            "Enable biometric unlock and auto-lock timeout.",
+            "点按 +,然后选择照片图库或相机。",
+            "文件会复制到 Hush Gallery 的私有存储。",
+            "导入过程中出现提示时,可选择删除原件。",
             "从其他应用程序：分享→Hush Gallery，然​​后打开Hush Gallery即可完成。"
           ]
         },
         {
-          "title": "Backup and restore",
+          "title": "4. 查看与选择",
           "steps": [
-            "Settings → Backup → Backup Now (Premium).",
-            "Enable Auto Backup for scheduled sync.",
-            "On new device: Restore from Backup after sign-in.",
+            "点按缩略图全屏查看,双指捏合可缩放。",
+            "长按缩略图进入选择模式。",
+            "选择多个项目进行导出、分享、添加标签或删除。",
             "导出到图库会将项目复制回系统照片应用程序。"
           ]
         },
@@ -611,9 +615,7 @@
         {
           "title": "7. 加密",
           "steps": [
-            "设置 → 加密以启用可选的磁盘加密。",
-            "加密密钥存储在设备安全飞地/密钥库中。",
-            "启用后，媒体文件在本地写入之前会被加密。"
+            "设备上的文件目前尚未加密,该功能将在后续版本推出。"
           ]
         },
         {
@@ -735,7 +737,7 @@
         },
         {
           "title": "在应用内发送反馈",
-          "description": "Settings → About → Send feedback, or email zuki.apps.dev@gmail.com before leaving a store review."
+          "description": "在商店留下评价之前,请通过“设置”→“关于”→“发送反馈”或发送邮件至 zuki.apps.dev@gmail.com 联系我们。"
         }
       ]
     },
@@ -747,6 +749,265 @@
       "tips": "尖端",
       "faq": "FAQ",
       "download": "下载"
+    },
+    "guides": {
+      "metaTitle": "Hush Gallery 指南:隐藏照片和视频 | Zuki Apps",
+      "metaDescription": "在 iPhone 和 Android 上隐藏照片和视频的分步指南:适用于 WhatsApp、Telegram、“照片”以及任何带分享按钮的应用。",
+      "title": "Hush Gallery 指南",
+      "intro": "简短实用的指南,教您让私密照片和视频远离相册,附 iPhone 和 Android 步骤。",
+      "labels": {
+        "guides": "指南",
+        "more": "更多指南",
+        "faq": "常见问题",
+        "updated": "更新日期",
+        "read": "阅读指南",
+        "ctaTitle": "获取 Hush Gallery",
+        "ctaText": "iPhone 和 Android 免费使用,无需账户。",
+        "appPage": "关于 Hush Gallery"
+      },
+      "items": {
+        "hide-photos-from-any-app": {
+          "metaTitle": "隐藏任意应用中的照片(iPhone 和 Android) | Zuki Apps",
+          "metaDescription": "用分享按钮将 WhatsApp、Telegram、Google 相册、文件或邮件中的照片和视频发送到私密保险库。无需账户。",
+          "title": "如何隐藏任意应用中的照片和视频",
+          "intro": "大多数显示照片或视频的应用都有分享按钮。Hush Gallery 会加入该菜单,您只需点几下,就能把聊天、下载或邮件中的图片移到私密保险库,无需先保存到相册。",
+          "sections": [
+            {
+              "heading": "您需要准备",
+              "paragraphs": [
+                "在 iPhone 或 Android 手机上安装 Hush Gallery。它免费,无需账户或登录:保险库在您的设备上运行。"
+              ]
+            },
+            {
+              "heading": "在 iPhone 上",
+              "steps": [
+                "在照片或视频所在的应用中将其打开:“照片”、WhatsApp、Telegram、“文件”、“邮件”或其他应用。",
+                "点按分享按钮。要一次发送多个,请先选中它们。",
+                "在分享菜单中选择 Hush Gallery。如果没有显示,请滑到应用行的末尾,点按“更多”,然后添加 Hush Gallery。",
+                "Hush Gallery 会打开并导入文件。首次使用时,请先接受隐私声明,再确认导入。",
+                "如果 Hush Gallery 询问是否从“照片”中删除原件,请选择“删除”,只保留保险库中的副本。"
+              ],
+              "paragraphs": [
+                "在 iPhone 上,每次最多可分享 50 张照片和 50 个视频。"
+              ]
+            },
+            {
+              "heading": "在 Android 上",
+              "steps": [
+                "在照片或视频所在的应用中将其打开:Google 相册、图库、WhatsApp、Telegram、Files 或其他应用。",
+                "点按“分享”。要一次发送多个,请先选中它们。",
+                "选择 Hush Gallery。如有提示,请允许访问照片。",
+                "Hush Gallery 会将文件导入其私有存储。",
+                "要移除原件,请接受删除提示,或在 Hush Gallery 的“设置”→“删除”中开启自动删除源文件。"
+              ]
+            },
+            {
+              "heading": "原件会怎样?",
+              "paragraphs": [
+                "分享会把文件复制到 Hush Gallery。原件仍留在原处(相册、聊天或下载文件夹),直到您将其删除。",
+                "对于照片图库中的图片,Hush Gallery 会提示为您删除原件。聊天中的文件如果不想保留,请在聊天应用中删除。",
+                "删除的照片通常会先进入“最近删除”相簿或回收站。清空后才会彻底删除。"
+              ]
+            },
+            {
+              "heading": "文件保存在哪里",
+              "paragraphs": [
+                "导入的文件保存在手机上 Hush Gallery 的私有存储中,不会出现在相册里,其他应用也无法浏览。除非您开启云备份(保存到您自己的 iCloud 或 Google 账户),否则不会上传任何内容。",
+                "要用 PIN 码、面容 ID 或指纹锁定保险库,请开启应用锁(包含在高级版中,一次性购买)。没有应用锁时,任何能在您已解锁的手机上打开该应用的人都能看到保险库。"
+              ]
+            },
+            {
+              "heading": "如果没有看到导入的内容",
+              "paragraphs": [
+                "请自行打开 Hush Gallery:等待中的导入会在应用启动时执行。如果分享菜单显示错误,请重新分享文件。"
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "可以从哪些应用分享?",
+              "answer": "任何能通过分享按钮以文件形式发送照片或视频的应用,例如“照片”、Google 相册、WhatsApp、Telegram、Signal、“文件”、“邮件”和 Gmail。不支持以文件形式分享媒体的应用不会显示 Hush Gallery。"
+            },
+            {
+              "question": "一次可以分享多少张照片?",
+              "answer": "在 iPhone 上,每次最多 50 张照片和 50 个视频。在 Android 上,取决于发送应用允许选择的数量。"
+            },
+            {
+              "question": "分享会把我的照片上传到别处吗?",
+              "answer": "不会。文件只在您的手机上从一个应用转到另一个应用。只有开启云备份时,Hush Gallery 才会上传,而且是上传到您自己的 iCloud 或 Google 账户。"
+            },
+            {
+              "question": "Hush Gallery 免费吗?",
+              "answer": "是的。私密图库、导入、导出和最多 5 个标签均免费,带横幅广告。高级版为一次性购买,增加应用锁、云备份和无限标签,并移除广告。"
+            }
+          ]
+        },
+        "hide-whatsapp-photos": {
+          "metaTitle": "从相册中隐藏 WhatsApp 照片 | Zuki Apps",
+          "metaDescription": "阻止 WhatsApp 占满相册,并用分享按钮将私密照片和视频移到单独的保险库。附 iPhone 和 Android 步骤。",
+          "title": "如何从相册中隐藏 WhatsApp 照片和视频",
+          "intro": "WhatsApp 可能会把收到的每张照片和每个视频保存到手机相册。下面介绍如何关闭此功能,以及如何把想保密的图片移到 Hush Gallery。",
+          "sections": [
+            {
+              "heading": "步骤 1:阻止 WhatsApp 将媒体保存到相册",
+              "bullets": [
+                "iPhone:在 WhatsApp 中打开“设置”→“对话”,关闭保存到“照片”的选项。",
+                "Android:在 WhatsApp 中打开“设置”→“对话”,关闭“媒体可见性”。"
+              ],
+              "paragraphs": [
+                "您也可以只更改某个对话:打开对话,点按名称,然后在那里更改设置。",
+                "此设置仅影响新的照片和视频。已保存的仍留在相册中,步骤 3 会处理它们。"
+              ]
+            },
+            {
+              "heading": "步骤 2:将私密照片移到 Hush Gallery",
+              "steps": [
+                "打开对话,点按照片或视频。",
+                "点按分享图标。在 Android 上,它可能在 ⋮ 菜单中。",
+                "在分享菜单中选择 Hush Gallery。",
+                "Hush Gallery 会打开。请确认导入。"
+              ],
+              "paragraphs": [
+                "要一次移动多个,请打开对话的媒体(点按对话名称,再点“媒体”),选中后一起分享。"
+              ]
+            },
+            {
+              "heading": "步骤 3:清理相册中已有的 WhatsApp 照片",
+              "paragraphs": [
+                "如果之前开启了保存,WhatsApp 照片通常集中在 iPhone 的 WhatsApp 相簿或 Android 的 WhatsApp Images 文件夹中。",
+                "打开该相簿,选择私密照片,分享到 Hush Gallery,并让它删除原件。然后清空“最近删除”或回收站。"
+              ]
+            },
+            {
+              "heading": "步骤 4:如有需要,删除对话中的副本",
+              "paragraphs": [
+                "将照片移到保险库不会将其从对话中移除。如果也不想在那里保留,请在 WhatsApp 中删除该消息。"
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "发送者会知道我移动了照片吗?",
+              "answer": "不会。分享到 Hush Gallery 只在您的手机上进行,WhatsApp 不会通知任何人。"
+            },
+            {
+              "question": "适用于一次性查看的照片吗?",
+              "answer": "不适用。WhatsApp 不允许保存或分享一次性查看的照片或视频。"
+            },
+            {
+              "question": "可以移动语音消息或文档吗?",
+              "answer": "不可以。Hush Gallery 仅支持照片和视频。"
+            },
+            {
+              "question": "需要先备份 WhatsApp 吗?",
+              "answer": "不需要。Hush Gallery 会复制您分享的文件。您的 WhatsApp 对话和备份不会改变。"
+            }
+          ]
+        },
+        "hide-telegram-photos": {
+          "metaTitle": "隐藏 Telegram 照片和视频 | Zuki Apps",
+          "metaDescription": "阻止 Telegram 将媒体保存到相册,然后用分享按钮将私密照片和视频移到 Hush Gallery。适用于 iPhone 和 Android。",
+          "title": "如何隐藏 Telegram 照片和视频",
+          "intro": "Telegram 可能会把收到的媒体保存到手机相册。下面介绍如何关闭此功能,以及如何把私密照片和视频保存在 Hush Gallery 中。",
+          "sections": [
+            {
+              "heading": "步骤 1:关闭 Telegram 自动保存",
+              "paragraphs": [
+                "在 Telegram 中打开“设置”→“数据和存储”,关闭保存到相册。英文界面中,iPhone 上名为 Save to Photos,Android 上名为 Save to Gallery。具体名称可能因 Telegram 版本而异。",
+                "此设置仅影响新的媒体。已保存的照片和视频仍留在相册中。"
+              ]
+            },
+            {
+              "heading": "步骤 2:分享到 Hush Gallery",
+              "steps": [
+                "打开对话,点按照片或视频。",
+                "打开分享选项:点按分享图标,或在 ⋯ 或 ⋮ 菜单中选择“分享”。",
+                "在手机的分享菜单中选择 Hush Gallery。",
+                "Hush Gallery 会打开。请确认导入。"
+              ],
+              "paragraphs": [
+                "如果 Telegram 只提供转发到其他对话,请先将文件保存到相册,再从相册分享到 Hush Gallery,并让它删除原件。"
+              ]
+            },
+            {
+              "heading": "步骤 3:清理副本",
+              "paragraphs": [
+                "已保存的 Telegram 媒体通常在 Telegram 相簿或文件夹中。选择私密内容,分享到 Hush Gallery,并删除原件。然后清空“最近删除”或回收站。",
+                "对话中的副本会一直保留,直到您在 Telegram 中删除该消息。"
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "可以导入私密对话或受保护频道中的媒体吗?",
+              "answer": "通常不可以。Telegram 限制在私密对话以及限制保存内容的群组或频道中保存和分享。"
+            },
+            {
+              "question": "我分享照片时,Telegram 会通知别人吗?",
+              "answer": "不会。分享到 Hush Gallery 只在您的手机上进行。"
+            },
+            {
+              "question": "可以移动照片和视频以外的文件吗?",
+              "answer": "不可以。Hush Gallery 仅支持照片和视频。"
+            }
+          ]
+        },
+        "hide-photos-iphone-without-hidden-album": {
+          "metaTitle": "不用“已隐藏”相簿,在 iPhone 上隐藏照片 | Zuki Apps",
+          "metaDescription": "iPhone 的“已隐藏”相簿可用面容 ID 或手机密码打开,并保留在 iCloud 中。了解如何将私密照片放入单独的保险库。",
+          "title": "如何不用“已隐藏”相簿在 iPhone 上隐藏照片",
+          "intro": "“照片”应用中的“已隐藏”相簿可以快速将图片移出图库视图。但它有局限;根据谁会使用您的手机,单独的保险库可能更适合您。",
+          "sections": [
+            {
+              "heading": "“已隐藏”相簿的工作方式",
+              "bullets": [
+                "自 iOS 16 起,它可用面容 ID、触控 ID 或密码打开,因此任何知道手机密码的人都能打开。",
+                "开启“iCloud 照片”后,隐藏的照片仍保留在 iCloud 中,并出现在您其他 Apple 设备的“已隐藏”相簿里。",
+                "您可以在“照片”设置中隐藏该相簿本身,但照片仍属于您的图库。"
+              ]
+            },
+            {
+              "heading": "选“已隐藏”相簿还是单独的保险库?",
+              "bullets": [
+                "“已隐藏”相簿:系统内置且免费。使用手机的锁屏保护,仍保留在照片图库和“iCloud 照片”中。",
+                "Hush Gallery:照片离开图库,保存在应用的私有存储中,因此不会同步到“iCloud 照片”。备份为可选项,保存到您自己的 iCloud 账户。带独立 PIN 码的应用锁包含在高级版中。"
+              ]
+            },
+            {
+              "heading": "将照片从“照片”移到 Hush Gallery",
+              "steps": [
+                "打开“照片”,点按“选择”,然后选中照片和视频。",
+                "点按“分享”,然后选择 Hush Gallery。",
+                "在 Hush Gallery 中确认导入。",
+                "出现提示时,让 Hush Gallery 从“照片”中删除原件。",
+                "打开“相簿”→“最近删除”,在那里也将其删除。否则 iPhone 会保留 30 天。"
+              ],
+              "paragraphs": [
+                "您也可以在应用内导入:点按 +,然后选择从图库导入。",
+                "已经在使用“已隐藏”相簿?打开它,选择照片,用同样的方法分享到 Hush Gallery。"
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "Hush Gallery 比“已隐藏”相簿更安全吗?",
+              "answer": "两者方式不同,并非处处更强。Hush Gallery 让照片远离图库和“iCloud 照片”,高级版还用独立于手机密码的 PIN 码保护。它目前还不会加密设备上的文件,该功能将在后续版本推出。"
+            },
+            {
+              "question": "保险库中的照片还会备份吗?",
+              "answer": "不会通过“iCloud 照片”备份。请开启 Hush Gallery 自己的云备份(高级版),或在删除应用前导出照片:卸载应用会移除保险库。"
+            },
+            {
+              "question": "以后可以把照片放回图库吗?",
+              "answer": "可以。打开照片并选择导出到图库,或选中多张一起导出。"
+            }
+          ]
+        }
+      }
+    },
+    "press": {
+      "heading": "媒体报道(2014 年)",
+      "disclaimer": "Android Authority 曾将最初的 Android 版 Hush Gallery 评为“每日独立应用”。该文章介绍的是 2014 年 DreamBit Apps 的版本,而非当前 Zuki Apps 的版本。"
     }
   }
 }

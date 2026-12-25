@@ -175,7 +175,7 @@
       "version": "Версия",
       "tests": "Тесты",
       "status": "Статус",
-      "versionValue": "1.0.9+74",
+      "versionValue": "1.0.19+102",
       "testsValue": "1062+ тестов",
       "statusValue": "Доступно в App Store и Google Play"
     },
@@ -279,7 +279,7 @@
           "Google AdMob, Google User Messaging Platform: реклама и согласие на рекламу в бесплатной версии",
           "Google Sign-In, Sign in with Apple: вход в аккаунт",
           "Apple App Store, Google Play: покупки и проверка подписок",
-          "Twilio SendGrid: доставка отправляемых вами писем-приглашений"
+          "Resend: доставка отправляемых вами писем-приглашений"
         ]
       },
       "ads": {
@@ -425,7 +425,7 @@
           "item6": "Удалите уведомления об авторских правах или attнарушения с Zuli Monsters изображений или персонажей."
         },
         "content2c": "Все права защищены. Любое несанкционированное использование, воспроизведение, распространение или коммерческое использование изображений или персонажей Zuli Monsters представляет собой нарушение авторских прав и может привести к судебному иску.",
-        "content2d": "For licensing inquiries or permission to use Zuli Monsters images or characters, please contact us at zuki.apps.dev@gmail.com.",
+        "content2d": "По вопросам лицензирования или разрешения на использование изображений и персонажей Zuli Monsters пишите на zuki.apps.dev@gmail.com.",
         "subtitle3": "6.3. Ограниченная лицензия",
         "content3": "Мы предоставляем вам ограниченную, неисключительную, непередаваемую, отзывную лицензию на доступ к Сервису и его использование в личных некоммерческих целях в соответствии с настоящими Условиями."
       },
@@ -523,7 +523,7 @@
         "subtitle1": "15.1. Применимое право",
         "content1": "Настоящие Условия регулируются и толкуются в соответствии с законодательством Израиля, без учета положений коллизионного права.",
         "subtitle2": "15.2. Процесс разрешения споров",
-        "content2": "If you have any concerns or disputes regarding the Service, please contact us first at zuki.apps.dev@gmail.com. We will attempt to resolve any disputes in good faith."
+        "content2": "Если у вас есть претензии или споры, связанные с Сервисом, сначала напишите нам на zuki.apps.dev@gmail.com. Мы постараемся добросовестно урегулировать любой спор."
       },
       "section16": {
         "title": "16. Изменения в Условиях",
@@ -806,36 +806,36 @@
       "featuresTitle": "Экраны приложений",
       "items": [
         {
-          "id": "списки",
+          "id": "lists",
           "title": "Ваши списки",
           "description": "Создавайте и управляйте несколькими списками покупок.",
           "image": "/images/zulist/screenshot-lists.webp",
           "alt": "Ваши списки — zulist",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "общий",
+          "id": "shared",
           "title": "Общий список",
           "description": "Сотрудничайте в режиме реального времени с семьей или соседями по комнате.",
           "image": "/images/zulist/screenshot-shared.webp",
           "alt": "Общий список — zulist",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "приглашать",
+          "id": "invite",
           "title": "Пригласить и поделиться",
           "description": "Отправьте ссылку для приглашения — для гостей учетная запись не требуется.",
           "image": "/images/zulist/screenshot-invite.webp",
           "alt": "Пригласить и поделиться — zulist",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "виджет",
+          "id": "widget",
           "title": "Домашний виджет",
           "description": "Просматривайте элементы с главного экрана.",
           "image": "/images/zulist/screenshot-widget.webp",
           "alt": "Домашний виджет — zulist",
-          "category": "функции"
+          "category": "features"
         }
       ]
     },
@@ -933,11 +933,11 @@
         },
         {
           "question": "Почему виджет не соответствует списку, который я просматриваю?",
-          "answer": "Виджет всегда показывает ваш **основной список** из настроек."
+          "answer": "Виджет всегда показывает ваш основной список из настроек."
         },
         {
           "question": "Как добавить виджет?",
-          "answer": "См. [Как: виджет главного экрана](./how-to-home-widget.md)."
+          "answer": "См. Как: виджет главного экрана."
         },
         {
           "question": "Что включает в себя Premium?",

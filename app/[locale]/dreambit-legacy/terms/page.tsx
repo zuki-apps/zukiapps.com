@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -17,8 +18,8 @@ export async function generateMetadata({
   if (!routing.locales.includes(locale as any)) notFound();
   const t = await getTranslations({ locale, namespace: 'dreambitLegacy.terms' });
   return {
-    title: t('metaTitle'),
-    description: t('description'),
+    title: seoTitle(t('metaTitle')),
+    description: seoDescription(t('description')),
     robots: 'index, follow',
     alternates: {
       canonical: buildCanonical(locale, '/dreambit-legacy/terms'),

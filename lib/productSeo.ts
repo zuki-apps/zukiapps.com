@@ -19,6 +19,16 @@ export function truncateSeoText(text: string, max: number): string {
   return `${(lastSpace > max * 0.6 ? slice.slice(0, lastSpace) : slice).trim()}…`;
 }
 
+/** Page title for search results: drops the brand suffix before cutting any words. */
+export function seoTitle(text: string): string {
+  if (text.length <= 65) return text;
+  return truncateSeoText(text.replace(/\s*\|\s*Zuki Apps$/, ''), 65);
+}
+
+export function seoDescription(text: string): string {
+  return text.length <= 170 ? text : truncateSeoText(text, 160);
+}
+
 export function resolveProductSeoTitle(t: TranslateFn): string {
   if (t.has?.('hero.seoTitle')) return truncateSeoText(t('hero.seoTitle'), MAX_TITLE);
   const title = t('hero.title');

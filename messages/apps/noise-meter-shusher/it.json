@@ -43,16 +43,16 @@
     },
     "status": {
       "title": "Disponibilità",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.noisemeter. Store links appear when listings are public.",
+      "description": "Per iOS e Android. ID dell'app Android: com.zuki.apps.noisemeter. I link agli store sono qui sotto.",
       "version": "Versione",
       "status": "Piattaforma",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.4+14",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Scaricamento",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Scarica Noise Meter — Shusher dall'App Store e da Google Play.",
+      "soon": "Usa i pulsanti qui sotto per aprire le pagine degli store.",
       "appStoreUrl": "https://apps.apple.com/il/app/noise-meter-shusher/id6763019075",
       "appStoreAlt": "Scarica su App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.noisemeter",
@@ -140,36 +140,36 @@
       "featuresTitle": "Schermate dell'app",
       "items": [
         {
-          "id": "misuratore di vita",
+          "id": "live-meter",
           "title": "Fonometro dal vivo",
           "description": "Indicatore dB e forma d'onda in tempo reale durante la misurazione.",
           "image": "/images/noise-meter-shusher/screenshot-live-meter.webp",
           "alt": "Fonometro dal vivo - shusher del fonometro",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "risultati",
+          "id": "results",
           "title": "Risultati della sessione",
           "description": "Media, minima, massima, categoria di rumore e suggerimenti dopo ogni sessione.",
           "image": "/images/noise-meter-shusher/screenshot-results.webp",
           "alt": "Risultati della sessione: shusher del misuratore di rumore",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "zitto",
+          "id": "shusher",
           "title": "Avvisi Shush",
           "description": "Imposta una soglia e ricevi solleciti in-app quando il rumore oltrepassa il tuo limite.",
           "image": "/images/noise-meter-shusher/screenshot-shusher.webp",
           "alt": "Avvisi Shusher: shusher del misuratore di rumore",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "storia",
+          "id": "history",
           "title": "Storia",
           "description": "Confronta stanze e orari: i dati rimangono sul tuo dispositivo.",
           "image": "/images/noise-meter-shusher/screenshot-history.webp",
           "alt": "Storia: shusher del misuratore di rumore",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
           "id": "premium",
@@ -177,7 +177,7 @@
           "description": "Sessioni più lunghe, grafici, esportazione CSV, temi e nessuna pubblicità.",
           "image": "/images/noise-meter-shusher/screenshot-premium.webp",
           "alt": "Premium — silenziatore del fonometro",
-          "category": "caratteristiche"
+          "category": "features"
         }
       ]
     },
@@ -271,31 +271,31 @@
         },
         {
           "title": "Quando utilizzare una sessione breve o lunga",
-          "description": "| Obiettivo | Suggerimento | |------|-----------| | Istantanea veloce | 5 s (predefinito) | | Ciclo HVAC | 15–30 s (Premium) | | Livello di conversazione | 10–15 s mentre le persone parlano in modo naturale | | Rumore della strada | 30–60 s (Premium) per catturare i picchi | ---"
+          "description": "Istantanea veloce: 5 s (predefinito) · Ciclo HVAC: 15–30 s (Premium) · Livello di conversazione: 10–15 s mentre le persone parlano in modo naturale · Rumore della strada: 30–60 s (Premium) per catturare i picchi"
         },
         {
           "title": "Media semplice vs media energetica (Leq)",
-          "description": "Ronzio costante (ventola, CA costante) → la media semplice va bene. - Rumore violento (stoviglie, traffico, chatter in classe) → passa alla media energetica (Leq) in Impostazioni per un punteggio più giusto. ---"
+          "description": "Ronzio costante (ventola, CA costante) → la media semplice va bene. - Rumore violento (stoviglie, traffico, chatter in classe) → passa alla media energetica (Leq) in Impostazioni per un punteggio più giusto."
         },
         {
           "title": "Casi d'uso di Shusher",
-          "description": "| Scenario | Soglia iniziale | |----------|-------------| | Biblioteca/studio | 45–55dB | | Focus sull'ufficio aperto | 55–65dB | | Soggiorno con bambini | 65–75dB | | Officina/garage | 75-85dB | Abbassare la soglia se gli avvisi vengono attivati ​​raramente; alzatelo se troppo sensibile. ---"
+          "description": "Biblioteca/studio: 45–55dB · Focus sull'ufficio aperto: 55–65dB · Soggiorno con bambini: 65–75dB · Officina/garage: 75-85dB. Abbassare la soglia se gli avvisi vengono attivati ​​raramente; alzatelo se troppo sensibile."
         },
         {
           "title": "Confronta prima e dopo",
-          "description": "1. Misurare prima di un cambio (tappeto, tende, guarnizione della porta, cartello “ore tranquille”). 2. Applicare la modifica. 3. Misurare dopo alla stessa ora del giorno. 4. Salva entrambi nella Cronologia con nomi chiari. Piccoli cali di dB possono significare uno spazio notevolmente più calmo. ---"
+          "description": "1. Misurare prima di un cambio (tappeto, tende, guarnizione della porta, cartello “ore tranquille”). 2. Applicare la modifica. 3. Misurare dopo alla stessa ora del giorno. 4. Salva entrambi nella Cronologia con nomi chiari. Piccoli cali di dB possono significare uno spazio notevolmente più calmo."
         },
         {
           "title": "Condividere i risultati senza drammi",
-          "description": "Utilizza etichette neutre: \"Appartamento del martedì alle 20:00\" e non \"A prova di rumore del vicino\". - Condividi il grafico dei risultati per una singola istantanea, non per un misuratore di argomenti in tempo reale. - Ricorda: le letture telefoniche sono approssimative, non prove legali. ---"
+          "description": "Utilizza etichette neutre: \"Appartamento del martedì alle 20:00\" e non \"A prova di rumore del vicino\". - Condividi il grafico dei risultati per una singola istantanea, non per un misuratore di argomenti in tempo reale. - Ricorda: le letture telefoniche sono approssimative, non prove legali."
         },
         {
           "title": "Ridurre i falsi alti",
-          "description": "Non parlare direttamente nel microfono durante la misurazione del rumore ambientale. - Allontanarsi dagli altoparlanti della TV e dalle notifiche del telefono. - Il vento all'aperto può aumentare le letture: schermare il microfono o effettuare misurazioni in ambienti chiusi. ---"
+          "description": "Non parlare direttamente nel microfono durante la misurazione del rumore ambientale. - Allontanarsi dagli altoparlanti della TV e dalle notifiche del telefono. - Il vento all'aperto può aumentare le letture: schermare il microfono o effettuare misurazioni in ambienti chiusi."
         },
         {
           "title": "Premium ne vale la pena?",
-          "description": "Considera Premium se: - Esporta CSV per un proprietario, una scuola o un rapporto interno - Hai bisogno di grafici di sessione per vedere i picchi durante una riunione - Desideri campioni più lunghi e nessuna pubblicità durante i ripetuti controlli giornalieri Acquisto una tantum: nessun abbonamento. ---"
+          "description": "Considera Premium se: - Esporta CSV per un proprietario, una scuola o un rapporto interno - Hai bisogno di grafici di sessione per vedere i picchi durante una riunione - Desideri campioni più lunghi e nessuna pubblicità durante i ripetuti controlli giornalieri Acquisto una tantum: nessun abbonamento."
         }
       ]
     },

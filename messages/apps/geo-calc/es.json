@@ -108,67 +108,67 @@
       "featuresTitle": "Pantallas de aplicaciones",
       "items": [
         {
-          "id": "hogar",
+          "id": "home",
           "title": "Tres herramientas, una aplicación",
           "description": "Convertidor de coordenadas, distancia y rumbo, y medición de mapas desde una pantalla de inicio.",
           "image": "/images/geo-calc/screenshot-home.webp",
           "alt": "GEO Calc pantalla de inicio con herramientas de conversor, distancia y mapas",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "convertidor",
+          "id": "converter",
           "title": "Cada formato de coordenadas",
           "description": "Resultados DD, DMS, UTM y MGRS uno al lado del otro en WGS84.",
           "image": "/images/geo-calc/screenshot-converter.webp",
           "alt": "GEO Calc convertidor de coordenadas que muestra UTM y grados decimales",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "distancia",
+          "id": "distance",
           "title": "Distancia geodésica y azimut",
           "description": "Vincenty inversa entre dos puntos con lectura de rumbo.",
           "image": "/images/geo-calc/screenshot-distance.webp",
           "alt": "GEO Calc calculadora de distancia y rumbo",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "mapa",
+          "id": "map",
           "title": "Medir caminos y áreas",
           "description": "Dibuje en el mapa sin conexión: longitud del camino y área del polígono en el elipsoide.",
           "image": "/images/geo-calc/screenshot-map.webp",
           "alt": "GEO Calc medida de mapa fuera de línea con área de polígono",
-          "category": "características"
+          "category": "features"
         },
         {
           "id": "navigate",
-          "title": "Walk to any point",
-          "description": "Live compass arrow and arrival alert for field navigation.",
+          "title": "Camine hasta cualquier punto",
+          "description": "Flecha de brújula en vivo y aviso de llegada para navegar sobre el terreno.",
           "image": "/images/geo-calc/screenshot-navigate.webp",
-          "alt": "GEO Calc navigator with compass arrow to waypoint",
-          "category": "características"
+          "alt": "GEO Calc: Camine hasta cualquier punto",
+          "category": "features"
         },
         {
           "id": "live-gps",
-          "title": "Know where you stand",
-          "description": "Live GPS coordinates in DD, DMS, UTM, and MGRS.",
+          "title": "Sepa dónde está",
+          "description": "Coordenadas GPS en vivo en DD, DMS, UTM y MGRS.",
           "image": "/images/geo-calc/screenshot-live-gps.webp",
-          "alt": "GEO Calc live GPS coordinate readout",
+          "alt": "GEO Calc: Sepa dónde está",
           "category": "features"
         },
         {
           "id": "direct",
-          "title": "Find the destination",
-          "description": "Bearing plus distance to a precise coordinate using Vincenty direct.",
+          "title": "Encuentre el destino",
+          "description": "Rumbo y distancia hasta una coordenada precisa con el método de Vincenty.",
           "image": "/images/geo-calc/screenshot-direct.webp",
-          "alt": "GEO Calc geodesic direct coordinate calculator",
+          "alt": "GEO Calc: Encuentre el destino",
           "category": "features"
         },
         {
           "id": "satellite",
-          "title": "See the terrain",
-          "description": "Satellite imagery for map context in the field.",
+          "title": "Vea el terreno",
+          "description": "Imágenes de satélite para orientarse sobre el terreno.",
           "image": "/images/geo-calc/screenshot-satellite.webp",
-          "alt": "GEO Calc map with satellite imagery",
+          "alt": "GEO Calc: Vea el terreno",
           "category": "features"
         }
       ]

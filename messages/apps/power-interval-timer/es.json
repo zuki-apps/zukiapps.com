@@ -5,7 +5,7 @@
       "badge": "Disponible ahora",
       "title": "Temporizador de intervalos de potencia: Tabata y HIIT",
       "subtitle": "Temporizador de entrenamiento por intervalos",
-      "description": "A minimal, fast, offline interval workout timer for Tabata, HIIT, and short workouts. Features configurable workouts, multiple display modes, sound alerts, and screen casting support.",
+      "description": "Power Interval Timer, de Zuki Apps, es un temporizador de intervalos minimalista, rápido y sin conexión para Tabata, HIIT y entrenamientos cortos. Incluye entrenamientos configurables, 10 modos de visualización (3 gratis + 7 premium), tocar para iniciar o pausar, alertas sonoras, transmisión a pantalla y compatibilidad nativa con TV.",
       "structuredDataDescription": "Temporizador de intervalos de energía: temporizador de intervalos Tabata y HIIT para iOS y Android. Rondas de trabajo/descanso personalizadas, ajustes preestablecidos, modos de visualización, señales de audio. Android com.zuki.apps.powerintervaltimer por Zuki Apps.",
       "seoTitle": "Temporizador de intervalos de potencia: HIIT y Tabata | Zuki Apps",
       "metaDescription": "Temporizador Tabata y HIIT rápido sin conexión con entrenamientos personalizados. Gratis en iOS y Android: comienza tu próxima sesión."
@@ -19,7 +19,7 @@
           "Duración del trabajo (segundos)",
           "Duración del descanso (segundos)",
           "Número de rondas",
-          "Prepare time with race-start beeps",
+          "Tiempo de preparación con pitidos de salida (últimos 4 segundos)",
           "Período de recuperación",
           "Toque en cualquier lugar de la pantalla para iniciar/pausar",
           "Deslizar para editar/eliminar tarjetas de temporizador",
@@ -27,16 +27,16 @@
         ]
       },
       "display": {
-        "title": "Multiple Display Modes",
-        "description": "Choose from 7 different timer display styles",
+        "title": "10 modos de visualización",
+        "description": "Elija entre 10 estilos de temporizador (3 gratis + 7 Premium)",
         "items": [
-          "Circular progress timer",
-          "Digital countdown",
-          "Linear progress bar",
-          "Minimal clean design",
-          "Analog clock style",
-          "Dual timer display",
-          "Chronograph watch style",
+          "Circular (gratis): progreso circular segmentado con indicadores de intervalo",
+          "Digital (gratis): hora digital grande",
+          "Lineal (gratis): barra de progreso horizontal",
+          "Mínimo (Premium): diseño limpio y mínimo",
+          "Analógico (Premium): estilo de reloj analógico",
+          "Doble (Premium): intervalo pequeño y temporizador principal grande",
+          "Cronógrafo (Premium): estilo de reloj con el número de intervalo dentro",
           "Circular segmentada (Premium): anillo circular con segmentos visibles",
           "Minimalista (Premium): mínimo mejorado con texto más grande",
           "Circular anidada (Premium): círculo exterior para segundos, interior para intervalos"
@@ -76,11 +76,11 @@
         "title": "Personalización",
         "description": "Personaliza tu experiencia con el temporizador",
         "items": [
-          "Custom timer images",
-          "Color themes",
-          "Font sizes",
-          "Sound selection",
-          "Dark/Light/System themes",
+          "Imágenes de temporizador personalizadas (de la galería o predeterminadas)",
+          "Temas de color y degradados",
+          "Tamaños y estilos de letra",
+          "Varios sonidos a elegir (incluida la opción sin sonido)",
+          "Tema oscuro, claro o del sistema",
           "Imágenes del temporizador mostradas en la pantalla del temporizador",
           "RTL soporte (hebreo e inglés)"
         ]
@@ -107,11 +107,11 @@
       }
     },
     "status": {
-      "title": "🚧 In Development",
-      "description": "The app is currently in development",
+      "title": "✅ Ya disponible",
+      "description": "Power Interval Timer está disponible para descargar",
       "version": "Versión",
       "status": "Estado",
-      "versionValue": "1.0.5+11",
+      "versionValue": "1.0.7+16",
       "statusValue": "Disponible"
     },
     "download": {
@@ -176,11 +176,11 @@
         },
         "q4": {
           "question": "¿Qué modos de visualización están disponibles?",
-          "answer": "Power Interval Timer offers 7 different display modes: circular progress timer, digital countdown, linear progress bar, minimal clean design, analog clock style, dual timer display, and chronograph watch style. You can switch between modes in the settings or during a workout."
+          "answer": "Power Interval Timer ofrece 10 modos de visualización. Los usuarios gratuitos tienen 3 modos básicos: circular, digital y lineal. Los usuarios Premium (2,99 $, pago único) desbloquean los 10 modos, incluidos mínimo, analógico, dual, cronógrafo, circular segmentado, minimalista y circular anidado. Puede cambiar de modo en los ajustes o al configurar el entrenamiento."
         },
         "q5": {
-          "question": "How do I customize the timer appearance?",
-          "answer": "Go to Settings → Customization. You can customize timer images, color themes, font sizes, sound selection, and choose between Dark, Light, or System theme. Changes will be applied immediately to your timer display."
+          "question": "¿Puedo personalizar los sonidos y la vibración?",
+          "answer": "Sí. Puede activar o desactivar los sonidos y la vibración, y ajustar cómo la app señala los cambios de fase (trabajo, descanso, preparación y cambio de ronda), para que el temporizador se adapte al gimnasio, a casa o a entrenamientos en silencio."
         },
         "q7": {
           "question": "¿Qué es la actualización Premium?",
@@ -266,31 +266,31 @@
         "content": "Power Interval Timer puede solicitar acceso a la biblioteca de fotos para seleccionar imágenes personalizadas del temporizador. Solo accedemos a sus fotos cuando usted elige explícitamente añadir una imagen. Las fotos se almacenan localmente y no se suben a nuestros servidores."
       },
       "section7": {
-        "title": "7. Crash Reporting and Error Analytics",
-        "content": "We use Firebase Crashlytics, a service provided by Google, to collect information about app crashes and errors. This helps us identify and fix issues to improve your experience.",
-        "dataCollected": "Data Collected:",
+        "title": "7. Informes de fallos y análisis de errores",
+        "content": "Usamos Firebase Crashlytics, un servicio de Google, para recopilar información sobre fallos y errores de la app. Nos ayuda a detectar y corregir problemas para mejorar su experiencia.",
+        "dataCollected": "Datos recopilados:",
         "dataCollectedItems": [
-          "Technical information about crashes and errors (stack traces, error messages)",
-          "Device information (operating system, device model, app version)",
-          "Installation ID (a unique identifier for your app installation, not linked to your personal identity)",
-          "Custom diagnostic information related to errors (error codes, operation types)"
+          "Información técnica sobre fallos y errores (trazas de pila, mensajes de error)",
+          "Información del dispositivo (sistema operativo, modelo, versión de la app)",
+          "ID de instalación (identificador único de la instalación de la app, no vinculado a su identidad personal)",
+          "Información de diagnóstico relacionada con errores (códigos de error, tipos de operación)"
         ],
-        "purpose": "Purpose:",
+        "purpose": "Finalidad:",
         "purposeItems": [
-          "Identify and fix bugs and crashes",
-          "Improve app stability and performance",
-          "Analyze error patterns"
+          "Detectar y corregir errores y fallos",
+          "Mejorar la estabilidad y el rendimiento de la app",
+          "Analizar patrones de error"
         ],
-        "dataSharing": "Data Sharing:",
+        "dataSharing": "Intercambio de datos:",
         "dataSharingContent": "Los datos de fallos los procesa Google Firebase y están sujetos a la Política de Privacidad de Google. Por separado, los datos publicitarios pueden ser procesados por Google AdMob como se describe en Publicidad más abajo.",
-        "dataRetention": "Data Retention:",
-        "dataRetentionContent": "Crash reports are retained by Firebase for up to 90 days and are then automatically deleted.",
-        "yourRights": "Your Rights:",
-        "yourRightsContent": "You can opt-out of crash reporting by disabling it in your device settings, though this may prevent us from fixing issues that affect you."
+        "dataRetention": "Conservación de datos:",
+        "dataRetentionContent": "Firebase conserva los informes de fallos hasta 90 días y después los elimina automáticamente.",
+        "yourRights": "Sus derechos:",
+        "yourRightsContent": "Puede desactivar los informes de fallos en los ajustes del dispositivo, aunque esto puede impedirnos corregir problemas que le afecten."
       },
       "section8": {
         "title": "10. Contáctenos",
-        "content": "If you have any questions about this Privacy Policy, please contact us at:",
+        "content": "Si tiene preguntas sobre esta Política de Privacidad, escríbanos a:",
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       },
@@ -319,36 +319,36 @@
       "featuresTitle": "Pantallas de aplicaciones",
       "items": [
         {
-          "id": "hogar",
+          "id": "home",
           "title": "Hogar",
           "description": "Elija un entrenamiento preestablecido o cree sus propios intervalos.",
           "image": "/images/power-interval-timer/screenshot-home.webp",
           "alt": "Inicio — temporizador de intervalo de energía",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "minutero",
+          "id": "timer",
           "title": "Intervalo de trabajo",
           "description": "Gran cuenta atrás con fases claras de trabajo/descanso.",
           "image": "/images/power-interval-timer/screenshot-timer.webp",
           "alt": "Intervalo de trabajo: temporizador de intervalo de potencia",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "configuración",
+          "id": "setup",
           "title": "Configuración",
           "description": "Configura rondas, duraciones y periodos de descanso.",
           "image": "/images/power-interval-timer/screenshot-setup.webp",
           "alt": "Configuración: temporizador de intervalo de energía",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "mostrar",
+          "id": "display",
           "title": "Modos de visualización",
           "description": "Elija la vista que funcione en el gimnasio o en casa.",
           "image": "/images/power-interval-timer/screenshot-display.webp",
           "alt": "Modos de visualización: temporizador de intervalo de energía",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -438,7 +438,7 @@
         },
         {
           "question": "¿Puedo saltarme el descanso o terminar antes?",
-          "answer": "Utilice **Omitir** para la fase actual o **Detener** para finalizar la sesión."
+          "answer": "Utilice Omitir para la fase actual o Detener para finalizar la sesión."
         },
         {
           "question": "¿Cómo hago una pausa con los guantes puestos?",

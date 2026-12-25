@@ -16,15 +16,15 @@
       "metaDescription": "صفير لالتقاط صور سيلفي وصور حيوانات أليفة ولقطات جماعية بدون استخدام اليدين - بدون توقيت سريع. معايرة صافرة الخاص بك، ويعمل حاليا. مجانًا على iOS وAndroid."
     },
     "features": {
-      "title": "Key Features",
+      "title": "الميزات الرئيسية",
       "whistle": {
-        "title": "Whistle Detection",
-        "description": "Automatically capture photos or start/stop video when a whistle is detected",
+        "title": "كشف الصفير",
+        "description": "التقاط الصور أو بدء الفيديو وإيقافه تلقائيًا عند سماع صفير",
         "items": [
-          "Real-time whistle detection",
-          "Automatic photo capture",
-          "Automatic video start/stop",
-          "Customizable sensitivity"
+          "كشف الصفير في الوقت الفعلي",
+          "التقاط الصور تلقائيًا",
+          "بدء الفيديو وإيقافه تلقائيًا",
+          "حساسية قابلة للضبط"
         ]
       },
       "calibration": {
@@ -32,7 +32,7 @@
         "description": "وضع التدريب يعلم التطبيق صافرتك بالضبط. اضبط الحساسية (1–5) ونطاق التردد 0–100 للغرف الهادئة أو المتنزهات الصاخبة.",
         "items": [
           "صافرة التدريب في الإعدادات",
-          "إعدادات الحساسية المسبقة (هادئ → عالٍ)",
+          "إعدادات الحساسية المسبقة (هادئ ← عالٍ)",
           "تراكب التصحيح المباشر",
           "نطاق التردد 0–100 في الإعدادات"
         ]
@@ -114,7 +114,7 @@
       "description": "Whistle Camera متاح للتنزيل",
       "version": "Version",
       "status": "Status",
-      "versionValue": "1.3.4+10",
+      "versionValue": "1.3.8",
       "statusValue": "متاح"
     },
     "download": {
@@ -328,52 +328,52 @@
       "featuresTitle": "شاشات التطبيقات",
       "items": [
         {
-          "id": "صافرة",
+          "id": "whistle",
           "title": "صافرة بدون استخدام اليدين",
           "description": "تظهر حلقة الكشف عند سماع صافرتك — ثم ينطلق الغالق.",
           "image": "/images/whistle-camera/screenshot-whistle.webp",
           "alt": "Whistle Camera شاشة كشف الصفارة بدون استخدام اليدين",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "يأسر",
+          "id": "capture",
           "title": "التقاط الصور",
           "description": "كاميرا أمامية أو خلفية مزودة بفلاش وتكبير/تصغير وغالق يدوي عندما تريد كلا الخيارين.",
           "image": "/images/whistle-camera/screenshot-capture.webp",
           "alt": "Whistle Camera شاشة التقاط الصور",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "إعدادات",
+          "id": "settings",
           "title": "معايرة صافرة الخاص بك",
           "description": "وضع التدريب والحساسية ونطاق التردد 0-100 - تم ضبطه لك، وليس إعدادًا مسبقًا عامًا.",
           "image": "/images/whistle-camera/screenshot-settings.webp",
           "alt": "Whistle Camera إعدادات معايرة الصافرة",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "معرض",
+          "id": "gallery",
           "title": "صفّر لكلبك - سوف ينظر إلى الكاميرا",
           "description": "كيف تجعل كلبك ينظر إلى الكاميرا؟ فقط صافرة. Whistle Camera يسمعك ويلتقط الصورة في نفس اللحظة.",
           "image": "/images/whistle-camera/promo-whistle-your-dog.webp",
           "alt": "كلب ينظر إلى Whistle Camera — صافرة لجعل حيوانك الأليف ينظر إلى الكاميرا",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "فيديو",
+          "id": "video",
           "title": "وضع الفيديو (برو)",
           "description": "صفارة لبدء التسجيل وإيقافه - سير عمل الفيديو بدون استخدام اليدين.",
           "image": "/images/whistle-camera/screenshot-video.webp",
           "alt": "Whistle Camera وضع الفيديو",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "مؤقت",
+          "id": "timer",
           "title": "ضوابط الموقت",
           "description": "العد التنازلي لمدة 3 أو 5 أو 10 ثوانٍ - يعمل مع الصافرة أو الالتقاط اليدوي.",
           "image": "/images/whistle-camera/screenshot-timer.webp",
           "alt": "Whistle Camera مؤقت العد التنازلي",
-          "category": "سمات"
+          "category": "features"
         }
       ]
     },
@@ -452,7 +452,7 @@
         },
         {
           "title": "استعادة برو",
-          "description": "إعادة تثبيت؟ الإعدادات → استعادة المشتريات بنفس حساب المتجر."
+          "description": "إعادة تثبيت؟ الإعدادات ← استعادة المشتريات بنفس حساب المتجر."
         }
       ]
     },
@@ -503,7 +503,7 @@
         },
         {
           "question": "كيف أحصل على الدعم؟",
-          "answer": "Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/whistle-camera/support. Privacy: https://zukiapps.com/whistle-camera/privacy"
+          "answer": "راسل zuki.apps.dev@gmail.com أو زُر https://zukiapps.com/whistle-camera/support. الخصوصية: https://zukiapps.com/whistle-camera/privacy"
         },
         {
           "question": "كيف يمكنني التقاط صور سيلفي بدون استخدام اليدين؟",

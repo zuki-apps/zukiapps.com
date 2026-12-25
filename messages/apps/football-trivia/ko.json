@@ -13,34 +13,6 @@
     },
     "features": {
       "title": "주요 특징",
-      "categories": {
-        "title": "4 Categories",
-        "description": "210+ questions across four themes",
-        "items": [
-          "World Football",
-          "National Teams",
-          "World Cups",
-          "2026 World Cup"
-        ]
-      },
-      "difficulty": {
-        "title": "Difficulty Levels",
-        "description": "Easy, Medium, and Hard questions",
-        "items": [
-          "Easy",
-          "Medium",
-          "Hard"
-        ]
-      },
-      "stats": {
-        "title": "Statistics & Score",
-        "description": "Track your progress and compete",
-        "items": [
-          "Best scores and streaks",
-          "Accuracy tracking",
-          "Points with streak bonuses"
-        ]
-      },
       "items": [
         {
           "title": "4가지 테마 카테고리",
@@ -74,7 +46,7 @@
       "statusValue": "iOS · Android",
       "version": "버전",
       "status": "플랫폼",
-      "versionValue": "1.0.4+13"
+      "versionValue": "1.0.10+28"
     },
     "download": {
       "title": "다운로드",
@@ -299,46 +271,52 @@
       "featuresTitle": "앱 화면",
       "items": [
         {
-          "id": "집",
+          "id": "home",
           "title": "모든 라운드를 위한 허브",
           "description": "게임 시작, 통계 표시줄, 하드 모드, 리더보드 및 목표 달성에 대한 빠른 링크를 제공합니다.",
           "alt": "게임 시작이 포함된 축구 퀴즈 마스터 홈 화면",
-          "category": "특징"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-home.webp"
         },
         {
-          "id": "범주",
+          "id": "category",
           "title": "4가지 테마 + 모두 혼합",
           "description": "세계 축구, 국가대표팀, 글로벌 결승전, 토너먼트 스포트라이트 또는 모든 카테고리를 선택하세요.",
           "alt": "축구 상식 카테고리 선택기",
-          "category": "특징"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-category.webp"
         },
         {
-          "id": "게임",
+          "id": "game",
           "title": "시계를 이길",
           "description": "눈에 보이는 타이머와 연속 표시가 있는 질문당 4가지 옵션입니다.",
           "alt": "타이머가 포함된 축구 퀴즈 질문 화면",
-          "category": "특징"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-game.webp"
         },
         {
-          "id": "결과",
+          "id": "results",
           "title": "획득한 모든 포인트를 확인하세요",
           "description": "각 라운드 후에 점수 분석, 정확성 및 성과가 잠금 해제됩니다.",
           "alt": "축구 퀴즈 결과 및 점수 분석",
-          "category": "특징"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-results.webp"
         },
         {
-          "id": "리더보드",
+          "id": "leaderboard",
           "title": "전 세계적으로 경쟁하세요",
           "description": "Game Center 또는 Google Play 게임을 통해 글로벌 순위를 매길 수 있습니다.",
           "alt": "축구 퀴즈 글로벌 리더보드",
-          "category": "특징"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-leaderboard.webp"
         },
         {
-          "id": "통계",
+          "id": "stats",
           "title": "개선 추적",
           "description": "카테고리별 플레이한 게임, 정확도, 성능입니다.",
           "alt": "축구 퀴즈 통계 화면",
-          "category": "특징"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-stats.webp"
         }
       ]
     },

@@ -66,11 +66,11 @@ export default async function SudokuPuzzlePrivacyPage({
 
           <div className="bg-teal-50 rounded-2xl shadow-xl p-8 md:p-12">
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-teal-600">
-              <p className="text-4xl font-bold text-teal-600">{tApp('title')}</p>
+              <p className="text-4xl font-bold text-teal-700">{tApp('title')}</p>
               <div className="flex gap-2">
                 <Link
                   href={`${localePrefix(locale)}/sudoku-puzzle`}
-                  className="px-4 py-2 border-2 border-teal-600 bg-white text-teal-600 rounded-lg hover:bg-teal-600 hover:text-white transition-colors text-sm"
+                  className="px-4 py-2 border-2 border-teal-600 bg-white text-teal-700 rounded-lg hover:bg-teal-700 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
                 </Link>
@@ -81,13 +81,13 @@ export default async function SudokuPuzzlePrivacyPage({
               <h1 className="text-3xl font-bold text-gray-900 mb-4">
                 {t('title')}
               </h1>
-              <p className="text-gray-400 mb-8">
+              <p className="text-gray-600 mb-8">
                 {t('lastUpdated')}
               </p>
 
               <div className="space-y-6">
                 <section>
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section1.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -96,7 +96,7 @@ export default async function SudokuPuzzlePrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section2.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -105,7 +105,7 @@ export default async function SudokuPuzzlePrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section3.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -114,7 +114,7 @@ export default async function SudokuPuzzlePrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section4.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -123,7 +123,7 @@ export default async function SudokuPuzzlePrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section5.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -132,7 +132,7 @@ export default async function SudokuPuzzlePrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section6.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -141,7 +141,7 @@ export default async function SudokuPuzzlePrivacyPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section7.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -150,7 +150,7 @@ export default async function SudokuPuzzlePrivacyPage({
                 </section>
 
                 <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-teal-600 mt-8">
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section8.title')}
                   </h2>
                   <p className="text-gray-700 mb-4">
@@ -160,7 +160,7 @@ export default async function SudokuPuzzlePrivacyPage({
                     <strong>{tCommon('email')}:</strong>{' '}
                     <a
                       href={`mailto:${t('section8.email')}`}
-                      className="text-teal-600 hover:underline"
+                      className="text-teal-700 hover:underline"
                     >
                       {t('section8.email')}
                     </a>
@@ -172,9 +172,9 @@ export default async function SudokuPuzzlePrivacyPage({
                   <p className="text-gray-700 text-sm">
                     <Link
                       href={`${localePrefix(locale)}/sudoku-puzzle/terms`}
-                      className="text-teal-600 hover:underline"
+                      className="text-teal-700 hover:underline"
                     >
-                      {locale === 'he' || locale === 'ar' ? 'קרא את תנאי השימוש' : 'Read the Terms of Service'}
+                      {locale === 'he' ? 'קרא את תנאי השימוש' : locale === 'en' ? 'Read the Terms of Service' : tCommon('termsOfService')}
                     </Link>
                   </p>
                 </section>

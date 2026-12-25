@@ -5,7 +5,7 @@
       "badge": "Disponível agora",
       "title": "Temporizador de intervalo de potência - Tabata e HIIT",
       "subtitle": "Temporizador de treino de intervalo",
-      "description": "A minimal, fast, offline interval workout timer for Tabata, HIIT, and short workouts. Features configurable workouts, multiple display modes, sound alerts, and screen casting support.",
+      "description": "O Power Interval Timer, da Zuki Apps, é um timer de intervalos minimalista, rápido e offline para Tabata, HIIT e treinos curtos. Traz treinos configuráveis, 10 modos de exibição (3 grátis + 7 premium), toque para iniciar ou pausar, alertas sonoros, transmissão de tela e suporte nativo para TV.",
       "structuredDataDescription": "Power Interval Timer — Temporizador de intervalo Tabata e HIIT para iOS e Android. Rodadas personalizadas de trabalho/descanso, predefinições, modos de exibição, dicas de áudio. Android com.zuki.apps.powerintervaltimer por Zuki Apps.",
       "seoTitle": "Temporizador de intervalo de potência - HIIT e Tabata | Zuki Apps",
       "metaDescription": "Temporizador Tabata e HIIT off-line rápido com exercícios personalizados. Gratuito em iOS e Android — comece sua próxima sessão."
@@ -19,7 +19,7 @@
           "Duração do trabalho (segundos)",
           "Duração do descanso (segundos)",
           "Número de rodadas",
-          "Prepare time with race-start beeps",
+          "Tempo de preparação com bipes de largada (últimos 4 segundos)",
           "Período de espera",
           "Toque em qualquer lugar da tela para iniciar/pausar",
           "Deslize para editar/excluir cartões de cronômetro",
@@ -27,16 +27,16 @@
         ]
       },
       "display": {
-        "title": "Multiple Display Modes",
-        "description": "Choose from 7 different timer display styles",
+        "title": "10 modos de exibição",
+        "description": "Escolha entre 10 estilos de timer (3 grátis + 7 Premium)",
         "items": [
-          "Circular progress timer",
-          "Digital countdown",
-          "Linear progress bar",
-          "Minimal clean design",
-          "Analog clock style",
-          "Dual timer display",
-          "Chronograph watch style",
+          "Circular (grátis): progresso circular segmentado com indicadores de intervalo",
+          "Digital (grátis): grande mostrador digital",
+          "Linear (grátis): barra de progresso horizontal",
+          "Mínimo (Premium): design limpo",
+          "Analógico (Premium): estilo relógio analógico",
+          "Duplo (Premium): intervalo pequeno e timer principal grande",
+          "Cronógrafo (Premium): estilo relógio com o número de intervalos dentro",
           "Circular Segmentado (Premium) - Anel circular com segmentos visíveis",
           "Minimalista (Premium) – Mínimo aprimorado com texto maior",
           "Circular aninhada (Premium) - Círculo externo para segundos, interno para intervalos"
@@ -76,11 +76,11 @@
         "title": "Personalização",
         "description": "Personalize sua experiência de cronômetro",
         "items": [
-          "Custom timer images",
-          "Color themes",
-          "Font sizes",
-          "Sound selection",
-          "Dark/Light/System themes",
+          "Imagens de timer personalizadas (da galeria ou padrão)",
+          "Temas de cores e gradientes",
+          "Tamanhos e estilos de fonte",
+          "Vários sons à escolha (inclusive sem som)",
+          "Tema escuro, claro ou do sistema",
           "Imagens do temporizador exibidas na tela do temporizador",
           "RTL suporte (hebraico e inglês)"
         ]
@@ -107,12 +107,12 @@
       }
     },
     "status": {
-      "title": "🚧 In Development",
-      "description": "The app is currently in development",
+      "title": "✅ Já disponível",
+      "description": "O Power Interval Timer está disponível para download",
       "version": "Versão",
       "status": "Status",
-      "versionValue": "1.0.5+11",
-      "statusValue": "Coming Soon"
+      "versionValue": "1.0.7+16",
+      "statusValue": "Disponível"
     },
     "download": {
       "title": "Baixar agora",
@@ -176,11 +176,11 @@
         },
         "q4": {
           "question": "Quais modos de exibição estão disponíveis?",
-          "answer": "Power Interval Timer offers 7 different display modes: circular progress timer, digital countdown, linear progress bar, minimal clean design, analog clock style, dual timer display, and chronograph watch style. You can switch between modes in the settings or during a workout."
+          "answer": "O Power Interval Timer oferece 10 modos de exibição. Usuários gratuitos têm 3 modos básicos: circular, digital e linear. Usuários Premium (US$ 2,99, pagamento único) liberam os 10 modos, incluindo mínimo, analógico, duplo, cronógrafo, circular segmentado, minimalista e circular aninhado. Você pode trocar de modo nas configurações ou ao montar o treino."
         },
         "q5": {
-          "question": "How do I customize the timer appearance?",
-          "answer": "Go to Settings → Customization. You can customize timer images, color themes, font sizes, sound selection, and choose between Dark, Light, or System theme. Changes will be applied immediately to your timer display."
+          "question": "Posso personalizar os sons e a vibração?",
+          "answer": "Sim. Você pode ligar ou desligar sons e vibração e ajustar nas configurações como o app sinaliza as mudanças de fase (trabalho, descanso, preparação e troca de rodada), para o timer combinar com a academia, a casa ou treinos silenciosos."
         },
         "q7": {
           "question": "Qual é a atualização Premium?",
@@ -240,18 +240,18 @@
     },
     "privacy": {
       "title": "política de Privacidade",
-      "lastUpdated": "Last updated: November 2026",
+      "lastUpdated": "Última atualização: novembro de 2026",
       "section1": {
         "title": "1. Informações que coletamos",
-        "content": "Power Interval Timer is designed with privacy in mind. Timer configurations and saved workouts are stored locally on your device. The free version uses Google AdMob for ads and Firebase Crashlytics for crash reports, which may collect limited device and diagnostic data as described below. Premium removes ads."
+        "content": "O Power Interval Timer foi criado pensando na privacidade. As configurações do timer e os treinos salvos ficam no seu dispositivo. A versão gratuita usa o Google AdMob para anúncios e o Firebase Crashlytics para relatórios de falhas, que podem coletar dados limitados do dispositivo e de diagnóstico, como descrito abaixo. O Premium remove os anúncios."
       },
       "section2": {
         "title": "2. Como usamos suas informações",
-        "content": "We use information to provide and improve the app, show ads in the free version (Google AdMob), collect crash diagnostics (Firebase Crashlytics), process optional Premium purchases through Apple or Google, and respond to support requests. Your timer configurations and saved workouts stay on your device and are not uploaded to our servers."
+        "content": "Usamos as informações para fornecer e melhorar o app, exibir anúncios na versão gratuita (Google AdMob), coletar diagnósticos de falhas (Firebase Crashlytics), processar compras Premium opcionais pela Apple ou pelo Google e responder a pedidos de suporte. As configurações do timer e os treinos salvos ficam no seu dispositivo e não são enviados aos nossos servidores."
       },
       "section3": {
         "title": "3. Compartilhamento de informações",
-        "content": "We do not sell your personal information. We share limited data with service providers that help us operate the app—including Google AdMob (advertising), Google User Messaging Platform (ad consent in the EEA, UK, and Switzerland), and Firebase Crashlytics (crash reports)—under their privacy policies. Your timer data remains on your device and is only accessible to you."
+        "content": "Não vendemos suas informações pessoais. Compartilhamos dados limitados com prestadores de serviço que nos ajudam a operar o app, incluindo Google AdMob (publicidade), Google User Messaging Platform (consentimento de anúncios no EEE, Reino Unido e Suíça) e Firebase Crashlytics (relatórios de falhas), conforme as políticas de privacidade deles. Os dados do timer ficam no seu dispositivo e só você tem acesso a eles."
       },
       "section4": {
         "title": "4. Segurança de dados",
@@ -263,7 +263,7 @@
       },
       "section6": {
         "title": "6. Acesso à biblioteca de fotos",
-        "content": "Power Interval Timer may request access to your device's photo library to allow you to select custom timer images. We only access your photos when you explicitly choose to add a timer image. Photos are stored locally and are not uploaded to our servers."
+        "content": "O Power Interval Timer pode pedir acesso à biblioteca de fotos do dispositivo para você escolher imagens personalizadas para o timer. Só acessamos suas fotos quando você escolhe adicionar uma imagem. As fotos ficam no dispositivo e não são enviadas aos nossos servidores."
       },
       "section7": {
         "title": "7. Relatórios de falhas e análises de erros",
@@ -282,27 +282,27 @@
           "Analisar patterns de erro"
         ],
         "dataSharing": "Compartilhamento de dados:",
-        "dataSharingContent": "Crash data is processed by Google Firebase and is subject to Google's Privacy Policy. Separately, advertising data may be processed by Google AdMob as described in Advertising below.",
+        "dataSharingContent": "Os dados de falhas são processados pelo Google Firebase e estão sujeitos à Política de Privacidade do Google. Separadamente, dados de publicidade podem ser processados pelo Google AdMob, como descrito em Publicidade, abaixo.",
         "dataRetention": "Retenção de dados:",
         "dataRetentionContent": "Os relatórios de falhas são retidos por Firebase por até 90 dias e depois são excluídos automaticamente.",
         "yourRights": "Seus direitos:",
         "yourRightsContent": "Você pode desativar o relatório de falhas desativando-o nas configurações do seu dispositivo, embora isso possa nos impedir de corrigir problemas que afetam você."
       },
       "section8": {
-        "title": "10. Contact Us",
+        "title": "10. Fale conosco",
         "content": "Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco em:",
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       },
-      "metaDescription": "Power Interval Timer privacy policy — local timer data, Google AdMob ads, Firebase Crashlytics, and your choices on iOS and Android.",
+      "metaDescription": "Política de privacidade do Power Interval Timer: dados do timer no dispositivo, anúncios do Google AdMob, Firebase Crashlytics e suas opções no iOS e no Android.",
       "section9": {
-        "title": "8. Advertising",
-        "content": "The free version shows ads from Google AdMob; Premium removes them. AdMob may collect your device's advertising identifier, an approximate location based on your IP address, and your interactions with ads, and may use them to personalize and measure ads across apps and websites owned by other companies.",
-        "content2": "In the EEA, the UK, and Switzerland, we ask for your consent before ads load (Google User Messaging Platform), and you can change that choice in Settings when privacy options are available. You can also reset or limit your advertising identifier in your device settings."
+        "title": "8. Publicidade",
+        "content": "A versão gratuita exibe anúncios do Google AdMob; o Premium os remove. O AdMob pode coletar o identificador de publicidade do dispositivo, uma localização aproximada com base no seu endereço IP e suas interações com anúncios, e pode usá-los para personalizar e medir anúncios em apps e sites de outras empresas.",
+        "content2": "No EEE, no Reino Unido e na Suíça, pedimos seu consentimento antes de carregar anúncios (Google User Messaging Platform), e você pode mudar essa escolha nas Configurações quando as opções de privacidade estiverem disponíveis. Também é possível redefinir ou limitar o identificador de publicidade nas configurações do dispositivo."
       },
       "section10": {
-        "title": "9. Children",
-        "content": "Power Interval Timer is not directed to children under 13, and we do not knowingly collect their personal information. If you believe a child has given us personal information, contact us and we will delete it."
+        "title": "9. Crianças",
+        "content": "O Power Interval Timer não é direcionado a menores de 13 anos, e não coletamos conscientemente informações pessoais deles. Se você acredita que uma criança nos forneceu dados pessoais, fale conosco e nós os excluiremos."
       }
     },
     "pageNav": {
@@ -319,36 +319,36 @@
       "featuresTitle": "Telas de aplicativos",
       "items": [
         {
-          "id": "lar",
+          "id": "home",
           "title": "Lar",
           "description": "Escolha uma predefinição de treino ou crie seus próprios intervalos.",
           "image": "/images/power-interval-timer/screenshot-home.webp",
           "alt": "Início – temporizador de intervalo de energia",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "temporizador",
+          "id": "timer",
           "title": "Intervalo de trabalho",
           "description": "Grande contagem regressiva com fases claras de trabalho/descanso.",
           "image": "/images/power-interval-timer/screenshot-timer.webp",
           "alt": "Intervalo de trabalho — temporizador de intervalo de energia",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "configurar",
+          "id": "setup",
           "title": "Configurar",
           "description": "Configure rodadas, durações e períodos de descanso.",
           "image": "/images/power-interval-timer/screenshot-setup.webp",
           "alt": "Configuração – temporizador de intervalo de energia",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "mostrar",
+          "id": "display",
           "title": "Modos de exibição",
           "description": "Escolha a visualização que funciona na academia ou em casa.",
           "image": "/images/power-interval-timer/screenshot-display.webp",
           "alt": "Modos de exibição — temporizador de intervalo de energia",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -438,7 +438,7 @@
         },
         {
           "question": "Posso pular o descanso ou terminar mais cedo?",
-          "answer": "Use **Pular** para a fase atual ou **Parar** para encerrar a sessão."
+          "answer": "Use Pular para a fase atual ou Parar para encerrar a sessão."
         },
         {
           "question": "Como faço uma pausa com luvas?",

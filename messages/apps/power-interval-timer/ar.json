@@ -28,7 +28,7 @@
       },
       "display": {
         "title": "أوضاع عرض متعددة",
-        "description": "اختر من بين 7 أنماط عرض مختلفة للمؤقت",
+        "description": "اختر من بين 10 أنماط لعرض المؤقت (3 مجانية + 7 Premium)",
         "items": [
           "مؤقت تقدم دائري",
           "عد تنازلي رقمي",
@@ -107,12 +107,12 @@
       }
     },
     "status": {
-      "title": "🚧 قيد التطوير",
-      "description": "التطبيق قيد التطوير حالياً",
+      "title": "✅ متاح الآن",
+      "description": "تطبيق Power Interval Timer متاح للتنزيل",
       "version": "الإصدار",
       "status": "الحالة",
-      "versionValue": "1.0.5+11",
-      "statusValue": "قريباً"
+      "versionValue": "1.0.7+16",
+      "statusValue": "متاح"
     },
     "download": {
       "title": "تحميل الآن",
@@ -176,11 +176,11 @@
         },
         "q4": {
           "question": "ما هي أوضاع العرض المتوفرة؟",
-          "answer": "Power Interval Timer offers 7 different display modes: circular progress timer, digital countdown, linear progress bar, minimal clean design, analog clock style, dual timer display, and chronograph watch style. You can switch between modes in the settings or during a workout."
+          "answer": "يوفر Power Interval Timer عشرة أوضاع عرض. يحصل مستخدمو الإصدار المجاني على 3 أوضاع أساسية: الدائري والرقمي والخطي. ويفتح Premium (2.99 دولار لمرة واحدة) الأوضاع العشرة كلها، ومنها البسيط والتناظري والمزدوج والكرونوغراف والدائري المقسّم والمبسّط والدائري المتداخل. يمكنك تبديل الأوضاع من الإعدادات أو أثناء إعداد التمرين."
         },
         "q5": {
-          "question": "How do I customize the timer appearance?",
-          "answer": "Go to Settings → Customization. You can customize timer images, color themes, font sizes, sound selection, and choose between Dark, Light, or System theme. Changes will be applied immediately to your timer display."
+          "question": "هل يمكنني تخصيص الأصوات والاهتزاز؟",
+          "answer": "نعم. يمكنك تشغيل الأصوات والاهتزاز أو إيقافها، وضبط طريقة تنبيه التطبيق عند تغيّر المراحل (التمرين والراحة والاستعداد وتبديل الجولات) من الإعدادات، ليناسب المؤقت النادي أو المنزل أو التمارين الهادئة."
         },
         "q7": {
           "question": "ما هي الترقية Premium؟",
@@ -240,18 +240,18 @@
     },
     "privacy": {
       "title": "سياسة الخصوصية",
-      "lastUpdated": "Last updated: November 2026",
+      "lastUpdated": "آخر تحديث: نوفمبر 2026",
       "section1": {
         "title": "1. المعلومات التي نجمعها",
-        "content": "Power Interval Timer is designed with privacy in mind. Timer configurations and saved workouts are stored locally on your device. The free version uses Google AdMob for ads and Firebase Crashlytics for crash reports, which may collect limited device and diagnostic data as described below. Premium removes ads."
+        "content": "صُمّم Power Interval Timer مع مراعاة الخصوصية. تُحفظ إعدادات المؤقت والتمارين المحفوظة على جهازك. يستخدم الإصدار المجاني Google AdMob للإعلانات وFirebase Crashlytics لتقارير الأعطال، وقد يجمعان بيانات محدودة عن الجهاز والتشخيص كما هو موضح أدناه. يزيل Premium الإعلانات."
       },
       "section2": {
         "title": "2. كيف نستخدم معلوماتك",
-        "content": "We use information to provide and improve the app, show ads in the free version (Google AdMob), collect crash diagnostics (Firebase Crashlytics), process optional Premium purchases through Apple or Google, and respond to support requests. Your timer configurations and saved workouts stay on your device and are not uploaded to our servers."
+        "content": "نستخدم المعلومات لتوفير التطبيق وتحسينه، وعرض الإعلانات في الإصدار المجاني (Google AdMob)، وجمع بيانات تشخيص الأعطال (Firebase Crashlytics)، ومعالجة مشتريات Premium الاختيارية عبر Apple أو Google، والرد على طلبات الدعم. تبقى إعدادات المؤقت والتمارين المحفوظة على جهازك ولا تُرفع إلى خوادمنا."
       },
       "section3": {
         "title": "3. تبادل المعلومات",
-        "content": "We do not sell your personal information. We share limited data with service providers that help us operate the app—including Google AdMob (advertising), Google User Messaging Platform (ad consent in the EEA, UK, and Switzerland), and Firebase Crashlytics (crash reports)—under their privacy policies. Your timer data remains on your device and is only accessible to you."
+        "content": "لا نبيع معلوماتك الشخصية. نشارك بيانات محدودة مع مزوّدي خدمات يساعدوننا في تشغيل التطبيق، ومنهم Google AdMob (الإعلانات) وGoogle User Messaging Platform (الموافقة على الإعلانات في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا) وFirebase Crashlytics (تقارير الأعطال)، وفق سياسات الخصوصية الخاصة بهم. تبقى بيانات المؤقت على جهازك ولا يصل إليها أحد سواك."
       },
       "section4": {
         "title": "4. أمن البيانات",
@@ -263,7 +263,7 @@
       },
       "section6": {
         "title": "6. الوصول إلى مكتبة الصور",
-        "content": "Power Interval Timer may request access to your device's photo library to allow you to select custom timer images. We only access your photos when you explicitly choose to add a timer image. Photos are stored locally and are not uploaded to our servers."
+        "content": "قد يطلب Power Interval Timer الوصول إلى مكتبة الصور في جهازك لتتمكن من اختيار صور مخصّصة للمؤقت. لا نصل إلى صورك إلا عندما تختار إضافة صورة. تُحفظ الصور محليًا ولا تُرفع إلى خوادمنا."
       },
       "section7": {
         "title": "7. تقارير الأعطال وتحليلات الأخطاء",
@@ -282,27 +282,27 @@
           "تحليل الخطأ patterns"
         ],
         "dataSharing": "مشاركة البيانات:",
-        "dataSharingContent": "Crash data is processed by Google Firebase and is subject to Google's Privacy Policy. Separately, advertising data may be processed by Google AdMob as described in Advertising below.",
+        "dataSharingContent": "تعالج Google Firebase بيانات الأعطال وتخضع لسياسة خصوصية Google. وبشكل منفصل، قد يعالج Google AdMob بيانات الإعلانات كما هو موضح في قسم الإعلانات أدناه.",
         "dataRetention": "الاحتفاظ بالبيانات:",
         "dataRetentionContent": "يتم الاحتفاظ بتقارير الأعطال بواسطة Firebase لمدة تصل إلى 90 يومًا ثم يتم حذفها تلقائيًا.",
         "yourRights": "حقوقك:",
         "yourRightsContent": "يمكنك إلغاء الاشتراك في خدمة الإبلاغ عن الأعطال عن طريق تعطيلها في إعدادات جهازك، على الرغم من أن هذا قد يمنعنا من إصلاح المشكلات التي تؤثر عليك."
       },
       "section8": {
-        "title": "10. Contact Us",
+        "title": "10. اتصل بنا",
         "content": "إذا كان لديك أي أسئلة حول سياسة الخصوصية هذه، يرجى الاتصال بنا على:",
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36، سار، ص. 22805، إسرائيل"
       },
-      "metaDescription": "Power Interval Timer privacy policy — local timer data, Google AdMob ads, Firebase Crashlytics, and your choices on iOS and Android.",
+      "metaDescription": "سياسة خصوصية Power Interval Timer: بيانات المؤقت المحلية وإعلانات Google AdMob وFirebase Crashlytics وخياراتك على iOS وAndroid.",
       "section9": {
-        "title": "8. Advertising",
-        "content": "The free version shows ads from Google AdMob; Premium removes them. AdMob may collect your device's advertising identifier, an approximate location based on your IP address, and your interactions with ads, and may use them to personalize and measure ads across apps and websites owned by other companies.",
-        "content2": "In the EEA, the UK, and Switzerland, we ask for your consent before ads load (Google User Messaging Platform), and you can change that choice in Settings when privacy options are available. You can also reset or limit your advertising identifier in your device settings."
+        "title": "8. الإعلانات",
+        "content": "يعرض الإصدار المجاني إعلانات من Google AdMob، ويزيلها Premium. قد يجمع AdMob معرّف الإعلانات في جهازك وموقعًا تقريبيًا بناءً على عنوان IP وتفاعلاتك مع الإعلانات، وقد يستخدمها لتخصيص الإعلانات وقياسها في تطبيقات ومواقع شركات أخرى.",
+        "content2": "في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا نطلب موافقتك قبل تحميل الإعلانات (Google User Messaging Platform)، ويمكنك تغيير اختيارك من الإعدادات عندما تتوفر خيارات الخصوصية. ويمكنك أيضًا إعادة ضبط معرّف الإعلانات أو تقييده من إعدادات جهازك."
       },
       "section10": {
-        "title": "9. Children",
-        "content": "Power Interval Timer is not directed to children under 13, and we do not knowingly collect their personal information. If you believe a child has given us personal information, contact us and we will delete it."
+        "title": "9. الأطفال",
+        "content": "لا يستهدف Power Interval Timer الأطفال دون سن 13 عامًا، ولا نجمع عن علم معلومات شخصية منهم. إذا كنت تعتقد أن طفلًا زوّدنا بمعلومات شخصية، فتواصل معنا وسنحذفها."
       }
     },
     "pageNav": {
@@ -319,36 +319,36 @@
       "featuresTitle": "شاشات التطبيقات",
       "items": [
         {
-          "id": "بيت",
+          "id": "home",
           "title": "بيت",
           "description": "اختر إعدادًا مسبقًا للتمرين أو أنشئ فترات زمنية خاصة بك.",
           "image": "/images/power-interval-timer/screenshot-home.webp",
           "alt": "الصفحة الرئيسية — مؤقت فاصل الطاقة",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "مؤقت",
+          "id": "timer",
           "title": "الفاصل الزمني للعمل",
           "description": "عد تنازلي كبير مع مراحل عمل/راحة واضحة.",
           "image": "/images/power-interval-timer/screenshot-timer.webp",
           "alt": "الفاصل الزمني للعمل - مؤقت الفاصل الزمني للطاقة",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "يثبت",
+          "id": "setup",
           "title": "يثبت",
           "description": "تكوين الجولات والمدد وفترات الراحة.",
           "image": "/images/power-interval-timer/screenshot-setup.webp",
           "alt": "الإعداد - مؤقت الفاصل الزمني للطاقة",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "عرض",
+          "id": "display",
           "title": "أوضاع العرض",
           "description": "اختر العرض الذي يناسبك في صالة الألعاب الرياضية أو في المنزل.",
           "image": "/images/power-interval-timer/screenshot-display.webp",
           "alt": "أوضاع العرض - مؤقت فاصل الطاقة",
-          "category": "سمات"
+          "category": "features"
         }
       ]
     },
@@ -438,7 +438,7 @@
         },
         {
           "question": "هل يمكنني تخطي الراحة أو الانتهاء مبكرًا؟",
-          "answer": "استخدم **تخطي** للمرحلة الحالية أو **إيقاف** لإنهاء الجلسة."
+          "answer": "استخدم تخطي للمرحلة الحالية أو إيقاف لإنهاء الجلسة."
         },
         {
           "question": "كيف يمكنني التوقف مع ارتداء القفازات؟",
@@ -454,7 +454,7 @@
         },
         {
           "question": "الوضع المظلم؟",
-          "answer": "الإعدادات → السمة: فاتح أو داكن أو نظام."
+          "answer": "الإعدادات ← السمة: فاتح أو داكن أو نظام."
         },
         {
           "question": "ما الذي يتضمنه Premium؟",

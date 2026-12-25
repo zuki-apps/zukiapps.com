@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { legalCopy } from '@/lib/legalMeta';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -24,7 +25,7 @@ export async function generateMetadata({
   
   return {
     title: `${t('title')} - TempoLab Pro | Zuki Apps`,
-    description: 'Terms of Service for TempoLab Pro - Tempo and pitch audio practice app. Read the terms and conditions for using the app.',
+    description: legalCopy(locale, 'terms', 'TempoLab Pro'),
     alternates: {
       canonical: buildCanonical(locale, '/tempo-lab-pro/terms'),
       languages: buildLanguageAlternates('/tempo-lab-pro/terms'),
@@ -81,7 +82,7 @@ export default async function TempoLabProTermsPage({
               <h1 className="text-3xl font-bold text-gray-900 mb-4">
                 {t('title')}
               </h1>
-              <p className="text-gray-400 mb-6">
+              <p className="text-gray-600 mb-6">
                 {t('lastUpdated')}
               </p>
 

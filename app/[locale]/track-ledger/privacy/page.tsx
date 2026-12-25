@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -22,8 +23,8 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'trackLedger.privacy' });
 
   return {
-    title: `${t('title')} - Track Ledger | Zuki Apps`,
-    description: t('metaDescription'),
+    title: seoTitle(`${t('title')} - Track Ledger | Zuki Apps`),
+    description: seoDescription(t('metaDescription')),
     robots: {
       index: true,
       follow: true,
@@ -75,11 +76,11 @@ export default async function TrackLedgerPrivacyPage({
 
           <div className="bg-cyan-50 rounded-2xl shadow-xl p-8 md:p-12">
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-cyan-600">
-              <p className="text-4xl font-bold text-cyan-600">{tApp('title')}</p>
+              <p className="text-4xl font-bold text-cyan-700">{tApp('title')}</p>
               <div className="flex gap-2">
                 <Link
                   href={`${localePrefix(locale)}/track-ledger`}
-                  className="px-4 py-2 border-2 border-cyan-600 bg-white text-cyan-600 rounded-lg hover:bg-cyan-600 hover:text-white transition-colors text-sm"
+                  className="px-4 py-2 border-2 border-cyan-600 bg-white text-cyan-700 rounded-lg hover:bg-cyan-700 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
                 </Link>
@@ -88,40 +89,40 @@ export default async function TrackLedgerPrivacyPage({
 
             <div className={`${locale === 'he' || locale === 'ar' ? 'text-right' : 'text-left'}`}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-8">{t('lastUpdated')}</p>
+              <p className="text-gray-600 mb-8">{t('lastUpdated')}</p>
 
               <div className="space-y-6">
                 <section>
-                  <h3 className="text-2xl font-bold text-cyan-600 mb-4">{t('section1.title')}</h3>
+                  <h2 className="text-2xl font-bold text-cyan-700 mb-4">{t('section1.title')}</h2>
                   <p className="text-gray-700 leading-relaxed">{t('section1.content')}</p>
                 </section>
 
                 <section>
-                  <h3 className="text-2xl font-bold text-cyan-600 mb-4">{t('section2.title')}</h3>
+                  <h2 className="text-2xl font-bold text-cyan-700 mb-4">{t('section2.title')}</h2>
                   <p className="text-gray-700 leading-relaxed">{t('section2.content')}</p>
                 </section>
 
                 <section>
-                  <h3 className="text-2xl font-bold text-cyan-600 mb-4">{t('section3.title')}</h3>
+                  <h2 className="text-2xl font-bold text-cyan-700 mb-4">{t('section3.title')}</h2>
                   <p className="text-gray-700 leading-relaxed">{t('section3.content')}</p>
                 </section>
 
                 <section>
-                  <h3 className="text-2xl font-bold text-cyan-600 mb-4">{t('section4.title')}</h3>
+                  <h2 className="text-2xl font-bold text-cyan-700 mb-4">{t('section4.title')}</h2>
                   <p className="text-gray-700 leading-relaxed">{t('section4.content')}</p>
                 </section>
 
                 <section>
-                  <h3 className="text-2xl font-bold text-cyan-600 mb-4">{t('section5.title')}</h3>
+                  <h2 className="text-2xl font-bold text-cyan-700 mb-4">{t('section5.title')}</h2>
                   <p className="text-gray-700 leading-relaxed">{t('section5.content')}</p>
                 </section>
 
                 <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-cyan-600 mt-8">
-                  <h3 className="text-2xl font-bold text-cyan-600 mb-4">{t('section8.title')}</h3>
+                  <h2 className="text-2xl font-bold text-cyan-700 mb-4">{t('section8.title')}</h2>
                   <p className="text-gray-700 mb-4">{t('section8.content')}</p>
                   <p className="text-gray-700 mb-2">
                     <strong>{tCommon('email')}:</strong>{' '}
-                    <a href={`mailto:${t('section8.email')}`} className="text-cyan-600 hover:underline">
+                    <a href={`mailto:${t('section8.email')}`} className="text-cyan-700 hover:underline">
                       {t('section8.email')}
                     </a>
                   </p>
@@ -129,7 +130,7 @@ export default async function TrackLedgerPrivacyPage({
                     <strong>{tCommon('address')}:</strong> {t('section8.address')}
                   </p>
                   <p className="text-gray-700 text-sm">
-                    <Link href={`${localePrefix(locale)}/track-ledger/terms`} className="text-cyan-600 hover:underline">
+                    <Link href={`${localePrefix(locale)}/track-ledger/terms`} className="text-cyan-700 hover:underline">
                       {tCommon('termsOfService')}
                     </Link>
                   </p>

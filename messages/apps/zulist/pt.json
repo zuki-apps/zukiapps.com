@@ -7,7 +7,7 @@
       "subtitle": "Listas de Compras Inteligentes para Famílias",
       "description": "O aplicativo perfeito para famílias e amigos que fazem compras juntos. Crie, compartilhe e gerencie listas de compras em tempo real com colaboração perfeita.",
       "structuredDataDescription": "ZuList é o aplicativo definitivo de listas de compras projetado para famílias e amigos que fazem compras juntos. Crie, compartilhe e gerencie listas de compras em tempo real com colaboração perfeita. Os recursos incluem sincronização em tempo real, suporte offline, sugestões inteligentes de produtos, gerenciamento de categorias, histórico de compras e assinaturas premium.",
-      "seoTitle": "ZuList — Listas de compras inteligentes | Zuki Apps",
+      "seoTitle": "ZuList — Lista de compras compartilhada | Zuki Apps",
       "metaDescription": "Listas de compras compartilhadas com sincronização em tempo real e modo offline. Gratuito para famílias em iOS e Android — experimente ZuList."
     },
     "features": {
@@ -175,7 +175,7 @@
       "version": "Versão",
       "tests": "Testes",
       "status": "Status",
-      "versionValue": "1.0.9+74",
+      "versionValue": "1.0.19+102",
       "testsValue": "1062+ testes",
       "statusValue": "Disponível na App Store e Google Play"
     },
@@ -279,7 +279,7 @@
           "Google AdMob, Google User Messaging Platform: anúncios e consentimento de publicidade na versão gratuita",
           "Google Sign-In, Sign in with Apple: início de sessão",
           "Apple App Store, Google Play: compras e verificação de subscrições",
-          "Twilio SendGrid: entrega dos emails de convite que envia"
+          "Resend: entrega dos emails de convite que envia"
         ]
       },
       "ads": {
@@ -806,28 +806,28 @@
       "featuresTitle": "Telas de aplicativos",
       "items": [
         {
-          "id": "listas",
+          "id": "lists",
           "title": "Suas listas",
           "description": "Crie e gerencie várias listas de compras.",
           "image": "/images/zulist/screenshot-lists.webp",
           "alt": "Suas listas — zulist",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "compartilhado",
+          "id": "shared",
           "title": "Lista compartilhada",
           "description": "Colabore em tempo real com familiares ou colegas de quarto.",
           "image": "/images/zulist/screenshot-shared.webp",
           "alt": "Lista compartilhada — zulist",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "convidar",
+          "id": "invite",
           "title": "Convide e compartilhe",
           "description": "Envie um link de convite – nenhuma conta é necessária para convidados.",
           "image": "/images/zulist/screenshot-invite.webp",
           "alt": "Convide e compartilhe — zulist",
-          "category": "características"
+          "category": "features"
         },
         {
           "id": "widget",
@@ -835,7 +835,7 @@
           "description": "Dê uma olhada nos itens da tela inicial.",
           "image": "/images/zulist/screenshot-widget.webp",
           "alt": "Widget inicial — zulist",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -933,11 +933,11 @@
         },
         {
           "question": "Por que o widget não corresponde à lista que estou visualizando?",
-          "answer": "O widget sempre mostra sua **lista principal** em Configurações."
+          "answer": "O widget sempre mostra sua lista principal em Configurações."
         },
         {
           "question": "Como adiciono o widget?",
-          "answer": "Consulte [Como fazer: widget da tela inicial](./how-to-home-widget.md)."
+          "answer": "Consulte Como fazer: widget da tela inicial."
         },
         {
           "question": "O que Premium inclui?",

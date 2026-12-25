@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Disponibilidad",
-      "description": "Native app for iOS and Android (bundle / application ID: com.zuki.apps.trackledger). Store links appear below when listings are public.",
+      "description": "Para iOS y Android. ID de la aplicación en Android: com.zuki.apps.trackledger. Los enlaces a las tiendas están más abajo.",
       "version": "Versión",
       "status": "Plataforma",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.2+15",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Descargar",
-      "description": "App Store and Google Play badges will appear here once the app is published.",
-      "soon": "Coming soon",
+      "description": "Descargue Track Ledger en App Store y Google Play.",
+      "soon": "Use los botones de abajo para abrir las páginas de las tiendas.",
       "appStoreUrl": "https://apps.apple.com/il/app/track-ledger-log-gps-data/id6762567364",
       "appStoreAlt": "Descargar en el App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.trackledger",
@@ -140,36 +140,36 @@
       "featuresTitle": "Pantallas de aplicaciones",
       "items": [
         {
-          "id": "grabación",
+          "id": "recording",
           "title": "Grabación",
           "description": "Vive la distancia, velocidad y precisión mientras registras.",
           "image": "/images/track-ledger/screenshot-recording.webp",
           "alt": "Grabación: seguimiento del libro mayor",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "mapa",
+          "id": "map",
           "title": "Superposición de mapas",
           "description": "Revisar pistas en mosaicos de OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
           "alt": "Superposición de mapas: seguimiento del libro mayor",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "resumen",
+          "id": "summary",
           "title": "Resumen de la pista",
           "description": "Elevación vs distancia y estadísticas de sesión.",
           "image": "/images/track-ledger/screenshot-summary.webp",
           "alt": "Resumen de seguimiento: libro mayor de seguimiento",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "ajustes",
+          "id": "settings",
           "title": "Ajustes",
           "description": "Muestreo, proyectos y opciones de exportación.",
           "image": "/images/track-ledger/screenshot-settings.webp",
           "alt": "Configuración: seguimiento del libro mayor",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -263,7 +263,7 @@
         },
         {
           "title": "Estrategia de muestreo",
-          "description": "| Escenario | Configuración sugerida | |----------|-------------------| | Caminar/senderismo | Tiempo: cada 5-10 s | | Encuesta de conducción/vehículo | Distancia: cada 25–50 m | | Larga vida útil de la batería | Intervalos más amplios (tiempo o distancia) | | Captura de ruta detallada | Intervalos más ajustados (más puntos, archivos más grandes) |"
+          "description": "Caminar/senderismo: Tiempo: cada 5-10 s · Encuesta de conducción/vehículo: Distancia: cada 25–50 m · Larga vida útil de la batería: Intervalos más amplios (tiempo o distancia) · Captura de ruta detallada: Intervalos más ajustados (más puntos, archivos más grandes)"
         },
         {
           "title": "Battery",

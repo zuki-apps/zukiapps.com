@@ -175,7 +175,7 @@
       "version": "Version",
       "tests": "Essais",
       "status": "Statut",
-      "versionValue": "1.0.9+74",
+      "versionValue": "1.0.19+102",
       "testsValue": "1062+ essais",
       "statusValue": "Disponible sur l'App Store et Google Play"
     },
@@ -279,7 +279,7 @@
           "Google AdMob, Google User Messaging Platform: publicités et consentement publicitaire dans la version gratuite",
           "Google Sign-In, Sign in with Apple: connexion",
           "Apple App Store, Google Play: achats et vérification des abonnements",
-          "Twilio SendGrid: envoi des e-mails d'invitation que vous envoyez"
+          "Resend: envoi des e-mails d'invitation que vous envoyez"
         ]
       },
       "ads": {
@@ -425,7 +425,7 @@
           "item6": "Supprimez les avis de droits d'auteur ou la attribution des Zuli Monsters images ou personnages"
         },
         "content2c": "Tous droits réservés. Toute utilisation, reproduction, distribution ou exploitation commerciale non autorisée des images ou des personnages Zuli Monsters constitue une violation du droit d'auteur et peut entraîner des poursuites judiciaires.",
-        "content2d": "For licensing inquiries or permission to use Zuli Monsters images or characters, please contact us at zuki.apps.dev@gmail.com.",
+        "content2d": "Pour toute demande de licence ou autorisation d'utiliser les images ou personnages Zuli Monsters, écrivez-nous à zuki.apps.dev@gmail.com.",
         "subtitle3": "6.3. Licence limitée",
         "content3": "Nous vous accordons une licence limitée, non exclusive, non transférable et révocable pour accéder et utiliser le Service à des fins personnelles et non commerciales conformément aux présentes Conditions."
       },
@@ -523,7 +523,7 @@
         "subtitle1": "15.1. Loi applicable",
         "content1": "Les présentes Conditions seront régies et interprétées conformément aux lois d'Israël, sans égard à ses dispositions en matière de conflit de lois.",
         "subtitle2": "15.2. Processus de résolution des différends",
-        "content2": "If you have any concerns or disputes regarding the Service, please contact us first at zuki.apps.dev@gmail.com. We will attempt to resolve any disputes in good faith."
+        "content2": "En cas de question ou de litige concernant le Service, veuillez d'abord nous écrire à zuki.apps.dev@gmail.com. Nous tenterons de résoudre tout litige de bonne foi."
       },
       "section16": {
         "title": "16. Modifications des conditions",
@@ -806,28 +806,28 @@
       "featuresTitle": "Écrans d'application",
       "items": [
         {
-          "id": "listes",
+          "id": "lists",
           "title": "Vos listes",
           "description": "Créez et gérez plusieurs listes de courses.",
           "image": "/images/zulist/screenshot-lists.webp",
           "alt": "Vos listes — zulist",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "commun",
+          "id": "shared",
           "title": "Liste partagée",
           "description": "Collaborez en temps réel avec votre famille ou vos colocataires.",
           "image": "/images/zulist/screenshot-shared.webp",
           "alt": "Liste partagée — zulist",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "inviter",
+          "id": "invite",
           "title": "Inviter et partager",
           "description": "Envoyez un lien d’invitation – aucun compte requis pour les invités.",
           "image": "/images/zulist/screenshot-invite.webp",
           "alt": "Inviter et partager — zulist",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
           "id": "widget",
@@ -835,7 +835,7 @@
           "description": "Jetez un œil aux éléments de votre écran d’accueil.",
           "image": "/images/zulist/screenshot-widget.webp",
           "alt": "Widget d'accueil — zulist",
-          "category": "caractéristiques"
+          "category": "features"
         }
       ]
     },
@@ -933,11 +933,11 @@
         },
         {
           "question": "Pourquoi le widget ne correspond-il pas à la liste que je consulte ?",
-          "answer": "Le widget affiche toujours votre **liste principale** dans les paramètres."
+          "answer": "Le widget affiche toujours votre liste principale dans les paramètres."
         },
         {
           "question": "Comment ajouter le widget ?",
-          "answer": "Voir [Comment : Widget de l'écran d'accueil] (./how-to-home-widget.md)."
+          "answer": "Voir Comment : Widget de l'écran d'accueil."
         },
         {
           "question": "Que comprend Premium ?",

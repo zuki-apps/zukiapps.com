@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Disponibilité",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "Pour iOS et Android. ID de l'application Android : com.zuki.apps.paratrooperblitz. Les liens vers les boutiques sont ci-dessous.",
       "version": "Version",
       "status": "Plate-forme",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Télécharger",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Téléchargez Paratrooper Blitz sur l'App Store et Google Play.",
+      "soon": "Utilisez les boutons ci-dessous pour ouvrir les pages des boutiques.",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "Téléchargez sur le App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -144,15 +144,15 @@
           "description": "Choisissez Arcade ou Classique et affichez vos meilleurs scores.",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "Menu principal — blitz de parachutistes",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "classique",
+          "id": "classic",
           "title": "Mode classique",
           "description": "Action de parachutiste visant et tirant avec score à l'écran.",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "Mode classique – blitz de parachutistes",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
           "id": "arcade",
@@ -160,7 +160,7 @@
           "description": "Glissez et tirez sur des vagues d'avions et de parachutes.",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "Mode Arcade – blitz de parachutistes",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
           "id": "chute",
@@ -168,15 +168,15 @@
           "description": "Chronométrez vos tirs avant que les parachutistes n'atterissent.",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "Tirs de chute – blitz de parachutistes",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "vague",
+          "id": "wave",
           "title": "Pression des vagues",
           "description": "Survivez aux vagues croissantes pour obtenir un score élevé.",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "Pression des vagues – blitz de parachutistes",
-          "category": "caractéristiques"
+          "category": "features"
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "question": "Comment puis-je perdre ?",
-          "answer": "Quatre parachutistes atterrissent du **même côté** de votre tourelle, ou une bombe touche le sol."
+          "answer": "Quatre parachutistes atterrissent du même côté de votre tourelle, ou une bombe touche le sol."
         },
         {
           "question": "Pourquoi mon score a-t-il baissé lorsque j'ai tiré ?",
@@ -266,7 +266,7 @@
         },
         {
           "question": "Pourquoi mon score n’apparaît-il pas dans le classement ?",
-          "answer": "Vous devez vous connecter à Google Play Games (Android) ou Game Center (iOS). Ouvrez **Classements mondiaux** depuis le menu d'accueil une fois pour terminer la connexion, puis jouez une partie complète."
+          "answer": "Vous devez vous connecter à Google Play Games (Android) ou Game Center (iOS). Ouvrez Classements mondiaux depuis le menu d'accueil une fois pour terminer la connexion, puis jouez une partie complète."
         },
         {
           "question": "Les partitions Arcade et Classique sont-elles séparées ?",
@@ -327,7 +327,7 @@
         },
         "q6": {
           "question": "Comment puis-je perdre ?",
-          "answer": "Quatre parachutistes atterrissent du **même côté** de votre tourelle, ou une bombe touche le sol."
+          "answer": "Quatre parachutistes atterrissent du même côté de votre tourelle, ou une bombe touche le sol."
         }
       },
       "additionalHelp": {

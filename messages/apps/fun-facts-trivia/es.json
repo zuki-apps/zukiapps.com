@@ -52,7 +52,7 @@
       "description": "Fun Facts! Trivia está disponible en App Store y Google Play.",
       "version": "Versión",
       "status": "Estado",
-      "versionValue": "1.0.0 (2)",
+      "versionValue": "1.0.3+16",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
@@ -204,44 +204,44 @@
       "featuresTitle": "Pantallas de aplicaciones",
       "items": [
         {
-          "id": "hogar",
+          "id": "home",
           "title": "Hogar y juego",
           "description": "Elige una categoría y salta a una ronda cronometrada.",
           "image": "/images/fun-facts-trivia/screenshot-home.webp",
           "alt": "Hogar y juego: curiosidades y datos curiosos",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "pregunta",
+          "id": "question",
           "title": "Ronda de trivia",
           "description": "Responde antes de que se acabe el tiempo.",
           "image": "/images/fun-facts-trivia/screenshot-question.webp",
           "alt": "Ronda de trivia: curiosidades sobre datos divertidos",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "resultados",
+          "id": "results",
           "title": "Resultados",
           "description": "Vea la puntuación, la racha y lo que aprendió.",
           "image": "/images/fun-facts-trivia/screenshot-results.webp",
           "alt": "Resultados: curiosidades y datos curiosos",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "categorias",
+          "id": "categories",
           "title": "Categorías",
           "description": "Ciencia, historia, deportes y más.",
           "image": "/images/fun-facts-trivia/screenshot-categories.webp",
           "alt": "Categorías — curiosidades y datos curiosos",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "tablas de clasificación",
+          "id": "leaderboards",
           "title": "Tablas de clasificación",
           "description": "Compara puntuaciones con jugadores de todo el mundo.",
           "image": "/images/fun-facts-trivia/screenshot-leaderboards.webp",
           "alt": "Tablas de clasificación: curiosidades y datos curiosos",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -305,7 +305,7 @@
         },
         {
           "question": "¿Cómo funciona la puntuación?",
-          "answer": "Los puntos provienen del valor base × dificultad, más bonificación de tiempo, más bonificación de racha (hasta +50%), más una bonificación de ronda perfecta de +150 si obtienes 10/10. Consulte el [manual de usuario](../how-to/user_manual.md) para obtener más detalles."
+          "answer": "Los puntos provienen del valor base × dificultad, más bonificación de tiempo, más bonificación de racha (hasta +50%), más una bonificación de ronda perfecta de +150 si obtienes 10/10. Consulte el manual de usuario para obtener más detalles."
         },
         {
           "question": "¿Qué pasa cuando se acaba el tiempo?",
@@ -343,7 +343,7 @@
         },
         {
           "title": "4. Combina la dificultad con tu objetivo",
-          "description": "Fácil: aprender categorías, desarrollar la memoria muscular de la racha - Medio: mejor equilibrio para avanzar en la tabla de clasificación - Difícil: multiplicador ×2.0; Logros como Hard Mode Win recompensan esto ---"
+          "description": "Fácil: aprender categorías, desarrollar la memoria muscular de la racha - Medio: mejor equilibrio para avanzar en la tabla de clasificación - Difícil: multiplicador ×2.0; Logros como Hard Mode Win recompensan esto"
         },
         {
           "title": "5. Calienta con juego mixto",
@@ -359,7 +359,7 @@
         },
         {
           "title": "8. Utilice el proceso de eliminación.",
-          "description": "Cuatro opciones cada vez. Tacha dos opciones obviamente incorrectas antes de que se acabe el tiempo. ---"
+          "description": "Cuatro opciones cada vez. Tacha dos opciones obviamente incorrectas antes de que se acabe el tiempo."
         }
       ]
     }

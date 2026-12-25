@@ -44,7 +44,7 @@ export default async function ToldyaDeleteAccountPage({
               <p className="text-4xl font-bold text-emerald-700">{tApp('title')}</p>
               <Link
                 href={`${localePrefix(locale)}/toldya`}
-                className="px-4 py-2 border-2 border-emerald-600 bg-white text-emerald-700 rounded-lg hover:bg-emerald-600 hover:text-white transition-colors text-sm"
+                className="px-4 py-2 border-2 border-emerald-600 bg-white text-emerald-700 rounded-lg hover:bg-emerald-700 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
               </Link>
@@ -67,7 +67,7 @@ export default async function ToldyaDeleteAccountPage({
               </div>
 
               <section className="mb-8">
-                <h2 className="text-2xl font-bold text-emerald-600 mb-4">{t('steps.title')}</h2>
+                <h2 className="text-2xl font-bold text-emerald-700 mb-4">{t('steps.title')}</h2>
                 <ol className={`space-y-4 list-decimal ${rtl ? 'mr-6' : 'ml-6'}`}>
                   {(['step1', 'step2', 'step3', 'step4', 'step5'] as const).map((key) => (
                     <li key={key} className="text-gray-700">
@@ -78,17 +78,17 @@ export default async function ToldyaDeleteAccountPage({
               </section>
 
               <section className="mb-8">
-                <h2 className="text-2xl font-bold text-emerald-600 mb-4">{t('stepsEmail.title')}</h2>
+                <h2 className="text-2xl font-bold text-emerald-700 mb-4">{t('stepsEmail.title')}</h2>
                 <p className="text-gray-700 leading-relaxed">{t('stepsEmail.content')}</p>
               </section>
 
               <section className="mb-8">
-                <h2 className="text-2xl font-bold text-emerald-600 mb-4">{t('subscriptionNote.title')}</h2>
+                <h2 className="text-2xl font-bold text-emerald-700 mb-4">{t('subscriptionNote.title')}</h2>
                 <p className="text-gray-700 leading-relaxed">{t('subscriptionNote.content')}</p>
               </section>
 
               <section className="mb-8">
-                <h2 className="text-2xl font-bold text-emerald-600 mb-4">{t('data.title')}</h2>
+                <h2 className="text-2xl font-bold text-emerald-700 mb-4">{t('data.title')}</h2>
                 <p className="text-gray-700 mb-4">{t('data.intro')}</p>
                 <ul className={`space-y-2 list-disc ${rtl ? 'mr-6' : 'ml-6'}`}>
                   {(['item1', 'item2', 'item3', 'item4', 'item5'] as const).map((key) => (
@@ -100,26 +100,26 @@ export default async function ToldyaDeleteAccountPage({
               </section>
 
               <section className="mb-8">
-                <h2 className="text-2xl font-bold text-emerald-600 mb-4">{t('retention.title')}</h2>
+                <h2 className="text-2xl font-bold text-emerald-700 mb-4">{t('retention.title')}</h2>
                 <p className="text-gray-700 leading-relaxed">{t('retention.content')}</p>
               </section>
 
               <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-emerald-600">
-                <h2 className="text-2xl font-bold text-emerald-600 mb-4">{t('contact.title')}</h2>
+                <h2 className="text-2xl font-bold text-emerald-700 mb-4">{t('contact.title')}</h2>
                 <p className="text-gray-700 mb-4">{t('contact.content')}</p>
                 <p className="text-gray-700 mb-4">
                   <a
                     href={`mailto:${t('contact.email')}`}
-                    className="text-emerald-600 hover:underline"
+                    className="text-emerald-700 hover:underline"
                   >
                     {t('contact.email')}
                   </a>
                 </p>
                 <p className="text-sm flex flex-wrap gap-x-4 gap-y-2">
-                  <Link href={`${localePrefix(locale)}/toldya/privacy`} className="text-emerald-600 hover:underline">
+                  <Link href={`${localePrefix(locale)}/toldya/privacy`} className="text-emerald-700 hover:underline">
                     {t('contact.privacyLink')}
                   </Link>
-                  <Link href={`${localePrefix(locale)}/toldya/terms`} className="text-emerald-600 hover:underline">
+                  <Link href={`${localePrefix(locale)}/toldya/terms`} className="text-emerald-700 hover:underline">
                     {t('contact.termsLink')}
                   </Link>
                 </p>

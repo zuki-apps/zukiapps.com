@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "유효성",
-      "description": "Native app for iOS and Android (bundle / application ID: com.zuki.apps.trackledger). Store links appear below when listings are public.",
+      "description": "iOS 및 Android용. Android 앱 ID: com.zuki.apps.trackledger. 스토어 링크는 아래에 있습니다.",
       "version": "버전",
       "status": "플랫폼",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.2+15",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "다운로드",
-      "description": "App Store and Google Play badges will appear here once the app is published.",
-      "soon": "Coming soon",
+      "description": "App Store와 Google Play에서 Track Ledger을(를) 받으세요.",
+      "soon": "아래 배지를 눌러 스토어 페이지를 여세요.",
       "appStoreUrl": "https://apps.apple.com/il/app/track-ledger-log-gps-data/id6762567364",
       "appStoreAlt": "App Store에서 다운로드하세요.",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.trackledger",
@@ -140,36 +140,36 @@
       "featuresTitle": "앱 화면",
       "items": [
         {
-          "id": "녹음",
+          "id": "recording",
           "title": "녹음",
           "description": "로깅하는 동안 실시간 거리, 속도, 정확도를 확인하세요.",
           "image": "/images/track-ledger/screenshot-recording.webp",
           "alt": "녹음 - 트랙 원장",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "지도",
+          "id": "map",
           "title": "지도 오버레이",
           "description": "OpenStreetMap 타일의 트랙을 검토하세요.",
           "image": "/images/track-ledger/screenshot-map.webp",
           "alt": "지도 오버레이 - 트랙 원장",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "요약",
+          "id": "summary",
           "title": "트랙 요약",
           "description": "고도 대 거리 및 세션 통계.",
           "image": "/images/track-ledger/screenshot-summary.webp",
           "alt": "트랙 요약 - 트랙 원장",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "설정",
+          "id": "settings",
           "title": "설정",
           "description": "샘플링, 프로젝트 및 내보내기 옵션.",
           "image": "/images/track-ledger/screenshot-settings.webp",
           "alt": "설정 - 추적 원장",
-          "category": "특징"
+          "category": "features"
         }
       ]
     },
@@ -263,7 +263,7 @@
         },
         {
           "title": "샘플링 전략",
-          "description": "| 시나리오 | 권장 설정 | |------------|------| | 산책/하이킹 | 시간: 5~10초마다 | | 운전/차량 조사 | 거리: 25~50m마다 | | 오래오래att인생 | 더 넓은 간격(시간 또는 거리) | | 상세한 경로 캡처 | 더 짧은 간격(더 많은 포인트, 더 큰 파일) |"
+          "description": "산책/하이킹: 시간: 5~10초마다 · 운전/차량 조사: 거리: 25~50m마다 · 오래오래att인생: 더 넓은 간격(시간 또는 거리) · 상세한 경로 캡처: 더 짧은 간격(더 많은 포인트, 더 큰 파일)"
         },
         {
           "title": "비att에리",

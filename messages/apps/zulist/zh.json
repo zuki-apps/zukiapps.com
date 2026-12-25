@@ -175,7 +175,7 @@
       "version": "版本",
       "tests": "测试",
       "status": "状态",
-      "versionValue": "1.0.9+74",
+      "versionValue": "1.0.19+102",
       "testsValue": "1062+项测试",
       "statusValue": "可在 App Store 和 Google Play 下载"
     },
@@ -279,7 +279,7 @@
           "Google AdMob, Google User Messaging Platform: 免费版中的广告和广告同意管理",
           "Google Sign-In, Sign in with Apple: 登录",
           "Apple App Store, Google Play: 购买和订阅验证",
-          "Twilio SendGrid: 投递您发送的邀请邮件"
+          "Resend: 投递您发送的邀请邮件"
         ]
       },
       "ads": {
@@ -425,7 +425,7 @@
           "item6": "从 Zuli Monsters 图像或字符中删除版权声明或att贡献"
         },
         "content2c": "版权所有。任何未经授权使用、复制、分发或商业利用Zuli Monsters图像或字符的行为均构成版权侵权，并可能导致法律诉讼。",
-        "content2d": "For licensing inquiries or permission to use Zuli Monsters images or characters, please contact us at zuki.apps.dev@gmail.com.",
+        "content2d": "如需咨询授权或申请使用 Zuli Monsters 图像或角色,请发送邮件至 zuki.apps.dev@gmail.com。",
         "subtitle3": "6.3.有限许可",
         "content3": "我们授予您有限的、非排他的、不可转让的、可撤销的许可，以根据这些条款为个人、非商业目的访问和使用服务。"
       },
@@ -523,7 +523,7 @@
         "subtitle1": "15.1.适用法律",
         "content1": "这些条款应受以色列法律管辖并根据以色列法律解释，不考虑其法律冲突条款。",
         "subtitle2": "15.2.争议解决流程",
-        "content2": "If you have any concerns or disputes regarding the Service, please contact us first at zuki.apps.dev@gmail.com. We will attempt to resolve any disputes in good faith."
+        "content2": "如对本服务有任何疑虑或争议,请先通过 zuki.apps.dev@gmail.com 联系我们。我们会本着诚意尽力解决争议。"
       },
       "section16": {
         "title": "16. 条款变更",
@@ -806,36 +806,36 @@
       "featuresTitle": "应用程序屏幕",
       "items": [
         {
-          "id": "列表",
+          "id": "lists",
           "title": "您的清单",
           "description": "创建和管理多个购物清单。",
           "image": "/images/zulist/screenshot-lists.webp",
           "alt": "您的清单 — zulist",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "共享",
+          "id": "shared",
           "title": "共享列表",
           "description": "与家人或室友实时协作。",
           "image": "/images/zulist/screenshot-shared.webp",
           "alt": "共享列表 — zulist",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "邀请",
+          "id": "invite",
           "title": "邀请并分享",
           "description": "发送邀请链接 — 客人无需帐户。",
           "image": "/images/zulist/screenshot-invite.webp",
           "alt": "邀请并分享 — zulist",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "小部件",
+          "id": "widget",
           "title": "主页小部件",
           "description": "查看主屏幕上的项目。",
           "image": "/images/zulist/screenshot-widget.webp",
           "alt": "主页小部件 — zulist",
-          "category": "特征"
+          "category": "features"
         }
       ]
     },
@@ -933,11 +933,11 @@
         },
         {
           "question": "为什么小部件与我正在查看的列表不匹配？",
-          "answer": "该小部件始终显示“设置”中的**主要列表**。"
+          "answer": "该小部件始终显示“设置”中的主要列表。"
         },
         {
           "question": "如何添加小部件？",
-          "answer": "请参阅[如何：主屏幕小部件](./how-to-home-widget.md)。"
+          "answer": "请参阅如何：主屏幕小部件。"
         },
         {
           "question": "Premium包括什么？",

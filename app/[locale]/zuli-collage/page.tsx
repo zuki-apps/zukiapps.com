@@ -163,7 +163,7 @@ export default function ZuliCollagePage() {
           </div>
         </section>
 
-        <ProductMarketingSections namespace="zuliCollage" slug="zuli-collage" accent="rose" hasSupportPage />
+        <ProductMarketingSections featuresId="features-more" namespace="zuliCollage" slug="zuli-collage" accent="rose" hasSupportPage />
 
         <section className="py-12 px-4 relative z-10" id="zuli-monsters">
           <div className="max-w-4xl mx-auto">
@@ -189,37 +189,6 @@ export default function ZuliCollagePage() {
               <p className="text-sm text-gray-400 text-center leading-relaxed max-w-2xl mx-auto">
                 {t('zuliMonsters.usageNotice')}
               </p>
-            </div>
-          </div>
-        </section>
-
-        <section className="py-12 px-4 relative z-10" id="premium">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-center mb-4 text-white">{t('premium.title')}</h2>
-            <p className="text-center text-gray-400 mb-10">{t('premium.subtitle')}</p>
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-8 border-2 border-rose-600/20">
-                <h3 className="text-xl font-bold text-white mb-4">{t('premium.freeTitle')}</h3>
-                <ul className="space-y-2 text-sm text-gray-400">
-                  {freeItems.map((item, i) => (
-                    <li key={i} className="flex gap-2">
-                      <span className="text-rose-400">✓</span>
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div className="bg-gradient-to-br from-rose-950/40 to-gray-900 rounded-xl p-8 border-2 border-rose-500/50">
-                <h3 className="text-xl font-bold text-rose-300 mb-4">{t('premium.premiumTitle')}</h3>
-                <ul className="space-y-2 text-sm text-gray-300">
-                  {premiumItems.map((item, i) => (
-                    <li key={i} className="flex gap-2">
-                      <span className="text-rose-400">✓</span>
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
             </div>
           </div>
         </section>

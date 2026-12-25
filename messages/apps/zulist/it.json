@@ -175,7 +175,7 @@
       "version": "Versione",
       "tests": "Test",
       "status": "Stato",
-      "versionValue": "1.0.9+74",
+      "versionValue": "1.0.19+102",
       "testsValue": "1062+ test",
       "statusValue": "Disponibile su App Store e Google Play"
     },
@@ -279,7 +279,7 @@
           "Google AdMob, Google User Messaging Platform: annunci e consenso pubblicitario nella versione gratuita",
           "Google Sign-In, Sign in with Apple: accesso",
           "Apple App Store, Google Play: acquisti e verifica degli abbonamenti",
-          "Twilio SendGrid: recapito delle email di invito che invii"
+          "Resend: recapito delle email di invito che invii"
         ]
       },
       "ads": {
@@ -806,28 +806,28 @@
       "featuresTitle": "Schermate dell'app",
       "items": [
         {
-          "id": "elenchi",
+          "id": "lists",
           "title": "Le tue liste",
           "description": "Crea e gestisci più liste della spesa.",
           "image": "/images/zulist/screenshot-lists.webp",
           "alt": "Le tue liste — zulist",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "condiviso",
+          "id": "shared",
           "title": "Elenco condiviso",
           "description": "Collabora in tempo reale con la famiglia o i coinquilini.",
           "image": "/images/zulist/screenshot-shared.webp",
           "alt": "Elenco condiviso — zulist",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "invitare",
+          "id": "invite",
           "title": "Invita e condividi",
           "description": "Invia un collegamento di invito: per gli ospiti non è richiesto alcun account.",
           "image": "/images/zulist/screenshot-invite.webp",
           "alt": "Invita e condividi — zulist",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
           "id": "widget",
@@ -835,7 +835,7 @@
           "description": "Dai un'occhiata agli elementi dalla schermata iniziale.",
           "image": "/images/zulist/screenshot-widget.webp",
           "alt": "Widget casa — zulist",
-          "category": "caratteristiche"
+          "category": "features"
         }
       ]
     },
@@ -933,11 +933,11 @@
         },
         {
           "question": "Perché il widget non corrisponde all'elenco che sto visualizzando?",
-          "answer": "Il widget mostra sempre il tuo **elenco principale** da Impostazioni."
+          "answer": "Il widget mostra sempre il tuo elenco principale da Impostazioni."
         },
         {
           "question": "Come aggiungo il widget?",
-          "answer": "Vedi [Procedura: widget della schermata Home](./how-to-home-widget.md)."
+          "answer": "Vedi Procedura: widget della schermata Home."
         },
         {
           "question": "Cosa include Premium?",

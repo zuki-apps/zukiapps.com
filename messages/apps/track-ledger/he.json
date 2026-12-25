@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "זְמִינוּת",
-      "description": "Native app for iOS and Android (bundle / application ID: com.zuki.apps.trackledger). Store links appear below when listings are public.",
+      "description": "ל-iOS ול-Android. מזהה האפליקציה ב-Android: com.zuki.apps.trackledger. הקישורים לחנויות מופיעים למטה.",
       "version": "גִרְסָה",
       "status": "פּלַטפוֹרמָה",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.2+15",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "הורד",
-      "description": "App Store and Google Play badges will appear here once the app is published.",
-      "soon": "Coming soon",
+      "description": "להורדת Track Ledger מ-App Store ומ-Google Play.",
+      "soon": "הקישו על אחד התגים למטה כדי לפתוח את עמוד החנות.",
       "appStoreUrl": "https://apps.apple.com/il/app/track-ledger-log-gps-data/id6762567364",
       "appStoreAlt": "הורד ב-App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.trackledger",
@@ -140,36 +140,36 @@
       "featuresTitle": "מסכי אפליקציה",
       "items": [
         {
-          "id": "הַקלָטָה",
+          "id": "recording",
           "title": "הַקלָטָה",
           "description": "מרחק חי, מהירות ודיוק בזמן רישום.",
           "image": "/images/track-ledger/screenshot-recording.webp",
           "alt": "הקלטה - ספר חשבונות מסלול",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "מַפָּה",
+          "id": "map",
           "title": "שכבת-על של מפה",
           "description": "סקור רצועות על אריחי OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
           "alt": "שכבת-על של מפה - ספר חשבונות מסלול",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "תַקצִיר",
+          "id": "summary",
           "title": "סיכום מסלול",
           "description": "נתונים סטטיסטיים של גובה לעומת מרחק ומפגש.",
           "image": "/images/track-ledger/screenshot-summary.webp",
           "alt": "סיכום מסלול - ספר חשבונות מסלול",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "הגדרות",
+          "id": "settings",
           "title": "הגדרות",
           "description": "אפשרויות דגימה, פרויקטים ויצוא.",
           "image": "/images/track-ledger/screenshot-settings.webp",
           "alt": "הגדרות - ספר חשבונות מעקב",
-          "category": "תכונות"
+          "category": "features"
         }
       ]
     },
@@ -263,7 +263,7 @@
         },
         {
           "title": "אסטרטגיית דגימה",
-          "description": "| תרחיש | הגדרה מוצעת | |--------|------------------------| | הליכה / טיולים | זמן: כל 5–10 שניות | | סקר נהיגה / רכב | מרחק: כל 25–50 מ' | | חיים ארוכים ב-0⟧ | מרווחים רחבים יותר (זמן או מרחק) | | לכידת נתיב מפורט | מרווחים הדוקים יותר (יותר נקודות, קבצים גדולים יותר) |"
+          "description": "הליכה / טיולים: זמן: כל 5–10 שניות · סקר נהיגה / רכב: מרחק: כל 25–50 מ' · חיי סוללה ארוכים: מרווחים רחבים יותר (זמן או מרחק) · לכידת נתיב מפורט: מרווחים הדוקים יותר (יותר נקודות, קבצים גדולים יותר)"
         },
         {
           "title": "Battery",

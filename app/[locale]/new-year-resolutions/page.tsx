@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
@@ -24,18 +25,18 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const t = await getTranslations({ locale, namespace: 'newYear' });
   const url = buildCanonical(locale, PATH);
   return {
-    title: { absolute: t('metaTitle') },
-    description: t('metaDescription'),
+    title: { absolute: seoTitle(t('metaTitle')) },
+    description: seoDescription(t('metaDescription')),
     alternates: { canonical: url, languages: buildLanguageAlternates(PATH) },
     openGraph: {
       type: 'article',
       url,
       siteName: 'Zuki Apps',
-      title: t('metaTitle'),
-      description: t('metaDescription'),
+      title: seoTitle(t('metaTitle')),
+      description: seoDescription(t('metaDescription')),
       images: [{ url: OG_IMAGE }],
     },
-    twitter: { card: 'summary_large_image', title: t('metaTitle'), description: t('metaDescription'), images: [OG_IMAGE] },
+    twitter: { card: 'summary_large_image', title: seoTitle(t('metaTitle')), description: seoDescription(t('metaDescription')), images: [OG_IMAGE] },
   };
 }
 

@@ -108,67 +108,67 @@
       "featuresTitle": "Экраны приложений",
       "items": [
         {
-          "id": "дом",
+          "id": "home",
           "title": "Три инструмента, одно приложение",
           "description": "Конвертер координат, расстояние и направление, а также измерение карты на одном главном экране.",
           "image": "/images/geo-calc/screenshot-home.webp",
           "alt": "GEO Calc главный экран с инструментами конвертера, расстояния и карты.",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "преобразователь",
+          "id": "converter",
           "title": "Любой формат координат",
           "description": "DD, DMS, UTM и MGRS отображаются рядом на WGS84.",
           "image": "/images/geo-calc/screenshot-converter.webp",
           "alt": "Конвертер координат GEO Calc, показывающий UTM и десятичные градусы",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "расстояние",
+          "id": "distance",
           "title": "Геодезическое расстояние и азимут",
           "description": "Vincenty инверсия между двумя точками с считыванием направления.",
           "image": "/images/geo-calc/screenshot-distance.webp",
           "alt": "GEO Calc калькулятор расстояния и направления",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "карта",
+          "id": "map",
           "title": "Измерение путей и площадей",
           "description": "Рисуйте на карте офлайн — длину пути и площадь полигона на эллипсоиде.",
           "image": "/images/geo-calc/screenshot-map.webp",
           "alt": "GEO Calc измерение офлайн-карты с использованием площади многоугольника",
-          "category": "функции"
+          "category": "features"
         },
         {
           "id": "navigate",
-          "title": "Walk to any point",
-          "description": "Live compass arrow and arrival alert for field navigation.",
+          "title": "Идите к любой точке",
+          "description": "Стрелка компаса в реальном времени и сигнал прибытия для навигации на местности.",
           "image": "/images/geo-calc/screenshot-navigate.webp",
-          "alt": "GEO Calc navigator with compass arrow to waypoint",
-          "category": "функции"
+          "alt": "GEO Calc: Идите к любой точке",
+          "category": "features"
         },
         {
           "id": "live-gps",
-          "title": "Know where you stand",
-          "description": "Live GPS coordinates in DD, DMS, UTM, and MGRS.",
+          "title": "Знайте, где вы находитесь",
+          "description": "Координаты GPS в реальном времени в DD, DMS, UTM и MGRS.",
           "image": "/images/geo-calc/screenshot-live-gps.webp",
-          "alt": "GEO Calc live GPS coordinate readout",
+          "alt": "GEO Calc: Знайте, где вы находитесь",
           "category": "features"
         },
         {
           "id": "direct",
-          "title": "Find the destination",
-          "description": "Bearing plus distance to a precise coordinate using Vincenty direct.",
+          "title": "Найдите точку назначения",
+          "description": "Азимут и расстояние до точной координаты по методу Винсенти.",
           "image": "/images/geo-calc/screenshot-direct.webp",
-          "alt": "GEO Calc geodesic direct coordinate calculator",
+          "alt": "GEO Calc: Найдите точку назначения",
           "category": "features"
         },
         {
           "id": "satellite",
-          "title": "See the terrain",
-          "description": "Satellite imagery for map context in the field.",
+          "title": "Посмотрите на местность",
+          "description": "Спутниковые снимки для ориентирования на местности.",
           "image": "/images/geo-calc/screenshot-satellite.webp",
-          "alt": "GEO Calc map with satellite imagery",
+          "alt": "GEO Calc: Посмотрите на местность",
           "category": "features"
         }
       ]
@@ -377,7 +377,7 @@
       "title": "Поддержка и помощь",
       "subtitle": "Найдите ответы о координатах GEO Calc, использовании в автономном режиме, измерениях на карте и экспорте GPX.",
       "metaTitle": "Поддержка и помощь — GEO Calc | Zuki Apps",
-      "metaDescription": "GEO Calc Часто задаваемые вопросы — преобразование WGS84, расстояние Vincenty, измерения на автономной карте, путевые точки, GPX и устранение неполадок. iOS и Android.",
+      "metaDescription": "Частые вопросы о GEO Calc: преобразование WGS84, расстояние по Винсенти, измерения на офлайн-карте, путевые точки, GPX и решение проблем.",
       "contact": {
         "title": "Связаться с нами",
         "description": "Напишите нам, и мы свяжемся с вами как можно скорее.",
@@ -428,7 +428,7 @@
     },
     "privacy": {
       "title": "политика конфиденциальности",
-      "metaDescription": "Политика конфиденциальности для GEO Calc — локальное хранилище путевых точек, дополнительное местоположение, SDK для рекламы и аналитики, учетная запись не требуется.",
+      "metaDescription": "Политика конфиденциальности GEO Calc: путевые точки хранятся на устройстве, геолокация по желанию, SDK рекламы и аналитики, без учётной записи.",
       "lastUpdated": "Последнее обновление: июль 2026 г.",
       "intro": "В настоящей Политике конфиденциальности объясняется, как Zuki Apps («мы», «нас») обрабатывает информацию, когда вы используете мобильное приложение GEO Calc и связанные страницы по адресу zukiapps.com/geo-calc («Сервис»). GEO Calc сохраняет путевые точки и настройки на вашем устройстве. Нам не требуется учетная запись.",
       "section1": {

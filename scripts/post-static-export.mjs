@@ -138,13 +138,6 @@ const LIMITED_LOCALE_SUBPAGES = {
   trickyrooms: ['privacy', 'support', 'terms'],
   triggerlab: ['privacy', 'support', 'terms'],
   drawingpilot: ['privacy', 'support', 'terms'],
-  // HUSH_GALLERY_GUIDE_SLUGS in lib/hushGalleryGuides.ts
-  'hush-gallery/guides': [
-    'hide-photos-from-any-app',
-    'hide-whatsapp-photos',
-    'hide-telegram-photos',
-    'hide-photos-iphone-without-hidden-album',
-  ],
 };
 
 function limitedLocaleRedirectLines() {
@@ -192,6 +185,33 @@ export function rewritePrefixedEnglishLinks(outDir = OUT) {
   };
   walk(outDir);
   console.log(`post-static-export: rewrote /en links in ${files} HTML files`);
+}
+
+/**
+ * Cloudflare rewrites plain e-mail addresses in the HTML to "[email protected]". React then finds
+ * different text, throws the server HTML away and rebuilds the page. This comment opts the page out.
+ */
+export function disableCloudflareEmailRewrite(outDir = OUT) {
+  let files = 0;
+  const walk = (dir) => {
+    for (const ent of readdirSync(dir, { withFileTypes: true })) {
+      const full = join(dir, ent.name);
+      if (ent.isDirectory()) {
+        walk(full);
+        continue;
+      }
+      if (!ent.name.endsWith('.html')) continue;
+      const html = readFileSync(full, 'utf8');
+      if (html.includes('<!--email_off-->') || !/<body[^>]*>/.test(html)) continue;
+      const next = html
+        .replace(/<body[^>]*>/, (tag) => `${tag}<!--email_off-->`)
+        .replace(/<\/body>(?![\s\S]*<\/body>)/, '<!--/email_off--></body>');
+      writeFileSync(full, next);
+      files++;
+    }
+  };
+  walk(outDir);
+  console.log(`post-static-export: e-mail rewrite disabled in ${files} HTML files`);
 }
 
 function copyTree(src, dest) {
@@ -418,6 +438,7 @@ export function runPostStaticExport(outDir = OUT) {
   mirrorAasaToWellKnown(outDir);
   writeRedirectsFile(outDir);
   setLocaleHtmlAttributes(outDir);
+  disableCloudflareEmailRewrite(outDir);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

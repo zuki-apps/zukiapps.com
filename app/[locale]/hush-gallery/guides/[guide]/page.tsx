@@ -5,6 +5,7 @@ import { getTranslations } from 'next-intl/server';
 import { HelpCircle } from 'lucide-react';
 import { routing } from '@/routing';
 import { buildCanonical, buildLanguageAlternates } from '@/lib/hreflang';
+import { localePrefix } from '@/lib/localePath';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import {
@@ -119,11 +120,11 @@ export default async function HushGalleryGuidePage({ params }: { params: Params 
       <div className="min-h-screen bg-gradient-to-br from-purple-50 via-purple-50 to-gray-50">
         <div className="max-w-3xl mx-auto px-4 py-8">
           <nav aria-label="Breadcrumb" className="mb-6 text-sm text-gray-600">
-            <Link href="/hush-gallery" className="text-purple-700 hover:underline">
+            <Link href={`${localePrefix(locale)}/hush-gallery`} className="text-purple-700 hover:underline">
               {tApp('hero.title')}
             </Link>
             <span className="mx-2" aria-hidden="true">›</span>
-            <Link href={HUSH_GALLERY_GUIDES_PATH} className="text-purple-700 hover:underline">
+            <Link href={`${localePrefix(locale)}${HUSH_GALLERY_GUIDES_PATH}`} className="text-purple-700 hover:underline">
               {t('labels.guides')}
             </Link>
           </nav>
@@ -185,7 +186,7 @@ export default async function HushGalleryGuidePage({ params }: { params: Params 
                 fallbackBorderClass="border-purple-600/30"
                 utmContent={`hush-gallery-guide-${slug}`}
               />
-              <Link href="/hush-gallery" className="mt-5 inline-block text-purple-300 hover:text-white underline">
+              <Link href={`${localePrefix(locale)}/hush-gallery`} className="mt-5 inline-block text-purple-300 hover:text-white underline">
                 {t('labels.appPage')}
               </Link>
             </section>
@@ -197,7 +198,7 @@ export default async function HushGalleryGuidePage({ params }: { params: Params 
               {others.map((other) => (
                 <li key={other}>
                   <Link
-                    href={`${HUSH_GALLERY_GUIDES_PATH}/${other}`}
+                    href={`${localePrefix(locale)}${HUSH_GALLERY_GUIDES_PATH}/${other}`}
                     className="block h-full rounded-lg bg-white p-4 border border-gray-200 hover:shadow-lg transition-shadow text-purple-700 font-semibold"
                   >
                     {t(`items.${other}.title`)}

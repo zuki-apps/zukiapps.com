@@ -87,7 +87,7 @@
       },
       "section8": {
         "title": "8. מחיקת חשבון",
-        "content": "ניתן למחוק את החשבון באפליקציה (הגדרות → מחק חשבון) או לפי ההוראות בדף מחיקת החשבון. המחיקה סופית ומסירה פרופיל ותוכן מהשירות החי, בכפוף לגיבויים ולשמירה חוקית. מחיקת חשבון ToldYa! אינה מבטלת אוטומטית מנוי ב-App Store או Google Play — בטלו את החיוב בהגדרות המנויים בחנות אם אינכם מעוניינים בחידוש. לאחר המחיקה נסיר את הקישור בין החשבון למנוי בחנות.",
+        "content": "ניתן למחוק את החשבון באפליקציה (הגדרות ← מחק חשבון) או לפי ההוראות בדף מחיקת החשבון. המחיקה סופית ומסירה פרופיל ותוכן מהשירות החי, בכפוף לגיבויים ולשמירה חוקית. מחיקת חשבון ToldYa! אינה מבטלת אוטומטית מנוי ב-App Store או Google Play — בטלו את החיוב בהגדרות המנויים בחנות אם אינכם מעוניינים בחידוש. לאחר המחיקה נסיר את הקישור בין החשבון למנוי בחנות.",
         "content2": "ראה: https://zukiapps.com/toldya/delete-account"
       },
       "section9": {
@@ -280,7 +280,8 @@
         "title": "20. יצירת קשר",
         "content": "שאלות לגבי תנאים אלה:",
         "email": "zukiapps@gmail.com",
-        "address": "Nachshol 36, SAAR, p.o. 22805, ישראל"
+        "address": "Nachshol 36, SAAR, p.o. 22805, ישראל",
+        "content2": "פרטיות: https://zukiapps.com/toldya/privacy · קהילה: https://zukiapps.com/toldya/community · תמיכה: https://zukiapps.com/toldya/support · בטיחות ילדים: https://zukiapps.com/toldya/child-safety · מחיקת חשבון: https://zukiapps.com/toldya/delete-account"
       }
     },
     "deleteAccount": {
@@ -608,6 +609,18 @@
         {
           "question": "איפה כללי הקהילה?",
           "answer": "ראו https://zukiapps.com/toldya/community. אותם כללים חלים גם בחדרים פרטיים."
+        },
+        {
+          "question": "האם ToldYa! היא אפליקציית הימורים?",
+          "answer": "לא. אין כסף אמיתי, אין ארנקים, אין פרסים כספיים ואין תשלומים. ToldYa! מיועדת למוניטין ולזכות להתרברב בלבד. התחזיות הן בידור ולא חוזים פיננסיים."
+        },
+        {
+          "question": "מה קורה אם המחבר לא סוגר תחזית?",
+          "answer": "התחזית נשארת במצב של המתנה לתוצאה. המחבר מקבל תזכורות, ותחזיות באיחור עלולות לחסום אותו מפרסום תחזיות ציבוריות חדשות עד שיסגור אותן."
+        },
+        {
+          "question": "אפשר לשנות הצבעה?",
+          "answer": "לא. יש הצבעה אחת לכל תחזית, ואחרי שהצבעתם בזירה היא נעולה."
         }
       ]
     },
@@ -631,6 +644,67 @@
       "supportEmail": "zukiapps@gmail.com",
       "childSafetyEmail": "liorzukman@gmail.com",
       "safety": "https://zukiapps.com/toldya/safety"
+    },
+    "pageNav": {
+      "screenshots": "צילומי מסך",
+      "howTo": "איך משתמשים",
+      "faq": "שאלות נפוצות",
+      "download": "הורדה"
+    },
+    "screenshots": {
+      "title": "צילומי מסך",
+      "subtitle": "מסכים אמיתיים מתוך ToldYa!: מפרסמים תחזיות, מצביעים בזירה ומוכיחים שידעתם מראש.",
+      "featuresTitle": "מסכי האפליקציה",
+      "items": [
+        {
+          "id": "home-feed",
+          "title": "פיד הבית",
+          "description": "עיינו בתחזיות של משתמשים שאתם עוקבים אחריהם. הצביעו בזירה או פרסמו תחזית משלכם.",
+          "image": "/images/toldya/sim-home-feed.webp",
+          "alt": "פיד הבית של ToldYa! עם תחזיות אחרונות",
+          "category": "features"
+        },
+        {
+          "id": "create",
+          "title": "יצירת תחזית",
+          "description": "כתבו את התחזית, בחרו קטגוריה ומועד אחרון, ופרסמו אותה להצבעה בזירה.",
+          "image": "/images/toldya/sim-create.webp",
+          "alt": "מסך יצירת תחזית ב-ToldYa!",
+          "category": "features"
+        },
+        {
+          "id": "arena",
+          "title": "הצבעה בזירה",
+          "description": "בזירה רואים הצבעות, תגובות וריאקציות בזמן אמת על תחזית אחת. ראו מי צודק.",
+          "image": "/images/toldya/sim-arena.webp",
+          "alt": "הזירה של ToldYa! עם הצבעות ותגובות על תחזית",
+          "category": "features"
+        },
+        {
+          "id": "profile",
+          "title": "הפרופיל שלכם",
+          "description": "עקבו אחרי ציון הדיוק לפי קטגוריה, ראו את התחזיות שנסגרו ושתפו את המוניטין שלכם.",
+          "image": "/images/toldya/sim-profile.webp",
+          "alt": "פרופיל משתמש ב-ToldYa! עם ציוני דיוק לפי קטגוריה",
+          "category": "features"
+        },
+        {
+          "id": "search-categories",
+          "title": "חיפוש וקטגוריות",
+          "description": "גלו תחזיות לפי קטגוריה: ספורט, בידור, טכנולוגיה ועוד.",
+          "image": "/images/toldya/sim-search-categories.webp",
+          "alt": "מסך החיפוש והקטגוריות של ToldYa!",
+          "category": "features"
+        },
+        {
+          "id": "messages",
+          "title": "הודעות פרטיות",
+          "description": "שלחו הודעות פרטיות לחברי ToldYa! אחרים.",
+          "image": "/images/toldya/sim-messages.webp",
+          "alt": "מסך ההודעות הפרטיות של ToldYa!",
+          "category": "features"
+        }
+      ]
     }
   }
 }

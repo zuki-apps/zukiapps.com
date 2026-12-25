@@ -108,7 +108,7 @@ export default function DecibelChart() {
         )}
       </div>
 
-      <h3 className="mt-8 text-lg font-semibold text-fuchsia-300">{t('chartTitle')}</h3>
+      <h2 className="mt-8 text-lg font-semibold text-fuchsia-300">{t('chartTitle')}</h2>
       <p className="text-sm text-gray-400 mb-3">{t('chartHint')}</p>
       <ol className="space-y-1.5">
         {REFERENCE_LEVELS.map((l) => {

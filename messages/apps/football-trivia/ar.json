@@ -13,34 +13,6 @@
     },
     "features": {
       "title": "الميزات الرئيسية",
-      "categories": {
-        "title": "4 Categories",
-        "description": "210+ questions across four themes",
-        "items": [
-          "World Football",
-          "National Teams",
-          "World Cups",
-          "2026 World Cup"
-        ]
-      },
-      "difficulty": {
-        "title": "Difficulty Levels",
-        "description": "Easy, Medium, and Hard questions",
-        "items": [
-          "Easy",
-          "Medium",
-          "Hard"
-        ]
-      },
-      "stats": {
-        "title": "Statistics & Score",
-        "description": "Track your progress and compete",
-        "items": [
-          "Best scores and streaks",
-          "Accuracy tracking",
-          "Points with streak bonuses"
-        ]
-      },
       "items": [
         {
           "title": "أربع فئات تحت عنوان",
@@ -74,7 +46,7 @@
       "statusValue": "iOS · Android",
       "version": "إصدار",
       "status": "منصة",
-      "versionValue": "1.0.4+13"
+      "versionValue": "1.0.10+28"
     },
     "download": {
       "title": "تحميل",
@@ -201,7 +173,7 @@
     "faq": {
       "title": "الأسئلة المتداولة",
       "subtitle": "إجابات سريعة قبل التنزيل.",
-      "viewAllSupport": "عرض كل الدعم →",
+      "viewAllSupport": "عرض كل الدعم ←",
       "items": [
         {
           "question": "هل كرة القدم التوافه ماستر مجانية؟",
@@ -217,7 +189,7 @@
         },
         {
           "question": "ما هي اللغات المتوفرة؟",
-          "answer": "العربية والصينية (المبسطة والتقليدية)، والإنجليزية، والفرنسية، والألمانية، والعبرية، والإيطالية، واليابانية، والكورية، والبرتغالية، والروسية، والإسبانية. قم بتغيير اللغة في الإعدادات → اللغة."
+          "answer": "العربية والصينية (المبسطة والتقليدية)، والإنجليزية، والفرنسية، والألمانية، والعبرية، والإيطالية، واليابانية، والكورية، والبرتغالية، والروسية، والإسبانية. قم بتغيير اللغة في الإعدادات ← اللغة."
         },
         {
           "question": "كم عدد الأسئلة في الجولة؟",
@@ -245,7 +217,7 @@
         },
         {
           "question": "كيف أقوم بإزالة الإعلانات؟",
-          "answer": "افتح الإعدادات → إزالة الإعلانات وأكمل عملية الشراء لمرة واحدة. استخدم \"إعادة المحاولة\" إذا كان المتجر بطيئًا في الاستجابة. استعادة المشتريات على جهاز جديد عبر نفس حساب المتجر."
+          "answer": "افتح الإعدادات ← إزالة الإعلانات وأكمل عملية الشراء لمرة واحدة. استخدم \"إعادة المحاولة\" إذا كان المتجر بطيئًا في الاستجابة. استعادة المشتريات على جهاز جديد عبر نفس حساب المتجر."
         },
         {
           "question": "لماذا لا أزال أرى الإعلانات بعد الشراء؟",
@@ -299,46 +271,52 @@
       "featuresTitle": "شاشات التطبيقات",
       "items": [
         {
-          "id": "بيت",
+          "id": "home",
           "title": "مركزك لكل جولة",
           "description": "ابدأ اللعبة، وشريط الإحصائيات، والوضع الصعب، والروابط السريعة للوحة المتصدرين والإنجازات.",
           "alt": "الشاشة الرئيسية لـ Football Trivia Master مع لعبة Start",
-          "category": "سمات"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-home.webp"
         },
         {
-          "id": "فئة",
+          "id": "category",
           "title": "أربعة مواضيع + مزيج الكل",
           "description": "اختر كرة القدم العالمية، أو الفرق الوطنية، أو النهائيات العالمية، أو أضواء البطولة، أو جميع الفئات.",
           "alt": "منتقي فئة التوافه لكرة القدم",
-          "category": "سمات"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-category.webp"
         },
         {
-          "id": "لعبة",
+          "id": "game",
           "title": "تغلب على الساعة",
           "description": "أربعة خيارات لكل سؤال مع مؤقت مرئي ومؤشر خطي.",
           "alt": "شاشة أسئلة كرة القدم التوافه مع جهاز ضبط الوقت",
-          "category": "سمات"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-game.webp"
         },
         {
-          "id": "نتائج",
+          "id": "results",
           "title": "شاهد كل نقطة حصلت عليها",
           "description": "يتم فتح توزيع النتائج والدقة والإنجازات بعد كل جولة.",
           "alt": "نتائج التوافه لكرة القدم وانهيار النتيجة",
-          "category": "سمات"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-results.webp"
         },
         {
-          "id": "المتصدرين",
+          "id": "leaderboard",
           "title": "تنافس في جميع أنحاء العالم",
           "description": "التصنيف العالمي عبر Game Center أو Google Play الألعاب.",
           "alt": "كرة القدم التوافه المتصدرين العالمية",
-          "category": "سمات"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-leaderboard.webp"
         },
         {
-          "id": "احصائيات",
+          "id": "stats",
           "title": "تحسين المسار",
           "description": "الألعاب التي تم لعبها والدقة والأداء حسب الفئة.",
           "alt": "شاشة إحصائيات التوافه لكرة القدم",
-          "category": "سمات"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-stats.webp"
         }
       ]
     },

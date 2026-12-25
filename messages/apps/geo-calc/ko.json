@@ -108,67 +108,67 @@
       "featuresTitle": "앱 화면",
       "items": [
         {
-          "id": "집",
+          "id": "home",
           "title": "세 가지 도구, 하나의 앱",
           "description": "하나의 홈 화면에서 변환기, 거리 및 방위, 지도 측정을 조정하세요.",
           "image": "/images/geo-calc/screenshot-home.webp",
           "alt": "GEO Calc 변환기, 거리 및 지도 도구가 포함된 홈 화면",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "변환기",
+          "id": "converter",
           "title": "모든 좌표 형식",
           "description": "DD, DMS, UTM 및 MGRS 결과가 WGS84에 나란히 표시됩니다.",
           "image": "/images/geo-calc/screenshot-converter.webp",
           "alt": "UTM 및 소수점 각도를 표시하는 GEO Calc 좌표 변환기",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "거리",
+          "id": "distance",
           "title": "측지 거리 및 방위각",
           "description": "Vincenty 베어링 판독값이 있는 두 점 사이의 역수입니다.",
           "image": "/images/geo-calc/screenshot-distance.webp",
           "alt": "GEO Calc 거리 및 방위 계산기",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "지도",
+          "id": "map",
           "title": "경로 및 면적 측정",
           "description": "오프라인으로 지도에 그립니다. 타원체의 경로 길이와 다각형 영역입니다.",
           "image": "/images/geo-calc/screenshot-map.webp",
           "alt": "GEO Calc 폴리곤 영역을 사용한 오프라인 지도 측정",
-          "category": "특징"
+          "category": "features"
         },
         {
           "id": "navigate",
-          "title": "Walk to any point",
-          "description": "Live compass arrow and arrival alert for field navigation.",
+          "title": "어떤 지점이든 걸어서",
+          "description": "현장 이동을 위한 실시간 나침반 화살표와 도착 알림.",
           "image": "/images/geo-calc/screenshot-navigate.webp",
-          "alt": "GEO Calc navigator with compass arrow to waypoint",
-          "category": "특징"
+          "alt": "GEO Calc: 어떤 지점이든 걸어서",
+          "category": "features"
         },
         {
           "id": "live-gps",
-          "title": "Know where you stand",
-          "description": "Live GPS coordinates in DD, DMS, UTM, and MGRS.",
+          "title": "현재 위치 확인",
+          "description": "DD, DMS, UTM, MGRS 형식의 실시간 GPS 좌표.",
           "image": "/images/geo-calc/screenshot-live-gps.webp",
-          "alt": "GEO Calc live GPS coordinate readout",
+          "alt": "GEO Calc: 현재 위치 확인",
           "category": "features"
         },
         {
           "id": "direct",
-          "title": "Find the destination",
-          "description": "Bearing plus distance to a precise coordinate using Vincenty direct.",
+          "title": "목적지 찾기",
+          "description": "방위각과 거리로 Vincenty 방식의 정확한 좌표를 구합니다.",
           "image": "/images/geo-calc/screenshot-direct.webp",
-          "alt": "GEO Calc geodesic direct coordinate calculator",
+          "alt": "GEO Calc: 목적지 찾기",
           "category": "features"
         },
         {
           "id": "satellite",
-          "title": "See the terrain",
-          "description": "Satellite imagery for map context in the field.",
+          "title": "지형 보기",
+          "description": "현장에서 위치를 파악하는 위성 이미지.",
           "image": "/images/geo-calc/screenshot-satellite.webp",
-          "alt": "GEO Calc map with satellite imagery",
+          "alt": "GEO Calc: 지형 보기",
           "category": "features"
         }
       ]

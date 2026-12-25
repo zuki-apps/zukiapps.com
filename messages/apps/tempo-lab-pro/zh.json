@@ -48,7 +48,7 @@
       "description": "在 App Store 和 Google Play 下载 Tempo Lab Pro。",
       "version": "版本",
       "status": "地位",
-      "versionValue": "1.0.1+13",
+      "versionValue": "1.0.6+22",
       "statusValue": "居住"
     },
     "download": {
@@ -194,44 +194,44 @@
       "featuresTitle": "应用程序屏幕",
       "items": [
         {
-          "id": "实践",
+          "id": "practice",
           "title": "实践观",
           "description": "速度、拍号和视觉节拍集中在一个屏幕上。",
           "image": "/images/tempo-lab-pro/screenshot-practice.webp",
           "alt": "练习视图 — tempo lab pro",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "循环",
+          "id": "loops",
           "title": "循环标记",
           "description": "标记部分并循环困难的段落。",
           "image": "/images/tempo-lab-pro/screenshot-loops.webp",
           "alt": "循环标记 — tempo lab pro",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "效果",
+          "id": "effects",
           "title": "效果和均衡器",
           "description": "在练习时塑造音调。",
           "image": "/images/tempo-lab-pro/screenshot-effects.webp",
           "alt": "效果和均衡器 — tempo lab pro",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "敲击节奏",
+          "id": "tap-tempo",
           "title": "敲击节奏",
           "description": "通过点击节拍来设置 BPM。",
           "image": "/images/tempo-lab-pro/screenshot-tap-tempo.webp",
           "alt": "Tap tempo — tempo lab pro",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "进口",
+          "id": "import",
           "title": "进出口",
           "description": "带背景音乐并保存您的预设。",
           "image": "/images/tempo-lab-pro/screenshot-import.webp",
           "alt": "导入和导出 — tempo lab pro",
-          "category": "特征"
+          "category": "features"
         }
       ]
     },
@@ -321,35 +321,35 @@
       "items": [
         {
           "title": "70%规则",
-          "description": "如果你不能以 70% 的速度干净地演奏，那么你还没有准备好加速。下降到 60%。循环四个小节，而不是整个曲调。 TempoLab 的存在是为了让您不会在虚荣速度上浪费次数。 ---"
+          "description": "如果你不能以 70% 的速度干净地演奏，那么你还没有准备好加速。下降到 60%。循环四个小节，而不是整个曲调。 TempoLab 的存在是为了让您不会在虚荣速度上浪费次数。"
         },
         {
           "title": "标记金钱节拍",
-          "description": "在触摸 EQ 或混响之前，标记底鼓落地的位置、人声呼吸的位置以及吉他滑动的位置。未来的你将一键跳到那里，而不是盲目地擦洗。 ---"
+          "description": "在触摸 EQ 或混响之前，标记底鼓落地的位置、人声呼吸的位置以及吉他滑动的位置。未来的你将一键跳到那里，而不是盲目地擦洗。"
         },
         {
           "title": "小循环，小获胜",
-          "description": "在肌肉记忆方面，两小节循环胜过三十二小节循环。将A设置在悲观之前，将B设置在最后十六分之一，你继续冲。 ±10 ms matters — 在你的大脑命名之前，你的耳朵就感受到了相位。 ---"
+          "description": "在肌肉记忆方面，两小节循环胜过三十二小节循环。将A设置在悲观之前，将B设置在最后十六分之一，你继续冲。 ±10 ms 很重要 — 在你的大脑命名之前，你的耳朵就感受到了相位。"
         },
         {
           "title": "推销是为了安慰，而不是作弊",
-          "description": "向下移调以进行早晨热身，向上移调以测试当您疲倦时某个部分是否仍然会说话。如果你正在学习翻唱，至少每第三次练习一次原调，这样你就不会在演出中感到惊讶。 ---"
+          "description": "向下移调以进行早晨热身，向上移调以测试当您疲倦时某个部分是否仍然会说话。如果你正在学习翻唱，至少每第三次练习一次原调，这样你就不会在演出中感到惊讶。"
         },
         {
           "title": "黑胶唱片模式有一种氛围",
-          "description": "当您将速度和音调联系起来时，您会得到采样器/录音的感觉 - 对于创意实践很有用，而不仅仅是转录。在灵魂样本上尝试一下：放慢速度并听到和声一起移动。 ---"
+          "description": "当您将速度和音调联系起来时，您会得到采样器/录音的感觉 - 对于创意实践很有用，而不仅仅是转录。在灵魂样本上尝试一下：放慢速度并听到和声一起移动。"
         },
         {
           "title": "练习时而不是练习后的情商",
-          "description": "如果吉他面罩隐藏了底鼓，则削减 200–400 Hz。轻轻增强 3–5 kHz，以听到原声部件上的拾音器attack。你并不是在掌握——你只是在低速地让这部分听起来清晰。 ---"
+          "description": "如果吉他面罩隐藏了底鼓，则削减 200–400 Hz。轻轻增强 3–5 kHz，以听到原声部件上的拾音器attack。你并不是在掌握——你只是在低速地让这部分听起来清晰。"
         },
         {
           "title": "练习模式=诚实的代表",
-          "description": "设置开始 65%，结束 95%，小步长。你失败的那一天就是数据：记下％并明天再次循环该条。速度是准确性的副作用。 ---"
+          "description": "设置开始 65%，结束 95%，小步长。你失败的那一天就是数据：记下％并明天再次循环该条。速度是准确性的副作用。"
         },
         {
           "title": "在争论 BPM 之前先点击节奏",
-          "description": "两个制片人，两个号码。敲击凹槽——挥杆位于网格上。在您同意感觉后使用节拍器。 ---"
+          "description": "两个制片人，两个号码。敲击凹槽——挥杆位于网格上。在您同意感觉后使用节拍器。"
         }
       ]
     },

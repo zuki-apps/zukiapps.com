@@ -13,7 +13,7 @@
     "features": {
       "title": "תכונות עיקריות",
       "modes": {
-        "title": "Two ways to play",
+        "title": "שתי דרכים לשחק",
         "description": "בחר את ערכת הבקרה המתאימה לך - תנועת ארקייד מהירה או כיוון סיבוב קלאסי.",
         "items": [
           "מצב ארקייד: הזז את הצריח ימינה ושמאלה",
@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "זְמִינוּת",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "ל-iOS ול-Android. מזהה האפליקציה ב-Android: com.zuki.apps.paratrooperblitz. הקישורים לחנויות מופיעים למטה.",
       "version": "גִרְסָה",
       "status": "פּלַטפוֹרמָה",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "הורד",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "להורדת Paratrooper Blitz מ-App Store ומ-Google Play.",
+      "soon": "הקישו על אחד התגים למטה כדי לפתוח את עמוד החנות.",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "הורד ב-App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -139,44 +139,44 @@
       "featuresTitle": "מסכי אפליקציה",
       "items": [
         {
-          "id": "תַפרִיט",
+          "id": "menu",
           "title": "תפריט ראשי",
           "description": "בחר ארקייד או קלאסי וצפה בתוצאות הטובות ביותר שלך.",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "תפריט ראשי - בליץ צנחנים",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "קלַאסִי",
+          "id": "classic",
           "title": "מצב קלאסי",
           "description": "פעולת צנחנים לכוון ולירות עם ניקוד על המסך.",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "מצב קלאסי - בזק צנחנים",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "מִקמֶרֶת",
+          "id": "arcade",
           "title": "מצב ארקייד",
           "description": "החלק וירה גלים של מטוסים ומגלחים.",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "מצב ארקייד - בזק צנחנים",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "מִגלָשָׁה",
+          "id": "chute",
           "title": "יריות מצנח",
           "description": "תזמן את היריות שלך לפני שצנחנים נוחתים.",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "יריות מצנח - בליץ של צנחנים",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "גַל",
+          "id": "wave",
           "title": "לחץ גלים",
           "description": "לשרוד גלים מתגברים עבור ציון גבוה.",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "לחץ גל - בליץ של צנחנים",
-          "category": "תכונות"
+          "category": "features"
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "question": "איך אני מפסיד?",
-          "answer": "ארבעה צנחנים נוחתים על **אותו צד** של הצריח שלך, או שפצצה פוגעת בקרקע."
+          "answer": "ארבעה צנחנים נוחתים על אותו צד של הצריח שלך, או שפצצה פוגעת בקרקע."
         },
         {
           "question": "למה הציון שלי ירד כשיריתי?",
@@ -266,7 +266,7 @@
         },
         {
           "question": "מדוע הציון שלי לא הופיע בטבלת ההישגים?",
-          "answer": "עליך להיכנס ל-Google Play משחקים (Android) או Game Center (iOS). פתח את **דירוג גלובלי** מתפריט הבית פעם אחת כדי להשלים את הכניסה, ואז שחק סיבוב שלם."
+          "answer": "עליך להיכנס ל-Google Play משחקים (Android) או Game Center (iOS). פתח את דירוג גלובלי מתפריט הבית פעם אחת כדי להשלים את הכניסה, ואז שחק סיבוב שלם."
         },
         {
           "question": "האם ציוני ארקייד וקלאסיקה נפרדים?",
@@ -327,7 +327,7 @@
         },
         "q6": {
           "question": "איך אני מפסיד?",
-          "answer": "ארבעה צנחנים נוחתים על **אותו צד** של הצריח שלך, או שפצצה פוגעת בקרקע."
+          "answer": "ארבעה צנחנים נוחתים על אותו צד של הצריח שלך, או שפצצה פוגעת בקרקע."
         }
       },
       "additionalHelp": {

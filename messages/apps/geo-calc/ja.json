@@ -108,67 +108,67 @@
       "featuresTitle": "アプリ画面",
       "items": [
         {
-          "id": "家",
+          "id": "home",
           "title": "3 つのツール、1 つのアプリ",
           "description": "座標コンバーター、距離と方位、地図測定を 1 つのホーム画面から実行できます。",
           "image": "/images/geo-calc/screenshot-home.webp",
           "alt": "GEO Calc コンバーター、距離、地図ツールを備えたホーム画面",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "コンバータ",
+          "id": "converter",
           "title": "あらゆる座標形式",
           "description": "DD、DMS、UTM、および MGRS の結果が WGS84 に並べて表示されます。",
           "image": "/images/geo-calc/screenshot-converter.webp",
           "alt": "UTM と 10 進度を表示する GEO Calc 座標コンバータ",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "距離",
+          "id": "distance",
           "title": "測地距離と方位",
           "description": "Vincenty 方位の読み出しによる 2 点間の反転。",
           "image": "/images/geo-calc/screenshot-distance.webp",
           "alt": "GEO Calc 距離と方位の計算機",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "地図",
+          "id": "map",
           "title": "経路と面積を測定する",
           "description": "オフラインで地図上に描画 - 楕円体上のパスの長さとポリゴン領域。",
           "image": "/images/geo-calc/screenshot-map.webp",
           "alt": "GEO Calc ポリゴン領域を含むオフライン マップ測定",
-          "category": "特徴"
+          "category": "features"
         },
         {
           "id": "navigate",
-          "title": "Walk to any point",
-          "description": "Live compass arrow and arrival alert for field navigation.",
+          "title": "どの地点へも歩いて行ける",
+          "description": "リアルタイムのコンパス矢印と到着アラートで、現地での移動を案内します。",
           "image": "/images/geo-calc/screenshot-navigate.webp",
-          "alt": "GEO Calc navigator with compass arrow to waypoint",
-          "category": "特徴"
+          "alt": "GEO Calc: どの地点へも歩いて行ける",
+          "category": "features"
         },
         {
           "id": "live-gps",
-          "title": "Know where you stand",
-          "description": "Live GPS coordinates in DD, DMS, UTM, and MGRS.",
+          "title": "現在地がわかる",
+          "description": "DD、DMS、UTM、MGRS のリアルタイム GPS 座標。",
           "image": "/images/geo-calc/screenshot-live-gps.webp",
-          "alt": "GEO Calc live GPS coordinate readout",
+          "alt": "GEO Calc: 現在地がわかる",
           "category": "features"
         },
         {
           "id": "direct",
-          "title": "Find the destination",
-          "description": "Bearing plus distance to a precise coordinate using Vincenty direct.",
+          "title": "目的地を見つける",
+          "description": "方位角と距離から、Vincenty 法で正確な座標を求めます。",
           "image": "/images/geo-calc/screenshot-direct.webp",
-          "alt": "GEO Calc geodesic direct coordinate calculator",
+          "alt": "GEO Calc: 目的地を見つける",
           "category": "features"
         },
         {
           "id": "satellite",
-          "title": "See the terrain",
-          "description": "Satellite imagery for map context in the field.",
+          "title": "地形を見る",
+          "description": "衛星画像で現地の様子を確認できます。",
           "image": "/images/geo-calc/screenshot-satellite.webp",
-          "alt": "GEO Calc map with satellite imagery",
+          "alt": "GEO Calc: 地形を見る",
           "category": "features"
         }
       ]

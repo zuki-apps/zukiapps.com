@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "可用性",
-      "description": "Native app for iOS and Android (bundle / application ID: com.zuki.apps.trackledger). Store links appear below when listings are public.",
+      "description": "iOS・Android 対応。Android アプリ ID:com.zuki.apps.trackledger。ストアへのリンクは下にあります。",
       "version": "バージョン",
       "status": "プラットフォーム",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.2+15",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "ダウンロード",
-      "description": "App Store and Google Play badges will appear here once the app is published.",
-      "soon": "Coming soon",
+      "description": "Track Ledger は App Store と Google Play で入手できます。",
+      "soon": "下のバッジからストアのページを開けます。",
       "appStoreUrl": "https://apps.apple.com/il/app/track-ledger-log-gps-data/id6762567364",
       "appStoreAlt": "App Store からダウンロードしてください",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.trackledger",
@@ -140,36 +140,36 @@
       "featuresTitle": "アプリ画面",
       "items": [
         {
-          "id": "録音",
+          "id": "recording",
           "title": "録音",
           "description": "ログ中の実際の距離、速度、精度。",
           "image": "/images/track-ledger/screenshot-recording.webp",
           "alt": "記録 — トラック台帳",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "地図",
+          "id": "map",
           "title": "地図オーバーレイ",
           "description": "OpenStreetMap タイル上のトラックを確認します。",
           "image": "/images/track-ledger/screenshot-map.webp",
           "alt": "地図オーバーレイ — 台帳を追跡する",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "まとめ",
+          "id": "summary",
           "title": "トラック概要",
           "description": "標高と距離、およびセッションの統計。",
           "image": "/images/track-ledger/screenshot-summary.webp",
           "alt": "トラックの概要 — トラック台帳",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "設定",
+          "id": "settings",
           "title": "設定",
           "description": "サンプリング、プロジェクト、エクスポートのオプション。",
           "image": "/images/track-ledger/screenshot-settings.webp",
           "alt": "設定 — 台帳を追跡する",
-          "category": "特徴"
+          "category": "features"
         }
       ]
     },
@@ -263,7 +263,7 @@
         },
         {
           "title": "サンプリング戦略",
-          "description": "|シナリオ |推奨設定 | |----------|---------------------| |ウォーキング/ハイキング |時間: 5 ～ 10 秒ごと | |運転・車両調査 |距離: 25 ～ 50 m ごと | |長生き |より広い間隔 (時間または距離) | |詳細なパスのキャプチャ |より狭い間隔 (より多くのポイント、より大きなファイル) |"
+          "description": "ウォーキング/ハイキング: 時間: 5 ～ 10 秒ごと · 運転・車両調査: 距離: 25 ～ 50 m ごと · 長生き: より広い間隔 (時間または距離) · 詳細なパスのキャプチャ: より狭い間隔 (より多くのポイント、より大きなファイル)"
         },
         {
           "title": "Battery",

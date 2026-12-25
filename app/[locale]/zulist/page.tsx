@@ -391,7 +391,7 @@ export default function ZuListPage() {
 
       {/* Status Section */}
       
-        <ProductMarketingSections namespace="zulist" slug="zulist" accent="blue" hasSupportPage={true} />
+        <ProductMarketingSections featuresId="features-more" namespace="zulist" slug="zulist" accent="blue" hasSupportPage={true} />
 <section className="py-12 px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           <div className="bg-gradient-to-br from-gray-900 to-gray-800 border-2 border-green-500/30 rounded-xl p-8 backdrop-blur-sm bg-opacity-90">

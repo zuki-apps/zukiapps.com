@@ -169,7 +169,7 @@ export default function TempoLabProPage() {
 
         {/* Status Section */}
         
-        <ProductMarketingSections namespace="tempoLabPro" slug="tempo-lab-pro" accent="rose" hasSupportPage={true} />
+        <ProductMarketingSections featuresId="features-more" namespace="tempoLabPro" slug="tempo-lab-pro" accent="rose" hasSupportPage={true} />
 <section className="py-12 px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <div className="bg-gradient-to-br from-gray-900 to-gray-800 border-2 border-yellow-500/30 rounded-xl p-8 backdrop-blur-sm bg-opacity-90">

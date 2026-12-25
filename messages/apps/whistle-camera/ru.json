@@ -16,15 +16,15 @@
       "metaDescription": "Свисток для селфи, фотографий домашних животных и групповых снимков без помощи рук — без таймера. Откалибруйте свой свисток, работает в автономном режиме. Бесплатно на iOS и Android."
     },
     "features": {
-      "title": "Key Features",
+      "title": "Основные функции",
       "whistle": {
-        "title": "Whistle Detection",
-        "description": "Automatically capture photos or start/stop video when a whistle is detected",
+        "title": "Распознавание свиста",
+        "description": "Автоматически делает фото или включает и останавливает видео по свисту",
         "items": [
-          "Real-time whistle detection",
-          "Automatic photo capture",
-          "Automatic video start/stop",
-          "Customizable sensitivity"
+          "Распознавание свиста в реальном времени",
+          "Автоматическая съёмка фото",
+          "Автоматический запуск и остановка видео",
+          "Настройка чувствительности"
         ]
       },
       "calibration": {
@@ -114,7 +114,7 @@
       "description": "Whistle Camera доступен для загрузки",
       "version": "Version",
       "status": "Status",
-      "versionValue": "1.3.4+10",
+      "versionValue": "1.3.8",
       "statusValue": "Доступно"
     },
     "download": {
@@ -328,52 +328,52 @@
       "featuresTitle": "Экраны приложений",
       "items": [
         {
-          "id": "свист",
+          "id": "whistle",
           "title": "Свисток громкой связи",
           "description": "Кольцо обнаружения показывает, когда слышится ваш свисток, — затем срабатывает затвор.",
           "image": "/images/whistle-camera/screenshot-whistle.webp",
           "alt": "Whistle Camera экран обнаружения свистка без помощи рук",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "захватывать",
+          "id": "capture",
           "title": "Фотосъемка",
           "description": "Передняя или задняя камера со вспышкой, зумом и ручным затвором, если вам нужны оба варианта.",
           "image": "/images/whistle-camera/screenshot-capture.webp",
           "alt": "Whistle Camera экран фотосъемки",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "настройки",
+          "id": "settings",
           "title": "Откалибруйте свой свисток",
           "description": "Режим тренировки, чувствительность и полоса частот 0–100 — настроенные под вас, а не стандартные настройки.",
           "image": "/images/whistle-camera/screenshot-settings.webp",
           "alt": "Whistle Camera настройки калибровки свистка",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "галерея",
+          "id": "gallery",
           "title": "Свистните собаке — она посмотрит в камеру.",
           "description": "Как заставить собаку смотреть в камеру? Просто свистни. Whistle Camera слышит вас и в тот же момент делает снимок.",
           "image": "/images/whistle-camera/promo-whistle-your-dog.webp",
           "alt": "Собака смотрит на Whistle Camera — свистните, чтобы ваш питомец посмотрел в камеру.",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "видео",
+          "id": "video",
           "title": "Видеорежим (Профессиональный)",
           "description": "Свисток для запуска и остановки записи — рабочий процесс видео без помощи рук.",
           "image": "/images/whistle-camera/screenshot-video.webp",
           "alt": "Whistle Camera видеорежим",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "таймер",
+          "id": "timer",
           "title": "Управление таймером",
           "description": "Обратный отсчет 3, 5 или 10 секунд — работает со свистком или ручным захватом.",
           "image": "/images/whistle-camera/screenshot-timer.webp",
           "alt": "Whistle Camera таймер обратного отсчета",
-          "category": "функции"
+          "category": "features"
         }
       ]
     },
@@ -503,7 +503,7 @@
         },
         {
           "question": "Как мне получить поддержку?",
-          "answer": "Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/whistle-camera/support. Privacy: https://zukiapps.com/whistle-camera/privacy"
+          "answer": "Пишите на zuki.apps.dev@gmail.com или откройте https://zukiapps.com/whistle-camera/support. Конфиденциальность: https://zukiapps.com/whistle-camera/privacy"
         },
         {
           "question": "Как делать селфи без помощи рук?",

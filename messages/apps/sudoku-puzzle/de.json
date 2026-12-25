@@ -71,7 +71,7 @@
       "description": "Sudoku Fun Go ist auf App Store und Google Play verfügbar.",
       "version": "Version",
       "status": "Status",
-      "versionValue": "1.0.4+10",
+      "versionValue": "1.0.9+20",
       "statusValue": "Verfügbar"
     },
     "download": {
@@ -189,36 +189,36 @@
       "featuresTitle": "App-Bildschirme",
       "items": [
         {
-          "id": "heim",
+          "id": "home",
           "title": "Neues Rätsel",
           "description": "Wählen Sie den Schwierigkeitsgrad und starten Sie ein neues Raster.",
           "image": "/images/sudoku-puzzle/screenshot-home.webp",
           "alt": "Neues Rätsel – Sudoku-Rätsel",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Gameplay",
+          "id": "gameplay",
           "title": "Gameplay",
           "description": "Füllen Sie das Raster mit Notizen und intelligenten Hinweisen.",
           "image": "/images/sudoku-puzzle/screenshot-gameplay.webp",
           "alt": "Gameplay – Sudoku-Rätsel",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Sieg",
+          "id": "victory",
           "title": "Sieg",
           "description": "Feiern Sie den Abschluss mit Zeit und Statistiken.",
           "image": "/images/sudoku-puzzle/screenshot-victory.webp",
           "alt": "Sieg – Sudoku-Rätsel",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Statistiken",
+          "id": "statistics",
           "title": "Statistiken",
           "description": "Verfolgen Sie Siege, Serien und Bestzeiten.",
           "image": "/images/sudoku-puzzle/screenshot-statistics.webp",
           "alt": "Statistik – Sudoku-Rätsel",
-          "category": "Merkmale"
+          "category": "features"
         }
       ]
     },
@@ -266,7 +266,7 @@
         },
         {
           "question": "Welche Schwierigkeitsgrade gibt es?",
-          "answer": "| Ebene | Für wen | |-------|----------| | Einfach | Anfänger – weniger leere Zellen | | Mittel | Ausgewogene tägliche Herausforderung | | Hart | Erfahrene Löser | | Experte | Maximal leere Zellen – nur die mutigsten Spieler |"
+          "answer": "Einfach: Anfänger – weniger leere Zellen · Mittel: Ausgewogene tägliche Herausforderung · Hart: Erfahrene Löser · Experte: Maximal leere Zellen – nur die mutigsten Spieler"
         },
         {
           "question": "Kann ich mitten im Spiel pausieren?",
@@ -301,6 +301,43 @@
           "answer": "Automatisch, wenn Sie Ziele erreichen (erster Sieg, Streaks, fehlerfreies Lösen usw.). Öffnen Sie Statistiken → Erfolge, um den Fortschritt anzuzeigen."
         }
       ]
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "lastUpdated": "Zuletzt aktualisiert: 13. Dezember 2026",
+      "section1": {
+        "title": "1. Welche Daten wir erheben",
+        "content": "Sudoku Fun Go wird von Zuki Apps bereitgestellt. Spielfortschritt, Statistiken und Einstellungen werden auf Ihrem Gerät gespeichert und nicht an uns gesendet. Wenn Sie die Gerätesicherung von Apple oder Google nutzen, können sie in Ihrer eigenen Sicherung enthalten sein. Die App lädt außerdem eine Liste anderer Apps von Zuki Apps von zukiapps.com herunter; dabei erhält unsere Website wie bei jeder Webanfrage Ihre IP-Adresse. Wenn Sie dem Support schreiben, erhalten wir Ihre Adresse und Nachricht sowie die von Ihnen angegebene App-Version und den Gerätetyp. Um einen Kauf von „Werbung entfernen“ zu prüfen, meldet sich die App anonym bei Firebase Authentication an und sendet Produkt-ID, Plattform und die signierte Apple-Transaktion oder das Google-Play-Kauftoken an unseren Prüfdienst. Dieser Dienst erhält mit der Anfrage eine anonyme Nutzer-ID. Firebase Crashlytics erfasst Absturzberichte einschließlich Stacktraces, App-Version, Gerätemodell, Betriebssystemversion und Diagnoseprotokollen. Wenn Werbung angezeigt wird, können Google AdMob und seine Werbepartner Gerätekennungen, einen ungefähren aus der IP-Adresse abgeleiteten Standort, Anzeigeninteraktionen und Diagnosedaten erheben, um Anzeigen auszuliefern und zu messen. Wo erforderlich, speichert das Einwilligungsformular von Google Ihre Werbeeinstellungen. Wenn Sie Game Center oder Google Play Games nutzen, werden Punktzahlen und Erfolge an Apple oder Google gesendet."
+      },
+      "section2": {
+        "title": "2. Wie wir Ihre Daten verwenden",
+        "content": "Wir verwenden diese Daten, um das Spiel zu betreiben, „Werbung entfernen“ zu prüfen und wiederherzustellen, Erstattungen zu erkennen, die Kaufprüfung verfügbar zu halten, Abstürze zu untersuchen, in der kostenlosen Version Werbung anzuzeigen, Ihre Werbeeinwilligung dort zu speichern, wo das Gesetz es verlangt, optionale Bestenlisten und Erfolge bereitzustellen und Supportanfragen zu beantworten. Auf iPhone und iPad bittet die App nicht um Erlaubnis, Sie zu tracken, und Werbeanfragen fordern bei Google nicht personalisierte Anzeigen an."
+      },
+      "section3": {
+        "title": "3. Weitergabe von Daten",
+        "content": "Wir verkaufen Ihre personenbezogenen Daten nicht. Wir geben Daten nur an Dienstleister weiter, die sie für die Zwecke dieser Erklärung verarbeiten: Google AdMob für Werbung, Google Firebase für anonyme Anmeldung, Kaufprüfung und Absturzberichte sowie Apple oder Google für Zahlungen und, wenn Sie sie nutzen, Game Center oder Play Games. Werbenetzwerke und andere SDKs, die diese Daten erhalten, müssen sie mindestens so schützen, wie es in dieser Erklärung beschrieben ist, einschließlich der veröffentlichten Datenschutzzusagen von Google. Wir können Daten auch offenlegen, wenn das Gesetz es verlangt. Punktzahlen und Erfolge werden nur dann mit Apple Game Center oder Google Play Games geteilt, wenn Sie diese Funktionen nutzen."
+      },
+      "section4": {
+        "title": "4. Datensicherheit",
+        "content": "Kaufprüfungen und Absturzberichte werden über verschlüsselte Verbindungen gesendet. Die Berechtigung für „Werbung entfernen“ wird im sicheren Speicher des Geräts abgelegt. Der Zugriff auf die Prüfung beschränkt sich darauf, ob „Werbung entfernen“ gekauft wurde. Ihre Spieldaten erhalten wir nicht. Apple, Google und Firebase schützen die von ihnen verarbeiteten Daten nach ihren eigenen Sicherheitsverfahren, auf die wir uns für den gleichen oder einen gleichwertigen Schutz verlassen."
+      },
+      "section5": {
+        "title": "5. Ihre Rechte und Löschanfragen",
+        "content": "Sie können die Statistiken im Statistikbildschirm der App zurücksetzen und Spieldaten durch Löschen der App vom Gerät entfernen. Wo der Eintrag für Werbe-Datenschutzoptionen angezeigt wird, können Sie dort Ihre Einwilligung ändern. Daten von Game Center und Play Games verwalten Sie in den Geräte- oder Kontoeinstellungen. Für Auskunft, Berichtigung oder Löschung von Daten, die wir speichern, schreiben Sie an zuki.apps.dev@gmail.com mit dem Betreff \"Sudoku Fun Go data deletion\" und beschreiben Sie Ihr Anliegen. Das anonyme Konto ist nicht mit Ihrem Namen oder Ihrer E-Mail-Adresse verknüpft. Nennen Sie deshalb für Kaufprüfungsdaten bitte Ihre Plattform sowie das ungefähre Datum und die Uhrzeit, zu der Sie „Werbung entfernen“ gekauft oder wiederhergestellt haben. Ohne diese Angaben können wir das Konto möglicherweise nicht zuordnen. Wir löschen das anonyme Firebase-Konto und die Prüfdatensätze, die wir zuordnen können, und bitten unsere Auftragsverarbeiter, zugehörige Daten zu löschen, soweit sie das anbieten. Apple und Google bewahren Kaufbelege für Ihr Store-Konto auf; wenden Sie sich dafür an Apple oder Google. Löschanfragen beantworten wir per E-Mail."
+      },
+      "section6": {
+        "title": "6. Werbung und In-App-Käufe",
+        "content": "Die kostenlose Version kann Werbung über Google Mobile Ads anzeigen. Für Auslieferung und Messung können Gerätekennungen, ein ungefährer aus der IP-Adresse abgeleiteter Standort und Daten zu Anzeigeninteraktionen verwendet werden. Unter iOS werden nicht personalisierte Anzeigen angefordert, und die Werbekennung wird nicht zum Tracking verwendet, da die App keine Tracking-Erlaubnis anfragt. Nach dem Kauf von „Werbung entfernen“ wird keine Werbung angezeigt. Die Zahlung wickeln Apple oder Google ab. Wir erhalten keine Kartennummern. Wir senden den Kaufnachweis des Stores an unseren Prüfdienst, damit „Werbung entfernen“ freigeschaltet und wiederhergestellt werden kann."
+      },
+      "section7": {
+        "title": "7. Speicherung und Löschung von Daten",
+        "content": "Lokale Spieldaten bleiben auf dem Gerät, bis Sie sie zurücksetzen oder die App löschen. Die Berechtigung für „Werbung entfernen“ und der Kaufdatensatz liegen im sicheren Speicher des Geräts. Unter Android werden sie mit der App gelöscht. Auf iPhone und iPad können sie nach dem Löschen der App im Schlüsselbund des Geräts verbleiben. Der Store kann den Kauf später wiederherstellen. Das anonyme Konto bei Firebase Authentication bleibt bestehen, bis es nach einer geprüften Löschanfrage gelöscht wird; danach entfernt Firebase Authentication die Kontodaten innerhalb von 180 Tagen aus Live- und Sicherungssystemen. Firebase Authentication speichert außerdem protokollierte IP-Adressen einige Wochen lang. Firebase Crashlytics bewahrt Absturzberichte und zugehörige Installationskennungen 90 Tage auf und beginnt dann mit der Löschung. Cloud Functions verwendet IP-Adressen nur vorübergehend, um den Dienst bereitzustellen. Prüfprotokolle mit anonymer Nutzer-ID, Plattform und Ergebnis unterliegen der Aufbewahrungsfrist von Google Cloud für dieses Projekt und werden nach deren Ablauf entfernt. Werbepartner speichern Werbedaten nach ihren eigenen Richtlinien. Support-E-Mails bewahren wir nur so lange auf, wie es für Antwort und Nachfragen nötig ist, und löschen sie dann."
+      },
+      "section8": {
+        "title": "8. Kontakt",
+        "content": "Bei Fragen zu dieser Datenschutzerklärung erreichen Sie uns hier:"
+      },
+      "metaDescription": "Datenschutzerklärung von Sudoku Fun Go: Datenerhebung, Weitergabe, Speicherung, Löschung, Werbung, Absturzberichte und Kaufprüfung."
     }
   }
 }

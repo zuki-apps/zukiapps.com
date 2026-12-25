@@ -88,7 +88,7 @@ export default async function GeoCalcSupportPage({
 
             <div className={rtl ? 'text-right' : 'text-left'}>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h2>
-              <p className="text-gray-400 mb-8">{t('subtitle')}</p>
+              <p className="text-gray-600 mb-8">{t('subtitle')}</p>
 
               <section className="bg-white rounded-lg p-6 mb-8 border-s-4 border-violet-600">
                 <div className="flex items-start gap-4">
@@ -118,7 +118,7 @@ export default async function GeoCalcSupportPage({
                       <Shield className="w-5 h-5 text-violet-700 flex-shrink-0 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900 mb-1">{t('quickLinks.privacy.title')}</h4>
-                        <p className="text-sm text-gray-400">{t('quickLinks.privacy.description')}</p>
+                        <p className="text-sm text-gray-600">{t('quickLinks.privacy.description')}</p>
                       </div>
                     </div>
                   </Link>
@@ -130,7 +130,7 @@ export default async function GeoCalcSupportPage({
                       <FileText className="w-5 h-5 text-violet-700 flex-shrink-0 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900 mb-1">{t('quickLinks.terms.title')}</h4>
-                        <p className="text-sm text-gray-400">{t('quickLinks.terms.description')}</p>
+                        <p className="text-sm text-gray-600">{t('quickLinks.terms.description')}</p>
                       </div>
                     </div>
                   </Link>
@@ -142,7 +142,7 @@ export default async function GeoCalcSupportPage({
                       <Trash2 className="w-5 h-5 text-violet-700 flex-shrink-0 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900 mb-1">{t('quickLinks.deleteAccount.title')}</h4>
-                        <p className="text-sm text-gray-400">{t('quickLinks.deleteAccount.description')}</p>
+                        <p className="text-sm text-gray-600">{t('quickLinks.deleteAccount.description')}</p>
                       </div>
                     </div>
                   </Link>

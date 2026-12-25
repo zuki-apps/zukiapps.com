@@ -52,7 +52,7 @@
       "description": "Fun Facts! Trivia ist im App Store und bei Google Play erhältlich.",
       "version": "Version",
       "status": "Status",
-      "versionValue": "1.0.0 (2)",
+      "versionValue": "1.0.3+16",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
@@ -204,44 +204,44 @@
       "featuresTitle": "App-Bildschirme",
       "items": [
         {
-          "id": "heim",
+          "id": "home",
           "title": "Zuhause & Spielen",
           "description": "Wählen Sie eine Kategorie und starten Sie eine zeitgesteuerte Runde.",
           "image": "/images/fun-facts-trivia/screenshot-home.webp",
           "alt": "Heim & Spiel – Wissenswertes mit lustigen Fakten",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Frage",
+          "id": "question",
           "title": "Quizrunde",
           "description": "Antworten Sie, bevor die Zeit abläuft.",
           "image": "/images/fun-facts-trivia/screenshot-question.webp",
           "alt": "Quizrunde – Wissenswertes mit lustigen Fakten",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Ergebnisse",
+          "id": "results",
           "title": "Ergebnisse",
           "description": "Sehen Sie Punktestand, Streak und das, was Sie gelernt haben.",
           "image": "/images/fun-facts-trivia/screenshot-results.webp",
           "alt": "Ergebnisse – Wissenswertes über interessante Fakten",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Kategorien",
+          "id": "categories",
           "title": "Kategorien",
           "description": "Wissenschaft, Geschichte, Sport und mehr.",
           "image": "/images/fun-facts-trivia/screenshot-categories.webp",
           "alt": "Kategorien – lustige Fakten und Wissenswertes",
-          "category": "Merkmale"
+          "category": "features"
         },
         {
-          "id": "Bestenlisten",
+          "id": "leaderboards",
           "title": "Bestenlisten",
           "description": "Vergleichen Sie Ergebnisse mit Spielern weltweit.",
           "image": "/images/fun-facts-trivia/screenshot-leaderboards.webp",
           "alt": "Bestenlisten – interessante Wissenswertes",
-          "category": "Merkmale"
+          "category": "features"
         }
       ]
     },
@@ -305,7 +305,7 @@
         },
         {
           "question": "Wie funktioniert die Wertung?",
-          "answer": "Die Punkte ergeben sich aus dem Grundwert x Schwierigkeitsgrad, plus Zeitbonus, plus Streak-Bonus (bis zu +50 %), plus einem Perfekt-Runden-Bonus von +150, wenn Sie 10/10 erreichen. Einzelheiten finden Sie im [Benutzerhandbuch](../how-to/user_manual.md)."
+          "answer": "Die Punkte ergeben sich aus dem Grundwert x Schwierigkeitsgrad, plus Zeitbonus, plus Streak-Bonus (bis zu +50 %), plus einem Perfekt-Runden-Bonus von +150, wenn Sie 10/10 erreichen. Einzelheiten finden Sie im Benutzerhandbuch."
         },
         {
           "question": "Was passiert, wenn die Zeit abläuft?",
@@ -343,7 +343,7 @@
         },
         {
           "title": "4. Passen Sie den Schwierigkeitsgrad an Ihr Ziel an",
-          "description": "Einfach – Kategorien lernen, Streak-Muskelgedächtnis aufbauen – Mittel – beste Balance für Bestenlisten-Pushs – Schwer – Multiplikator ×2,0; Erfolge wie „Hard Mode Win“ belohnen dies ---"
+          "description": "Einfach – Kategorien lernen, Streak-Muskelgedächtnis aufbauen – Mittel – beste Balance für Bestenlisten-Pushs – Schwer – Multiplikator ×2,0; Erfolge wie „Hard Mode Win“ belohnen dies"
         },
         {
           "title": "5. Aufwärmen mit gemischtem Spiel",
@@ -359,7 +359,7 @@
         },
         {
           "title": "8. Nutzen Sie den Ausschlussprozess",
-          "description": "Jedes Mal vier Optionen. Kreuzen Sie zwei offensichtlich falsche Entscheidungen an, bevor die Zeit knapp wird. ---"
+          "description": "Jedes Mal vier Optionen. Kreuzen Sie zwei offensichtlich falsche Entscheidungen an, bevor die Zeit knapp wird."
         }
       ]
     }

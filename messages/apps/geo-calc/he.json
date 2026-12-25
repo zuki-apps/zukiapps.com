@@ -108,67 +108,67 @@
       "featuresTitle": "מסכי אפליקציה",
       "items": [
         {
-          "id": "בַּיִת",
+          "id": "home",
           "title": "שלושה כלים, אפליקציה אחת",
           "description": "תאם ממיר, מרחק מיסבה ומדידת מפה ממסך בית אחד.",
           "image": "/images/geo-calc/screenshot-home.webp",
           "alt": "GEO Calc מסך בית עם כלי ממיר, מרחק ומפה",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "מֵמִיר",
+          "id": "converter",
           "title": "כל פורמט קואורדינטות",
           "description": "תוצאות DD, DMS, UTM וMGRS זו לצד זו ב-WGS84.",
           "image": "/images/geo-calc/screenshot-converter.webp",
           "alt": "GEO Calc ממיר קואורדינטות המציג UTM ומעלות עשרוניות",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "מֶרְחָק",
+          "id": "distance",
           "title": "מרחק גיאודזי ואזימוט",
           "description": "Vincenty הפוך בין שתי נקודות עם קריאת מיסבים.",
           "image": "/images/geo-calc/screenshot-distance.webp",
           "alt": "GEO Calc מחשבון מרחק וסיבה",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "מַפָּה",
+          "id": "map",
           "title": "מדוד שבילים ואזורים",
           "description": "צייר על המפה במצב לא מקוון - אורך נתיב ואזור מצולע על האליפסואיד.",
           "image": "/images/geo-calc/screenshot-map.webp",
           "alt": "GEO Calc מדידת מפה לא מקוונת עם שטח מצולע",
-          "category": "תכונות"
+          "category": "features"
         },
         {
           "id": "navigate",
-          "title": "Walk to any point",
-          "description": "Live compass arrow and arrival alert for field navigation.",
+          "title": "הליכה לכל נקודה",
+          "description": "חץ מצפן חי והתראת הגעה לניווט בשטח.",
           "image": "/images/geo-calc/screenshot-navigate.webp",
-          "alt": "GEO Calc navigator with compass arrow to waypoint",
-          "category": "תכונות"
+          "alt": "GEO Calc: הליכה לכל נקודה",
+          "category": "features"
         },
         {
           "id": "live-gps",
-          "title": "Know where you stand",
-          "description": "Live GPS coordinates in DD, DMS, UTM, and MGRS.",
+          "title": "דעו איפה אתם",
+          "description": "קואורדינטות GPS חיות ב-DD, ‏DMS, ‏UTM ו-MGRS.",
           "image": "/images/geo-calc/screenshot-live-gps.webp",
-          "alt": "GEO Calc live GPS coordinate readout",
+          "alt": "GEO Calc: דעו איפה אתם",
           "category": "features"
         },
         {
           "id": "direct",
-          "title": "Find the destination",
-          "description": "Bearing plus distance to a precise coordinate using Vincenty direct.",
+          "title": "מציאת היעד",
+          "description": "אזימוט ומרחק לקואורדינטה מדויקת בשיטת Vincenty.",
           "image": "/images/geo-calc/screenshot-direct.webp",
-          "alt": "GEO Calc geodesic direct coordinate calculator",
+          "alt": "GEO Calc: מציאת היעד",
           "category": "features"
         },
         {
           "id": "satellite",
-          "title": "See the terrain",
-          "description": "Satellite imagery for map context in the field.",
+          "title": "מבט על השטח",
+          "description": "תצלומי לוויין להתמצאות במפה בשטח.",
           "image": "/images/geo-calc/screenshot-satellite.webp",
-          "alt": "GEO Calc map with satellite imagery",
+          "alt": "GEO Calc: מבט על השטח",
           "category": "features"
         }
       ]

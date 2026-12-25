@@ -28,7 +28,7 @@
       },
       "display": {
         "title": "複数の表示モード",
-        "description": "7つの異なるタイマー表示スタイルから選択",
+        "description": "10 種類のタイマー表示から選択(無料 3 + プレミアム 7)",
         "items": [
           "円形プログレスタイマー",
           "デジタルカウントダウン",
@@ -107,12 +107,12 @@
       }
     },
     "status": {
-      "title": "🚧 開発中",
-      "description": "アプリは現在開発中です",
+      "title": "✅ 配信中",
+      "description": "Power Interval Timer はダウンロードできます",
       "version": "バージョン",
       "status": "ステータス",
-      "versionValue": "1.0.5+11",
-      "statusValue": "近日公開"
+      "versionValue": "1.0.7+16",
+      "statusValue": "配信中"
     },
     "download": {
       "title": "今すぐダウンロード",
@@ -176,11 +176,11 @@
         },
         "q4": {
           "question": "どのような表示モードが利用可能ですか?",
-          "answer": "Power Interval Timer offers 7 different display modes: circular progress timer, digital countdown, linear progress bar, minimal clean design, analog clock style, dual timer display, and chronograph watch style. You can switch between modes in the settings or during a workout."
+          "answer": "Power Interval Timer には 10 種類の表示モードがあります。無料版では円形、デジタル、リニアの 3 つの基本モードを使えます。プレミアム(2.99 ドル、買い切り)では、ミニマル、アナログ、デュアル、クロノグラフ、分割円形、ミニマリスト、入れ子円形を含む 10 種類すべてを使えます。モードは設定またはワークアウトの設定時に切り替えられます。"
         },
         "q5": {
-          "question": "How do I customize the timer appearance?",
-          "answer": "Go to Settings → Customization. You can customize timer images, color themes, font sizes, sound selection, and choose between Dark, Light, or System theme. Changes will be applied immediately to your timer display."
+          "question": "サウンドや振動をカスタマイズできますか?",
+          "answer": "はい。サウンドと振動のオン・オフを切り替え、運動、休憩、準備、ラウンド切り替えなどのフェーズの変わり目をどう知らせるかを設定で調整できます。ジムでも自宅でも、静かなトレーニングでも使えます。"
         },
         "q7": {
           "question": "Premium アップグレードとは何ですか?",
@@ -240,18 +240,18 @@
     },
     "privacy": {
       "title": "プライバシーポリシー",
-      "lastUpdated": "Last updated: November 2026",
+      "lastUpdated": "最終更新:2026年11月",
       "section1": {
         "title": "1. 当社が収集する情報",
-        "content": "Power Interval Timer is designed with privacy in mind. Timer configurations and saved workouts are stored locally on your device. The free version uses Google AdMob for ads and Firebase Crashlytics for crash reports, which may collect limited device and diagnostic data as described below. Premium removes ads."
+        "content": "Power Interval Timer はプライバシーを重視して設計されています。タイマーの設定と保存したワークアウトはお使いのデバイスに保存されます。無料版では広告に Google AdMob、クラッシュレポートに Firebase Crashlytics を使用しており、以下のとおり限られたデバイス情報と診断データが収集されることがあります。プレミアムでは広告が表示されません。"
       },
       "section2": {
         "title": "2. お客様の情報の使用方法",
-        "content": "We use information to provide and improve the app, show ads in the free version (Google AdMob), collect crash diagnostics (Firebase Crashlytics), process optional Premium purchases through Apple or Google, and respond to support requests. Your timer configurations and saved workouts stay on your device and are not uploaded to our servers."
+        "content": "情報は、アプリの提供と改善、無料版での広告表示(Google AdMob)、クラッシュ診断の収集(Firebase Crashlytics)、Apple または Google を通じた任意のプレミアム購入の処理、サポートへの対応のために使用します。タイマーの設定と保存したワークアウトはデバイスに残り、当方のサーバーにはアップロードされません。"
       },
       "section3": {
         "title": "3. 情報共有",
-        "content": "We do not sell your personal information. We share limited data with service providers that help us operate the app—including Google AdMob (advertising), Google User Messaging Platform (ad consent in the EEA, UK, and Switzerland), and Firebase Crashlytics (crash reports)—under their privacy policies. Your timer data remains on your device and is only accessible to you."
+        "content": "お客様の個人情報を販売することはありません。アプリの運営を支えるサービス提供者と、それぞれのプライバシーポリシーに従って限られたデータを共有します。Google AdMob(広告)、Google User Messaging Platform(EEA、英国、スイスでの広告の同意)、Firebase Crashlytics(クラッシュレポート)です。タイマーのデータはデバイスに残り、アクセスできるのはお客様だけです。"
       },
       "section4": {
         "title": "4. データセキュリティ",
@@ -263,7 +263,7 @@
       },
       "section6": {
         "title": "6. フォトライブラリへのアクセス",
-        "content": "Power Interval Timer may request access to your device's photo library to allow you to select custom timer images. We only access your photos when you explicitly choose to add a timer image. Photos are stored locally and are not uploaded to our servers."
+        "content": "Power Interval Timer は、タイマーに使う画像を選べるように、デバイスの写真ライブラリへのアクセスを求めることがあります。写真にアクセスするのは、お客様が画像の追加を選んだ場合だけです。写真はデバイス内に保存され、当方のサーバーにはアップロードされません。"
       },
       "section7": {
         "title": "7. クラッシュレポートとエラー分析",
@@ -279,30 +279,30 @@
         "purposeItems": [
           "バグやクラッシュを特定して修正する",
           "アプリの安定性とパフォーマンスを向上させる",
-          "エラー エラーを分析する"
+          "エラーの傾向を分析する"
         ],
         "dataSharing": "データ共有:",
-        "dataSharingContent": "Crash data is processed by Google Firebase and is subject to Google's Privacy Policy. Separately, advertising data may be processed by Google AdMob as described in Advertising below.",
+        "dataSharingContent": "クラッシュデータは Google Firebase によって処理され、Google のプライバシーポリシーが適用されます。これとは別に、下記の「広告」に記載のとおり、広告データが Google AdMob によって処理されることがあります。",
         "dataRetention": "データ保持:",
         "dataRetentionContent": "クラッシュ レポートは、Firebase によって最大 90 日間保存され、その後自動的に削除されます。",
         "yourRights": "あなたの権利:",
         "yourRightsContent": "デバイスの設定でクラッシュレポートを無効にすることでクラッシュレポートをオプトアウトできますが、これにより、お客様に影響を与える問題を修正できなくなる可能性があります。"
       },
       "section8": {
-        "title": "10. Contact Us",
+        "title": "10. お問い合わせ",
         "content": "このプライバシー ポリシーについてご質問がある場合は、以下までお問い合わせください。",
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36、SAAR、郵便局22805、イスラエル"
       },
-      "metaDescription": "Power Interval Timer privacy policy — local timer data, Google AdMob ads, Firebase Crashlytics, and your choices on iOS and Android.",
+      "metaDescription": "Power Interval Timer のプライバシーポリシー。タイマーのローカルデータ、Google AdMob 広告、Firebase Crashlytics、iOS と Android での選択肢について説明します。",
       "section9": {
-        "title": "8. Advertising",
-        "content": "The free version shows ads from Google AdMob; Premium removes them. AdMob may collect your device's advertising identifier, an approximate location based on your IP address, and your interactions with ads, and may use them to personalize and measure ads across apps and websites owned by other companies.",
-        "content2": "In the EEA, the UK, and Switzerland, we ask for your consent before ads load (Google User Messaging Platform), and you can change that choice in Settings when privacy options are available. You can also reset or limit your advertising identifier in your device settings."
+        "title": "8. 広告",
+        "content": "無料版では Google AdMob の広告が表示され、プレミアムでは表示されません。AdMob は、デバイスの広告識別子、IP アドレスに基づくおおよその位置、広告の操作を収集し、他社のアプリやウェブサイトでの広告のパーソナライズと測定に使用することがあります。",
+        "content2": "EEA、英国、スイスでは、広告を読み込む前に同意を求めます(Google User Messaging Platform)。プライバシーオプションが利用できる場合は、設定で選択を変更できます。デバイスの設定で広告識別子をリセットまたは制限することもできます。"
       },
       "section10": {
-        "title": "9. Children",
-        "content": "Power Interval Timer is not directed to children under 13, and we do not knowingly collect their personal information. If you believe a child has given us personal information, contact us and we will delete it."
+        "title": "9. お子様",
+        "content": "Power Interval Timer は 13 歳未満の子どもを対象としておらず、13 歳未満の子どもの個人情報を意図的に収集することはありません。子どもが個人情報を提供したと思われる場合はご連絡ください。削除します。"
       }
     },
     "pageNav": {
@@ -319,36 +319,36 @@
       "featuresTitle": "アプリ画面",
       "items": [
         {
-          "id": "家",
+          "id": "home",
           "title": "家",
           "description": "ワークアウトのプリセットを選択するか、独自の間隔を構築します。",
           "image": "/images/power-interval-timer/screenshot-home.webp",
           "alt": "ホーム — 電源インターバルタイマー",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "タイマー",
+          "id": "timer",
           "title": "作業間隔",
           "description": "作業/休憩フェーズを明確にした大規模なカウントダウン。",
           "image": "/images/power-interval-timer/screenshot-timer.webp",
           "alt": "作業間隔 — 電源間隔タイマー",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "設定",
+          "id": "setup",
           "title": "設定",
           "description": "ラウンド、期間、休憩時間を設定します。",
           "image": "/images/power-interval-timer/screenshot-setup.webp",
           "alt": "セットアップ — 電源インターバルタイマー",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "画面",
+          "id": "display",
           "title": "表示モード",
           "description": "ジムや自宅で使用できるビューを選択してください。",
           "image": "/images/power-interval-timer/screenshot-display.webp",
           "alt": "表示モード — 電源インターバルタイマー",
-          "category": "特徴"
+          "category": "features"
         }
       ]
     },
@@ -438,7 +438,7 @@
         },
         {
           "question": "休憩をスキップしたり、早く終了したりすることはできますか?",
-          "answer": "現在のフェーズには **スキップ** を使用し、セッションを終了するには **停止** を使用します。"
+          "answer": "現在のフェーズには スキップ を使用し、セッションを終了するには 停止 を使用します。"
         },
         {
           "question": "手袋をしたまま一時停止するにはどうすればよいですか?",

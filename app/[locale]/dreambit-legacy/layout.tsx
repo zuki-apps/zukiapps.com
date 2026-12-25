@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { routing } from '@/routing';
 import { buildCanonical, buildLanguageAlternates, getSiteUrl, openGraphLocale } from '@/lib/hreflang';
@@ -17,8 +18,8 @@ export async function generateMetadata({
 
   const t = await getTranslations({ locale, namespace: 'dreambitLegacy' });
   const baseUrl = getSiteUrl();
-  const title = `${t('meta.title')} | Zuki Apps`;
-  const description = t('meta.description');
+  const title = seoTitle(`${t('meta.title')} | Zuki Apps`);
+  const description = seoDescription(t('meta.description'));
 
   return {
     title,

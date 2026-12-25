@@ -22,7 +22,8 @@
       "appStoreUrl": "https://apps.apple.com/app/id6756342206",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.toldya",
       "appStoreAlt": "App Store에서 다운로드하세요.",
-      "googlePlayAlt": "시작해 보세요 Google Play"
+      "googlePlayAlt": "시작해 보세요 Google Play",
+      "title": "ToldYa! 다운로드"
     },
     "privacy": {
       "title": "개인 정보 보호 정책",
@@ -39,13 +40,14 @@
         "items": [
           "계정 데이터: 이메일 주소, 사용자 이름, 표시 이름, 비밀번호(인증 공급자가 해시 형식으로 저장함), 선택적 프로필 약력 및 아바타 이미지, 언어 기본 설정, 초대 관련 메타데이터.",
           "소셜 및 콘텐츠 데이터: 예측(텍스트, 카테고리, 목표 날짜, 상태), 투표, 좋아요, 댓글, 리트윗/공유, 팔로어 관계, 평판 또는 카테고리 점수, 귀하가 보내거나 받는 직접 메시지.",
-          "Resolution & dispute data: outcomes submitted by prediction authors (including optional notes and evidence links), resolution timestamps, dispute reports filed by other members, and moderation-queue records related to outcomes.",
-          "Private room data: room names, membership lists, invitations, and predictions scoped to a room (visible only to room members, excluded from public feeds and global leaderboards).",
-          "Safety & moderation data: content reports, block lists, automated content-filter signals, and enforcement actions taken on your account or content.",
+          "결과 확정 및 이의 제기 데이터: 작성자가 제출한 결과(선택적 메모와 증거 링크 포함), 확정 시각, 다른 회원의 이의 제기, 관련 검토 대기열 기록.",
+          "비공개 방 데이터: 방 이름, 회원 목록, 초대, 방 안의 예측(해당 방의 회원에게만 표시되며 공개 피드와 전체 순위표에서는 제외됩니다).",
+          "안전 및 관리 데이터: 콘텐츠 신고, 차단 목록, 자동 콘텐츠 필터 신호, 계정이나 콘텐츠에 취한 조치.",
           "미디어: 업로드하기로 선택한 경우 예측에 att제공하는 사진이나 동영상입니다.",
           "장치 및 사용 데이터: 장치 유형, 운영 체제, 앱 버전, 푸시 알림 토큰(알림을 활성화한 경우), IP 파생 지역(사용 가능한 경우), 충돌 로그 및 Google Firebase Analytics 및 Crashlytics를 통한 분석 이벤트.",
           "지원 및 안전: 지원팀에 문의하거나 콘텐츠 또는 사용자를 신고할 때 보내는 정보입니다.",
-          "통신 메타데이터: 알림 및 메시지의 타임스탬프 및 전달 상태."
+          "통신 메타데이터: 알림 및 메시지의 타임스탬프 및 전달 상태.",
+          "구매 및 구독: ToldYa! Plus 또는 Max를 구매하면 혜택 제공, 구매 복원, 악용 방지를 위해 Apple 또는 Google로부터 구매나 구독의 식별자와 상태(거래 또는 구매 토큰, 상품 ID, 만료일, 갱신 또는 환불 알림 등)를 받습니다. 전체 카드 번호는 받거나 저장하지 않습니다. 청구는 Apple 또는 Google이 처리합니다."
         ]
       },
       "section3": {
@@ -54,8 +56,8 @@
         "items": [
           "계정, 초대 액세스, 프로필 생성 및 관리",
           "피드, 아레나 조회수, 투표 결과, 댓글, 알림 표시",
-          "Operate mandatory prediction resolution, overdue reminders, and dispute review",
-          "Operate private rooms, membership, and room-scoped feeds",
+          "예측 결과의 필수 확정, 기한 초과 알림, 이의 검토 운영",
+          "비공개 방, 멤버십, 방 내 피드 운영",
           "팔로워 기능, 검색, 평판 점수 운영",
           "활성화한 푸시 또는 인앱 알림 보내기",
           "남용 감지, 약관 시행 및 신고 대응",
@@ -75,7 +77,8 @@
       },
       "section6": {
         "title": "6. 사용자 제작 콘텐츠 및 조정",
-        "content": "예측, 댓글, 메시지 및 미디어는 사용자가 생성합니다. 당사는 약관이나 관련 법률을 위반하는 콘텐츠와 계정을 검토, 제거 또는 제한할 수 있습니다. 제거된 콘텐츠는 삭제되기 전까지 제한된 기간 동안 백업에 남아 있을 수 있습니다."
+        "content": "예측, 댓글, 메시지 및 미디어는 사용자가 생성합니다. 당사는 약관이나 관련 법률을 위반하는 콘텐츠와 계정을 검토, 제거 또는 제한할 수 있습니다. 제거된 콘텐츠는 삭제되기 전까지 제한된 기간 동안 백업에 남아 있을 수 있습니다.",
+        "content2": "당사는 약관이나 관련 법률을 위반하는 콘텐츠와 계정을 결과에 대한 이의 제기 이후를 포함하여 검토, 삭제, 제한 또는 정정할 수 있습니다. 삭제된 콘텐츠는 완전히 지워지기 전까지 일정 기간 백업에 남을 수 있습니다. 아동 안전은 https://zukiapps.com/toldya/safety를 참고하세요."
       },
       "section7": {
         "title": "7. 보유",
@@ -111,9 +114,30 @@
         "title": "연락하다",
         "content": "본 개인정보 보호정책 또는 귀하의 데이터에 관한 질문:",
         "email": "zukiapps@gmail.com",
-        "address": "Nachshol 36, SAAR, p.o. 22805, 이스라엘"
+        "address": "Nachshol 36, SAAR, p.o. 22805, 이스라엘",
+        "content2": "이용약관: https://zukiapps.com/toldya/terms · 지원 및 도움말: https://zukiapps.com/toldya/support · 아동 안전 기준: https://zukiapps.com/toldya/child-safety"
       },
-      "metaDescription": "ToldYa 개인정보 보호정책! 소셜 네트워크 — 계정, UGC, Firebase, 조정, 귀하의 권리 및 계정 삭제."
+      "metaDescription": "ToldYa 개인정보 보호정책! 소셜 네트워크 — 계정, UGC, Firebase, 조정, 귀하의 권리 및 계정 삭제.",
+      "section14": {
+        "title": "14. 예측 결과 확정 및 이의 제기",
+        "content": "투표가 마감되면 작성자는 결과(적중, 실패 또는 무효/취소)를 필요한 메모와 함께 제출해야 합니다. 다른 회원은 결과가 잘못되었다고 생각하면 이의를 제기할 수 있습니다. 이의 제기는 계정 식별자, 예측 참조 정보, 선택적 사유, 시각과 함께 저장되며 사람이 검토하도록 검토 대기열로 전달됩니다.",
+        "content2": "이의를 제기해도 표시된 결과가 즉시 바뀌지는 않습니다. 아동 안전과 관련 없는 이의는 합리적인 기간(보통 영업일 기준 14일) 안에 검토하도록 노력합니다. 결과를 정정하거나 작성자에게 추가 정보를 요청하거나 증거가 부족한 이의를 기각할 수 있습니다. 기한이 지난 미확정 공개 예측은 알림을 발생시키며, 경우에 따라 확정될 때까지 새 공개 예측 게시가 제한될 수 있습니다."
+      },
+      "section15": {
+        "title": "15. 비공개 방",
+        "content": "비공개 방에서는 초대된 회원이 그 방 안에서만 보이는 예측을 만들 수 있습니다. 당사는 방 이름, 생성자와 회원의 사용자 ID, 초대 활동, 방 안의 예측·투표·댓글을 처리합니다. 이 데이터는 공개 피드나 전체 평판 순위표에 표시되지 않습니다.",
+        "content2": "방 참여 여부는 같은 방의 다른 회원에게 표시됩니다. 비공개 방에도 같은 커뮤니티 기준, 신고, 차단, 검토가 적용됩니다. 방 데이터는 계정을 삭제하거나 방이 삭제될 때, 위에 설명한 백업과 법적 보관을 제외하고 삭제되거나 익명 처리됩니다."
+      },
+      "section16": {
+        "title": "16. 서비스 외부 공유",
+        "content": "서비스에서는 예측 결과가 확정된 뒤 등에 사용자 이름, 예측 내용, 결과, 투표 요약, 브랜드가 담긴 공유용 이미지 카드를 만들 수 있습니다. 카드는 기기에서 생성되며 사용자가 선택한 타사 앱(시스템 공유 메뉴)으로 공유됩니다. 당사가 사용자를 대신해 카드를 자동으로 게시하지 않습니다.",
+        "content2": "ToldYa! 외부로 콘텐츠를 공유하면 그 사본에는 받는 플랫폼의 약관과 개인정보 처리방침이 적용됩니다. 무엇을 누구와 공유할지는 사용자의 책임입니다. 포함된 링크에서 아레나 전체를 보려면 로그인이 필요할 수 있습니다."
+      },
+      "section17": {
+        "title": "17. 구매 및 구독",
+        "content": "ToldYa! Plus와 Max는 Apple App Store 또는 Google Play에서 구매하는 선택적 자동 갱신 구독입니다. 구매 내역과 구독 상태는 앱 기능(혜택, 복원, 사기 방지)을 위해서만 처리합니다. 이 데이터를 판매하거나 앱 간 추적에 사용하지 않습니다.",
+        "content2": "결제는 Apple과 Google이 각자의 개인정보 처리방침에 따라 처리합니다. 환불은 각 회사의 정책에 따라 Apple 또는 Google에 문의하세요. 스토어 계정 설정에서, 또는 요금제가 활성 상태일 때 ToldYa!의 '구독 관리'에서 언제든지 관리하거나 취소할 수 있습니다."
+      }
     },
     "terms": {
       "title": "이용약관",
@@ -143,8 +167,8 @@
           "제품에서 허용하는 경우에만 실제 신원을 사용하십시오(사칭 또는 사기성 프로필 금지).",
           "허가 없이 서비스를 스크래핑, 리버스 엔지니어링 또는 과부하하지 마십시오.",
           "봇, 조율된 허위 행위 또는 악용을 통해 투표, 순위 또는 평판을 조작하지 마십시오.",
-          "Resolve your own predictions honestly after the deadline when you are the author",
-          "Not submit false or misleading resolution outcomes",
+          "작성자인 경우 마감 후 자신의 예측 결과를 정직하게 확정할 것",
+          "거짓이거나 오해를 일으키는 결과를 제출하지 않기",
           "본 약관을 위반한다고 생각되는 콘텐츠 또는 사용자를 신고하세요."
         ]
       },
@@ -187,7 +211,8 @@
       },
       "section9": {
         "title": "9. 투표 및 예측 면책조항",
-        "content": "투표와 댓글은 커뮤니티의 의견을 반영하며 당사가 확인한 사실이 아닙니다. 우리는 예측이나 결과의 정확성을 보장하지 않습니다. 귀하는 자신의 책임하에 다른 사람의 콘텐츠를 사용합니다."
+        "content": "투표와 댓글은 커뮤니티의 의견을 반영하며 당사가 확인한 사실이 아닙니다. 우리는 예측이나 결과의 정확성을 보장하지 않습니다. 귀하는 자신의 책임하에 다른 사람의 콘텐츠를 사용합니다.",
+        "content2": "다른 사람의 콘텐츠와 커뮤니티가 보고한 결과는 본인의 책임하에 이용하세요. 평판 점수와 순위표에는 제품에 설명된 대로 미확정 예측과 방 전용 콘텐츠가 포함되지 않습니다."
       },
       "section10": {
         "title": "10. 개인정보 보호",
@@ -208,8 +233,52 @@
         "content": "본 약관은 귀하 국가의 필수 소비자 보호 규정에서 달리 요구하는 경우를 제외하고 국제사법 규칙과 상관없이 이스라엘 법률의 적용을 받습니다. 이스라엘 법원은 허용되는 경우 의무적인 현지 권리에 따라 독점적 관할권을 갖습니다."
       },
       "section19": {
-        "title": "연락하다",
-        "content": "본 약관에 관한 질문:",
+        "title": "19. 구독(ToldYa! Plus 및 Max)",
+        "content": "ToldYa!는 선택적 자동 갱신 구독인 ToldYa! Plus와 ToldYa! Max(월간 또는 연간)를 Apple App Store와 Google Play에서만 판매합니다. 더 많은 방 개설, 더 자세한 개인 통계, 테마, 방 도구 등 추가 기능을 이용할 수 있습니다. 구독은 점수, 평판, 등급 또는 순위표를 절대 바꾸지 않습니다. 가격은 구매 시 스토어에 표시되며 국가와 세금에 따라 다를 수 있습니다. 구매를 확인하면 Apple ID 또는 Google Play 계정으로 결제됩니다.",
+        "content2": "구독은 현재 기간이 끝나기 최소 24시간 전(Apple) 또는 기간이 끝나기 전(Google Play)에 취소하지 않으면 같은 기간, 당시 가격으로 자동 갱신됩니다. 스토어 계정 설정(iOS: 설정 → [사용자 이름] → 구독, Android: Google Play → 결제 및 정기 결제 → 정기 결제) 또는 ToldYa! 설정 → 멤버십의 '구독 관리'에서 관리하거나 취소하세요. 환불은 Apple 또는 Google이 각자의 정책에 따라 처리합니다. 앱을 다시 설치했다면 '구매 복원'을 사용하세요. 구독 하나는 ToldYa! 계정 하나에 연결됩니다. 요금제를 낮추거나 구독이 만료되어도 방이나 콘텐츠는 삭제되지 않지만, 한도가 적용되고 다시 구독할 때까지 유료 도구를 사용하지 못할 수 있습니다. 계정을 삭제해도 스토어 청구는 취소되지 않습니다.",
+        "items": [
+          "App Store 또는 Google Play(또는 앱의 '구독 관리')에서 취소할 때까지 자동 갱신",
+          "스토어 구독 설정에서 언제든지 취소 가능, 환불은 Apple 또는 Google 정책 적용",
+          "'구매 복원'은 스토어 구독을 ToldYa! 계정 하나에 연결합니다",
+          "Apple 또는 Google 외부에서는 디지털 구독을 판매하지 않습니다"
+        ]
+      },
+      "section14": {
+        "title": "14. 작성자의 결과 확정 의무",
+        "content": "예측을 만든 경우 투표 마감 후 올바른 결과(적중, 실패 또는 무효/취소)를 제출할 책임이 있습니다. 결과를 고의로 거짓 보고해서는 안 됩니다. 기한이 지난 예측은 '결과 대기 중'으로 표시되고 알림이 발송되며, 확정될 때까지 새 공개 예측 작성이 제한될 수 있습니다.",
+        "content2": "확정할 때 제공한 선택적 메모나 증거 링크는 예측과 함께 저장되며, 그 예측을 볼 수 있는 회원에게 표시될 수 있습니다. 당사는 이 약관을 위반하거나 이의 제기가 받아들여진 결과를 무효로 하거나 정정할 수 있습니다."
+      },
+      "section15": {
+        "title": "15. 결과에 대한 이의 제기",
+        "content": "작성자가 아닌 회원은 결과가 잘못되었다고 생각하면 이의를 제기할 수 있습니다. 이의는 앱을 통해 선의로 제출해야 합니다. 이의를 제기해도 결과, 투표 기록, 평판 점수가 즉시 바뀌지는 않습니다.",
+        "content2": "당사는 검토 절차에 따라 이의를 검토하고 이를 받아들이거나 기각하거나 결과를 정정할 수 있습니다. 근거 없거나 악의적인 이의를 반복하면 계정이 제한될 수 있습니다. 당사는 커뮤니티의 공정성을 지키기 위해 합리적인 재량으로 결정합니다."
+      },
+      "section16": {
+        "title": "16. 비공개 방",
+        "content": "비공개 방에서는 초대된 회원이 그 방 안에서만 보이는 예측을 올릴 수 있습니다. 생성자와 회원은 이 약관과 커뮤니티 기준을 지켜야 합니다. 방 안의 예측은 내기, 베팅 또는 돈이나 상품에 관한 계약이 아닙니다.",
+        "content2": "방 회원 수는 앱에 표시된 대로 제한됩니다. 괴롭힘, 불법 콘텐츠 공유, 제재 회피를 위해 비공개 방을 사용하지 마세요. 당사는 이 약관을 위반하는 방, 예측 또는 회원을 삭제할 수 있습니다. 전체 순위표와 공개 평판에는 방 전용 예측이 포함되지 않습니다."
+      },
+      "section17": {
+        "title": "17. 결과 카드 공유",
+        "content": "서비스에서는 확정된 예측을 요약한 이미지 카드(사용자 이름, 질문, 결과, 브랜드 포함)를 내보내 타사 앱으로 공유할 수 있습니다. 공유하는 내용이 이 약관과 게시하는 플랫폼의 정책을 지키도록 하는 것은 사용자의 책임입니다.",
+        "content2": "결과를 왜곡하거나 다른 사람을 사칭하거나 금지된 콘텐츠를 홍보하는 데 공유 카드를 사용하지 마세요. 공유된 링크로 아레나를 보려면 계정이 필요할 수 있습니다."
+      },
+      "section18": {
+        "title": "18. 안전 도구(Apple 및 Google 요구 사항)",
+        "content": "ToldYa!에는 사용자 제작 콘텐츠가 포함되므로 다음을 제공합니다.",
+        "items": [
+          "예측, 댓글, 프로필, 메시지(지원되는 경우)의 앱 내 신고",
+          "사용자를 차단하여 그 콘텐츠를 피드에서 숨기는 기능",
+          "공개된 커뮤니티 가이드라인과 아동 안전 기준 페이지",
+          "공개된 지원 연락처와 아동 안전 전담 연락처",
+          "위반 콘텐츠 삭제, 계정 정지 또는 해지를 포함한 검토 및 조치"
+        ],
+        "content2": "이 도구는 책임감 있게 사용해야 합니다. 허위 또는 악의적인 신고는 계정 조치로 이어질 수 있습니다."
+      },
+      "section20": {
+        "title": "20. 문의",
+        "content": "이 약관에 관한 질문:",
+        "content2": "개인정보 처리방침: https://zukiapps.com/toldya/privacy · 커뮤니티 가이드라인: https://zukiapps.com/toldya/community · 지원 및 도움말: https://zukiapps.com/toldya/support · 아동 안전 기준: https://zukiapps.com/toldya/child-safety · 계정 삭제: https://zukiapps.com/toldya/delete-account",
         "email": "zukiapps@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, 이스라엘"
       }
@@ -231,7 +300,7 @@
       },
       "stepsEmail": {
         "title": "앱에 접근할 수 없나요?",
-        "content": "Email zukiapps@gmail.com from the address linked to your account with the subject “Delete my ToldYa account”. Include your username so we can verify ownership. We may ask for additional verification before processing the request."
+        "content": "계정에 연결된 이메일 주소에서 제목을 'Delete my ToldYa account'로 하여 zukiapps@gmail.com으로 이메일을 보내세요. 계정 소유자임을 확인할 수 있도록 사용자 이름을 적어 주세요. 처리하기 전에 추가 확인을 요청할 수 있습니다."
       },
       "data": {
         "title": "데이터가 삭제되었습니다.",
@@ -252,6 +321,10 @@
         "email": "zukiapps@gmail.com",
         "privacyLink": "개인 정보 보호 정책",
         "termsLink": "이용약관"
+      },
+      "subscriptionNote": {
+        "title": "구독",
+        "content": "ToldYa! Plus 또는 Max를 이용 중이라면 계정을 삭제하기 전이나 후에 App Store 또는 Google Play에서 구독을 취소하세요. 그러지 않으면 스토어에서 계속 청구될 수 있습니다."
       }
     },
     "childSafety": {
@@ -301,7 +374,7 @@
         "title": "8. 지정된 아동 안전 담당자",
         "content": "아동 안전, CSAM 예방 관행 및 Google Play 아동 안전 표준 준수를 위해 지정된 연락 창구는 플랫폼, 규제 기관, 사용자의 문의에 응답할 준비가 되어 있습니다.",
         "email": "liorzukman@gmail.com",
-        "content2": "For general app support (non–child-safety), you may also contact zukiapps@gmail.com. For privacy requests, see our Privacy Policy.",
+        "content2": "일반 앱 지원(아동 안전 외)은 zukiapps@gmail.com으로도 문의할 수 있습니다. 개인정보 관련 요청은 개인정보 처리방침을 참고하세요.",
         "address": "Nachshol 36, SAAR, p.o. 22805, 이스라엘"
       },
       "metaDescription": "ToldYa! CSAE에 대한 아동 안전 표준 발표 — 무관용, 앱 내 보고, 중재, 법률 준수 및 지정된 연락처."
@@ -313,10 +386,10 @@
       "inviteNote": "이메일과 비밀번호로 누구나 가입할 수 있습니다. 초대 코드는 없습니다. 무료: 광고 없음, 인앱 결제 없음, 실제 돈 도박 없음. 13세 미만 아동을 대상으로 하지 않습니다.",
       "highlights": [
         "팔로어가 볼 수 있는 예측 게시 아레나에서 투표 및 댓글 작성",
-        "Authors must resolve after the deadline — accountability built in",
+        "작성자는 마감 후 결과를 확정해야 하므로 책임이 분명합니다",
         "다른 사람들이 볼 수 있는 카테고리 정확도 점수 및 실적",
-        "Private rooms for predictions with friends (up to 8 members, not in public feeds)",
-        "Share branded result cards when you called it",
+        "친구들과 예측하는 비공개 방(방 개수 한도는 Free / Plus / Max에 따라 다름)",
+        "예측이 맞으면 결과 카드를 공유하세요",
         "RTL · 어두운 테마와 밝은 테마의 영어 및 히브리어",
         "무료: 광고 없음, 인앱 구매 없음 - 평판과 자랑만 가능"
       ]
@@ -352,6 +425,10 @@
         "childSafety": {
           "title": "어린이 안전 표준",
           "description": "CSAE 정책 및 지정연락처"
+        },
+        "community": {
+          "title": "커뮤니티 가이드라인",
+          "description": "예측, 투표, 사용자 제작 콘텐츠에 관한 규칙"
         }
       },
       "faq": {
@@ -378,7 +455,7 @@
         },
         "q6": {
           "question": "아동 안전 문제를 어떻게 신고하나요?",
-          "answer": "See our Child Safety Standards page at https://zukiapps.com/toldya/child-safety for CSAE policy and the designated child safety contact. For general support, email zukiapps@gmail.com."
+          "answer": "CSAE 정책과 전담 연락처는 아동 안전 기준 페이지 https://zukiapps.com/toldya/safety에서 확인하세요. 일반 지원은 zukiapps@gmail.com으로 이메일을 보내 주세요."
         },
         "q7": {
           "question": "투기장 투표는 어떻게 진행되나요?",
@@ -389,12 +466,20 @@
           "answer": "iOS: https://apps.apple.com/il/app/toldya-double-or-nothing/id6756342206 · Android: https://play.google.com/store/apps/details?id=com.zuki.apps.toldya · 제품 페이지: https://zukiapps.com/toldya"
         },
         "q9": {
-          "question": "How do prediction resolution and disputes work?",
-          "answer": "After the voting deadline, the prediction author must submit the outcome. Other members can dispute an outcome they believe is wrong through the in-app flow. Disputes are reviewed by our team and do not instantly change the result. See our Terms of Use for details."
+          "question": "예측 결과 확정과 이의 제기는 어떻게 이루어지나요?",
+          "answer": "투표가 마감되면 작성자가 결과를 제출해야 합니다. 다른 회원은 결과가 잘못되었다고 생각하면 앱에서 이의를 제기할 수 있습니다. 이의는 당사 팀이 검토하며 결과가 즉시 바뀌지는 않습니다. 자세한 내용은 이용약관을 참고하세요."
         },
         "q10": {
-          "question": "What are private rooms?",
-          "answer": "Private rooms let invited friends make predictions visible only within that room—not in public feeds or global leaderboards. The same community rules, reporting, and blocking apply inside rooms."
+          "question": "비공개 방이란 무엇인가요?",
+          "answer": "비공개 방에서는 초대된 친구들이 그 방 안에서만 보이는 예측을 만들 수 있으며, 공개 피드나 전체 순위표에는 표시되지 않습니다. 방 안에서도 같은 커뮤니티 규칙, 신고, 차단이 적용됩니다."
+        },
+        "q11": {
+          "question": "커뮤니티 규칙은 어디에서 볼 수 있나요?",
+          "answer": "커뮤니티 가이드라인(존중하는 행동, 정직한 예측, 금지된 콘텐츠, 신고 및 차단)은 https://zukiapps.com/toldya/community에서 확인하세요. 아동 안전 / CSAE: https://zukiapps.com/toldya/child-safety"
+        },
+        "q12": {
+          "question": "Plus 또는 Max는 어떻게 취소하나요?",
+          "answer": "스토어 계정에서 취소하세요. iOS는 설정 → 구독, Android는 Google Play → 결제 및 정기 결제 → 정기 결제입니다. ToldYa! 설정 → 멤버십의 '구독 관리'도 사용할 수 있습니다. 환불은 Apple 또는 Google 정책을 따릅니다."
         }
       },
       "additionalHelp": {
@@ -463,8 +548,149 @@
         {
           "question": "커뮤니티 규칙은 어디에 있나요?",
           "answer": "https://zukiapps.com/toldya/community 를 보세요. 비공개 방에도 같은 규칙이 적용됩니다."
+        },
+        {
+          "question": "커뮤니티 규칙은 어디에서 볼 수 있나요?",
+          "answer": "커뮤니티 가이드라인은 https://zukiapps.com/toldya/community에서 확인하세요. 비공개 방에도 같은 규칙이 적용됩니다."
+        },
+        {
+          "question": "ToldYa!는 도박이나 베팅 앱인가요?",
+          "answer": "아니요. 실제 돈, 지갑, 현금 상품, 배당금이 없습니다. ToldYa!는 평판만을 겨룹니다. 예측은 오락이며 금융 계약이 아닙니다."
+        },
+        {
+          "question": "작성자가 예측 결과를 확정하지 않으면 어떻게 되나요?",
+          "answer": "예측은 결과 대기 상태로 남습니다. 작성자는 알림을 받으며, 기한이 지난 예측이 있으면 확정할 때까지 새 공개 예측을 올리지 못할 수 있습니다."
+        },
+        {
+          "question": "투표를 바꿀 수 있나요?",
+          "answer": "아니요. 예측당 한 번만 투표할 수 있습니다. 아레나에서 투표하면 확정됩니다."
         }
       ]
+    },
+    "pageNav": {
+      "screenshots": "스크린샷",
+      "howTo": "사용 방법",
+      "faq": "자주 묻는 질문",
+      "download": "다운로드"
+    },
+    "screenshots": {
+      "title": "스크린샷",
+      "subtitle": "ToldYa!의 실제 화면입니다. 예측을 올리고, 아레나에서 투표하고, 미리 맞혔다는 것을 증명하세요.",
+      "featuresTitle": "앱 화면",
+      "items": [
+        {
+          "id": "home-feed",
+          "title": "홈 피드",
+          "description": "팔로우하는 사용자의 예측을 둘러보고, 아레나에서 투표하거나 직접 예측을 올리세요.",
+          "image": "/images/toldya/sim-home-feed.webp",
+          "alt": "최근 예측이 표시된 ToldYa! 홈 피드",
+          "category": "features"
+        },
+        {
+          "id": "create",
+          "title": "예측 만들기",
+          "description": "예측을 쓰고 카테고리와 마감 시간을 정한 뒤 게시하면 아레나에서 투표가 시작됩니다.",
+          "image": "/images/toldya/sim-create.webp",
+          "alt": "ToldYa! 예측 작성 화면",
+          "category": "features"
+        },
+        {
+          "id": "arena",
+          "title": "아레나 투표",
+          "description": "아레나에는 예측에 대한 투표, 댓글, 반응이 실시간으로 표시됩니다. 누가 맞히는지 확인하세요.",
+          "image": "/images/toldya/sim-arena.webp",
+          "alt": "예측에 대한 투표와 댓글이 표시된 ToldYa! 아레나",
+          "category": "features"
+        },
+        {
+          "id": "profile",
+          "title": "내 프로필",
+          "description": "카테고리별 정확도를 확인하고, 결과가 확정된 예측을 보고, 평판을 공유하세요.",
+          "image": "/images/toldya/sim-profile.webp",
+          "alt": "카테고리별 정확도가 표시된 ToldYa! 프로필",
+          "category": "features"
+        },
+        {
+          "id": "search-categories",
+          "title": "검색 및 카테고리",
+          "description": "스포츠, 엔터테인먼트, 기술 등 카테고리별로 예측을 살펴보세요.",
+          "image": "/images/toldya/sim-search-categories.webp",
+          "alt": "ToldYa! 검색 및 카테고리 화면",
+          "category": "features"
+        },
+        {
+          "id": "messages",
+          "title": "다이렉트 메시지",
+          "description": "다른 ToldYa! 회원에게 비공개 메시지를 보내세요.",
+          "image": "/images/toldya/sim-messages.webp",
+          "alt": "ToldYa! 다이렉트 메시지 화면",
+          "category": "features"
+        }
+      ]
+    },
+    "links": {
+      "navTitle": "ToldYa! 공식 페이지(App Store 및 Google Play)",
+      "productPage": "제품 페이지",
+      "websiteLabel": "웹사이트 / 지원",
+      "privacyLabel": "개인정보 처리방침",
+      "termsLabel": "이용약관",
+      "communityLabel": "커뮤니티 가이드라인",
+      "supportLabel": "지원 및 도움말",
+      "deleteAccountLabel": "계정 삭제",
+      "childSafetyLabel": "아동 안전 기준"
+    },
+    "community": {
+      "title": "커뮤니티 가이드라인",
+      "lastUpdated": "최종 업데이트: 2026년 12월",
+      "intro": "ToldYa!는 소셜 예측 앱입니다. 예측을 올리고, 아레나에서 투표하고, 맞혔다는 것을 증명하세요. 괴롭힘, 사기, 불법 콘텐츠는 금지됩니다.",
+      "section1": {
+        "title": "1. 서로 존중하기",
+        "content": "사람을 공격하지 말고 예측에 대해 이야기하세요.",
+        "items": [
+          "괴롭힘, 혐오 발언, 협박, 따돌림 금지",
+          "다른 사람, 브랜드 또는 사용자를 사칭하지 않기",
+          "비공개 방을 포함해 댓글과 메시지에서 예의 지키기"
+        ]
+      },
+      "section2": {
+        "title": "2. 정직하기",
+        "content": "예측은 의견이며 금융, 법률 또는 의료 조언이 아닙니다.",
+        "items": [
+          "스팸, 봇, 투표·팔로우·신고 조작 금지",
+          "결과나 자신의 신원에 대해 다른 사람을 속이지 않기",
+          "공유 카드로 결과를 왜곡하지 않기"
+        ]
+      },
+      "section3": {
+        "title": "3. 금지된 콘텐츠",
+        "content": "ToldYa!에서는 다음이 금지됩니다.",
+        "items": [
+          "아동 성적 학대 및 착취를 포함한 불법 콘텐츠(아동 안전 기준 참고)",
+          "미성년자가 등장하거나 미성년자를 성적으로 대상화하는 콘텐츠",
+          "노출, 음란물 또는 노골적인 성적 자료",
+          "실제 돈을 건 도박, 사기 또는 피싱",
+          "잔혹한 폭력 또는 다른 사람을 해치도록 부추기는 콘텐츠"
+        ],
+        "content2": "아동 안전 기준 전문: https://zukiapps.com/toldya/child-safety"
+      },
+      "section4": {
+        "title": "4. 신고 및 차단",
+        "content": "예측, 댓글, 사용자에는 앱의 '신고'를 사용하고, 누군가를 바로 보이지 않게 하려면 '차단'을 사용하세요. 신고를 검토하여 콘텐츠를 삭제하거나 계정을 정지할 수 있습니다."
+      },
+      "section5": {
+        "title": "5. 조치",
+        "content": "위반 시 콘텐츠 삭제, 기능 제한, 계정 정지 또는 해지가 이루어질 수 있습니다. CSAE/CSAM은 절대 용납하지 않으며 법률에 따라 신고합니다."
+      },
+      "section6": {
+        "title": "6. 연령",
+        "content": "ToldYa!는 13세 미만(또는 거주 국가에서 정한 최소 연령 미만) 아동을 대상으로 하지 않습니다."
+      },
+      "sectionContact": {
+        "title": "문의",
+        "content": "이 가이드라인에 관한 질문:",
+        "content2": "이용약관: https://zukiapps.com/toldya/terms · 아동 안전 기준: https://zukiapps.com/toldya/child-safety · 지원 및 도움말: https://zukiapps.com/toldya/support"
+      },
+      "metaDescription": "ToldYa! 커뮤니티 가이드라인: 존중하는 행동, 정직한 예측, 금지된 콘텐츠, 신고 및 차단, 조치."
     }
   }
 }

@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "可用性",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "适用于 iOS 和 Android。Android 应用 ID:com.zuki.apps.paratrooperblitz。商店链接见下方。",
       "version": "版本",
       "status": "平台",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "下载",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "在 App Store 和 Google Play 获取 Paratrooper Blitz。",
+      "soon": "使用下方徽章打开商店页面。",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "下载App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -139,44 +139,44 @@
       "featuresTitle": "应用程序屏幕",
       "items": [
         {
-          "id": "菜单",
+          "id": "menu",
           "title": "主菜单",
           "description": "选择街机或经典并查看您的最佳成绩。",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "主菜单——伞兵闪电战",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "经典的",
+          "id": "classic",
           "title": "经典模式",
           "description": "伞兵瞄准射击动作，屏幕上计分。",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "经典模式——伞兵闪电战",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "拱廊",
+          "id": "arcade",
           "title": "街机模式",
           "description": "滑动并射击一波又一波的飞机和降落伞。",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "街机模式——伞兵闪电战",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "滑道",
+          "id": "chute",
           "title": "滑道射击",
           "description": "在伞兵降落之前安排好射击时间。",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "降落伞射击——伞兵闪电战",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "海浪",
+          "id": "wave",
           "title": "波浪压力",
           "description": "在不断升级的海浪中生存下来以获得高分。",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "波浪压力——伞兵闪电战",
-          "category": "特征"
+          "category": "features"
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "question": "我怎么会输呢？",
-          "answer": "四名伞兵降落在你的炮塔的**同一侧**，或者一枚炸弹击中地面。"
+          "answer": "四名伞兵降落在你的炮塔的同一侧，或者一枚炸弹击中地面。"
         },
         {
           "question": "为什么我的分数在我解雇后下降了？",
@@ -266,7 +266,7 @@
         },
         {
           "question": "为什么我的分数没有出现在排行榜上？",
-          "answer": "您必须登录 Google Play 游戏 (Android) 或 Game Center (iOS)。从主菜单打开**全球排名**一次完成登录，然后玩一整轮。"
+          "answer": "您必须登录 Google Play 游戏 (Android) 或 Game Center (iOS)。从主菜单打开全球排名一次完成登录，然后玩一整轮。"
         },
         {
           "question": "街机和经典分数是分开的吗？",
@@ -327,7 +327,7 @@
         },
         "q6": {
           "question": "我怎么会输呢？",
-          "answer": "四名伞兵降落在你的炮塔的**同一侧**，或者一枚炸弹击中地面。"
+          "answer": "四名伞兵降落在你的炮塔的同一侧，或者一枚炸弹击中地面。"
         }
       },
       "additionalHelp": {

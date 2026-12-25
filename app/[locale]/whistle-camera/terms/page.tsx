@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { legalCopy } from '@/lib/legalMeta';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -23,9 +24,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'whistleCamera.terms' });
   
   const title = `${t('title')} - Whistle Camera | Zuki Apps`;
-  const description = locale === 'he' || locale === 'ar' 
-    ? 'תנאי השימוש של Whistle Camera - אפליקציית מצלמה חכמה. קרא את התנאים וההגבלות לשימוש באפליקציה.'
-    : 'Terms of Service for Whistle Camera - Smart camera application. Read the terms and conditions for using the app.';
+  const description = legalCopy(locale, 'terms', 'Whistle Camera');
   
   return {
     title,
@@ -74,11 +73,11 @@ export default async function WhistleCameraTermsPage({
 
           <div className="bg-amber-50 rounded-2xl shadow-xl p-8 md:p-12">
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-amber-600">
-              <p className="text-4xl font-bold text-amber-600">Whistle Camera</p>
+              <p className="text-4xl font-bold text-amber-700">Whistle Camera</p>
               <div className="flex gap-2">
                 <Link
                   href={`${localePrefix(locale)}/whistle-camera`}
-                  className="px-4 py-2 border-2 border-amber-600 bg-white text-amber-600 rounded-lg hover:bg-amber-600 hover:text-white transition-colors text-sm"
+                  className="px-4 py-2 border-2 border-amber-600 bg-white text-amber-700 rounded-lg hover:bg-amber-700 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
                 </Link>
@@ -89,7 +88,7 @@ export default async function WhistleCameraTermsPage({
               <h1 className="text-3xl font-bold text-gray-900 mb-4">
                 {t('title')}
               </h1>
-              <p className="text-gray-400 mb-6">
+              <p className="text-gray-600 mb-6">
                 {t('lastUpdated')}
               </p>
 
@@ -101,7 +100,7 @@ export default async function WhistleCameraTermsPage({
 
               <div className="space-y-8">
                 <section>
-                  <h2 className="text-2xl font-bold text-amber-600 mb-4">
+                  <h2 className="text-2xl font-bold text-amber-700 mb-4">
                     {t('section1.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -113,7 +112,7 @@ export default async function WhistleCameraTermsPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-amber-600 mb-4">
+                  <h2 className="text-2xl font-bold text-amber-700 mb-4">
                     {t('section2.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -127,7 +126,7 @@ export default async function WhistleCameraTermsPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-amber-600 mb-4">
+                  <h2 className="text-2xl font-bold text-amber-700 mb-4">
                     {t('section19.title')}
                   </h2>
                   <p className="text-gray-700 mb-4">
@@ -137,7 +136,7 @@ export default async function WhistleCameraTermsPage({
                     <strong>{tCommon('email')}:</strong>{' '}
                     <a
                       href={`mailto:${t('section19.email')}`}
-                      className="text-amber-600 hover:underline"
+                      className="text-amber-700 hover:underline"
                     >
                       {t('section19.email')}
                     </a>
@@ -150,9 +149,9 @@ export default async function WhistleCameraTermsPage({
                     {locale === 'he' || locale === 'ar' ? '🔒 ' : '🔒 '}
                     <Link
                       href={`${localePrefix(locale)}/whistle-camera/privacy`}
-                      className="text-amber-600 hover:underline"
+                      className="text-amber-700 hover:underline"
                     >
-                      {locale === 'he' || locale === 'ar' ? 'קרא את מדיניות הפרטיות' : 'Read the Privacy Policy'}
+                      {locale === 'he' ? 'קרא את מדיניות הפרטיות' : locale === 'en' ? 'Read the Privacy Policy' : tCommon('privacyPolicy')}
                     </Link>
                   </p>
                 </section>

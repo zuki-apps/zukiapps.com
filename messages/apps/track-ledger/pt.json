@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Disponibilidade",
-      "description": "Native app for iOS and Android (bundle / application ID: com.zuki.apps.trackledger). Store links appear below when listings are public.",
+      "description": "Para iOS e Android. ID do aplicativo no Android: com.zuki.apps.trackledger. Os links das lojas estão abaixo.",
       "version": "Versão",
       "status": "Plataforma",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.2+15",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Download",
-      "description": "App Store and Google Play badges will appear here once the app is published.",
-      "soon": "Coming soon",
+      "description": "Baixe o Track Ledger na App Store e no Google Play.",
+      "soon": "Use os botões abaixo para abrir as páginas das lojas.",
       "appStoreUrl": "https://apps.apple.com/il/app/track-ledger-log-gps-data/id6762567364",
       "appStoreAlt": "Baixe no App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.trackledger",
@@ -140,36 +140,36 @@
       "featuresTitle": "Telas de aplicativos",
       "items": [
         {
-          "id": "gravação",
+          "id": "recording",
           "title": "Gravação",
           "description": "Distância, velocidade e precisão ao vivo durante o registro.",
           "image": "/images/track-ledger/screenshot-recording.webp",
           "alt": "Gravação - registro de rastreamento",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "mapa",
+          "id": "map",
           "title": "Sobreposição de mapa",
           "description": "Revise as trilhas nos blocos do OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
           "alt": "Sobreposição de mapa – registro de rastreamento",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "resumo",
+          "id": "summary",
           "title": "Resumo da trilha",
           "description": "Elevação vs distância e estatísticas da sessão.",
           "image": "/images/track-ledger/screenshot-summary.webp",
           "alt": "Resumo do rastreamento - razão do rastreamento",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "configurações",
+          "id": "settings",
           "title": "Configurações",
           "description": "Amostragem, projetos e opções de exportação.",
           "image": "/images/track-ledger/screenshot-settings.webp",
           "alt": "Configurações - rastreie o razão",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -263,7 +263,7 @@
         },
         {
           "title": "Estratégia de amostragem",
-          "description": "| Cenário | Configuração sugerida | |----------|-------------------| | Caminhadas/caminhadas | Tempo: a cada 5–10 s | | Vistoria de condução/veículo | Distância: a cada 25–50 m | | Vida longaattery | Intervalos mais amplos (tempo ou distância) | | Captura detalhada do caminho | Intervalos mais curtos (mais pontos, arquivos maiores) |"
+          "description": "Caminhadas/caminhadas: Tempo: a cada 5–10 s · Vistoria de condução/veículo: Distância: a cada 25–50 m · Vida longaattery: Intervalos mais amplos (tempo ou distância) · Captura detalhada do caminho: Intervalos mais curtos (mais pontos, arquivos maiores)"
         },
         {
           "title": "Battery",

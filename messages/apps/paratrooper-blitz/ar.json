@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "التوفر",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "لنظامي iOS وAndroid. معرّف التطبيق على Android: ‏com.zuki.apps.paratrooperblitz. روابط المتاجر في الأسفل.",
       "version": "إصدار",
       "status": "منصة",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "تحميل",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "احصل على Paratrooper Blitz من App Store وGoogle Play.",
+      "soon": "استخدم الشارات أدناه لفتح صفحات المتاجر.",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "تحميل على App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -139,44 +139,44 @@
       "featuresTitle": "شاشات التطبيقات",
       "items": [
         {
-          "id": "قائمة طعام",
+          "id": "menu",
           "title": "القائمة الرئيسية",
           "description": "اختر Arcade أو Classic واعرض أفضل نتائجك.",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "القائمة الرئيسية - الهجوم الخاطف المظلي",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "كلاسيكي",
+          "id": "classic",
           "title": "الوضع الكلاسيكي",
           "description": "حركة مظلية تهدف إلى إطلاق النار مع تسجيل الأهداف على الشاشة.",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "الوضع الكلاسيكي — الهجوم الخاطف المظلي",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "ممر",
+          "id": "arcade",
           "title": "وضع الممرات",
           "description": "موجات الشريحة واطلاق النار من الطائرات والمزالق.",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "وضع الممرات - الهجوم المظلي",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "شلال",
+          "id": "chute",
           "title": "طلقات شلال",
           "description": "حدد توقيت إطلاق النار قبل هبوط المظليين.",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "طلقات شلال - الهجوم الخاطف للمظلي",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "موجة",
+          "id": "wave",
           "title": "الضغط الموجي",
           "description": "البقاء على قيد الحياة موجات متصاعدة لدرجة عالية.",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "ضغط الموجة - الهجوم المظلي",
-          "category": "سمات"
+          "category": "features"
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "question": "كيف أخسر؟",
-          "answer": "يهبط أربعة مظليين على **نفس الجانب** من برجك، أو تسقط قنبلة على الأرض."
+          "answer": "يهبط أربعة مظليين على نفس الجانب من برجك، أو تسقط قنبلة على الأرض."
         },
         {
           "question": "لماذا انخفضت درجاتي عندما طردت؟",
@@ -266,7 +266,7 @@
         },
         {
           "question": "لماذا لم تظهر درجاتي على لوحة المتصدرين؟",
-          "answer": "يجب عليك تسجيل الدخول إلى Google Play الألعاب (Android) أو Game Center (iOS). افتح **التصنيفات العالمية** من القائمة الرئيسية مرة واحدة لإكمال تسجيل الدخول، ثم العب جولة كاملة."
+          "answer": "يجب عليك تسجيل الدخول إلى Google Play الألعاب (Android) أو Game Center (iOS). افتح التصنيفات العالمية من القائمة الرئيسية مرة واحدة لإكمال تسجيل الدخول، ثم العب جولة كاملة."
         },
         {
           "question": "هل نتائج Arcade و Classic منفصلة؟",
@@ -327,7 +327,7 @@
         },
         "q6": {
           "question": "كيف أخسر؟",
-          "answer": "يهبط أربعة مظليين على **نفس الجانب** من برجك، أو تسقط قنبلة على الأرض."
+          "answer": "يهبط أربعة مظليين على نفس الجانب من برجك، أو تسقط قنبلة على الأرض."
         }
       },
       "additionalHelp": {

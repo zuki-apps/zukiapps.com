@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -38,8 +39,8 @@ export async function generateMetadata({
   const brand = zuliCollageBrandName(tHero);
 
   return {
-    title: `${t('title')} — ${brand} | Zuki Apps`,
-    description: t('metaDescription'),
+    title: seoTitle(`${t('title')} — ${brand} | Zuki Apps`),
+    description: seoDescription(t('metaDescription')),
     robots: { index: true, follow: true },
     alternates: {
       canonical: buildCanonical(locale, '/zuli-collage/terms'),
@@ -94,7 +95,7 @@ export default async function ZuliCollageTermsPage({
 
             <div className={rtl ? 'text-right' : 'text-left'}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-6">{t('lastUpdated')}</p>
+              <p className="text-gray-600 mb-6">{t('lastUpdated')}</p>
 
               <div className="bg-yellow-50 border-s-4 border-yellow-400 p-4 mb-8 rounded">
                 <p className="text-gray-700 font-semibold">{t('intro')}</p>

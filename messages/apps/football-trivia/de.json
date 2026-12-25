@@ -13,34 +13,6 @@
     },
     "features": {
       "title": "Hauptmerkmale",
-      "categories": {
-        "title": "4 Categories",
-        "description": "210+ questions across four themes",
-        "items": [
-          "World Football",
-          "National Teams",
-          "World Cups",
-          "2026 World Cup"
-        ]
-      },
-      "difficulty": {
-        "title": "Difficulty Levels",
-        "description": "Easy, Medium, and Hard questions",
-        "items": [
-          "Easy",
-          "Medium",
-          "Hard"
-        ]
-      },
-      "stats": {
-        "title": "Statistics & Score",
-        "description": "Track your progress and compete",
-        "items": [
-          "Best scores and streaks",
-          "Accuracy tracking",
-          "Points with streak bonuses"
-        ]
-      },
       "items": [
         {
           "title": "Vier Themenkategorien",
@@ -74,7 +46,7 @@
       "statusValue": "iOS · Android",
       "version": "Version",
       "status": "Plattform",
-      "versionValue": "1.0.4+13"
+      "versionValue": "1.0.10+28"
     },
     "download": {
       "title": "Herunterladen",
@@ -299,46 +271,52 @@
       "featuresTitle": "App-Bildschirme",
       "items": [
         {
-          "id": "heim",
+          "id": "home",
           "title": "Dein Hub für jede Runde",
           "description": "Spiel starten, Statistikleiste, Hard-Modus und Schnelllinks zur Bestenliste und zu Erfolgen.",
           "alt": "Fußball-Trivia-Master-Startbildschirm mit Spiel starten",
-          "category": "Merkmale"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-home.webp"
         },
         {
-          "id": "Kategorie",
+          "id": "category",
           "title": "Vier Themen + alles mischen",
           "description": "Wählen Sie „Weltfußball“, „Nationalmannschaften“, „Globale Finals“, „Turnier-Spotlight“ oder „Alle Kategorien“.",
           "alt": "Kategorieauswahl für Fußball-Trivia",
-          "category": "Merkmale"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-category.webp"
         },
         {
-          "id": "Spiel",
+          "id": "game",
           "title": "Schlage die Uhr",
           "description": "Vier Optionen pro Frage mit sichtbarem Timer und Streak-Anzeige.",
           "alt": "Fußball-Trivia-Fragenbildschirm mit Timer",
-          "category": "Merkmale"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-game.webp"
         },
         {
-          "id": "Ergebnisse",
+          "id": "results",
           "title": "Sehen Sie sich jeden Punkt an, den Sie verdient haben",
           "description": "Punkteaufschlüsselung, Genauigkeit und Erfolge werden nach jeder Runde freigeschaltet.",
           "alt": "Fußball-Trivia-Ergebnisse und Punkteaufschlüsselung",
-          "category": "Merkmale"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-results.webp"
         },
         {
-          "id": "Bestenliste",
+          "id": "leaderboard",
           "title": "Nehmen Sie weltweit an Wettbewerben teil",
           "description": "Globale Ränge über Game Center oder Google Play Spiele.",
           "alt": "Globale Fußball-Trivia-Rangliste",
-          "category": "Merkmale"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-leaderboard.webp"
         },
         {
-          "id": "Statistiken",
+          "id": "stats",
           "title": "Verfolgen Sie Verbesserungen",
           "description": "Gespielte Spiele, Genauigkeit und Leistung nach Kategorie.",
           "alt": "Fußball-Trivia-Statistikbildschirm",
-          "category": "Merkmale"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-stats.webp"
         }
       ]
     },

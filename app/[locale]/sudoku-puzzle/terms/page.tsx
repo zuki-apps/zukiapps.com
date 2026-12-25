@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { legalCopy } from '@/lib/legalMeta';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -24,7 +25,7 @@ export async function generateMetadata({
   
   return {
     title: `${t('title')} - Sudoku Fun Go | Zuki Apps`,
-    description: 'Terms of Service for Sudoku Fun Go - Classic Sudoku game. Read the terms and conditions for using the app.',
+    description: legalCopy(locale, 'terms', 'Sudoku Fun Go'),
     alternates: {
       canonical: buildCanonical(locale, '/sudoku-puzzle/terms'),
       languages: buildLanguageAlternates('/sudoku-puzzle/terms'),
@@ -66,11 +67,11 @@ export default async function SudokuPuzzleTermsPage({
 
           <div className="bg-teal-50 rounded-2xl shadow-xl p-8 md:p-12">
             <div className="flex items-center justify-between mb-8 pb-6 border-b-2 border-teal-600">
-              <p className="text-4xl font-bold text-teal-600">{tApp('title')}</p>
+              <p className="text-4xl font-bold text-teal-700">{tApp('title')}</p>
               <div className="flex gap-2">
                 <Link
                   href={`${localePrefix(locale)}/sudoku-puzzle`}
-                  className="px-4 py-2 border-2 border-teal-600 bg-white text-teal-600 rounded-lg hover:bg-teal-600 hover:text-white transition-colors text-sm"
+                  className="px-4 py-2 border-2 border-teal-600 bg-white text-teal-700 rounded-lg hover:bg-teal-700 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
                 </Link>
@@ -81,7 +82,7 @@ export default async function SudokuPuzzleTermsPage({
               <h1 className="text-3xl font-bold text-gray-900 mb-4">
                 {t('title')}
               </h1>
-              <p className="text-gray-400 mb-6">
+              <p className="text-gray-600 mb-6">
                 {t('lastUpdated')}
               </p>
 
@@ -93,7 +94,7 @@ export default async function SudokuPuzzleTermsPage({
 
               <div className="space-y-8">
                 <section>
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section1.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -105,7 +106,7 @@ export default async function SudokuPuzzleTermsPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section2.title')}
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -119,7 +120,7 @@ export default async function SudokuPuzzleTermsPage({
                 </section>
 
                 <section>
-                  <h2 className="text-2xl font-bold text-teal-600 mb-4">
+                  <h2 className="text-2xl font-bold text-teal-700 mb-4">
                     {t('section19.title')}
                   </h2>
                   <p className="text-gray-700 mb-4">
@@ -129,7 +130,7 @@ export default async function SudokuPuzzleTermsPage({
                     <strong>{tCommon('email')}:</strong>{' '}
                     <a
                       href={`mailto:${t('section19.email')}`}
-                      className="text-teal-600 hover:underline"
+                      className="text-teal-700 hover:underline"
                     >
                       {t('section19.email')}
                     </a>
@@ -141,9 +142,9 @@ export default async function SudokuPuzzleTermsPage({
                   <p className="text-gray-700 text-sm">
                     <Link
                       href={`${localePrefix(locale)}/sudoku-puzzle/privacy`}
-                      className="text-teal-600 hover:underline"
+                      className="text-teal-700 hover:underline"
                     >
-                      {locale === 'he' || locale === 'ar' ? 'קרא את מדיניות הפרטיות' : 'Read the Privacy Policy'}
+                      {locale === 'he' ? 'קרא את מדיניות הפרטיות' : locale === 'en' ? 'Read the Privacy Policy' : tCommon('privacyPolicy')}
                     </Link>
                   </p>
                 </section>

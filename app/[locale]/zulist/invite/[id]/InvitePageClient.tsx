@@ -3,14 +3,19 @@
 import { useEffect, useState } from 'react';
 import { useParams, useSearchParams } from 'next/navigation';
 import { ShoppingCart } from 'lucide-react';
+import {
+  INVITE_APP_STORE_URL,
+  INVITE_COPY,
+  INVITE_GOOGLE_PLAY_URL,
+} from '@/functions/_lib/inviteCopy';
 
 function InviteContent() {
   const params = useParams();
   const searchParams = useSearchParams();
   const invitationId = params.id as string;
+  const copy = INVITE_COPY[params.locale as keyof typeof INVITE_COPY] ?? INVITE_COPY.en;
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-  const [listName, setListName] = useState<string>(searchParams.get('listName') || 'רשימה');
+  const listName = searchParams.get('listName');
 
   useEffect(() => {
     const timers: number[] = [];
@@ -67,17 +72,16 @@ function InviteContent() {
           <ShoppingCart className="w-12 h-12 text-white" />
         </div>
         
-        <h1 className="text-2xl font-bold text-gray-900 mb-4">הזמנה לרשימה</h1>
-        <p className="text-gray-700 mb-2">הוזמנת להצטרף לרשימת קניות ב-ZuList!</p>
+        <h1 className="text-2xl font-bold text-gray-900 mb-4">{copy.title}</h1>
+        <p className="text-gray-700 mb-6">{copy.body}</p>
         {listName && (
-          <p className="text-gray-400 mb-6">רשימה: <strong>{listName}</strong></p>
+          <p className="text-gray-600 mb-6">{copy.list}: <strong>{listName}</strong></p>
         )}
-        <p className="text-gray-400 mb-8">לחץ על הכפתור למטה כדי לפתוח את האפליקציה:</p>
         
         {loading && (
           <div className="mb-6">
             <div className="w-8 h-8 border-4 border-blue-600 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
-            <p className="text-gray-400">פותח את האפליקציה...</p>
+            <p className="text-gray-600">{copy.opening}</p>
           </div>
         )}
         
@@ -85,18 +89,27 @@ function InviteContent() {
           onClick={handleOpenApp}
           className="bg-blue-600 text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-blue-700 transition-all shadow-lg hover:shadow-xl w-full"
         >
-          {loading ? 'פותח...' : 'פתח את ZuList'}
+          {copy.open}
         </button>
         
-        <p className="mt-8 text-sm text-gray-400">
-          אין לך את האפליקציה?<br />
+        <p className="mt-8 text-sm text-gray-600">
+          {copy.noApp}<br />
           <a
-            href="https://apps.apple.com/app/zulist"
+            href={INVITE_APP_STORE_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-blue-600 hover:underline"
+            className="inline-block py-1.5 text-blue-700 hover:underline"
           >
-            הורד מ-App Store
+            {copy.appStore}
+          </a>
+          <br />
+          <a
+            href={INVITE_GOOGLE_PLAY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block py-1.5 text-blue-700 hover:underline"
+          >
+            {copy.googlePlay}
           </a>
         </p>
       </div>

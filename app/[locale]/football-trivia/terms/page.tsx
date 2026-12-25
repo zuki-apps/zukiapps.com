@@ -1,4 +1,6 @@
 import { localePrefix } from '@/lib/localePath';
+import { legalCopy } from '@/lib/legalMeta';
+import { seoTitle } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -14,8 +16,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: 'footballTrivia.terms' });
   const tApp = await getTranslations({ locale, namespace: 'footballTrivia' });
   return {
-    title: `${t('title')} - ${tApp('hero.title')} | Zuki Apps`,
-    description: 'Terms of Service for Football Trivia Master. Read the terms and conditions for using the app.',
+    title: seoTitle(`${t('title')} - ${tApp('hero.title')} | Zuki Apps`),
+    description: legalCopy(locale, 'terms', 'Football Trivia Master'),
     alternates: {
       canonical: buildCanonical(locale, '/football-trivia/terms'),
       languages: buildLanguageAlternates('/football-trivia/terms')
@@ -55,7 +57,7 @@ export default async function FootballTriviaTermsPage({ params }: { params: Prom
             </div>
             <div className={locale === 'he' || locale === 'ar' ? 'text-right' : 'text-left'}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-6">{t('lastUpdated')}</p>
+              <p className="text-gray-600 mb-6">{t('lastUpdated')}</p>
               <div className="bg-yellow-50 border-s-4 border-yellow-400 p-4 mb-8 rounded">
                 <p className="text-gray-700 font-semibold">{t('intro')}</p>
               </div>
@@ -71,7 +73,7 @@ export default async function FootballTriviaTermsPage({ params }: { params: Prom
                   <p className="text-gray-700 mb-2"><strong>{tCommon('address')}:</strong> {t('section19.address')}</p>
                   <p className="text-gray-700 text-sm">
                     <Link href={`${localePrefix(locale)}/football-trivia/privacy`} className="text-blue-700 hover:underline">
-                      {locale === 'he' || locale === 'ar' ? 'קרא את מדיניות הפרטיות' : 'Read the Privacy Policy'}
+                      {locale === 'he' ? 'קרא את מדיניות הפרטיות' : locale === 'en' ? 'Read the Privacy Policy' : tCommon('privacyPolicy')}
                     </Link>
                   </p>
                 </section>

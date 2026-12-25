@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "可用性",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "iOS・Android 対応。Android アプリ ID:com.zuki.apps.paratrooperblitz。ストアへのリンクは下にあります。",
       "version": "バージョン",
       "status": "プラットフォーム",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "ダウンロード",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Paratrooper Blitz は App Store と Google Play で入手できます。",
+      "soon": "下のバッジからストアのページを開けます。",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "App Store からダウンロードしてください",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -139,44 +139,44 @@
       "featuresTitle": "アプリ画面",
       "items": [
         {
-          "id": "メニュー",
+          "id": "menu",
           "title": "メインメニュー",
           "description": "アーケードまたはクラシックを選択して、ベストスコアを表示します。",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "メインメニュー — 空挺部隊ブリッツ",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "クラシック",
+          "id": "classic",
           "title": "クラシックモード",
           "description": "画面上にスコアが表示される、狙いを定めて発射する空挺部隊のアクション。",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "クラシックモード - 空挺部隊ブリッツ",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "アーケード",
+          "id": "arcade",
           "title": "アーケードモード",
           "description": "飛行機やシュートの波をスライドして撃ちます。",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "アーケード モード — 空挺部隊ブリッツ",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "シュート",
+          "id": "chute",
           "title": "シュートショット",
           "description": "空挺部隊が着陸する前に射撃のタイミングを計ろう。",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "シュートショット — 空挺部隊のブリッツ",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "波",
+          "id": "wave",
           "title": "波圧",
           "description": "エスカレートする波を生き延びてハイスコアを目指しましょう。",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "波圧 — 空挺部隊のブリッツ",
-          "category": "特徴"
+          "category": "features"
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "question": "どうすれば負けますか？",
-          "answer": "4 人の落下傘兵が砲塔の**同じ側**に着陸するか、爆弾が地面に着弾します。"
+          "answer": "4 人の落下傘兵が砲塔の同じ側に着陸するか、爆弾が地面に着弾します。"
         },
         {
           "question": "解雇するとスコアが下がったのはなぜですか?",
@@ -266,7 +266,7 @@
         },
         {
           "question": "私のスコアがリーダーボードに表示されないのはなぜですか?",
-          "answer": "Google Play ゲーム (Android) または Game Center (iOS) にサインインする必要があります。ホーム メニューから **グローバル ランキング** を開いてサインインを完了し、フル ラウンドをプレイします。"
+          "answer": "Google Play ゲーム (Android) または Game Center (iOS) にサインインする必要があります。ホーム メニューから グローバル ランキング を開いてサインインを完了し、フル ラウンドをプレイします。"
         },
         {
           "question": "アーケードとクラシックのスコアは別のものですか?",
@@ -285,7 +285,7 @@
     "support": {
       "title": "サポートとヘルプ",
       "subtitle": "私たちがお手伝いします！よくある質問への回答を見つけるか、パラトルーパー ブリッツについて Zuki Apps にお問い合わせください。",
-      "metaTitle": "Support & Help — Paratrooper Blitz | Zuki Apps",
+      "metaTitle": "サポートとヘルプ — Paratrooper Blitz | Zuki Apps",
       "metaDescription": "パラトルーパー ブリッツのヘルプを入手 - オフライン プレイ、アーケード vs クラシック、スコア、リーダーボード、実績、広告の削除など。",
       "contact": {
         "title": "お問い合わせ",
@@ -327,7 +327,7 @@
         },
         "q6": {
           "question": "どうすれば負けますか？",
-          "answer": "4 人の落下傘兵が砲塔の**同じ側**に着陸するか、爆弾が地面に着弾します。"
+          "answer": "4 人の落下傘兵が砲塔の同じ側に着陸するか、爆弾が地面に着弾します。"
         }
       },
       "additionalHelp": {

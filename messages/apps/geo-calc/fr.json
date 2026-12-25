@@ -108,20 +108,20 @@
       "featuresTitle": "Écrans d'application",
       "items": [
         {
-          "id": "maison",
+          "id": "home",
           "title": "Trois outils, une application",
           "description": "Convertisseur de coordonnées, distance et relèvement et mesure cartographique à partir d'un seul écran d'accueil.",
           "image": "/images/geo-calc/screenshot-home.webp",
           "alt": "Écran d'accueil GEO Calc avec outils de conversion, de distance et de carte",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "convertisseur",
+          "id": "converter",
           "title": "Chaque format de coordonnées",
           "description": "DD, DMS, UTM et MGRS résultent côte à côte sur WGS84.",
           "image": "/images/geo-calc/screenshot-converter.webp",
           "alt": "Convertisseur de coordonnées GEO Calc affichant UTM et degrés décimaux",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
           "id": "distance",
@@ -129,46 +129,46 @@
           "description": "Vincenty inverse entre deux points avec lecture du relèvement.",
           "image": "/images/geo-calc/screenshot-distance.webp",
           "alt": "Calculateur de distance et de relèvement GEO Calc",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "carte",
+          "id": "map",
           "title": "Mesurer les chemins et les zones",
           "description": "Dessinez sur la carte hors ligne : longueur du trajet et zone du polygone sur l'ellipsoïde.",
           "image": "/images/geo-calc/screenshot-map.webp",
           "alt": "GEO Calc mesure de carte hors ligne avec zone de polygone",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
           "id": "navigate",
-          "title": "Walk to any point",
-          "description": "Live compass arrow and arrival alert for field navigation.",
+          "title": "Marcher vers n'importe quel point",
+          "description": "Flèche de boussole en direct et alerte d'arrivée pour naviguer sur le terrain.",
           "image": "/images/geo-calc/screenshot-navigate.webp",
-          "alt": "GEO Calc navigator with compass arrow to waypoint",
-          "category": "caractéristiques"
+          "alt": "GEO Calc: Marcher vers n'importe quel point",
+          "category": "features"
         },
         {
           "id": "live-gps",
-          "title": "Know where you stand",
-          "description": "Live GPS coordinates in DD, DMS, UTM, and MGRS.",
+          "title": "Savoir où vous êtes",
+          "description": "Coordonnées GPS en direct en DD, DMS, UTM et MGRS.",
           "image": "/images/geo-calc/screenshot-live-gps.webp",
-          "alt": "GEO Calc live GPS coordinate readout",
+          "alt": "GEO Calc: Savoir où vous êtes",
           "category": "features"
         },
         {
           "id": "direct",
-          "title": "Find the destination",
-          "description": "Bearing plus distance to a precise coordinate using Vincenty direct.",
+          "title": "Trouver la destination",
+          "description": "Azimut et distance vers une coordonnée précise avec la méthode de Vincenty.",
           "image": "/images/geo-calc/screenshot-direct.webp",
-          "alt": "GEO Calc geodesic direct coordinate calculator",
+          "alt": "GEO Calc: Trouver la destination",
           "category": "features"
         },
         {
           "id": "satellite",
-          "title": "See the terrain",
-          "description": "Satellite imagery for map context in the field.",
+          "title": "Voir le terrain",
+          "description": "Images satellite pour se repérer sur le terrain.",
           "image": "/images/geo-calc/screenshot-satellite.webp",
-          "alt": "GEO Calc map with satellite imagery",
+          "alt": "GEO Calc: Voir le terrain",
           "category": "features"
         }
       ]
@@ -492,7 +492,7 @@
     },
     "terms": {
       "title": "Conditions d'utilisation",
-      "metaDescription": "Conditions d'utilisation de GEO Calc — calculateur de coordonnées, clauses de non-responsabilité concernant l'outil de référence sur le terrain et utilisation acceptable.",
+      "metaDescription": "Conditions d'utilisation de GEO Calc, calculateur de coordonnées : limites de responsabilité pour l'usage sur le terrain et utilisation acceptable.",
       "lastUpdated": "Dernière mise à jour : juillet 2026",
       "intro": "Veuillez lire attentivement ces conditions d'utilisation avant d'utiliser GEO Calc. En téléchargeant, en installant ou en utilisant l'application, vous acceptez ces conditions et notre politique de confidentialité.",
       "section1": {

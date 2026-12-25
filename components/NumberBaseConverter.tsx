@@ -151,7 +151,7 @@ export default function NumberBaseConverter() {
       </div>
 
       <div className="mt-8">
-        <h3 className="text-sm font-semibold text-cyan-300 mb-3">{t('bitsTitle')}</h3>
+        <h2 className="text-sm font-semibold text-cyan-300 mb-3">{t('bitsTitle')}</h2>
         <div dir="ltr" className="flex flex-wrap gap-x-6 gap-y-3">
           {rows.map((row) => (
             <div key={row[0]} className="flex gap-1">

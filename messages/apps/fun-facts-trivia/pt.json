@@ -52,7 +52,7 @@
       "description": "Fun Facts! Trivia já está na App Store e no Google Play.",
       "version": "Versão",
       "status": "Status",
-      "versionValue": "1.0.0 (2)",
+      "versionValue": "1.0.3+16",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
@@ -204,44 +204,44 @@
       "featuresTitle": "Telas de aplicativos",
       "items": [
         {
-          "id": "lar",
+          "id": "home",
           "title": "Casa e diversão",
           "description": "Escolha uma categoria e entre em uma rodada cronometrada.",
           "image": "/images/fun-facts-trivia/screenshot-home.webp",
           "alt": "Casa e diversão – curiosidades e curiosidades",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "pergunta",
+          "id": "question",
           "title": "Rodada de curiosidades",
           "description": "Responda antes que o tempo acabe.",
           "image": "/images/fun-facts-trivia/screenshot-question.webp",
           "alt": "Rodada de curiosidades - curiosidades e curiosidades",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "resultados",
+          "id": "results",
           "title": "Resultados",
           "description": "Veja pontuação, sequência e o que você aprendeu.",
           "image": "/images/fun-facts-trivia/screenshot-results.webp",
           "alt": "Resultados - curiosidades e curiosidades",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "categorias",
+          "id": "categories",
           "title": "Categorias",
           "description": "Ciência, história, esportes e muito mais.",
           "image": "/images/fun-facts-trivia/screenshot-categories.webp",
           "alt": "Categorias - curiosidades curiosidades",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "tabelas de classificação",
+          "id": "leaderboards",
           "title": "Tabelas de classificação",
           "description": "Compare pontuações com jogadores de todo o mundo.",
           "image": "/images/fun-facts-trivia/screenshot-leaderboards.webp",
           "alt": "Tabelas de classificação – curiosidades e curiosidades",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -305,7 +305,7 @@
         },
         {
           "question": "Como funciona a pontuação?",
-          "answer": "Os pontos vêm do valor base × dificuldade, mais bônus de tempo, mais bônus de sequência (até +50%), mais um bônus de rodada perfeita de +150 se você acertar 10/10. Consulte o [manual do usuário](../how-to/user_manual.md) para obter detalhes."
+          "answer": "Os pontos vêm do valor base × dificuldade, mais bônus de tempo, mais bônus de sequência (até +50%), mais um bônus de rodada perfeita de +150 se você acertar 10/10. Consulte o manual do usuário para obter detalhes."
         },
         {
           "question": "O que acontece quando o tempo acabar?",
@@ -343,7 +343,7 @@
         },
         {
           "title": "4. Combine a dificuldade com o seu objetivo",
-          "description": "Fácil - aprenda categorias, desenvolva memória muscular contínua - Médio - melhor equilíbrio para avanços na tabela de classificação - Difícil - multiplicador de ×2,0; conquistas como Hard Mode Win recompensam isso ---"
+          "description": "Fácil - aprenda categorias, desenvolva memória muscular contínua - Médio - melhor equilíbrio para avanços na tabela de classificação - Difícil - multiplicador de ×2,0; conquistas como Hard Mode Win recompensam isso"
         },
         {
           "title": "5. Aquecimento com jogo misto",
@@ -359,7 +359,7 @@
         },
         {
           "title": "8. Use o processo de eliminação",
-          "description": "Quatro opções de cada vez. Risque duas escolhas obviamente erradas antes que o cronômetro fique apertado. ---"
+          "description": "Quatro opções de cada vez. Risque duas escolhas obviamente erradas antes que o cronômetro fique apertado."
         }
       ]
     }

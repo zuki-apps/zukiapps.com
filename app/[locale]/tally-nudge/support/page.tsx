@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -24,8 +25,8 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'tallyNudge.support' });
 
   return {
-    title: t('metaTitle'),
-    description: t('metaDescription'),
+    title: seoTitle(t('metaTitle')),
+    description: seoDescription(t('metaDescription')),
     robots: 'index, follow',
     alternates: {
       canonical: buildCanonical(locale, '/tally-nudge/support'),
@@ -80,7 +81,7 @@ export default async function GeoCalcSupportPage({
               <h1 className="text-4xl font-bold text-emerald-700">{brandName}</h1>
               <Link
                 href={`${localePrefix(locale)}/tally-nudge`}
-                className="px-4 py-2 border-2 border-emerald-600 bg-white text-emerald-700 rounded-lg hover:bg-emerald-600 hover:text-white transition-colors text-sm"
+                className="px-4 py-2 border-2 border-emerald-600 bg-white text-emerald-700 rounded-lg hover:bg-emerald-700 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
               </Link>
@@ -88,7 +89,7 @@ export default async function GeoCalcSupportPage({
 
             <div className={rtl ? 'text-right' : 'text-left'}>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h2>
-              <p className="text-gray-400 mb-8">{t('subtitle')}</p>
+              <p className="text-gray-600 mb-8">{t('subtitle')}</p>
 
               <section className="bg-white rounded-lg p-6 mb-8 border-s-4 border-emerald-600">
                 <div className="flex items-start gap-4">
@@ -118,7 +119,7 @@ export default async function GeoCalcSupportPage({
                       <Shield className="w-5 h-5 text-emerald-700 flex-shrink-0 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900 mb-1">{t('quickLinks.privacy.title')}</h4>
-                        <p className="text-sm text-gray-400">{t('quickLinks.privacy.description')}</p>
+                        <p className="text-sm text-gray-600">{t('quickLinks.privacy.description')}</p>
                       </div>
                     </div>
                   </Link>
@@ -130,7 +131,7 @@ export default async function GeoCalcSupportPage({
                       <FileText className="w-5 h-5 text-emerald-700 flex-shrink-0 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900 mb-1">{t('quickLinks.terms.title')}</h4>
-                        <p className="text-sm text-gray-400">{t('quickLinks.terms.description')}</p>
+                        <p className="text-sm text-gray-600">{t('quickLinks.terms.description')}</p>
                       </div>
                     </div>
                   </Link>

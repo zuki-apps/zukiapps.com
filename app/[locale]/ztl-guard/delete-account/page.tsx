@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -28,8 +29,8 @@ export async function generateMetadata({
   const tHero = await getTranslations({ locale, namespace: 'ztlGuard.hero' });
 
   return {
-    title: `${t('title')} — ${tHero('subtitle')} | Zuki Apps`,
-    description: t('metaDescription'),
+    title: seoTitle(`${t('title')} — ${tHero('subtitle')} | Zuki Apps`),
+    description: seoDescription(t('metaDescription')),
     robots: { index: true, follow: true },
     alternates: {
       canonical: buildCanonical(locale, '/ztl-guard/delete-account'),
@@ -76,7 +77,7 @@ export default async function ZtlGuardDeleteAccountPage({
               <p className="text-4xl font-bold text-orange-800">ZTLGuard</p>
               <Link
                 href={`${localePrefix(locale)}/ztl-guard`}
-                className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-800 rounded-lg hover:bg-orange-600 hover:text-white transition-colors text-sm"
+                className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-800 rounded-lg hover:bg-orange-700 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
               </Link>

@@ -37,7 +37,7 @@ export default function DeleteAccountPage() {
               href={`${localePrefix(locale)}/hush-gallery`}
               className="px-4 py-2 border-2 border-purple-600 bg-white text-purple-600 rounded-lg hover:bg-purple-600 hover:text-white transition-colors text-sm"
             >
-              {locale === 'he' || locale === 'ar' ? 'חזרה' : 'Back'}
+              {tCommon('back')}
             </Link>
           </div>
 

@@ -55,3 +55,26 @@ describe('extractJoinCode', () => {
     }
   });
 });
+
+describe('ZuList invite language', () => {
+  const page = async (path, lang) =>
+    (await invite({ request: new Request(`https://zukiapps.com${path}`, { headers: lang ? { 'accept-language': lang } : {} }) })).text();
+
+  it('uses the locale in the URL', async () => {
+    assert.match(await page('/fr/zulist/invite/ABC', 'he'), /<html lang="fr" dir="ltr">/);
+  });
+  it('falls back to the browser language, by preference', async () => {
+    assert.match(await page('/zulist/invite/ABC', 'he-IL,he;q=0.9,en;q=0.8'), /<html lang="he" dir="rtl">/);
+    assert.match(await page('/zulist/invite/ABC', 'en;q=0.5, iw'), /<html lang="he" dir="rtl">/);
+    assert.match(await page('/zulist/invite/ABC', 'nl, de;q=0.7'), /<html lang="de" dir="ltr">/);
+  });
+  it('is English when nothing matches', async () => {
+    assert.match(await page('/zulist/invite/ABC'), /<html lang="en" dir="ltr">/);
+    assert.match(await page('/zulist/invite/ABC', 'constructor'), /<html lang="en" dir="ltr">/);
+  });
+  it('links to both stores', async () => {
+    const html = await page('/zulist/invite/ABC', 'en');
+    assert.match(html, /apps\.apple\.com\/app\/zulist\/id6753878439/);
+    assert.match(html, /play\.google\.com\/store\/apps\/details\?id=com\.zuki\.apps\.zulist/);
+  });
+});

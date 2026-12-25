@@ -48,7 +48,7 @@
       "description": "Téléchargez Tempo Lab Pro sur les App Store et Google Play.",
       "version": "Version",
       "status": "Statut",
-      "versionValue": "1.0.1+13",
+      "versionValue": "1.0.6+22",
       "statusValue": "En direct"
     },
     "download": {
@@ -194,28 +194,28 @@
       "featuresTitle": "Écrans d'application",
       "items": [
         {
-          "id": "pratique",
+          "id": "practice",
           "title": "Vue d'entraînement",
           "description": "Tempo, signature rythmique et rythme visuel sur un seul écran.",
           "image": "/images/tempo-lab-pro/screenshot-practice.webp",
           "alt": "Vue d'entraînement — tempo lab pro",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "boucles",
+          "id": "loops",
           "title": "Marqueurs de boucle",
           "description": "Marquez les sections et bouclez les passages difficiles.",
           "image": "/images/tempo-lab-pro/screenshot-loops.webp",
           "alt": "Marqueurs de boucle — tempo lab pro",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "effets",
+          "id": "effects",
           "title": "Effets et égaliseur",
           "description": "Façonnez le ton pendant que vous vous entraînez.",
           "image": "/images/tempo-lab-pro/screenshot-effects.webp",
           "alt": "Effets et égaliseur — tempo lab pro",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
           "id": "tap-tempo",
@@ -223,15 +223,15 @@
           "description": "Réglez le BPM en appuyant sur le rythme.",
           "image": "/images/tempo-lab-pro/screenshot-tap-tempo.webp",
           "alt": "Tap tempo — tempo lab pro",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "importer",
+          "id": "import",
           "title": "Importer et exporter",
           "description": "Apportez des pistes d'accompagnement et enregistrez vos préréglages.",
           "image": "/images/tempo-lab-pro/screenshot-import.webp",
           "alt": "Importer et exporter — tempo lab pro",
-          "category": "caractéristiques"
+          "category": "features"
         }
       ]
     },
@@ -321,35 +321,35 @@
       "items": [
         {
           "title": "La règle des 70%",
-          "description": "Si vous ne parvenez pas à le jouer proprement à un tempo de 70 %, vous n’êtes pas prêt à accélérer. Baisse à 60 %. Bouclez quatre mesures, pas la mélodie entière. TempoLab existe pour que vous ne perdiez pas de répétitions en vitesse vaniteuse. ---"
+          "description": "Si vous ne parvenez pas à le jouer proprement à un tempo de 70 %, vous n’êtes pas prêt à accélérer. Baisse à 60 %. Bouclez quatre mesures, pas la mélodie entière. TempoLab existe pour que vous ne perdiez pas de répétitions en vitesse vaniteuse."
         },
         {
           "title": "Marquez les battements de l'argent",
-          "description": "Avant de toucher à l'égalisation ou à la réverbération, marquez l'endroit où le kick atterrit, où la voix respire, où la guitare glisse. Votre futur moi y sautera en un seul clic au lieu de frotter à l'aveugle. ---"
+          "description": "Avant de toucher à l'égalisation ou à la réverbération, marquez l'endroit où le kick atterrit, où la voix respire, où la guitare glisse. Votre futur moi y sautera en un seul clic au lieu de frotter à l'aveugle."
         },
         {
           "title": "Bouclez petit, gagnez petit",
-          "description": "Une boucle de deux mesures bat une boucle de trente-deux mesures pour la mémoire musculaire. Réglez A juste avant le temps fort, B sur le dernier seizième, vous continuez à vous précipiter. ±10 ms matters — votre oreille ressent la phase avant que votre cerveau ne la nomme. ---"
+          "description": "Une boucle de deux mesures bat une boucle de trente-deux mesures pour la mémoire musculaire. Réglez A juste avant le temps fort, B sur le dernier seizième, vous continuez à vous précipiter. ±10 ms comptent — votre oreille ressent la phase avant que votre cerveau ne la nomme."
         },
         {
           "title": "Le pitch est pour le confort, pas pour la triche",
-          "description": "Transposez-le pour les échauffements matinaux, jusqu'à tester si une partie parle encore lorsque vous êtes fatigué. Si vous apprenez une reprise, entraînez-vous dans la tonalité originale au moins toutes les trois séances afin de ne pas vous surprendre lors du concert. ---"
+          "description": "Transposez-le pour les échauffements matinaux, jusqu'à tester si une partie parle encore lorsque vous êtes fatigué. Si vous apprenez une reprise, entraînez-vous dans la tonalité originale au moins toutes les trois séances afin de ne pas vous surprendre lors du concert."
         },
         {
           "title": "Le mode vinyle a une ambiance",
-          "description": "Lorsque vous associez le tempo et la hauteur, vous obtenez cette sensation d’échantillonneur/d’enregistrement – ​​utile pour la pratique créative, pas seulement pour la transcription. Essayez-le sur un échantillon de soul : ralentissez et entendez les harmoniques bouger ensemble. ---"
+          "description": "Lorsque vous associez le tempo et la hauteur, vous obtenez cette sensation d’échantillonneur/d’enregistrement – ​​utile pour la pratique créative, pas seulement pour la transcription. Essayez-le sur un échantillon de soul : ralentissez et entendez les harmoniques bouger ensemble."
         },
         {
           "title": "EQ pendant que vous pratiquez, pas après",
-          "description": "Coupez 200 à 400 Hz si le masque de guitare cache le coup de pied. Boostez légèrement 3 à 5 kHz pour entendre le pick attack sur les parties acoustiques. Vous ne maîtrisez pas – vous rendez la partie audible à un rythme lent. ---"
+          "description": "Coupez 200 à 400 Hz si le masque de guitare cache le coup de pied. Boostez légèrement 3 à 5 kHz pour entendre le pick attack sur les parties acoustiques. Vous ne maîtrisez pas – vous rendez la partie audible à un rythme lent."
         },
         {
           "title": "Mode entraînement = représentants honnêtes",
-          "description": "Réglez le début à 65 %, la fin à 95 %, par petits pas. Le jour où vous échouez, ce sont les données : notez le % et bouclez à nouveau cette barre demain. La vitesse est un effet secondaire de la précision. ---"
+          "description": "Réglez le début à 65 %, la fin à 95 %, par petits pas. Le jour où vous échouez, ce sont les données : notez le % et bouclez à nouveau cette barre demain. La vitesse est un effet secondaire de la précision."
         },
         {
           "title": "Appuyez sur le tempo avant de discuter du BPM",
-          "description": "Deux producteurs, deux numéros. Appuyez sur le groove - balancez-vous vers la grille. Utilisez le métronome après vous être mis d'accord sur la sensation. ---"
+          "description": "Deux producteurs, deux numéros. Appuyez sur le groove - balancez-vous vers la grille. Utilisez le métronome après vous être mis d'accord sur la sensation."
         }
       ]
     },

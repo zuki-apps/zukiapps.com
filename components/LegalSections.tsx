@@ -30,7 +30,7 @@ export default function LegalSections({
   t,
   tRaw,
   rtl,
-  headingClassName = 'text-emerald-600',
+  headingClassName = 'text-emerald-700',
   contactSectionKey,
   contactExtraLinks = [],
   emailLabel,
@@ -52,7 +52,7 @@ export default function LegalSections({
         const content2 = content2Keys.has(key) ? optionalMessage(`${key}.content2`) : null;
         return (
         <section key={key}>
-          <h3 className={`text-2xl font-bold mb-4 ${headingClassName}`}>{t(`${key}.title`)}</h3>
+          <h2 className={`text-2xl font-bold mb-4 ${headingClassName}`}>{t(`${key}.title`)}</h2>
           <p className="text-gray-700 leading-relaxed mb-4">{t(`${key}.content`)}</p>
           {content2 && (
             <p className="text-gray-700 leading-relaxed mb-4">{content2}</p>
@@ -77,7 +77,7 @@ export default function LegalSections({
         const contactAddress = optionalMessage(`${contactSectionKey}.address`);
         return (
         <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-emerald-600">
-          <h3 className={`text-2xl font-bold mb-4 ${headingClassName}`}>{t(`${contactSectionKey}.title`)}</h3>
+          <h2 className={`text-2xl font-bold mb-4 ${headingClassName}`}>{t(`${contactSectionKey}.title`)}</h2>
           <p className="text-gray-700 mb-4">{t(`${contactSectionKey}.content`)}</p>
           {contactContent2 && (
             <p className="text-gray-700 text-sm mb-4 break-words">
@@ -89,7 +89,7 @@ export default function LegalSections({
               <strong>{emailLabel}:</strong>{' '}
               <a
                 href={`mailto:${contactEmail}`}
-                className="text-emerald-600 hover:underline"
+                className="text-emerald-700 hover:underline"
               >
                 {contactEmail}
               </a>
@@ -100,7 +100,7 @@ export default function LegalSections({
               <strong>{phoneLabel}:</strong>{' '}
               <a
                 href={`tel:${contactPhone.replace(/[^\d+]/g, '')}`}
-                className="text-emerald-600 hover:underline"
+                className="text-emerald-700 hover:underline"
               >
                 {contactPhone}
               </a>
@@ -114,7 +114,7 @@ export default function LegalSections({
           {contactExtraLinks.length > 0 && (
             <p className="text-gray-700 text-sm flex flex-wrap gap-x-4 gap-y-2">
               {contactExtraLinks.map((link) => (
-                <Link key={link.href} href={link.href} className="text-emerald-600 hover:underline">
+                <Link key={link.href} href={link.href} className="text-emerald-700 hover:underline">
                   {link.label}
                 </Link>
               ))}

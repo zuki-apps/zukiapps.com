@@ -13,34 +13,6 @@
     },
     "features": {
       "title": "תכונות עיקריות",
-      "categories": {
-        "title": "4 Categories",
-        "description": "210+ questions across four themes",
-        "items": [
-          "World Football",
-          "National Teams",
-          "World Cups",
-          "2026 World Cup"
-        ]
-      },
-      "difficulty": {
-        "title": "Difficulty Levels",
-        "description": "Easy, Medium, and Hard questions",
-        "items": [
-          "Easy",
-          "Medium",
-          "Hard"
-        ]
-      },
-      "stats": {
-        "title": "Statistics & Score",
-        "description": "Track your progress and compete",
-        "items": [
-          "Best scores and streaks",
-          "Accuracy tracking",
-          "Points with streak bonuses"
-        ]
-      },
       "items": [
         {
           "title": "ארבע קטגוריות נושא",
@@ -74,7 +46,7 @@
       "statusValue": "iOS · Android",
       "version": "גִרְסָה",
       "status": "פּלַטפוֹרמָה",
-      "versionValue": "1.0.4+13"
+      "versionValue": "1.0.10+28"
     },
     "download": {
       "title": "הורד",
@@ -201,7 +173,7 @@
     "faq": {
       "title": "שאלות נפוצות",
       "subtitle": "תשובות מהירות לפני ההורדה.",
-      "viewAllSupport": "הצג את כל התמיכה →",
+      "viewAllSupport": "הצג את כל התמיכה ←",
       "items": [
         {
           "question": "האם Football Trivia Master בחינם?",
@@ -299,46 +271,52 @@
       "featuresTitle": "מסכי אפליקציה",
       "items": [
         {
-          "id": "בַּיִת",
+          "id": "home",
           "title": "הרכז שלך לכל סיבוב",
           "description": "התחל משחק, סרגל נתונים סטטיסטיים, מצב קשה וקישורים מהירים ל-Leaderboard והישגים.",
           "alt": "מסך הבית של Football Trivia Master עם התחל משחק",
-          "category": "תכונות"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-home.webp"
         },
         {
-          "id": "קָטֵגוֹרִיָה",
+          "id": "category",
           "title": "ארבעה ערכות נושא + לערבב הכל",
           "description": "בחר כדורגל עולמי, נבחרות לאומיות, גמר גלובלי, זרקור הטורניר או כל הקטגוריות.",
           "alt": "בוחר קטגוריות טריוויה של כדורגל",
-          "category": "תכונות"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-category.webp"
         },
         {
-          "id": "מִשְׂחָק",
+          "id": "game",
           "title": "דופק את השעון",
           "description": "ארבע אפשרויות לכל שאלה עם טיימר גלוי ומחוון פסים.",
           "alt": "מסך שאלות טריוויה בכדורגל עם טיימר",
-          "category": "תכונות"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-game.webp"
         },
         {
-          "id": "תוצאות",
+          "id": "results",
           "title": "ראה כל נקודה שהרווחת",
           "description": "פירוט ניקוד, דיוק והישגים שנפתחו לאחר כל סיבוב.",
           "alt": "תוצאות טריוויה של כדורגל ופירוט ציונים",
-          "category": "תכונות"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-results.webp"
         },
         {
-          "id": "Leaderboard",
+          "id": "leaderboard",
           "title": "להתחרות ברחבי העולם",
           "description": "דרגות גלובליות באמצעות Game Center או Google Play משחקים.",
           "alt": "כדורגל טריוויה עולמי",
-          "category": "תכונות"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-leaderboard.webp"
         },
         {
-          "id": "סטטיסטיקות",
+          "id": "stats",
           "title": "עקוב אחר שיפור",
           "description": "משחקים ששיחקו, דיוק וביצועים לפי קטגוריה.",
           "alt": "מסך סטטיסטיקות טריוויה של כדורגל",
-          "category": "תכונות"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-stats.webp"
         }
       ]
     },

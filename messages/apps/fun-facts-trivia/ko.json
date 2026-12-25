@@ -52,7 +52,7 @@
       "description": "Fun Facts! Trivia는 App Store와 Google Play에서 이용할 수 있습니다.",
       "version": "버전",
       "status": "상태",
-      "versionValue": "1.0.0 (2)",
+      "versionValue": "1.0.3+16",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
@@ -204,44 +204,44 @@
       "featuresTitle": "앱 화면",
       "items": [
         {
-          "id": "집",
+          "id": "home",
           "title": "집과 놀이",
           "description": "카테고리를 선택하고 시간 제한이 있는 라운드에 참여하세요.",
           "image": "/images/fun-facts-trivia/screenshot-home.webp",
           "alt": "집과 놀이 — 재미있는 사실 퀴즈",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "질문",
+          "id": "question",
           "title": "퀴즈 라운드",
           "description": "시간이 다 떨어지기 전에 대답하세요.",
           "image": "/images/fun-facts-trivia/screenshot-question.webp",
           "alt": "퀴즈 라운드 — 재미있는 사실 퀴즈",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "결과",
+          "id": "results",
           "title": "결과",
           "description": "점수, 연속 기록, 배운 내용을 확인하세요.",
           "image": "/images/fun-facts-trivia/screenshot-results.webp",
           "alt": "결과 — 재미있는 사실 퀴즈",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "카테고리",
+          "id": "categories",
           "title": "카테고리",
           "description": "과학, 역사, 스포츠 등.",
           "image": "/images/fun-facts-trivia/screenshot-categories.webp",
           "alt": "카테고리 — 재미있는 사실 퀴즈",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "리더보드",
+          "id": "leaderboards",
           "title": "리더보드",
           "description": "전세계 플레이어들과 점수를 비교해보세요.",
           "image": "/images/fun-facts-trivia/screenshot-leaderboards.webp",
           "alt": "순위표 — 재미있는 사실 퀴즈",
-          "category": "특징"
+          "category": "features"
         }
       ]
     },
@@ -305,7 +305,7 @@
         },
         {
           "question": "채점은 어떻게 이루어지나요?",
-          "answer": "포인트는 기본 값 × 난이도, 시간 보너스, 연속 보너스(최대 +50%), 10/10을 받으면 +150 퍼펙트 라운드 보너스로 계산됩니다. 자세한 내용은 [사용설명서](../how-to/user_manual.md)를 참조하세요."
+          "answer": "포인트는 기본 값 × 난이도, 시간 보너스, 연속 보너스(최대 +50%), 10/10을 받으면 +150 퍼펙트 라운드 보너스로 계산됩니다. 자세한 내용은 사용설명서를 참조하세요."
         },
         {
           "question": "시간이 다 지나면 어떻게 되나요?",
@@ -343,7 +343,7 @@
         },
         {
           "title": "4. 목표에 맞게 난이도를 조정하세요",
-          "description": "쉬움 - 카테고리 학습, 연속 근육 기억력 구축 - 중간 - 순위표 푸시를 위한 최고의 균형 - 어려움 - ×2.0 승수; 하드 모드 승리와 같은 업적은 다음과 같은 보상을 제공합니다 ---"
+          "description": "쉬움 - 카테고리 학습, 연속 근육 기억력 구축 - 중간 - 순위표 푸시를 위한 최고의 균형 - 어려움 - ×2.0 승수; 하드 모드 승리와 같은 업적은 다음과 같은 보상을 제공합니다"
         },
         {
           "title": "5. 혼합 플레이로 워밍업",
@@ -359,7 +359,7 @@
         },
         {
           "title": "8. 제거과정의 이용",
-          "description": "매번 네 가지 옵션이 있습니다. 타이머가 촉박해지기 전에 분명히 잘못된 두 가지 선택을 취소하세요. ---"
+          "description": "매번 네 가지 옵션이 있습니다. 타이머가 촉박해지기 전에 분명히 잘못된 두 가지 선택을 취소하세요."
         }
       ]
     }

@@ -90,7 +90,7 @@ export default async function HushGalleryPrivacyPage({
               <h1 className="text-3xl font-bold text-gray-900 mb-4">
                 {t('title')}
               </h1>
-              <p className="text-gray-400 mb-8">
+              <p className="text-gray-600 mb-8">
                 {t('lastUpdated')}
               </p>
 
@@ -175,7 +175,7 @@ export default async function HushGalleryPrivacyPage({
                       href={`${localePrefix(locale)}/hush-gallery/terms`}
                       className="text-purple-600 hover:underline"
                     >
-                      {locale === 'he' || locale === 'ar' ? 'קרא את תנאי השימוש' : 'Read the Terms of Service'}
+                      {locale === 'he' ? 'קרא את תנאי השימוש' : locale === 'en' ? 'Read the Terms of Service' : tCommon('termsOfService')}
                     </Link>
                   </p>
                 </section>

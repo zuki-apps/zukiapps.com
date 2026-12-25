@@ -52,7 +52,7 @@
       "description": "Fun Facts! TriviaはApp StoreとGoogle Playで配信中です。",
       "version": "バージョン",
       "status": "ステータス",
-      "versionValue": "1.0.0 (2)",
+      "versionValue": "1.0.3+16",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
@@ -204,44 +204,44 @@
       "featuresTitle": "アプリ画面",
       "items": [
         {
-          "id": "家",
+          "id": "home",
           "title": "家と遊び",
           "description": "カテゴリを選択して、時間制限のあるラウンドに参加してください。",
           "image": "/images/fun-facts-trivia/screenshot-home.webp",
           "alt": "家と遊び — 楽しい豆知識",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "質問",
+          "id": "question",
           "title": "トリビアラウンド",
           "description": "時間がなくなる前に答えてください。",
           "image": "/images/fun-facts-trivia/screenshot-question.webp",
           "alt": "トリビアラウンド — 楽しい事実のトリビア",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "結果",
+          "id": "results",
           "title": "結果",
           "description": "スコア、連続記録、学習内容を確認します。",
           "image": "/images/fun-facts-trivia/screenshot-results.webp",
           "alt": "結果 — 楽しい豆知識",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "カテゴリ",
+          "id": "categories",
           "title": "カテゴリー",
           "description": "科学、歴史、スポーツなど。",
           "image": "/images/fun-facts-trivia/screenshot-categories.webp",
           "alt": "カテゴリ — 楽しい豆知識",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "リーダーボード",
+          "id": "leaderboards",
           "title": "リーダーボード",
           "description": "世界中のプレイヤーとスコアを比較します。",
           "image": "/images/fun-facts-trivia/screenshot-leaderboards.webp",
           "alt": "リーダーボード — 楽しい豆知識",
-          "category": "特徴"
+          "category": "features"
         }
       ]
     },
@@ -305,7 +305,7 @@
         },
         {
           "question": "スコアリングはどのように機能しますか?",
-          "answer": "ポイントは、基本値 × 難易度、タイム ボーナス、ストリーク ボーナス (最大 +50%)、さらに 10/10 を獲得した場合の +150 のパーフェクト ラウンド ボーナスから得られます。詳細については、[ユーザーマニュアル](../how-to/user_manual.md)を参照してください。"
+          "answer": "ポイントは、基本値 × 難易度、タイム ボーナス、ストリーク ボーナス (最大 +50%)、さらに 10/10 を獲得した場合の +150 のパーフェクト ラウンド ボーナスから得られます。詳細については、ユーザーマニュアルを参照してください。"
         },
         {
           "question": "時間がなくなるとどうなりますか?",
@@ -343,7 +343,7 @@
         },
         {
           "title": "4. 目標に合わせて難易度を調整する",
-          "description": "イージー — カテゴリを学び、連続筋記憶を構築します - ミディアム — リーダーボードをプッシュするための最適なバランス - ハード — ×2.0 乗数。ハードモードのような実績の勝利報酬はこれです ---"
+          "description": "イージー — カテゴリを学び、連続筋記憶を構築します - ミディアム — リーダーボードをプッシュするための最適なバランス - ハード — ×2.0 乗数。ハードモードのような実績の勝利報酬はこれです"
         },
         {
           "title": "5. ミックスプレイでウォーミングアップ",
@@ -359,7 +359,7 @@
         },
         {
           "title": "8. 消去法を利用する",
-          "description": "毎回4つのオプション。タイマーが切れる前に、明らかに間違っている 2 つの選択肢を消してください。 ---"
+          "description": "毎回4つのオプション。タイマーが切れる前に、明らかに間違っている 2 つの選択肢を消してください。"
         }
       ]
     }

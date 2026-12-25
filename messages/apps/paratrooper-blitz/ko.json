@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "유효성",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "iOS 및 Android용. Android 앱 ID: com.zuki.apps.paratrooperblitz. 스토어 링크는 아래에 있습니다.",
       "version": "버전",
       "status": "플랫폼",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "다운로드",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "App Store와 Google Play에서 Paratrooper Blitz을(를) 받으세요.",
+      "soon": "아래 배지를 눌러 스토어 페이지를 여세요.",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "App Store에서 다운로드하세요.",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -139,44 +139,44 @@
       "featuresTitle": "앱 화면",
       "items": [
         {
-          "id": "메뉴",
+          "id": "menu",
           "title": "메인 메뉴",
           "description": "아케이드 또는 클래식을 선택하고 최고 점수를 확인하세요.",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "메인 메뉴 — 낙하산병 공세",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "권위 있는",
+          "id": "classic",
           "title": "클래식 모드",
           "description": "화면에 점수가 표시되는 조준 사격 낙하산병 액션.",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "클래식 모드 — 낙하산병 공세",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "아케이드",
+          "id": "arcade",
           "title": "아케이드 모드",
           "description": "항공기와 낙하산의 슬라이드 앤 슛 파도.",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "아케이드 모드 — 낙하산병 공세",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "급류",
+          "id": "chute",
           "title": "슈트 샷",
           "description": "낙하산병이 착륙하기 전에 사격 시간을 정하세요.",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "낙하산 사격 — 낙하산병 공세",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "파도",
+          "id": "wave",
           "title": "파압",
           "description": "점점 커지는 파도에서 살아남아 높은 점수를 획득하세요.",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "파도 압력 - 낙하산 병 공세",
-          "category": "특징"
+          "category": "features"
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "question": "어떻게 잃나요?",
-          "answer": "네 명의 낙하산병이 포탑의 **같은 쪽에** 착지하거나 폭탄이 땅에 떨어지게 됩니다."
+          "answer": "네 명의 낙하산병이 포탑의 같은 쪽에 착지하거나 폭탄이 땅에 떨어지게 됩니다."
         },
         {
           "question": "해고했는데 왜 점수가 떨어졌나요?",
@@ -266,7 +266,7 @@
         },
         {
           "question": "내 점수가 리더보드에 표시되지 않는 이유는 무엇인가요?",
-          "answer": "Google Play 게임(Android) 또는 Game Center(iOS)에 로그인해야 합니다. 홈 메뉴에서 **글로벌 랭킹**을 한 번 열어 로그인을 완료한 후 전체 라운드를 플레이하세요."
+          "answer": "Google Play 게임(Android) 또는 Game Center(iOS)에 로그인해야 합니다. 홈 메뉴에서 글로벌 랭킹을 한 번 열어 로그인을 완료한 후 전체 라운드를 플레이하세요."
         },
         {
           "question": "아케이드 점수와 클래식 점수는 별개인가요?",
@@ -327,7 +327,7 @@
         },
         "q6": {
           "question": "어떻게 잃나요?",
-          "answer": "네 명의 낙하산병이 포탑의 **같은 쪽에** 착지하거나 폭탄이 땅에 떨어지게 됩니다."
+          "answer": "네 명의 낙하산병이 포탑의 같은 쪽에 착지하거나 폭탄이 땅에 떨어지게 됩니다."
         }
       },
       "additionalHelp": {

@@ -48,7 +48,7 @@
       "description": "Baixe o Tempo Lab Pro no App Store e Google Play.",
       "version": "Versão",
       "status": "Status",
-      "versionValue": "1.0.1+13",
+      "versionValue": "1.0.6+22",
       "statusValue": "Ao vivo"
     },
     "download": {
@@ -194,28 +194,28 @@
       "featuresTitle": "Telas de aplicativos",
       "items": [
         {
-          "id": "prática",
+          "id": "practice",
           "title": "Visualização prática",
           "description": "Tempo, fórmula de compasso e batida visual em uma tela.",
           "image": "/images/tempo-lab-pro/screenshot-practice.webp",
           "alt": "Visualização de prática — tempo lab pro",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "laços",
+          "id": "loops",
           "title": "Marcadores de loop",
           "description": "Marque seções e faça loops em passagens difíceis.",
           "image": "/images/tempo-lab-pro/screenshot-loops.webp",
           "alt": "Marcadores de loop — tempo lab pro",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "efeitos",
+          "id": "effects",
           "title": "Efeitos e equalização",
           "description": "Dê forma ao tom enquanto você pratica.",
           "image": "/images/tempo-lab-pro/screenshot-effects.webp",
           "alt": "Efeitos e equalizador — tempo lab pro",
-          "category": "características"
+          "category": "features"
         },
         {
           "id": "tap-tempo",
@@ -223,15 +223,15 @@
           "description": "Defina o BPM tocando na batida.",
           "image": "/images/tempo-lab-pro/screenshot-tap-tempo.webp",
           "alt": "Tap tempo — tempo lab pro",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "importar",
+          "id": "import",
           "title": "Importar e exportar",
           "description": "Traga faixas de apoio e salve seus presets.",
           "image": "/images/tempo-lab-pro/screenshot-import.webp",
           "alt": "Importação e exportação — tempo lab pro",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -321,35 +321,35 @@
       "items": [
         {
           "title": "A regra dos 70%",
-          "description": "Se você não consegue tocar de forma limpa em 70% do andamento, você não está pronto para acelerar. Cair para 60%. Faça um loop de quatro compassos, não da música inteira. O TempoLab existe para que você não desperdice repetições em velocidade vaidade. ---"
+          "description": "Se você não consegue tocar de forma limpa em 70% do andamento, você não está pronto para acelerar. Cair para 60%. Faça um loop de quatro compassos, não da música inteira. O TempoLab existe para que você não desperdice repetições em velocidade vaidade."
         },
         {
           "title": "Marque as batidas do dinheiro",
-          "description": "Antes de tocar no equalizador ou reverberação, marque onde o bumbo pousa, onde o vocal respira, onde a guitarra desliza. Seu eu futuro irá pular para lá com um toque, em vez de ficar cego. ---"
+          "description": "Antes de tocar no equalizador ou reverberação, marque onde o bumbo pousa, onde o vocal respira, onde a guitarra desliza. Seu eu futuro irá pular para lá com um toque, em vez de ficar cego."
         },
         {
           "title": "Faça um loop pequeno, ganhe pequeno",
-          "description": "Um loop de duas barras supera um loop de trinta e duas barras para memória muscular. Defina A um pouco antes do tempo forte, B no último décimo sexto, você continua correndo. ±10 ms matters – seu ouvido sente a fase antes que seu cérebro a nomeie. ---"
+          "description": "Um loop de duas barras supera um loop de trinta e duas barras para memória muscular. Defina A um pouco antes do tempo forte, B no último décimo sexto, você continua correndo. ±10 ms fazem diferença – seu ouvido sente a fase antes que seu cérebro a nomeie."
         },
         {
           "title": "O pitch é para conforto, não para trapaça",
-          "description": "Transponha para baixo para os aquecimentos matinais, para testar se uma parte ainda fala quando você está cansado. Se você estiver aprendendo um cover, pratique no tom original pelo menos a cada três sessões para não se surpreender no show. ---"
+          "description": "Transponha para baixo para os aquecimentos matinais, para testar se uma parte ainda fala quando você está cansado. Se você estiver aprendendo um cover, pratique no tom original pelo menos a cada três sessões para não se surpreender no show."
         },
         {
           "title": "O modo vinil tem uma vibração",
-          "description": "Ao vincular tempo e afinação, você obtém aquela sensação de sampler/gravação – útil para prática criativa, não apenas para transcrição. Experimente em uma amostra de soul: diminua a velocidade e ouça os harmônicos se movendo juntos. ---"
+          "description": "Ao vincular tempo e afinação, você obtém aquela sensação de sampler/gravação – útil para prática criativa, não apenas para transcrição. Experimente em uma amostra de soul: diminua a velocidade e ouça os harmônicos se movendo juntos."
         },
         {
           "title": "EQ enquanto você pratica, não depois",
-          "description": "Corte 200–400 Hz se a máscara da guitarra estiver escondendo o bumbo. Aumente levemente 3–5 kHz para ouvir palheta attack em partes acústicas. Você não está masterizando – você está tornando a parte audível em andamento baixo. ---"
+          "description": "Corte 200–400 Hz se a máscara da guitarra estiver escondendo o bumbo. Aumente levemente 3–5 kHz para ouvir palheta attack em partes acústicas. Você não está masterizando – você está tornando a parte audível em andamento baixo."
         },
         {
           "title": "Modo de prática = repetições honestas",
-          "description": "Defina início em 65%, fim em 95%, pequenos passos. O dia em que você falha são dados: anote a% e faça um loop nessa barra novamente amanhã. A velocidade é um efeito colateral da precisão. ---"
+          "description": "Defina início em 65%, fim em 95%, pequenos passos. O dia em que você falha são dados: anote a% e faça um loop nessa barra novamente amanhã. A velocidade é um efeito colateral da precisão."
         },
         {
           "title": "Toque no andamento antes de discutir BPM",
-          "description": "Dois produtores, dois números. Toque na ranhura - balance as mentiras para a grade. Use o metrônomo depois de concordar com a sensação. ---"
+          "description": "Dois produtores, dois números. Toque na ranhura - balance as mentiras para a grade. Use o metrônomo depois de concordar com a sensação."
         }
       ]
     },

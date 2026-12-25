@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "التوفر",
-      "description": "Native app for iOS and Android (bundle / application ID: com.zuki.apps.trackledger). Store links appear below when listings are public.",
+      "description": "لنظامي iOS وAndroid. معرّف التطبيق على Android: ‏com.zuki.apps.trackledger. روابط المتاجر في الأسفل.",
       "version": "إصدار",
       "status": "منصة",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.2+15",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "تحميل",
-      "description": "App Store and Google Play badges will appear here once the app is published.",
-      "soon": "Coming soon",
+      "description": "احصل على Track Ledger من App Store وGoogle Play.",
+      "soon": "استخدم الشارات أدناه لفتح صفحات المتاجر.",
       "appStoreUrl": "https://apps.apple.com/il/app/track-ledger-log-gps-data/id6762567364",
       "appStoreAlt": "تحميل على App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.trackledger",
@@ -140,36 +140,36 @@
       "featuresTitle": "شاشات التطبيقات",
       "items": [
         {
-          "id": "تسجيل",
+          "id": "recording",
           "title": "تسجيل",
           "description": "المسافة المباشرة والسرعة والدقة أثناء التسجيل.",
           "image": "/images/track-ledger/screenshot-recording.webp",
           "alt": "التسجيل - سجل المسار",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "رسم خريطة",
+          "id": "map",
           "title": "تراكب الخريطة",
           "description": "قم بمراجعة المسارات على مربعات OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
           "alt": "تراكب الخريطة — دفتر الأستاذ المسار",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "ملخص",
+          "id": "summary",
           "title": "ملخص المسار",
           "description": "الارتفاع مقابل المسافة وإحصائيات الجلسة.",
           "image": "/images/track-ledger/screenshot-summary.webp",
           "alt": "ملخص المسار - دفتر الأستاذ",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "إعدادات",
+          "id": "settings",
           "title": "إعدادات",
           "description": "أخذ العينات والمشاريع وخيارات التصدير.",
           "image": "/images/track-ledger/screenshot-settings.webp",
           "alt": "الإعدادات - سجل المسار",
-          "category": "سمات"
+          "category": "features"
         }
       ]
     },
@@ -237,7 +237,7 @@
         },
         {
           "question": "ماذا يحدث عندما يكون دفتر الأستاذ ممتلئًا؟",
-          "answer": "في الإعدادات → Ledger، يمكنك اختيار: إزالة المسارات الأقدم تلقائيًا، أو رفض التسجيلات الجديدة حتى تقوم بحذف المسارات يدويًا."
+          "answer": "في الإعدادات ← Ledger، يمكنك اختيار: إزالة المسارات الأقدم تلقائيًا، أو رفض التسجيلات الجديدة حتى تقوم بحذف المسارات يدويًا."
         },
         {
           "question": "ما هي التنسيقات المجانية؟",
@@ -263,7 +263,7 @@
         },
         {
           "title": "استراتيجية أخذ العينات",
-          "description": "| السيناريو | الإعداد المقترح | |----------|-------------------| | المشي / التنزه | الوقت: كل 5-10 ثواني | | القيادة / مسح المركبات | المسافة: كل 25-50 م | | حياة طويلةattery | فترات أوسع (الزمن أو المسافة) | | التقاط المسار التفصيلي | فترات زمنية أكثر تشددًا (نقاط أكثر، ملفات أكبر) |"
+          "description": "المشي / التنزه: الوقت: كل 5-10 ثواني · القيادة / مسح المركبات: المسافة: كل 25-50 م · حياة طويلةattery: فترات أوسع (الزمن أو المسافة) · التقاط المسار التفصيلي: فترات زمنية أكثر تشددًا (نقاط أكثر، ملفات أكبر)"
         },
         {
           "title": "بattery",

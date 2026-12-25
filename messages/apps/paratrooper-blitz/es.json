@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Disponibilidad",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "Para iOS y Android. ID de la aplicación en Android: com.zuki.apps.paratrooperblitz. Los enlaces a las tiendas están más abajo.",
       "version": "Versión",
       "status": "Plataforma",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Descargar",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Descargue Paratrooper Blitz en App Store y Google Play.",
+      "soon": "Use los botones de abajo para abrir las páginas de las tiendas.",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "Descargar en el App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -139,44 +139,44 @@
       "featuresTitle": "Pantallas de aplicaciones",
       "items": [
         {
-          "id": "menú",
+          "id": "menu",
           "title": "Menú principal",
           "description": "Elige Arcade o Clásico y mira tus mejores puntuaciones.",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "Menú principal: bombardeo de paracaidistas",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "clásico",
+          "id": "classic",
           "title": "Modo clásico",
           "description": "Acción de paracaidista de apuntar y disparar con puntuación en pantalla.",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "Modo clásico: bombardeo de paracaidistas",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "arcada",
+          "id": "arcade",
           "title": "modo arcade",
           "description": "Desliza y dispara oleadas de aviones y paracaídas.",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "Modo arcade: bombardeo de paracaidistas",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "tolva",
+          "id": "chute",
           "title": "Tiros de paracaídas",
           "description": "Calcula tus disparos antes de que aterricen los paracaidistas.",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "Disparos en paracaídas: bombardeo de paracaidistas",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "ola",
+          "id": "wave",
           "title": "Presión de las olas",
           "description": "Sobrevive a olas cada vez mayores para obtener una puntuación alta.",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "Presión de las olas: bombardeo de paracaidistas",
-          "category": "características"
+          "category": "features"
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "question": "¿Cómo pierdo?",
-          "answer": "Cuatro paracaidistas aterrizan en el **mismo lado** de tu torreta o una bomba cae al suelo."
+          "answer": "Cuatro paracaidistas aterrizan en el mismo lado de tu torreta o una bomba cae al suelo."
         },
         {
           "question": "¿Por qué mi puntuación bajó cuando disparé?",
@@ -266,7 +266,7 @@
         },
         {
           "question": "¿Por qué mi puntuación no apareció en la tabla de clasificación?",
-          "answer": "Debes iniciar sesión en Google Play Juegos (Android) o Game Center (iOS). Abre **Clasificaciones globales** desde el menú de inicio una vez para completar el inicio de sesión y luego juega una ronda completa."
+          "answer": "Debes iniciar sesión en Google Play Juegos (Android) o Game Center (iOS). Abre Clasificaciones globales desde el menú de inicio una vez para completar el inicio de sesión y luego juega una ronda completa."
         },
         {
           "question": "¿Las partituras Arcade y Classic están separadas?",
@@ -327,7 +327,7 @@
         },
         "q6": {
           "question": "¿Cómo pierdo?",
-          "answer": "Cuatro paracaidistas aterrizan en el **mismo lado** de tu torreta o una bomba cae al suelo."
+          "answer": "Cuatro paracaidistas aterrizan en el mismo lado de tu torreta o una bomba cae al suelo."
         }
       },
       "additionalHelp": {

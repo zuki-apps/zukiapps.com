@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Disponibilità",
-      "description": "Native app for iOS and Android (bundle / application ID: com.zuki.apps.trackledger). Store links appear below when listings are public.",
+      "description": "Per iOS e Android. ID dell'app Android: com.zuki.apps.trackledger. I link agli store sono qui sotto.",
       "version": "Versione",
       "status": "Piattaforma",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.2+15",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Scaricamento",
-      "description": "App Store and Google Play badges will appear here once the app is published.",
-      "soon": "Coming soon",
+      "description": "Scarica Track Ledger dall'App Store e da Google Play.",
+      "soon": "Usa i pulsanti qui sotto per aprire le pagine degli store.",
       "appStoreUrl": "https://apps.apple.com/il/app/track-ledger-log-gps-data/id6762567364",
       "appStoreAlt": "Scarica su App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.trackledger",
@@ -120,7 +120,7 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAELE"
       },
-      "metaDescription": "Informativa sulla privacy per Track Ledger: app di registrazione traccia GPS/GNSS. Come vengono gestiti i dati sulla posizione, le esportazioni e le analisi facoltative."
+      "metaDescription": "Informativa sulla privacy di Track Ledger, app per registrare tracce GPS/GNSS: come gestiamo posizione, esportazioni e analisi facoltative."
     },
     "footer": {
       "copyright": "© 2026 Track Ledger - Tutti i diritti riservati",
@@ -140,36 +140,36 @@
       "featuresTitle": "Schermate dell'app",
       "items": [
         {
-          "id": "registrazione",
+          "id": "recording",
           "title": "Registrazione",
           "description": "Distanza, velocità e precisione in tempo reale durante la registrazione.",
           "image": "/images/track-ledger/screenshot-recording.webp",
           "alt": "Registrazione: registro delle tracce",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "mappa",
+          "id": "map",
           "title": "Sovrapposizione della mappa",
           "description": "Rivedi le tracce sui riquadri OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
           "alt": "Sovrapposizione mappa: registro delle tracce",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "riepilogo",
+          "id": "summary",
           "title": "Riepilogo traccia",
           "description": "Elevazione vs distanza e statistiche della sessione.",
           "image": "/images/track-ledger/screenshot-summary.webp",
           "alt": "Riepilogo traccia: registro traccia",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "impostazioni",
+          "id": "settings",
           "title": "Impostazioni",
           "description": "Campionamento, progetti e opzioni di esportazione.",
           "image": "/images/track-ledger/screenshot-settings.webp",
           "alt": "Impostazioni: traccia registro",
-          "category": "caratteristiche"
+          "category": "features"
         }
       ]
     },
@@ -263,7 +263,7 @@
         },
         {
           "title": "Strategia di campionamento",
-          "description": "| Scenario | Impostazione consigliata | |----------|-------------| | Passeggiate / escursioni | Tempo: ogni 5–10 s | | Perizia di guida/veicolo | Distanza: ogni 25–50 m | | Lunga vita | Intervalli più ampi (tempo o distanza) | | Acquisizione dettagliata del percorso | Intervalli più stretti (più punti, file più grandi) |"
+          "description": "Passeggiate / escursioni: Tempo: ogni 5–10 s · Perizia di guida/veicolo: Distanza: ogni 25–50 m · Lunga vita: Intervalli più ampi (tempo o distanza) · Acquisizione dettagliata del percorso: Intervalli più stretti (più punti, file più grandi)"
         },
         {
           "title": "Battery",

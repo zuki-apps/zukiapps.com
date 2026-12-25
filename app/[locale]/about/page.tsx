@@ -1,4 +1,5 @@
 import { localePrefix, localePath } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -28,14 +29,29 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'about' });
 
   return {
-    title: t('metaTitle'),
-    description: t('metaDescription'),
+    title: seoTitle(t('metaTitle')),
+    description: seoDescription(t('metaDescription')),
     alternates: {
       canonical: buildCanonical(locale, '/about'),
       languages: buildLanguageAlternates('/about'),
     },
     robots: { index: true, follow: true },
   };
+}
+
+/** Message key of an app path, e.g. /geo-calc → geoCalc. */
+const HOME_KEY_OVERRIDES: Record<string, string> = {
+  '/timesince': 'timeSince',
+  '/eventtick': 'eventTick',
+  '/drawingpilot': 'drawingPilot',
+  '/trickyrooms': 'trickyRooms',
+};
+
+function appMessageKey(path: string): string {
+  return (
+    HOME_KEY_OVERRIDES[path] ??
+    path.slice(1).replace(/-(\w)/g, (_, letter: string) => letter.toUpperCase())
+  );
 }
 
 export default async function AboutPage({
@@ -51,6 +67,17 @@ export default async function AboutPage({
   const tHome = await getTranslations({ locale, namespace: 'home' });
   const tCommon = await getTranslations({ locale, namespace: 'common' });
   const isRtl = locale === 'he' || locale === 'ar';
+
+  const tAll = await getTranslations({ locale });
+  /** The catalog lines are English; other languages use the app's own translated line. */
+  const appLine = (app: { path: string; description: string }): string => {
+    if (locale === 'en') return app.description;
+    const key = appMessageKey(app.path);
+    const line = [`home.${key}.subtitle`, `${key}.hero.metaDescription`, `home.${key}.gridBadge`].find((k) =>
+      tAll.has(k as any)
+    );
+    return line ? tAll(line as any) : app.description;
+  };
 
   const organizationLd = {
     '@context': 'https://schema.org',
@@ -155,7 +182,7 @@ export default async function AboutPage({
                   <Link href={`${localePrefix(locale)}${app.path}`} className="text-indigo-300 hover:underline">
                     {app.name}
                   </Link>
-                  <span className="text-gray-400"> — {app.description}</span>
+                  <span className="text-gray-400"> — {appLine(app)}</span>
                 </li>
               ))}
             </ul>
@@ -168,7 +195,7 @@ export default async function AboutPage({
                   <Link href={`${localePrefix(locale)}${app.path}`} className="text-teal-300 hover:underline">
                     {app.name}
                   </Link>
-                  <span className="text-gray-400"> — {app.description}</span>
+                  <span className="text-gray-400"> — {appLine(app)}</span>
                   <span className="text-gray-500">
                     {' '}
                     (

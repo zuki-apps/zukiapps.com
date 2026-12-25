@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -24,8 +25,8 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'questivo.deleteAccount' });
 
   return {
-    title: `${t('title')} | Zuki Apps`,
-    description: t('metaDescription'),
+    title: seoTitle(`${t('title')} | Zuki Apps`),
+    description: seoDescription(t('metaDescription')),
     robots: { index: true, follow: true },
     alternates: {
       canonical: buildCanonical(locale, '/questivo/delete-account'),

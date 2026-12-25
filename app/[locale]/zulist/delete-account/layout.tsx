@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { legalCopy } from '@/lib/legalMeta';
 import { getTranslations } from 'next-intl/server';
 import { routing } from '@/routing';
 import { buildCanonical, buildLanguageAlternates, getSiteUrl, openGraphLocale } from '@/lib/hreflang';
@@ -17,16 +18,8 @@ export async function generateMetadata({
   const baseUrl = getSiteUrl();
   const t = await getTranslations({ locale, namespace: 'zulist.deleteAccount' });
   
-  const title = locale === 'he' 
-    ? 'מחיקת חשבון - ZuList | Zuki Apps'
-    : locale === 'ko'
-    ? 'ZuList 계정 삭제 방법 | Zuki Apps'
-    : 'How to Delete Your ZuList Account | Zuki Apps';
-  const description = locale === 'he' 
-    ? 'למד כיצד למחוק את חשבון ZuList שלך. הוראות מפורטות למחיקת חשבון וכל המידע הרלוונטי.'
-    : locale === 'ko'
-    ? 'ZuList 계정 삭제 방법: 프로필 → 설정 → 계정 삭제. 삭제되는 데이터와 공유 목록이 어떻게 되는지 안내합니다.'
-    : 'How to delete your ZuList account: Profile → Settings → Delete Account. What gets deleted, and what happens to lists you share.';
+  const title = `${legalCopy(locale, 'deleteAccountTitle', 'ZuList')} | Zuki Apps`;
+  const description = legalCopy(locale, 'deleteAccount', 'ZuList');
   
   return {
     title,

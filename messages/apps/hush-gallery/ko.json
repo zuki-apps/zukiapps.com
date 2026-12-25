@@ -11,17 +11,17 @@
       "subtitle": "프라이빗 사진 갤러리",
       "description": "개인 사진을 안전하고 체계적으로 보관할 수 있는 안전하고 프라이빗한 사진 갤러리 애플리케이션입니다. 고급 개인정보 보호 기능과 직관적인 디자인으로 추억을 보호하는 완벽한 솔루션입니다.",
       "structuredDataDescription": "Hush Gallery — iOS 및 Android용 개인 사진 및 동영상 보관함. 공유를 통해 WhatsApp 및 사진에서 미디어를 숨기고, 태그로 정리하고, PIN/생체 인식 앱 잠금(Premium), iCloud/Google Drive 백업 옵션을 사용하세요. Zuki Apps의 com.zuki.apps.hushGallery 패키지.",
-      "seoTitle": "Hush Gallery — 개인 사진 보관함 | Zuki Apps",
-      "metaDescription": "개인 금고에 사진과 비디오를 숨기세요. PIN 잠금, 태그, WhatsApp 가져오기. iOS 및 Android에서 무료 — 지금 다운로드하세요."
+      "seoTitle": "Hush Gallery: 사진·동영상 숨기기 앱 | Zuki Apps",
+      "metaDescription": "개인 사진과 동영상을 휴대폰 속 보관함에 숨기세요. WhatsApp, Telegram, 갤러리에서 추가할 수 있고 계정이 필요 없습니다. iPhone과 Android에서 무료."
     },
     "features": {
       "title": "주요 기능",
       "privacy": {
         "title": "개인정보 보호 우선",
-        "description": "사진이 고급 암호화로 안전하게 저장됩니다",
+        "description": "사진은 앱의 비공개 디렉터리에 저장됩니다",
         "items": [
           "앱의 프라이빗 디렉토리에 로컬 우선 저장",
-          "선택적 암호화된 클라우드 백업",
+          "선택적 클라우드 백업(암호화 지원 예정)",
           "PIN/비밀번호 및 생체 인증",
           "다른 앱의 접근 불가"
         ]
@@ -31,7 +31,7 @@
         "description": "선택적 클라우드 동기화와 함께 모든 미디어를 로컬에 저장",
         "items": [
           "프라이빗 앱 저장소",
-          "클라우드 백업을 위한 클라이언트 측 암호화",
+          "선택적 클라우드 백업(암호화 지원 예정)",
           "시스템 갤러리에서 가져오기",
           "메타데이터 보존으로 내보내기"
         ]
@@ -41,11 +41,11 @@
         "description": "사진과 비디오를 효율적으로 관리",
         "items": [
           "사용자 정의 폴더 관리",
-          "미디어 정리 도구",
-          "검색 및 필터 기능",
-          "메타데이터 보존",
-          "검색 및 필터링 기능",
-          "메타데이터 보존"
+          "무제한 태그(프리미엄) 또는 최대 5개(무료)",
+          "여러 항목을 선택해 한 번에 작업",
+          "사진과 동영상 따로 보기",
+          "검색 및 필터",
+          "메타데이터 유지"
         ]
       },
       "security": {
@@ -62,23 +62,23 @@
       },
       "backup": {
         "title": "클라우드 백업",
-        "description": "미디어를 위한 선택적 암호화된 클라우드 백업",
+        "description": "선택적 클라우드 백업(암호화 지원 예정)",
         "items": [
-          "클라이언트 측 암호화",
-          "Firebase 또는 iCloud/Google Drive 지원",
-          "선택적 백업",
-          "자동 동기화"
+          "iCloud(iOS) 또는 Google Drive(Android) 백업",
+          "선택 백업",
+          "자동 동기화",
+          "파일 암호화 지원 예정"
         ]
       },
       "import": {
         "title": "가져오기/내보내기",
         "description": "쉬운 미디어 관리",
         "items": [
+          "공유 확장: WhatsApp, 메시지, 갤러리 및 다른 앱의 사진 숨기기",
           "시스템 갤러리에서 가져오기",
-          "메타데이터와 함께 다시 내보내기",
+          "메타데이터와 함께 내보내기",
           "일괄 작업",
-          "형식 보존",
-          "형식 보존"
+          "파일 형식 유지"
         ]
       }
     },
@@ -122,8 +122,8 @@
         },
         {
           "number": "3",
-          "title": "Auto-Hide & Encrypt",
-          "description": "Your photos are automatically hidden and encrypted"
+          "title": "비공개 저장",
+          "description": "미디어는 기기의 Hush Gallery 비공개 보관함으로 복사됩니다"
         },
         {
           "number": "4",
@@ -179,7 +179,7 @@
       "description": "App Store와 Google Play에서 이용 가능",
       "version": "버전",
       "status": "상태",
-      "versionValue": "1.0.13+14",
+      "versionValue": "1.0.18+21",
       "statusValue": "App Store와 Google Play에서 이용 가능"
     },
     "download": {
@@ -327,8 +327,8 @@
     },
     "faq": {
       "title": "자주 묻는 질문",
-      "subtitle": "Answers for users and search assistants about Hush Gallery features, privacy, and troubleshooting.",
-      "viewAllSupport": "Full support page",
+      "subtitle": "개인정보 보호, 가져오기, 공유 확장, 태그, 앱 잠금, 백업, 프리미엄, 문제 해결에 대한 답변입니다. 전체 목록은 지원 페이지에서도 볼 수 있습니다.",
+      "viewAllSupport": "전체 지원 페이지",
       "items": [
         {
           "question": "Hush Gallery란 무엇인가요?",
@@ -420,7 +420,7 @@
         },
         {
           "question": "지원팀에 어떻게 문의하나요?",
-          "answer": "Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/hush-gallery/support. Privacy: https://zukiapps.com/hush-gallery/privacy. Terms: https://zukiapps.com/hush-gallery/terms."
+          "answer": "zuki.apps.dev@gmail.com 으로 이메일을 보내거나 https://zukiapps.com/hush-gallery/support 를 방문하세요. 개인정보: https://zukiapps.com/hush-gallery/privacy 약관: https://zukiapps.com/hush-gallery/terms"
         },
         {
           "question": "Zuki Apps이(가) 내 사진에 액세스할 수 있나요?",
@@ -474,119 +474,123 @@
     },
     "screenshots": {
       "title": "스크린샷 및 가이드",
-      "subtitle": "Visual overview of Hush Gallery features and step-by-step flows.",
-      "featuresTitle": "Features",
-      "howToTitle": "How-to",
+      "subtitle": "Hush Gallery의 실제 화면입니다. 갤러리, 태그, 보안, 백업, 시작 안내를 보여 줍니다.",
+      "featuresTitle": "앱 화면",
+      "howToTitle": "사진을 숨기는 방법",
       "onboardingTitle": "첫 론칭 투어",
       "onboardingSubtitle": "가져오기 전에 개인 정보 보호, 태그 및 선택적 클라우드 백업에 대해 설명합니다.",
       "items": [
         {
-          "id": "갱도",
+          "id": "gallery",
           "title": "개인 갤러리 그리드",
-          "description": "Browse photos and videos in a secure grid. Filter by tags, sort by date or size, and swipe to delete with undo.",
+          "description": "안전한 그리드에서 사진과 동영상을 둘러보세요. 전체, 태그 없음 또는 사용자 태그로 필터링하고, 밀어서 삭제한 뒤 실행 취소할 수 있습니다.",
           "image": "/images/hush-gallery/screenshot-gallery.webp",
-          "alt": "Hush Gallery main photo grid with tag filters",
-          "category": "특징"
+          "alt": "썸네일이 표시된 Hush Gallery 사진 그리드",
+          "category": "features"
+        },
+        {
+          "id": "sort",
+          "title": "보관함 정렬",
+          "description": "정렬 아이콘을 탭하면 날짜, 크기, 가져온 날짜, 이름 또는 미디어 유형별로 정렬됩니다.",
+          "image": "/images/hush-gallery/screenshot-sort.webp",
+          "alt": "Hush Gallery 정렬 메뉴",
+          "category": "features"
         },
         {
           "id": "tags",
-          "title": "Organize with tags",
-          "description": "Create tags like Business, Personal, or Family. Filter instantly and assign tags in batch selection mode.",
+          "title": "태그로 필터링",
+          "description": "휴가나 가족 같은 태그를 만드세요. 탭하면 필터링되고, 길게 누르면 이름이나 순서를 바꿀 수 있습니다.",
           "image": "/images/hush-gallery/screenshot-tags.webp",
-          "alt": "Hush Gallery tag management and filter chips",
-          "category": "특징"
+          "alt": "Hush Gallery 태그 필터 막대",
+          "category": "features"
         },
         {
           "id": "lock",
-          "title": "App Lock (Premium)",
-          "description": "Protect your vault with PIN and Face ID / Touch ID. Auto-lock after inactivity.",
+          "title": "앱 잠금",
+          "description": "PIN(4자리 또는 6자리)과 Face ID 또는 Touch ID. 사용하지 않으면 자동으로 잠깁니다(프리미엄).",
           "image": "/images/hush-gallery/screenshot-lock.webp",
-          "alt": "Hush Gallery PIN lock screen",
-          "category": "특징"
+          "alt": "Hush Gallery PIN 잠금 화면",
+          "category": "features"
         },
         {
           "id": "backup",
-          "title": "Cloud backup (Premium)",
-          "description": "Backup Now, auto backup, and restore from iCloud or Google Drive.",
-          "image": "/images/hush-gallery/screenshot-backup.webp",
-          "alt": "Hush Gallery backup and restore settings",
-          "category": "특징"
-        },
-        {
-          "id": "settings",
-          "title": "Settings",
-          "description": "Security, backup, Premium, language, theme, and account in one place.",
-          "image": "/images/hush-gallery/screenshot-settings.webp",
-          "alt": "Hush Gallery settings screen",
-          "category": "특징"
+          "title": "클라우드 백업",
+          "description": "iCloud(iOS) 또는 Google Drive(Android)에 선택적으로 백업합니다. 수동 백업, 복원, 알림 지원(프리미엄).",
+          "image": "/images/hush-gallery/screenshot-backup-2026.webp",
+          "alt": "Hush Gallery 클라우드 백업 화면",
+          "category": "features"
         },
         {
           "id": "premium",
           "title": "Premium",
           "description": "일회성 구매: 광고 제거, 무제한 태그, 앱 잠금 및 클라우드 백업 액세스.",
+          "image": "/images/hush-gallery/screenshot-premium.webp",
           "alt": "Hush Gallery Premium 업그레이드 화면",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "설정",
+          "id": "settings",
           "title": "설정",
           "description": "보안, 암호화, 백업, Premium, 언어, 테마, 계정, 정보를 하나의 허브에 담았습니다.",
+          "image": "/images/hush-gallery/screenshot-settings.webp",
           "alt": "Hush Gallery 설정 화면",
-          "category": "특징"
+          "category": "features"
         },
         {
-          "id": "온보딩-비공개",
+          "id": "onboarding-private",
           "title": "비공개 및 보안",
           "description": "최초 실행 온보딩: 백업을 활성화하지 않는 한 미디어는 장치에 유지됩니다.",
+          "image": "/images/hush-gallery/onboarding-private.webp",
           "alt": "Hush Gallery 개인 저장소 온보딩",
-          "category": "온보딩"
+          "category": "onboarding"
         },
         {
-          "id": "온보딩 태그",
+          "id": "onboarding-tags",
           "title": "태그로 정리",
           "description": "온보딩에서는 사진과 비디오를 필터링하고 그룹화하는 사용자 정의 태그를 설명합니다.",
+          "image": "/images/hush-gallery/onboarding-tags.webp",
           "alt": "Hush Gallery 온보딩 태그",
-          "category": "온보딩"
+          "category": "onboarding"
         }
       ]
     },
     "manual": {
-      "title": "User Manual",
-      "subtitle": "Quick reference for common tasks.",
+      "title": "사용 설명서",
+      "subtitle": "가져오기, 태그, 보안, 백업, 공유 단계별 안내.",
       "sections": [
         {
-          "title": "Import from gallery",
+          "title": "1. 시작하기",
           "steps": [
-            "Open Hush Gallery → tap + → Import from Gallery.",
-            "Select photos/videos → confirm import.",
-            "Optional: delete originals when prompted.",
+            "App Store 또는 Google Play에서 Hush Gallery를 설치하세요.",
+            "처음 실행할 때 개인정보 안내에 동의하세요. 미디어는 기본적으로 기기에 남습니다.",
+            "소개 화면을 보거나 건너뛰세요(비공개 저장소, 태그, 선택적 백업).",
             "첫 번째 사진이나 비디오를 가져오려면 갤러리에서 +를 탭하세요."
           ]
         },
         {
-          "title": "Share from another app",
+          "title": "2. 갤러리 및 필터",
           "steps": [
-            "Select media in Photos, WhatsApp, etc.",
-            "Tap Share → Hush Gallery.",
-            "Open Hush Gallery and complete import.",
+            "갤러리 화면을 열어 축소 이미지를 살펴보세요.",
+            "전체, 태그 없음 또는 직접 만든 태그로 필터링하세요.",
+            "⇅(정렬)를 탭해 날짜, 크기, 가져온 날짜, 이름, 유형을 선택하세요.",
             "삭제하려면 행을 왼쪽으로 스와이프하세요. 영구적으로 제거되기 전에 실행 취소가 나타납니다."
           ]
         },
         {
-          "title": "Enable App Lock (Premium)",
+          "title": "3. 미디어 가져오기",
           "steps": [
-            "Upgrade to Premium if needed.",
-            "Settings → Security → App Lock → set PIN.",
-            "Enable biometric unlock and auto-lock timeout.",
+            "+를 탭하고 사진 보관함 또는 카메라를 선택하세요.",
+            "파일은 Hush Gallery 전용 저장소로 복사됩니다.",
+            "가져올 때 안내가 나오면 원하는 경우 원본을 삭제하세요.",
             "다른 앱에서: 공유 → Hush Gallery를 누른 다음 Hush Gallery를 열어 완료합니다."
           ]
         },
         {
-          "title": "Backup and restore",
+          "title": "4. 보기 및 선택",
           "steps": [
-            "Settings → Backup → Backup Now (Premium).",
-            "Enable Auto Backup for scheduled sync.",
-            "On new device: Restore from Backup after sign-in.",
+            "축소 이미지를 탭하면 전체 화면으로 보이고, 두 손가락으로 확대할 수 있습니다.",
+            "축소 이미지를 길게 누르면 선택 모드가 됩니다.",
+            "여러 항목을 선택해 내보내기, 공유, 태그 지정, 삭제를 하세요.",
             "갤러리로 내보내기는 항목을 시스템 사진 앱으로 다시 복사합니다."
           ]
         },
@@ -611,9 +615,7 @@
         {
           "title": "7. 암호화",
           "steps": [
-            "설정 → 암호화를 선택하여 선택적 온디스크 암호화를 활성화합니다.",
-            "암호화 키는 장치 보안 엔클레이브/키 저장소에 저장됩니다.",
-            "활성화되면 미디어 파일이 로컬로 기록되기 전에 암호화됩니다."
+            "기기의 파일은 아직 암호화되지 않습니다. 이후 버전에서 지원할 예정입니다."
           ]
         },
         {
@@ -735,7 +737,7 @@
         },
         {
           "title": "인앱으로 피드백 보내기",
-          "description": "Settings → About → Send feedback, or email zuki.apps.dev@gmail.com before leaving a store review."
+          "description": "스토어에 리뷰를 남기기 전에 설정 → 정보 → 의견 보내기를 이용하거나 zuki.apps.dev@gmail.com 으로 이메일을 보내 주세요."
         }
       ]
     },
@@ -747,6 +749,265 @@
       "tips": "팁",
       "faq": "FAQ",
       "download": "다운로드"
+    },
+    "guides": {
+      "metaTitle": "Hush Gallery 가이드: 사진과 동영상 숨기기 | Zuki Apps",
+      "metaDescription": "iPhone과 Android에서 사진과 동영상을 숨기는 단계별 가이드입니다. WhatsApp, Telegram, 사진 앱 등 공유 버튼이 있는 모든 앱에서 사용할 수 있습니다.",
+      "title": "Hush Gallery 가이드",
+      "intro": "비공개 사진과 동영상을 갤러리에 남기지 않는 짧고 실용적인 가이드입니다. iPhone과 Android 단계를 안내합니다.",
+      "labels": {
+        "guides": "가이드",
+        "more": "다른 가이드",
+        "faq": "질문",
+        "updated": "업데이트",
+        "read": "가이드 읽기",
+        "ctaTitle": "Hush Gallery 받기",
+        "ctaText": "iPhone과 Android에서 무료. 계정이 필요 없습니다.",
+        "appPage": "Hush Gallery 소개"
+      },
+      "items": {
+        "hide-photos-from-any-app": {
+          "metaTitle": "모든 앱의 사진 숨기기: iPhone 및 Android | Zuki Apps",
+          "metaDescription": "WhatsApp, Telegram, Google 포토, 파일, 이메일의 사진과 동영상을 공유 버튼으로 비공개 보관함에 보내세요. 계정이 필요 없습니다.",
+          "title": "어떤 앱에서든 사진과 동영상을 숨기는 방법",
+          "intro": "사진이나 동영상을 보여 주는 앱에는 대부분 공유 버튼이 있습니다. Hush Gallery는 이 메뉴에 추가되므로, 채팅·다운로드·이메일의 사진을 먼저 갤러리에 저장하지 않고도 몇 번의 탭으로 비공개 보관함에 옮길 수 있습니다.",
+          "sections": [
+            {
+              "heading": "준비물",
+              "paragraphs": [
+                "iPhone 또는 Android 휴대전화에 설치된 Hush Gallery. 무료이며 계정이나 로그인이 필요 없습니다. 보관함은 기기에서 작동합니다."
+              ]
+            },
+            {
+              "heading": "iPhone에서",
+              "steps": [
+                "사진이나 동영상이 있는 앱에서 여세요. 사진, WhatsApp, Telegram, 파일, Mail 등 어떤 앱이든 됩니다.",
+                "공유 버튼을 탭하세요. 여러 개를 한 번에 보내려면 먼저 선택하세요.",
+                "공유 메뉴에서 Hush Gallery를 선택하세요. 보이지 않으면 앱 목록 끝까지 넘긴 뒤 '더 보기'를 탭하고 Hush Gallery를 추가하세요.",
+                "Hush Gallery가 열리고 파일을 가져옵니다. 처음에는 개인정보 안내에 동의한 다음 가져오기를 확인하세요.",
+                "Hush Gallery가 사진 앱의 원본을 삭제할지 물으면, 보관함의 사본만 남기도록 '삭제'를 선택하세요."
+              ],
+              "paragraphs": [
+                "iPhone에서는 한 번에 사진 50장과 동영상 50개까지 공유할 수 있습니다."
+              ]
+            },
+            {
+              "heading": "Android에서",
+              "steps": [
+                "사진이나 동영상이 있는 앱에서 여세요. Google 포토, 갤러리, WhatsApp, Telegram, Files 등 어떤 앱이든 됩니다.",
+                "'공유'를 탭하세요. 여러 개를 한 번에 보내려면 먼저 선택하세요.",
+                "Hush Gallery를 선택하세요. 요청이 나오면 사진 접근을 허용하세요.",
+                "Hush Gallery가 파일을 전용 비공개 저장소로 가져옵니다.",
+                "원본을 지우려면 삭제 요청을 수락하거나, Hush Gallery의 설정 → 삭제에서 원본 파일 자동 삭제를 켜세요."
+              ]
+            },
+            {
+              "heading": "원본은 어떻게 되나요?",
+              "paragraphs": [
+                "공유하면 파일이 Hush Gallery로 복사됩니다. 원본은 삭제할 때까지 갤러리, 채팅 또는 다운로드 폴더 등 원래 위치에 남습니다.",
+                "사진 보관함의 사진은 Hush Gallery가 원본 삭제를 제안합니다. 채팅 안의 파일이 필요 없다면 채팅 앱에서 삭제하세요.",
+                "삭제한 사진은 보통 '최근 삭제된 항목'이나 휴지통으로 먼저 이동합니다. 완전히 지우려면 그곳을 비우세요."
+              ]
+            },
+            {
+              "heading": "파일이 저장되는 곳",
+              "paragraphs": [
+                "가져온 파일은 휴대전화의 Hush Gallery 전용 저장소에 보관됩니다. 갤러리에 나타나지 않으며 다른 앱에서 볼 수 없습니다. 본인의 iCloud 또는 Google 계정으로 저장되는 클라우드 백업을 켜지 않는 한 아무것도 업로드되지 않습니다.",
+                "PIN, Face ID 또는 지문으로 보관함을 잠그려면 앱 잠금을 켜세요(1회 구매인 프리미엄에 포함). 앱 잠금이 없으면 잠금 해제된 휴대전화에서 앱을 열 수 있는 누구나 보관함을 볼 수 있습니다."
+              ]
+            },
+            {
+              "heading": "가져온 항목이 보이지 않을 때",
+              "paragraphs": [
+                "Hush Gallery를 직접 여세요. 대기 중인 가져오기는 앱이 시작될 때 실행됩니다. 공유 메뉴에 오류가 나왔다면 파일을 다시 공유하세요."
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "어떤 앱에서 공유할 수 있나요?",
+              "answer": "공유 버튼으로 사진이나 동영상을 파일로 보낼 수 있는 앱이면 됩니다. 사진, Google 포토, WhatsApp, Telegram, Signal, 파일, Mail, Gmail 등이 있습니다. 미디어를 파일로 공유할 수 없는 앱에는 Hush Gallery가 표시되지 않습니다."
+            },
+            {
+              "question": "한 번에 사진을 몇 장까지 공유할 수 있나요?",
+              "answer": "iPhone에서는 한 번에 사진 50장과 동영상 50개까지입니다. Android에서는 보내는 앱에서 선택할 수 있는 만큼입니다."
+            },
+            {
+              "question": "공유하면 사진이 어딘가에 업로드되나요?",
+              "answer": "아니요. 파일은 휴대전화 안에서 한 앱에서 다른 앱으로 이동합니다. Hush Gallery는 클라우드 백업을 켠 경우에만 본인의 iCloud 또는 Google 계정으로 업로드합니다."
+            },
+            {
+              "question": "Hush Gallery는 무료인가요?",
+              "answer": "네. 비공개 갤러리, 가져오기, 내보내기, 태그 5개까지는 무료이며 배너 광고가 표시됩니다. 프리미엄은 1회 구매로 앱 잠금, 클라우드 백업, 무제한 태그를 추가하고 광고를 제거합니다."
+            }
+          ]
+        },
+        "hide-whatsapp-photos": {
+          "metaTitle": "WhatsApp 사진을 갤러리에서 숨기기 | Zuki Apps",
+          "metaDescription": "WhatsApp이 갤러리를 채우지 않게 하고, 공유 버튼으로 비공개 사진과 동영상을 별도 보관함으로 옮기세요. iPhone 및 Android 단계 안내.",
+          "title": "WhatsApp 사진과 동영상을 갤러리에서 숨기는 방법",
+          "intro": "WhatsApp은 받은 모든 사진과 동영상을 갤러리에 저장할 수 있습니다. 이를 막는 방법과 비공개로 두고 싶은 사진을 Hush Gallery로 옮기는 방법을 알려 드립니다.",
+          "sections": [
+            {
+              "heading": "1단계: WhatsApp의 갤러리 저장 끄기",
+              "bullets": [
+                "iPhone: WhatsApp에서 설정 → 채팅을 열고 사진 앱에 저장하는 옵션을 끄세요.",
+                "Android: WhatsApp에서 설정 → 채팅을 열고 '미디어 표시'를 끄세요."
+              ],
+              "paragraphs": [
+                "채팅 하나만 바꿀 수도 있습니다. 채팅을 열고 이름을 탭한 뒤 그곳에서 설정을 변경하세요.",
+                "새 사진과 동영상에만 적용됩니다. 이미 저장된 항목은 갤러리에 남으며, 3단계에서 정리합니다."
+              ]
+            },
+            {
+              "heading": "2단계: 비공개 사진을 Hush Gallery로 옮기기",
+              "steps": [
+                "채팅을 열고 사진이나 동영상을 탭하세요.",
+                "공유 아이콘을 탭하세요. Android에서는 ⋮ 메뉴 안에 있을 수 있습니다.",
+                "공유 메뉴에서 Hush Gallery를 선택하세요.",
+                "Hush Gallery가 열립니다. 가져오기를 확인하세요."
+              ],
+              "paragraphs": [
+                "여러 개를 한 번에 옮기려면 채팅의 미디어를 열고(채팅 이름을 탭한 다음 '미디어'), 선택해서 함께 공유하세요."
+              ]
+            },
+            {
+              "heading": "3단계: 이미 갤러리에 있는 WhatsApp 사진 정리하기",
+              "paragraphs": [
+                "저장이 켜져 있었다면 WhatsApp 사진은 보통 iPhone에서는 WhatsApp 앨범, Android에서는 WhatsApp Images 폴더에 모여 있습니다.",
+                "앨범을 열고 비공개로 둘 사진을 선택해 Hush Gallery로 공유한 뒤 원본을 삭제하게 하세요. 그런 다음 '최근 삭제된 항목'이나 휴지통을 비우세요."
+              ]
+            },
+            {
+              "heading": "4단계: 필요하면 채팅의 사본 삭제하기",
+              "paragraphs": [
+                "사진을 보관함으로 옮겨도 채팅에서는 사라지지 않습니다. 채팅에도 남기고 싶지 않다면 WhatsApp에서 메시지를 삭제하세요."
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "사진을 옮긴 것을 보낸 사람이 알 수 있나요?",
+              "answer": "아니요. Hush Gallery로의 공유는 휴대전화에서만 이루어지며 WhatsApp은 누구에게도 알리지 않습니다."
+            },
+            {
+              "question": "한 번 보기 사진에도 되나요?",
+              "answer": "아니요. WhatsApp은 한 번 보기 사진이나 동영상의 저장과 공유를 허용하지 않습니다."
+            },
+            {
+              "question": "음성 메시지나 문서도 옮길 수 있나요?",
+              "answer": "아니요. Hush Gallery는 사진과 동영상만 지원합니다."
+            },
+            {
+              "question": "먼저 WhatsApp 백업이 필요한가요?",
+              "answer": "아니요. Hush Gallery는 공유한 파일을 복사합니다. WhatsApp 채팅과 백업은 바뀌지 않습니다."
+            }
+          ]
+        },
+        "hide-telegram-photos": {
+          "metaTitle": "Telegram 사진과 동영상 숨기기 | Zuki Apps",
+          "metaDescription": "Telegram이 갤러리에 미디어를 저장하지 않게 하고, 공유 버튼으로 비공개 사진과 동영상을 Hush Gallery로 옮기세요. iPhone 및 Android.",
+          "title": "Telegram 사진과 동영상을 숨기는 방법",
+          "intro": "Telegram은 받은 미디어를 갤러리에 저장할 수 있습니다. 이를 끄는 방법과 비공개 사진과 동영상을 Hush Gallery에 보관하는 방법을 알려 드립니다.",
+          "sections": [
+            {
+              "heading": "1단계: Telegram 자동 저장 끄기",
+              "paragraphs": [
+                "Telegram에서 설정 → 데이터 및 저장공간을 열고 갤러리 저장을 끄세요. 영어 화면에서는 iPhone은 Save to Photos, Android는 Save to Gallery입니다. 정확한 이름은 Telegram 버전에 따라 다를 수 있습니다.",
+                "새 미디어에만 적용됩니다. 이미 저장된 사진과 동영상은 갤러리에 남습니다."
+              ]
+            },
+            {
+              "heading": "2단계: Hush Gallery로 공유하기",
+              "steps": [
+                "채팅을 열고 사진이나 동영상을 탭하세요.",
+                "공유 옵션을 여세요. 공유 아이콘을 탭하거나 ⋯ 또는 ⋮ 메뉴에서 '공유'를 선택하세요.",
+                "휴대전화의 공유 메뉴에서 Hush Gallery를 선택하세요.",
+                "Hush Gallery가 열립니다. 가져오기를 확인하세요."
+              ],
+              "paragraphs": [
+                "Telegram에서 다른 채팅으로 전달만 할 수 있다면, 먼저 갤러리에 저장한 뒤 거기서 Hush Gallery로 공유하고 원본을 삭제하게 하세요."
+              ]
+            },
+            {
+              "heading": "3단계: 사본 정리하기",
+              "paragraphs": [
+                "이미 저장된 Telegram 미디어는 보통 Telegram 앨범이나 폴더에 있습니다. 비공개로 둘 항목을 선택해 Hush Gallery로 공유하고 원본을 삭제하세요. 그런 다음 '최근 삭제된 항목'이나 휴지통을 비우세요.",
+                "채팅의 사본은 Telegram에서 메시지를 삭제할 때까지 남습니다."
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "비밀 채팅이나 보호된 채널의 미디어도 가져올 수 있나요?",
+              "answer": "보통은 안 됩니다. Telegram은 비밀 채팅과 콘텐츠 저장을 제한하는 그룹이나 채널에서 저장과 공유를 제한합니다."
+            },
+            {
+              "question": "사진을 공유하면 Telegram이 누군가에게 알리나요?",
+              "answer": "아니요. Hush Gallery로의 공유는 휴대전화에서만 이루어집니다."
+            },
+            {
+              "question": "사진이나 동영상이 아닌 파일도 옮길 수 있나요?",
+              "answer": "아니요. Hush Gallery는 사진과 동영상만 지원합니다."
+            }
+          ]
+        },
+        "hide-photos-iphone-without-hidden-album": {
+          "metaTitle": "가려진 항목 앨범 없이 iPhone 사진 숨기기 | Zuki Apps",
+          "metaDescription": "iPhone의 '가려진 항목' 앨범은 Face ID나 암호로 열리고 iCloud에 남습니다. 비공개 사진을 별도 보관함에 두는 방법을 알아보세요.",
+          "title": "'가려진 항목' 앨범 없이 iPhone에서 사진을 숨기는 방법",
+          "intro": "사진 앱의 '가려진 항목' 앨범은 사진을 보관함에서 빠르게 숨기는 방법입니다. 하지만 한계가 있어서, 휴대전화를 누가 쓰느냐에 따라 별도 보관함이 더 나을 수 있습니다.",
+          "sections": [
+            {
+              "heading": "'가려진 항목' 앨범의 작동 방식",
+              "bullets": [
+                "iOS 16부터 Face ID, Touch ID 또는 암호로 열리므로 휴대전화 암호를 아는 사람은 누구나 열 수 있습니다.",
+                "iCloud 사진이 켜져 있으면 가린 사진도 iCloud에 남고 다른 Apple 기기의 '가려진 항목' 앨범에도 표시됩니다.",
+                "사진 설정에서 앨범 자체를 숨길 수 있지만 사진은 여전히 보관함에 포함됩니다."
+              ]
+            },
+            {
+              "heading": "'가려진 항목' 앨범과 별도 보관함 중 무엇이 좋을까요?",
+              "bullets": [
+                "'가려진 항목' 앨범: 기본 제공되며 무료입니다. 휴대전화 잠금을 사용하고 사진 보관함과 iCloud 사진에 남습니다.",
+                "Hush Gallery: 사진이 보관함에서 나와 앱의 비공개 저장소에 보관되므로 iCloud 사진과 동기화되지 않습니다. 백업은 선택 사항이며 본인의 iCloud 계정에 저장됩니다. 자체 PIN을 쓰는 앱 잠금은 프리미엄에 포함됩니다."
+              ]
+            },
+            {
+              "heading": "사진 앱에서 Hush Gallery로 옮기기",
+              "steps": [
+                "사진 앱을 열고 '선택'을 탭한 뒤 사진과 동영상을 고르세요.",
+                "'공유'를 탭한 다음 Hush Gallery를 탭하세요.",
+                "Hush Gallery에서 가져오기를 확인하세요.",
+                "요청이 나오면 Hush Gallery가 사진 앱의 원본을 삭제하게 하세요.",
+                "앨범 → 최근 삭제된 항목을 열어 그곳에서도 삭제하세요. 그러지 않으면 iPhone에 30일 동안 남습니다."
+              ],
+              "paragraphs": [
+                "앱 안에서도 가져올 수 있습니다. +를 탭하고 갤러리에서 가져오기를 선택하세요.",
+                "이미 '가려진 항목' 앨범을 쓰고 있나요? 앨범을 열고 사진을 선택해 같은 방법으로 Hush Gallery에 공유하세요."
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "Hush Gallery가 '가려진 항목' 앨범보다 안전한가요?",
+              "answer": "모든 면에서 더 강력하다기보다 방식이 다릅니다. Hush Gallery는 사진을 보관함과 iCloud 사진 밖에 두며, 프리미엄에서는 휴대전화 암호와 별개의 PIN으로 보호합니다. 기기의 파일은 아직 암호화하지 않으며, 이후 버전에서 지원할 예정입니다."
+            },
+            {
+              "question": "보관함의 사진도 계속 백업되나요?",
+              "answer": "iCloud 사진으로는 백업되지 않습니다. Hush Gallery의 클라우드 백업(프리미엄)을 켜거나 앱을 삭제하기 전에 사진을 내보내세요. 앱을 제거하면 보관함도 삭제됩니다."
+            },
+            {
+              "question": "나중에 사진을 보관함으로 되돌릴 수 있나요?",
+              "answer": "네. 사진을 열고 갤러리로 내보내기를 탭하거나, 여러 장을 선택해 함께 내보내세요."
+            }
+          ]
+        }
+      }
+    },
+    "press": {
+      "heading": "언론 소개(2014년)",
+      "disclaimer": "Android Authority는 최초의 Android용 Hush Gallery를 오늘의 인디 앱으로 선정했습니다. 이 기사는 2014년 DreamBit Apps 버전에 관한 것이며 현재의 Zuki Apps 버전이 아닙니다."
     }
   }
 }

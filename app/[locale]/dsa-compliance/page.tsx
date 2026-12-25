@@ -1,4 +1,5 @@
 import { localePrefix, localePath } from '@/lib/localePath';
+import { legalCopy } from '@/lib/legalMeta';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -24,9 +25,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'dsa' });
   
   const title = `${t('title')} - Zuki Apps`;
-  const description = locale === 'he' || locale === 'ar' 
-    ? 'ציות לחוק שירותים דיגיטליים (DSA) - Zuki Apps. מידע על זיהוי סוחר, זכויות צרכן וציות לחוקי האיחוד האירופי.'
-    : 'Digital Services Act (DSA) Compliance - Zuki Apps. Information about trader identification, consumer rights, and EU compliance.';
+  const description = legalCopy(locale, 'dsa');
   
   return {
     title,
@@ -213,7 +212,7 @@ export default async function DSACompliancePage({
 
                 <section className="bg-yellow-50 border-s-4 border-yellow-400 p-4 rounded">
                   <p className="text-gray-700 text-sm mb-2">
-                    <strong>{locale === 'he' || locale === 'ar' ? 'אפליקציות:' : 'Applications:'}</strong>
+                    <strong>{legalCopy(locale, 'applications')}:</strong>
                   </p>
                   <p className="text-gray-700 text-sm">
                     <Link

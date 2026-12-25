@@ -13,34 +13,6 @@
     },
     "features": {
       "title": "主な特長",
-      "categories": {
-        "title": "4 Categories",
-        "description": "210+ questions across four themes",
-        "items": [
-          "World Football",
-          "National Teams",
-          "World Cups",
-          "2026 World Cup"
-        ]
-      },
-      "difficulty": {
-        "title": "Difficulty Levels",
-        "description": "Easy, Medium, and Hard questions",
-        "items": [
-          "Easy",
-          "Medium",
-          "Hard"
-        ]
-      },
-      "stats": {
-        "title": "Statistics & Score",
-        "description": "Track your progress and compete",
-        "items": [
-          "Best scores and streaks",
-          "Accuracy tracking",
-          "Points with streak bonuses"
-        ]
-      },
       "items": [
         {
           "title": "4つのテーマカテゴリー",
@@ -74,7 +46,7 @@
       "statusValue": "iOS · Android",
       "version": "バージョン",
       "status": "プラットフォーム",
-      "versionValue": "1.0.4+13"
+      "versionValue": "1.0.10+28"
     },
     "download": {
       "title": "ダウンロード",
@@ -299,46 +271,52 @@
       "featuresTitle": "アプリ画面",
       "items": [
         {
-          "id": "家",
+          "id": "home",
           "title": "あらゆるラウンドのハブとなる",
           "description": "ゲームの開始、統計バー、ハード モード、リーダーボードと実績へのクイック リンク。",
           "alt": "サッカー トリビア マスターのホーム画面とゲームの開始",
-          "category": "特徴"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-home.webp"
         },
         {
-          "id": "カテゴリ",
+          "id": "category",
           "title": "4 つのテーマ + すべてを組み合わせる",
           "description": "ワールド フットボール、ナショナル チーム、グローバル ファイナル、トーナメント スポットライト、またはすべてのカテゴリを選択します。",
           "alt": "サッカートリビアカテゴリピッカー",
-          "category": "特徴"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-category.webp"
         },
         {
-          "id": "ゲーム",
+          "id": "game",
           "title": "時計を打ち破る",
           "description": "質問ごとに 4 つのオプションがあり、タイマーと連続インジケーターが表示されます。",
           "alt": "タイマー付きサッカートリビア質問画面",
-          "category": "特徴"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-game.webp"
         },
         {
-          "id": "結果",
+          "id": "results",
           "title": "獲得したすべてのポイントを確認する",
           "description": "スコアの内訳、精度、実績は各ラウンド後にロック解除されます。",
           "alt": "サッカートリビアの結果とスコアの内訳",
-          "category": "特徴"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-results.webp"
         },
         {
-          "id": "リーダーボード",
+          "id": "leaderboard",
           "title": "世界中で競争する",
           "description": "Game Center または Google Play ゲームによるグローバル ランク。",
           "alt": "サッカートリビアのグローバルリーダーボード",
-          "category": "特徴"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-leaderboard.webp"
         },
         {
-          "id": "統計",
+          "id": "stats",
           "title": "トラックの改善",
           "description": "カテゴリ別のプレイされたゲーム、精度、パフォーマンス。",
           "alt": "サッカートリビア統計画面",
-          "category": "特徴"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-stats.webp"
         }
       ]
     },

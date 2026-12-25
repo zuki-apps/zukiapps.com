@@ -1,4 +1,6 @@
+import { legalCopy } from '@/lib/legalMeta';
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -46,9 +48,8 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'toldya.terms' });
 
   return {
-    title: `${t('title')} — ToldYa! | Zuki Apps`,
-    description:
-      'Terms of Use for ToldYa! — social network rules, Plus/Max subscriptions, resolution & disputes, private rooms, community standards, UGC safety tools, and account deletion.',
+    title: seoTitle(`${t('title')} — ToldYa! | Zuki Apps`),
+    description: legalCopy(locale, 'terms', 'ToldYa!'),
     robots: { index: true, follow: true },
     alternates: {
       canonical: buildCanonical(locale, '/toldya/terms'),
@@ -95,7 +96,7 @@ export default async function ToldyaTermsPage({
               <p className="text-4xl font-bold text-emerald-700">{tApp('title')}</p>
               <Link
                 href={`${localePrefix(locale)}/toldya`}
-                className="px-4 py-2 border-2 border-emerald-600 bg-white text-emerald-700 rounded-lg hover:bg-emerald-600 hover:text-white transition-colors text-sm"
+                className="px-4 py-2 border-2 border-emerald-600 bg-white text-emerald-700 rounded-lg hover:bg-emerald-700 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
               </Link>
@@ -103,7 +104,7 @@ export default async function ToldyaTermsPage({
 
             <div className={rtl ? 'text-right' : 'text-left'}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-6">{t('lastUpdated')}</p>
+              <p className="text-gray-600 mb-6">{t('lastUpdated')}</p>
 
               <div className="bg-yellow-50 border-s-4 border-yellow-400 p-4 mb-6 rounded">
                 <p className="text-gray-700 font-semibold">{t('intro')}</p>

@@ -13,34 +13,6 @@
     },
     "features": {
       "title": "Principais recursos",
-      "categories": {
-        "title": "4 Categories",
-        "description": "210+ questions across four themes",
-        "items": [
-          "World Football",
-          "National Teams",
-          "World Cups",
-          "2026 World Cup"
-        ]
-      },
-      "difficulty": {
-        "title": "Difficulty Levels",
-        "description": "Easy, Medium, and Hard questions",
-        "items": [
-          "Easy",
-          "Medium",
-          "Hard"
-        ]
-      },
-      "stats": {
-        "title": "Statistics & Score",
-        "description": "Track your progress and compete",
-        "items": [
-          "Best scores and streaks",
-          "Accuracy tracking",
-          "Points with streak bonuses"
-        ]
-      },
       "items": [
         {
           "title": "Quatro categorias temáticas",
@@ -74,7 +46,7 @@
       "statusValue": "iOS · Android",
       "version": "Versão",
       "status": "Plataforma",
-      "versionValue": "1.0.4+13"
+      "versionValue": "1.0.10+28"
     },
     "download": {
       "title": "Download",
@@ -299,46 +271,52 @@
       "featuresTitle": "Telas de aplicativos",
       "items": [
         {
-          "id": "lar",
+          "id": "home",
           "title": "Seu hub para cada rodada",
           "description": "Início do jogo, barra de estatísticas, modo difícil e links rápidos para tabela de classificação e conquistas.",
           "alt": "Tela inicial do Football Trivia Master com Iniciar jogo",
-          "category": "características"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-home.webp"
         },
         {
-          "id": "categoria",
+          "id": "category",
           "title": "Quatro temas + misture tudo",
           "description": "Escolha Futebol Mundial, Seleções Nacionais, Finais Globais, Torneio em Destaque ou Todas as Categorias.",
           "alt": "Seletor de categoria de curiosidades sobre futebol",
-          "category": "características"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-category.webp"
         },
         {
-          "id": "jogo",
+          "id": "game",
           "title": "Bata o relógio",
           "description": "Quatro opções por pergunta com cronômetro visível e indicador de sequência.",
           "alt": "Tela de perguntas triviais sobre futebol com cronômetro",
-          "category": "características"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-game.webp"
         },
         {
-          "id": "resultados",
+          "id": "results",
           "title": "Veja cada ponto que você ganhou",
           "description": "Análise de pontuação, precisão e conquistas desbloqueadas após cada rodada.",
           "alt": "Resultados de curiosidades sobre futebol e detalhamento de pontuação",
-          "category": "características"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-results.webp"
         },
         {
-          "id": "tabela de classificação",
+          "id": "leaderboard",
           "title": "Competir em todo o mundo",
           "description": "Classificações globais via jogos Game Center ou Google Play.",
           "alt": "Tabela de classificação global de curiosidades sobre futebol",
-          "category": "características"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-leaderboard.webp"
         },
         {
-          "id": "estatísticas",
+          "id": "stats",
           "title": "Acompanhar melhorias",
           "description": "Jogos disputados, precisão e desempenho por categoria.",
           "alt": "Tela de estatísticas de curiosidades sobre futebol",
-          "category": "características"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-stats.webp"
         }
       ]
     },

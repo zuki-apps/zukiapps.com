@@ -152,7 +152,7 @@ export default function TrackLedgerPage() {
         </section>
 
         
-        <ProductMarketingSections namespace="trackLedger" slug="track-ledger" accent="teal" hasSupportPage={true} />
+        <ProductMarketingSections featuresId="features-more" namespace="trackLedger" slug="track-ledger" accent="teal" hasSupportPage={true} />
 <section className="py-12 px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <div className="bg-gradient-to-br from-gray-900 to-gray-800 border-2 border-cyan-500/30 rounded-xl p-8 backdrop-blur-sm bg-opacity-90">

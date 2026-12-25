@@ -28,7 +28,7 @@
       },
       "display": {
         "title": "多种显示模式",
-        "description": "从7种不同的计时器显示样式中选择",
+        "description": "10 种计时器显示样式可选(3 种免费 + 7 种高级版)",
         "items": [
           "圆形进度计时器",
           "数字倒计时",
@@ -107,12 +107,12 @@
       }
     },
     "status": {
-      "title": "🚧 开发中",
-      "description": "应用目前正在开发中",
+      "title": "✅ 现已推出",
+      "description": "Power Interval Timer 可供下载",
       "version": "版本",
       "status": "状态",
-      "versionValue": "1.0.5+11",
-      "statusValue": "即将推出"
+      "versionValue": "1.0.7+16",
+      "statusValue": "可下载"
     },
     "download": {
       "title": "立即下载",
@@ -176,11 +176,11 @@
         },
         "q4": {
           "question": "有哪些显示模式可用？",
-          "answer": "Power Interval Timer offers 7 different display modes: circular progress timer, digital countdown, linear progress bar, minimal clean design, analog clock style, dual timer display, and chronograph watch style. You can switch between modes in the settings or during a workout."
+          "answer": "Power Interval Timer 提供 10 种显示模式。免费用户可使用 3 种基础模式:圆形、数字和线性。高级版(2.99 美元,一次性付费)解锁全部 10 种模式,包括极简、指针、双重、计时码表、分段圆形、简约和嵌套圆形。您可以在设置中或配置训练时切换模式。"
         },
         "q5": {
-          "question": "How do I customize the timer appearance?",
-          "answer": "Go to Settings → Customization. You can customize timer images, color themes, font sizes, sound selection, and choose between Dark, Light, or System theme. Changes will be applied immediately to your timer display."
+          "question": "可以自定义声音和振动吗?",
+          "answer": "可以。您可以开启或关闭声音和振动,并在设置中调整应用提示阶段切换(训练、休息、准备和回合切换)的方式,让计时器适合健身房、家中或安静的训练。"
         },
         "q7": {
           "question": "什么是Premium升级？",
@@ -240,18 +240,18 @@
     },
     "privacy": {
       "title": "隐私政策",
-      "lastUpdated": "Last updated: November 2026",
+      "lastUpdated": "最后更新:2026 年 11 月",
       "section1": {
         "title": "1. 我们收集的信息",
-        "content": "Power Interval Timer is designed with privacy in mind. Timer configurations and saved workouts are stored locally on your device. The free version uses Google AdMob for ads and Firebase Crashlytics for crash reports, which may collect limited device and diagnostic data as described below. Premium removes ads."
+        "content": "Power Interval Timer 在设计上注重隐私。计时器配置和已保存的训练都存储在您的设备上。免费版使用 Google AdMob 展示广告,并使用 Firebase Crashlytics 收集崩溃报告,它们可能会按下文所述收集有限的设备和诊断数据。高级版不显示广告。"
       },
       "section2": {
         "title": "2. 我们如何使用您的信息",
-        "content": "We use information to provide and improve the app, show ads in the free version (Google AdMob), collect crash diagnostics (Firebase Crashlytics), process optional Premium purchases through Apple or Google, and respond to support requests. Your timer configurations and saved workouts stay on your device and are not uploaded to our servers."
+        "content": "我们使用信息来提供和改进应用、在免费版中展示广告(Google AdMob)、收集崩溃诊断(Firebase Crashlytics)、通过 Apple 或 Google 处理可选的高级版购买,以及回复支持请求。计时器配置和已保存的训练保留在您的设备上,不会上传到我们的服务器。"
       },
       "section3": {
         "title": "3. 信息共享",
-        "content": "We do not sell your personal information. We share limited data with service providers that help us operate the app—including Google AdMob (advertising), Google User Messaging Platform (ad consent in the EEA, UK, and Switzerland), and Firebase Crashlytics (crash reports)—under their privacy policies. Your timer data remains on your device and is only accessible to you."
+        "content": "我们不会出售您的个人信息。我们按照服务提供商的隐私政策,与帮助我们运营应用的提供商共享有限的数据,包括 Google AdMob(广告)、Google User Messaging Platform(欧洲经济区、英国和瑞士的广告同意)以及 Firebase Crashlytics(崩溃报告)。计时器数据保留在您的设备上,只有您可以访问。"
       },
       "section4": {
         "title": "4. 数据安全",
@@ -263,7 +263,7 @@
       },
       "section6": {
         "title": "6. 照片库访问",
-        "content": "Power Interval Timer may request access to your device's photo library to allow you to select custom timer images. We only access your photos when you explicitly choose to add a timer image. Photos are stored locally and are not uploaded to our servers."
+        "content": "Power Interval Timer 可能会请求访问您设备的照片库,以便您为计时器选择自定义图片。只有当您主动选择添加图片时,我们才会访问照片。照片保存在本地,不会上传到我们的服务器。"
       },
       "section7": {
         "title": "7. 崩溃报告和错误分析",
@@ -282,27 +282,27 @@
           "分析错误 pattern"
         ],
         "dataSharing": "数据共享：",
-        "dataSharingContent": "Crash data is processed by Google Firebase and is subject to Google's Privacy Policy. Separately, advertising data may be processed by Google AdMob as described in Advertising below.",
+        "dataSharingContent": "崩溃数据由 Google Firebase 处理,并受 Google 隐私政策约束。此外,广告数据可能由 Google AdMob 处理,详见下文“广告”部分。",
         "dataRetention": "数据保留：",
         "dataRetentionContent": "崩溃报告会被 Firebase 保留最多 90 天，然后自动删除。",
         "yourRights": "您的权利：",
         "yourRightsContent": "您可以通过在设备设置中禁用崩溃报告来选择退出，但这可能会阻止我们修复影响您的问题。"
       },
       "section8": {
-        "title": "10. Contact Us",
+        "title": "10. 联系我们",
         "content": "如果您对本隐私政策有任何疑问，请通过以下方式联系我们：",
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36，SAAR，邮政信箱22805, 以色列"
       },
-      "metaDescription": "Power Interval Timer privacy policy — local timer data, Google AdMob ads, Firebase Crashlytics, and your choices on iOS and Android.",
+      "metaDescription": "Power Interval Timer 隐私政策:本地计时器数据、Google AdMob 广告、Firebase Crashlytics,以及您在 iOS 和 Android 上的选择。",
       "section9": {
-        "title": "8. Advertising",
-        "content": "The free version shows ads from Google AdMob; Premium removes them. AdMob may collect your device's advertising identifier, an approximate location based on your IP address, and your interactions with ads, and may use them to personalize and measure ads across apps and websites owned by other companies.",
-        "content2": "In the EEA, the UK, and Switzerland, we ask for your consent before ads load (Google User Messaging Platform), and you can change that choice in Settings when privacy options are available. You can also reset or limit your advertising identifier in your device settings."
+        "title": "8. 广告",
+        "content": "免费版展示 Google AdMob 广告,高级版不显示广告。AdMob 可能会收集您设备的广告标识符、基于 IP 地址的大致位置以及您与广告的互动,并可能将其用于在其他公司的应用和网站中个性化和衡量广告。",
+        "content2": "在欧洲经济区、英国和瑞士,我们会在加载广告前征求您的同意(Google User Messaging Platform);当隐私选项可用时,您可以在“设置”中更改选择。您也可以在设备设置中重置或限制广告标识符。"
       },
       "section10": {
-        "title": "9. Children",
-        "content": "Power Interval Timer is not directed to children under 13, and we do not knowingly collect their personal information. If you believe a child has given us personal information, contact us and we will delete it."
+        "title": "9. 儿童",
+        "content": "Power Interval Timer 不面向 13 岁以下儿童,我们不会有意收集 13 岁以下儿童的个人信息。如果您认为有儿童向我们提供了个人信息,请联系我们,我们会将其删除。"
       }
     },
     "pageNav": {
@@ -319,36 +319,36 @@
       "featuresTitle": "应用程序屏幕",
       "items": [
         {
-          "id": "家",
+          "id": "home",
           "title": "家",
           "description": "选择锻炼预设或建立您自己的间隔。",
           "image": "/images/power-interval-timer/screenshot-home.webp",
           "alt": "首页 — 功率间隔定时器",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "计时器",
+          "id": "timer",
           "title": "工作间隔",
           "description": "大型倒计时，工作/休息阶段清晰。",
           "image": "/images/power-interval-timer/screenshot-timer.webp",
           "alt": "工作间隔——功率间隔计时器",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "设置",
+          "id": "setup",
           "title": "设置",
           "description": "配置回合、持续时间和休息时间。",
           "image": "/images/power-interval-timer/screenshot-setup.webp",
           "alt": "设置——功率间隔计时器",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "展示",
+          "id": "display",
           "title": "显示模式",
           "description": "选择适合健身房或家里的视图。",
           "image": "/images/power-interval-timer/screenshot-display.webp",
           "alt": "显示模式——功率间隔定时器",
-          "category": "特征"
+          "category": "features"
         }
       ]
     },
@@ -438,7 +438,7 @@
         },
         {
           "question": "我可以跳过休息或提前结束吗？",
-          "answer": "对当前阶段使用 **Skip** 或使用 **Stop** 结束会话。"
+          "answer": "对当前阶段使用 Skip 或使用 Stop 结束会话。"
         },
         {
           "question": "戴着手套如何暂停？",

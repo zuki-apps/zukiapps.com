@@ -11,17 +11,17 @@
       "subtitle": "Galería de Fotos Privada",
       "description": "Una aplicación de galería de fotos segura y privada que le permite mantener sus fotos personales seguras y organizadas. Con funciones avanzadas de privacidad y diseño intuitivo, es la solución perfecta para proteger sus recuerdos.",
       "structuredDataDescription": "Hush Gallery: bóveda privada de fotografías y vídeos para iOS y Android. Oculte medios de WhatsApp y Fotos a través de Compartir, organice con etiquetas, PIN/bloqueo biométrico de aplicaciones (Premium), copia de seguridad opcional de iCloud/Google Drive. Paquete com.zuki.apps.hushGallery por Zuki Apps.",
-      "seoTitle": "Hush Gallery — Bóveda de fotografías privada | Zuki Apps",
-      "metaDescription": "Oculte fotos y vídeos en una bóveda privada. Bloqueo de PIN, etiquetas, WhatsApp importar. Gratis en iOS y Android: descárgalo ahora."
+      "seoTitle": "Hush Gallery: ocultar fotos y vídeos | Zuki Apps",
+      "metaDescription": "Oculta fotos y vídeos privados en una bóveda en tu móvil. Añádelos desde WhatsApp, Telegram o tu galería, sin crear una cuenta. Gratis en iPhone y Android."
     },
     "features": {
       "title": "Características Principales",
       "privacy": {
         "title": "Privacidad Primero",
-        "description": "Sus fotos se almacenan de forma segura con cifrado avanzado",
+        "description": "Sus fotos se guardan en el directorio privado de la app",
         "items": [
           "Almacenamiento local en el directorio privado de la aplicación",
-          "Copia de seguridad en la nube cifrada opcional",
+          "Copia en la nube opcional (cifrado próximamente)",
           "Autenticación PIN/contraseña y biométrica",
           "Sin acceso por otras aplicaciones"
         ]
@@ -31,7 +31,7 @@
         "description": "Todos los medios almacenados localmente con sincronización en la nube opcional",
         "items": [
           "Almacenamiento privado de la aplicación",
-          "Cifrado del lado del cliente para copia de seguridad en la nube",
+          "Copia en la nube opcional (cifrado próximamente)",
           "Importar desde la galería del sistema",
           "Exportar con preservación de metadatos"
         ]
@@ -41,11 +41,11 @@
         "description": "Gestione sus fotos y videos de manera eficiente",
         "items": [
           "Gestión de carpetas personalizadas",
-          "Herramientas de organización de medios",
-          "Capacidades de búsqueda y filtrado",
-          "Preservación de metadatos",
-          "Capacidades de búsqueda y filtrado",
-          "Preservación de metadatos"
+          "Etiquetas ilimitadas (Premium) o hasta 5 (gratis)",
+          "Selección múltiple para acciones por lotes",
+          "Vistas separadas para fotos y vídeos",
+          "Búsqueda y filtros",
+          "Conservación de metadatos"
         ]
       },
       "security": {
@@ -62,23 +62,23 @@
       },
       "backup": {
         "title": "Copia de Seguridad en la Nube",
-        "description": "Copia de seguridad en la nube cifrada opcional para sus medios",
+        "description": "Copia en la nube opcional (cifrado próximamente)",
         "items": [
-          "Cifrado del lado del cliente",
-          "Soporte para Firebase o iCloud/Google Drive",
-          "Copia de seguridad selectiva",
-          "Sincronización automática"
+          "Copia en iCloud (iOS) o Google Drive (Android)",
+          "Copia selectiva",
+          "Sincronización automática",
+          "Cifrado de archivos próximamente"
         ]
       },
       "import": {
         "title": "Importar/Exportar",
         "description": "Gestión fácil de medios",
         "items": [
+          "Extensión de compartir: oculte fotos de WhatsApp, Mensajes, la galería y otras apps",
           "Importar desde la galería del sistema",
           "Exportar con metadatos",
-          "Operaciones por lotes",
-          "Preservación de formato",
-          "Preservación del formato"
+          "Acciones por lotes",
+          "Conservación del formato"
         ]
       }
     },
@@ -122,8 +122,8 @@
         },
         {
           "number": "3",
-          "title": "Auto-Hide & Encrypt",
-          "description": "Your photos are automatically hidden and encrypted"
+          "title": "Guardado en privado",
+          "description": "Los archivos se copian en la galería privada de Hush Gallery en su dispositivo"
         },
         {
           "number": "4",
@@ -179,7 +179,7 @@
       "description": "Disponible en App Store y Google Play",
       "version": "Versión",
       "status": "Estado",
-      "versionValue": "1.0.13+14",
+      "versionValue": "1.0.18+21",
       "statusValue": "Disponible en App Store y Google Play"
     },
     "download": {
@@ -327,8 +327,8 @@
     },
     "faq": {
       "title": "Preguntas frecuentes",
-      "subtitle": "Answers for users and search assistants about Hush Gallery features, privacy, and troubleshooting.",
-      "viewAllSupport": "Full support page",
+      "subtitle": "Respuestas sobre privacidad, importación, extensión de compartir, etiquetas, bloqueo de la app, copias, Premium y solución de problemas. La lista completa también está en Soporte.",
+      "viewAllSupport": "Página de soporte completa",
       "items": [
         {
           "question": "¿Qué es Hush Gallery?",
@@ -420,7 +420,7 @@
         },
         {
           "question": "¿Cómo me comunico con el soporte?",
-          "answer": "Email zuki.apps.dev@gmail.com or visit https://zukiapps.com/hush-gallery/support. Privacy: https://zukiapps.com/hush-gallery/privacy. Terms: https://zukiapps.com/hush-gallery/terms."
+          "answer": "Escriba a zuki.apps.dev@gmail.com o visite https://zukiapps.com/hush-gallery/support. Privacidad: https://zukiapps.com/hush-gallery/privacy. Términos: https://zukiapps.com/hush-gallery/terms."
         },
         {
           "question": "¿Tiene Zuki Apps acceso a mis fotos?",
@@ -474,119 +474,123 @@
     },
     "screenshots": {
       "title": "Capturas de pantalla y guías",
-      "subtitle": "Visual overview of Hush Gallery features and step-by-step flows.",
-      "featuresTitle": "Features",
-      "howToTitle": "How-to",
+      "subtitle": "Pantallas reales de Hush Gallery: galería, etiquetas, seguridad, copia de seguridad e introducción.",
+      "featuresTitle": "Pantallas de la app",
+      "howToTitle": "Cómo ocultar fotos",
       "onboardingTitle": "Primera gira de lanzamiento",
       "onboardingSubtitle": "Privacidad, etiquetas y copia de seguridad en la nube opcional explicadas antes de importar.",
       "items": [
         {
-          "id": "galería",
+          "id": "gallery",
           "title": "Cuadrícula de galería privada",
-          "description": "Browse photos and videos in a secure grid. Filter by tags, sort by date or size, and swipe to delete with undo.",
+          "description": "Explore fotos y vídeos en una cuadrícula segura. Filtre por Todo, Sin etiqueta o etiquetas propias. Deslice para eliminar, con opción de deshacer.",
           "image": "/images/hush-gallery/screenshot-gallery.webp",
-          "alt": "Hush Gallery main photo grid with tag filters",
-          "category": "características"
+          "alt": "Cuadrícula de fotos de Hush Gallery con miniaturas",
+          "category": "features"
+        },
+        {
+          "id": "sort",
+          "title": "Ordene su biblioteca",
+          "description": "Toque el icono de ordenar para clasificar por fecha, tamaño, fecha de importación, nombre o tipo de archivo.",
+          "image": "/images/hush-gallery/screenshot-sort.webp",
+          "alt": "Menú de ordenación de Hush Gallery",
+          "category": "features"
         },
         {
           "id": "tags",
-          "title": "Organize with tags",
-          "description": "Create tags like Business, Personal, or Family. Filter instantly and assign tags in batch selection mode.",
+          "title": "Filtre por etiquetas",
+          "description": "Cree etiquetas como Vacaciones o Familia. Toque una para filtrar; manténgala pulsada para renombrar o reordenar.",
           "image": "/images/hush-gallery/screenshot-tags.webp",
-          "alt": "Hush Gallery tag management and filter chips",
-          "category": "características"
+          "alt": "Barra de filtro por etiquetas de Hush Gallery",
+          "category": "features"
         },
         {
           "id": "lock",
-          "title": "App Lock (Premium)",
-          "description": "Protect your vault with PIN and Face ID / Touch ID. Auto-lock after inactivity.",
+          "title": "Bloqueo de la app",
+          "description": "PIN (4 o 6 dígitos) con Face ID o Touch ID. Bloqueo automático tras inactividad (Premium).",
           "image": "/images/hush-gallery/screenshot-lock.webp",
-          "alt": "Hush Gallery PIN lock screen",
-          "category": "características"
+          "alt": "Pantalla de bloqueo con PIN de Hush Gallery",
+          "category": "features"
         },
         {
           "id": "backup",
-          "title": "Cloud backup (Premium)",
-          "description": "Backup Now, auto backup, and restore from iCloud or Google Drive.",
-          "image": "/images/hush-gallery/screenshot-backup.webp",
-          "alt": "Hush Gallery backup and restore settings",
-          "category": "características"
-        },
-        {
-          "id": "settings",
-          "title": "Settings",
-          "description": "Security, backup, Premium, language, theme, and account in one place.",
-          "image": "/images/hush-gallery/screenshot-settings.webp",
-          "alt": "Hush Gallery settings screen",
-          "category": "características"
+          "title": "Copia en la nube",
+          "description": "Copia opcional en iCloud (iOS) o Google Drive (Android). Copia manual, restauración y recordatorios (Premium).",
+          "image": "/images/hush-gallery/screenshot-backup-2026.webp",
+          "alt": "Pantalla de copia en la nube de Hush Gallery",
+          "category": "features"
         },
         {
           "id": "premium",
           "title": "Premium",
           "description": "Compra única: elimine anuncios, etiquetas ilimitadas, bloqueo de aplicaciones y acceso a copias de seguridad en la nube.",
+          "image": "/images/hush-gallery/screenshot-premium.webp",
           "alt": "Hush Gallery Premium pantalla de actualización",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "ajustes",
+          "id": "settings",
           "title": "Ajustes",
           "description": "Seguridad, cifrado, copia de seguridad, Premium, idioma, tema, cuenta y Acerca de en un solo centro.",
+          "image": "/images/hush-gallery/screenshot-settings.webp",
           "alt": "Hush Gallery pantalla de configuración",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "incorporación-privada",
+          "id": "onboarding-private",
           "title": "Privado y seguro",
           "description": "Incorporación en el primer inicio: sus medios permanecen en su dispositivo a menos que habilite la copia de seguridad.",
+          "image": "/images/hush-gallery/onboarding-private.webp",
           "alt": "Hush Gallery incorporación de almacenamiento privado",
-          "category": "incorporación"
+          "category": "onboarding"
         },
         {
-          "id": "etiquetas de incorporación",
+          "id": "onboarding-tags",
           "title": "Organizar con etiquetas",
           "description": "La incorporación explica etiquetas personalizadas para filtrar y agrupar fotos y videos.",
+          "image": "/images/hush-gallery/onboarding-tags.webp",
           "alt": "Hush Gallery etiquetas de incorporación",
-          "category": "incorporación"
+          "category": "onboarding"
         }
       ]
     },
     "manual": {
-      "title": "User Manual",
-      "subtitle": "Quick reference for common tasks.",
+      "title": "Manual de usuario",
+      "subtitle": "Guía paso a paso para importar, etiquetar, proteger, hacer copias y compartir.",
       "sections": [
         {
-          "title": "Import from gallery",
+          "title": "1. Primeros pasos",
           "steps": [
-            "Open Hush Gallery → tap + → Import from Gallery.",
-            "Select photos/videos → confirm import.",
-            "Optional: delete originals when prompted.",
+            "Instale Hush Gallery desde App Store o Google Play.",
+            "Acepte el aviso de privacidad del primer inicio. Los archivos se quedan en su dispositivo de forma predeterminada.",
+            "Complete u omita la presentación (almacenamiento privado, etiquetas, copia opcional).",
             "Toca + en la galería para importar tus primeras fotos o vídeos."
           ]
         },
         {
-          "title": "Share from another app",
+          "title": "2. Galería y filtros",
           "steps": [
-            "Select media in Photos, WhatsApp, etc.",
-            "Tap Share → Hush Gallery.",
-            "Open Hush Gallery and complete import.",
+            "Abra la cuadrícula de la galería para ver las miniaturas.",
+            "Filtre por todas, sin etiqueta o sus propias etiquetas.",
+            "Toque ⇅ (ordenar) para ordenar por fecha, tamaño, fecha de importación, nombre o tipo.",
             "Desliza una fila hacia la izquierda para eliminarla; Deshacer aparece antes de la eliminación permanente."
           ]
         },
         {
-          "title": "Enable App Lock (Premium)",
+          "title": "3. Importar archivos",
           "steps": [
-            "Upgrade to Premium if needed.",
-            "Settings → Security → App Lock → set PIN.",
-            "Enable biometric unlock and auto-lock timeout.",
+            "Toque + y elija la fototeca o la cámara.",
+            "Los archivos se copian en el almacenamiento privado de Hush Gallery.",
+            "Si lo desea, elimine los originales cuando la importación lo ofrezca.",
             "Desde otras aplicaciones: Compartir → Hush Gallery, luego abre Hush Gallery para completar."
           ]
         },
         {
-          "title": "Backup and restore",
+          "title": "4. Visor y selección",
           "steps": [
-            "Settings → Backup → Backup Now (Premium).",
-            "Enable Auto Backup for scheduled sync.",
-            "On new device: Restore from Backup after sign-in.",
+            "Toque una miniatura para verla a pantalla completa; pellizque para ampliar.",
+            "Mantenga pulsada una miniatura para activar la selección.",
+            "Seleccione varios elementos para exportar, compartir, etiquetar o eliminar.",
             "Exportar a Galería copia los elementos a la aplicación Fotos del sistema."
           ]
         },
@@ -611,9 +615,7 @@
         {
           "title": "7. Cifrado",
           "steps": [
-            "Configuración → Cifrado para habilitar el cifrado opcional en disco.",
-            "La clave de cifrado se almacena en el enclave/almacén de claves seguro del dispositivo.",
-            "Cuando está habilitado, los archivos multimedia se cifran antes de escribirse localmente."
+            "Los archivos del dispositivo aún no se cifran. Llegará en una versión posterior."
           ]
         },
         {
@@ -735,7 +737,7 @@
         },
         {
           "title": "Enviar comentarios en la aplicación",
-          "description": "Settings → About → Send feedback, or email zuki.apps.dev@gmail.com before leaving a store review."
+          "description": "Ajustes → Acerca de → Enviar comentarios, o escriba a zuki.apps.dev@gmail.com antes de dejar una reseña en la tienda."
         }
       ]
     },
@@ -747,6 +749,265 @@
       "tips": "Consejos",
       "faq": "FAQ",
       "download": "Descargar"
+    },
+    "guides": {
+      "metaTitle": "Guías de Hush Gallery: ocultar fotos y vídeos | Zuki Apps",
+      "metaDescription": "Guías paso a paso para ocultar fotos y vídeos en iPhone y Android: desde WhatsApp, Telegram, la app Fotos o cualquier app con botón Compartir.",
+      "title": "Guías de Hush Gallery",
+      "intro": "Guías breves y prácticas para mantener las fotos y vídeos privados fuera de su galería, con pasos para iPhone y Android.",
+      "labels": {
+        "guides": "Guías",
+        "more": "Más guías",
+        "faq": "Preguntas",
+        "updated": "Actualizado",
+        "read": "Leer la guía",
+        "ctaTitle": "Descargar Hush Gallery",
+        "ctaText": "Gratis en iPhone y Android. Sin cuenta.",
+        "appPage": "Acerca de Hush Gallery"
+      },
+      "items": {
+        "hide-photos-from-any-app": {
+          "metaTitle": "Ocultar fotos de cualquier app en iPhone y Android | Zuki Apps",
+          "metaDescription": "Envíe fotos y vídeos de WhatsApp, Telegram, Google Fotos, Archivos o el correo a una galería privada con el botón Compartir. Sin cuenta.",
+          "title": "Cómo ocultar fotos y vídeos de cualquier app",
+          "intro": "La mayoría de las apps que muestran fotos o vídeos tienen un botón Compartir. Hush Gallery se añade a ese menú, así que puede mover una imagen de un chat, una descarga o un correo a una galería privada con unos toques, sin guardarla antes en su galería.",
+          "sections": [
+            {
+              "heading": "Qué necesita",
+              "paragraphs": [
+                "Hush Gallery en su iPhone o Android. Es gratis y no hace falta cuenta ni iniciar sesión: la galería privada funciona en su dispositivo."
+              ]
+            },
+            {
+              "heading": "En iPhone",
+              "steps": [
+                "Abra la foto o el vídeo en la app donde está: Fotos, WhatsApp, Telegram, Archivos, Mail o cualquier otra.",
+                "Toque el botón Compartir. Para enviar varios a la vez, selecciónelos antes.",
+                "Elija Hush Gallery en el menú de compartir. Si no aparece, vaya al final de la fila de apps, toque Más y añada Hush Gallery.",
+                "Hush Gallery se abre e importa los archivos. La primera vez, acepte el aviso de privacidad y confirme la importación.",
+                "Si Hush Gallery pregunta si desea eliminar los originales de Fotos, elija Eliminar para conservar solo la copia privada."
+              ],
+              "paragraphs": [
+                "En iPhone puede compartir hasta 50 fotos y 50 vídeos a la vez."
+              ]
+            },
+            {
+              "heading": "En Android",
+              "steps": [
+                "Abra la foto o el vídeo en la app donde está: Google Fotos, su galería, WhatsApp, Telegram, Files o cualquier otra.",
+                "Toque Compartir. Para enviar varios a la vez, selecciónelos antes.",
+                "Elija Hush Gallery. Permita el acceso a las fotos si se le pide.",
+                "Hush Gallery importa los archivos a su almacenamiento privado.",
+                "Para quitar los originales, acepte el aviso de eliminación o active en Hush Gallery la eliminación automática de los archivos de origen, en Ajustes → Eliminación."
+              ]
+            },
+            {
+              "heading": "¿Qué pasa con el original?",
+              "paragraphs": [
+                "Al compartir se copia el archivo en Hush Gallery. El original sigue donde estaba, en la galería, un chat o la carpeta de descargas, hasta que lo elimine.",
+                "Con las imágenes de su fototeca, Hush Gallery le ofrece eliminar el original. Los archivos de un chat debe eliminarlos en la app de mensajería si no los quiere ahí.",
+                "Las fotos eliminadas suelen pasar primero al álbum Eliminado o a la papelera. Vacíelo para borrarlas definitivamente."
+              ]
+            },
+            {
+              "heading": "Dónde se guardan los archivos",
+              "paragraphs": [
+                "Los archivos importados se guardan en el almacenamiento privado de Hush Gallery en su teléfono. No aparecen en su galería y otras apps no pueden explorarlos. No se sube nada, salvo que active la copia en la nube, que va a su propia cuenta de iCloud o Google.",
+                "Para bloquear la galería con PIN, Face ID o huella, active el bloqueo de la app (parte de Premium, compra única). Sin él, cualquiera que pueda abrir la app en su teléfono desbloqueado verá su contenido."
+              ]
+            },
+            {
+              "heading": "Si la importación no aparece",
+              "paragraphs": [
+                "Abra usted mismo Hush Gallery: las importaciones pendientes se ejecutan al iniciar la app. Si el menú de compartir mostró un error, vuelva a compartir los archivos."
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "¿Desde qué apps puedo compartir?",
+              "answer": "Desde cualquier app cuyo botón Compartir envíe fotos o vídeos como archivos, como Fotos, Google Fotos, WhatsApp, Telegram, Signal, Archivos, Mail y Gmail. Las apps que no lo permiten no mostrarán Hush Gallery."
+            },
+            {
+              "question": "¿Cuántas fotos puedo compartir a la vez?",
+              "answer": "En iPhone, hasta 50 fotos y 50 vídeos cada vez. En Android, tantas como permita seleccionar la app de origen."
+            },
+            {
+              "question": "¿Compartir sube mis fotos a algún sitio?",
+              "answer": "No. Los archivos pasan de una app a otra en su teléfono. Hush Gallery solo sube archivos si activa la copia en la nube, y en ese caso a su propia cuenta de iCloud o Google."
+            },
+            {
+              "question": "¿Hush Gallery es gratis?",
+              "answer": "Sí. La galería privada, importar, exportar y hasta 5 etiquetas son gratis, con anuncios de banner. Premium es una compra única que añade bloqueo de la app, copia en la nube y etiquetas ilimitadas, y quita los anuncios."
+            }
+          ]
+        },
+        "hide-whatsapp-photos": {
+          "metaTitle": "Ocultar fotos de WhatsApp de la galería | Zuki Apps",
+          "metaDescription": "Evite que WhatsApp llene su galería y mueva fotos y vídeos privados a una galería aparte con el botón Compartir. Pasos para iPhone y Android.",
+          "title": "Cómo ocultar de su galería las fotos y vídeos de WhatsApp",
+          "intro": "WhatsApp puede guardar en la galería cada foto y vídeo que recibe. Aquí verá cómo evitarlo y cómo mover a Hush Gallery las imágenes que quiera mantener privadas.",
+          "sections": [
+            {
+              "heading": "Paso 1: evite que WhatsApp guarde en su galería",
+              "bullets": [
+                "iPhone: en WhatsApp, abra Ajustes → Chats y desactive Guardar en Fotos.",
+                "Android: en WhatsApp, abra Ajustes → Chats y desactive Visibilidad de archivos multimedia."
+              ],
+              "paragraphs": [
+                "También puede cambiarlo para un solo chat: abra el chat, toque el nombre y cambie ahí el ajuste.",
+                "Solo afecta a las fotos y vídeos nuevos. Los ya guardados siguen en su galería; el paso 3 se ocupa de ellos."
+              ]
+            },
+            {
+              "heading": "Paso 2: mueva las fotos privadas a Hush Gallery",
+              "steps": [
+                "Abra el chat y toque la foto o el vídeo.",
+                "Toque el icono de compartir. En Android puede estar en el menú ⋮.",
+                "Elija Hush Gallery en el menú de compartir.",
+                "Se abre Hush Gallery. Confirme la importación."
+              ],
+              "paragraphs": [
+                "Para mover varios a la vez, abra los archivos del chat (toque el nombre del chat y luego Archivos), selecciónelos y compártalos juntos."
+              ]
+            },
+            {
+              "heading": "Paso 3: limpie las fotos de WhatsApp que ya están en su galería",
+              "paragraphs": [
+                "Si el guardado estaba activo, las fotos de WhatsApp suelen estar en un álbum WhatsApp en iPhone o en la carpeta WhatsApp Images en Android.",
+                "Abra ese álbum, seleccione las privadas, compártalas con Hush Gallery y deje que elimine los originales. Después vacíe Eliminado o la papelera."
+              ]
+            },
+            {
+              "heading": "Paso 4: elimine la copia del chat si lo necesita",
+              "paragraphs": [
+                "Mover una foto a la galería privada no la quita del chat. Si tampoco la quiere ahí, elimine el mensaje en WhatsApp."
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "¿Sabrá el remitente que moví la foto?",
+              "answer": "No. Compartir con Hush Gallery ocurre solo en su teléfono y WhatsApp no avisa a nadie."
+            },
+            {
+              "question": "¿Funciona con las fotos de una sola visualización?",
+              "answer": "No. WhatsApp no permite guardar ni compartir fotos o vídeos de una sola visualización."
+            },
+            {
+              "question": "¿Puedo mover mensajes de voz o documentos?",
+              "answer": "No. Hush Gallery solo acepta fotos y vídeos."
+            },
+            {
+              "question": "¿Necesito antes una copia de seguridad de WhatsApp?",
+              "answer": "No. Hush Gallery copia el archivo que comparte. Sus chats y copias de WhatsApp no cambian."
+            }
+          ]
+        },
+        "hide-telegram-photos": {
+          "metaTitle": "Ocultar fotos y vídeos de Telegram | Zuki Apps",
+          "metaDescription": "Evite que Telegram guarde archivos en su galería y mueva fotos y vídeos privados a Hush Gallery con el botón Compartir. iPhone y Android.",
+          "title": "Cómo ocultar fotos y vídeos de Telegram",
+          "intro": "Telegram puede guardar en su galería lo que recibe. Aquí verá cómo desactivarlo y cómo mantener en Hush Gallery las fotos y vídeos privados.",
+          "sections": [
+            {
+              "heading": "Paso 1: desactive el guardado automático de Telegram",
+              "paragraphs": [
+                "En Telegram, abra Ajustes → Datos y almacenamiento y desactive el guardado en la galería. En iPhone se llama Guardar en Fotos; en Android, Guardar en la galería. El nombre exacto puede variar según la versión.",
+                "Solo afecta a los archivos nuevos. Las fotos y vídeos ya guardados siguen en su galería."
+              ]
+            },
+            {
+              "heading": "Paso 2: comparta con Hush Gallery",
+              "steps": [
+                "Abra el chat y toque la foto o el vídeo.",
+                "Abra la opción de compartir: el icono de compartir, o el menú ⋯ o ⋮ y luego Compartir.",
+                "Elija Hush Gallery en el menú de compartir del teléfono.",
+                "Se abre Hush Gallery. Confirme la importación."
+              ],
+              "paragraphs": [
+                "Si Telegram solo ofrece reenviar el archivo a otro chat, guárdelo antes en su galería, compártalo desde ahí con Hush Gallery y deje que elimine el original."
+              ]
+            },
+            {
+              "heading": "Paso 3: limpie las copias",
+              "paragraphs": [
+                "Los archivos de Telegram ya guardados suelen estar en un álbum o carpeta Telegram. Seleccione los privados, compártalos con Hush Gallery y elimine los originales. Después vacíe Eliminado o la papelera.",
+                "La copia del chat permanece hasta que elimine el mensaje en Telegram."
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "¿Puedo importar archivos de chats secretos o canales protegidos?",
+              "answer": "Normalmente no. Telegram limita guardar y compartir en los chats secretos y en los grupos o canales que restringen guardar contenido."
+            },
+            {
+              "question": "¿Telegram avisa a alguien cuando comparto una foto?",
+              "answer": "No. Compartir con Hush Gallery ocurre solo en su teléfono."
+            },
+            {
+              "question": "¿Puedo mover archivos que no sean fotos ni vídeos?",
+              "answer": "No. Hush Gallery solo acepta fotos y vídeos."
+            }
+          ]
+        },
+        "hide-photos-iphone-without-hidden-album": {
+          "metaTitle": "Ocultar fotos en iPhone sin el álbum Oculto | Zuki Apps",
+          "metaDescription": "El álbum Oculto del iPhone se abre con Face ID o el código y sigue en iCloud. Cómo guardar las fotos privadas en una galería aparte.",
+          "title": "Cómo ocultar fotos en iPhone sin el álbum Oculto",
+          "intro": "El álbum Oculto de la app Fotos es una forma rápida de sacar imágenes de su fototeca. Pero tiene límites y, según quién use su teléfono, puede convenirle más una galería privada aparte.",
+          "sections": [
+            {
+              "heading": "Cómo funciona el álbum Oculto",
+              "bullets": [
+                "Desde iOS 16 se abre con Face ID, Touch ID o su código, así que cualquiera que conozca el código del teléfono puede abrirlo.",
+                "Con Fotos en iCloud activado, las fotos ocultas siguen en iCloud y aparecen en el álbum Oculto de sus otros dispositivos Apple.",
+                "Puede ocultar el propio álbum en los ajustes de Fotos, pero las fotos siguen formando parte de su fototeca."
+              ]
+            },
+            {
+              "heading": "¿Álbum Oculto o galería privada aparte?",
+              "bullets": [
+                "Álbum Oculto: integrado y gratis. Usa el bloqueo del teléfono y sigue en su fototeca y en Fotos en iCloud.",
+                "Hush Gallery: las fotos salen de su fototeca y se guardan en el almacenamiento privado de la app, así que nada se sincroniza con Fotos en iCloud. La copia es opcional y va a su propia cuenta de iCloud. El bloqueo de la app, con su propio PIN, es parte de Premium."
+              ]
+            },
+            {
+              "heading": "Mueva fotos de la app Fotos a Hush Gallery",
+              "steps": [
+                "Abra Fotos, toque Seleccionar y elija las fotos y vídeos.",
+                "Toque Compartir y luego Hush Gallery.",
+                "Confirme la importación en Hush Gallery.",
+                "Cuando se le pregunte, deje que Hush Gallery elimine los originales de Fotos.",
+                "Abra Álbumes → Eliminado y bórrelas también ahí. Si no, el iPhone las conserva 30 días."
+              ],
+              "paragraphs": [
+                "También puede importar desde la app: toque + → Importar de la galería.",
+                "¿Ya usa el álbum Oculto? Ábralo, seleccione las fotos y compártalas con Hush Gallery del mismo modo."
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "question": "¿Hush Gallery es más segura que el álbum Oculto?",
+              "answer": "Es distinta, no más fuerte en todo. Hush Gallery mantiene las fotos fuera de su fototeca y de Fotos en iCloud y, con Premium, tras un PIN distinto del código del teléfono. Aún no cifra los archivos del dispositivo; llegará en una versión posterior."
+            },
+            {
+              "question": "¿Se seguirá haciendo copia de mis fotos privadas?",
+              "answer": "No con Fotos en iCloud. Active la copia en la nube de Hush Gallery (Premium) o exporte sus fotos antes de eliminar la app: al desinstalarla se borra su contenido."
+            },
+            {
+              "question": "¿Puedo devolver fotos a mi fototeca más adelante?",
+              "answer": "Sí. Abra una foto y toque Exportar a la galería, o seleccione varias y expórtelas juntas."
+            }
+          ]
+        }
+      }
+    },
+    "press": {
+      "heading": "Hablaron de nosotros (2014)",
+      "disclaimer": "Android Authority nombró a la Hush Gallery original para Android app independiente del día. El artículo describe la versión de DreamBit Apps de 2014, no la actual de Zuki Apps."
     }
   }
 }

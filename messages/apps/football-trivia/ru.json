@@ -13,34 +13,6 @@
     },
     "features": {
       "title": "Ключевые особенности",
-      "categories": {
-        "title": "4 Categories",
-        "description": "210+ questions across four themes",
-        "items": [
-          "World Football",
-          "National Teams",
-          "World Cups",
-          "2026 World Cup"
-        ]
-      },
-      "difficulty": {
-        "title": "Difficulty Levels",
-        "description": "Easy, Medium, and Hard questions",
-        "items": [
-          "Easy",
-          "Medium",
-          "Hard"
-        ]
-      },
-      "stats": {
-        "title": "Statistics & Score",
-        "description": "Track your progress and compete",
-        "items": [
-          "Best scores and streaks",
-          "Accuracy tracking",
-          "Points with streak bonuses"
-        ]
-      },
       "items": [
         {
           "title": "Четыре тематические категории",
@@ -74,7 +46,7 @@
       "statusValue": "iOS · Android",
       "version": "Версия",
       "status": "Платформа",
-      "versionValue": "1.0.4+13"
+      "versionValue": "1.0.10+28"
     },
     "download": {
       "title": "Скачать",
@@ -299,46 +271,52 @@
       "featuresTitle": "Экраны приложений",
       "items": [
         {
-          "id": "дом",
+          "id": "home",
           "title": "Ваш центр для каждого раунда",
           "description": "Запуск игры, панель статистики, сложный режим и быстрые ссылки на таблицу лидеров и достижения.",
           "alt": "Главный экран Football Trivia Master с функцией «Начать игру»",
-          "category": "функции"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-home.webp"
         },
         {
-          "id": "категория",
+          "id": "category",
           "title": "Четыре темы + смешать все",
           "description": "Выберите «Мировой футбол», «Национальные сборные», «Глобальные финалы», «В центре внимания турнира» или «Все категории».",
           "alt": "Выбор категории «Футбольные викторины»",
-          "category": "функции"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-category.webp"
         },
         {
-          "id": "игра",
+          "id": "game",
           "title": "Ударить часы",
           "description": "Четыре варианта каждого вопроса с видимым таймером и индикатором серии.",
           "alt": "Экран вопросов о футболе с таймером",
-          "category": "функции"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-game.webp"
         },
         {
-          "id": "результаты",
+          "id": "results",
           "title": "Просматривайте каждое заработанное вами очко",
           "description": "Разбивка очков, точность и достижения открываются после каждого раунда.",
           "alt": "Результаты Football Trivia и разбивка очков",
-          "category": "функции"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-results.webp"
         },
         {
-          "id": "таблица лидеров",
+          "id": "leaderboard",
           "title": "Соревнуйтесь по всему миру",
           "description": "Глобальный рейтинг по играм Game Center или Google Play.",
           "alt": "Глобальная таблица лидеров Football Trivia",
-          "category": "функции"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-leaderboard.webp"
         },
         {
-          "id": "статистика",
+          "id": "stats",
           "title": "Отслеживать улучшения",
           "description": "Сыгранные игры, точность и производительность по категориям.",
           "alt": "Экран статистики Football Trivia",
-          "category": "функции"
+          "category": "features",
+          "image": "/images/football-trivia/screenshot-stats.webp"
         }
       ]
     },

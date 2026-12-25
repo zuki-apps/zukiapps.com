@@ -1,3 +1,4 @@
+import { legalCopy } from '@/lib/legalMeta';
 import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
@@ -22,8 +23,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'noiseMeterShusher.terms' });
 
   const title = `${t('title')} — Noise Meter — Shusher | Zuki Apps`;
-  const description =
-    'Terms of Use for Noise Meter — Shusher — real-time decibel and noise scoring app. Read the terms and conditions for using the app.';
+  const description = legalCopy(locale, 'terms', 'Noise Meter — Shusher');
 
   return {
     title,
@@ -85,7 +85,7 @@ export default async function NoiseMeterShusherTermsPage({
 
             <div className={`${locale === 'he' || locale === 'ar' ? 'text-right' : 'text-left'}`}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-6">{t('lastUpdated')}</p>
+              <p className="text-gray-600 mb-6">{t('lastUpdated')}</p>
 
               <div className="bg-yellow-50 border-s-4 border-yellow-400 p-4 mb-8 rounded">
                 <p className="text-gray-700 font-semibold">{t('intro')}</p>
@@ -93,13 +93,13 @@ export default async function NoiseMeterShusherTermsPage({
 
               <div className="space-y-8">
                 <section>
-                  <h3 className="text-2xl font-bold text-violet-600 mb-4">{t('section1.title')}</h3>
+                  <h2 className="text-2xl font-bold text-violet-600 mb-4">{t('section1.title')}</h2>
                   <p className="text-gray-700 leading-relaxed mb-4">{t('section1.content')}</p>
                   <p className="text-gray-700 leading-relaxed">{t('section1.content2')}</p>
                 </section>
 
                 <section>
-                  <h3 className="text-2xl font-bold text-violet-600 mb-4">{t('section2.title')}</h3>
+                  <h2 className="text-2xl font-bold text-violet-600 mb-4">{t('section2.title')}</h2>
                   <p className="text-gray-700 leading-relaxed mb-4">{t('section2.content')}</p>
                   <ul
                     className={`list-disc ${locale === 'he' || locale === 'ar' ? 'mr-6' : 'ml-6'} mb-4 space-y-2`}
@@ -113,7 +113,7 @@ export default async function NoiseMeterShusherTermsPage({
                 </section>
 
                 <section>
-                  <h3 className="text-2xl font-bold text-violet-600 mb-4">{t('section19.title')}</h3>
+                  <h2 className="text-2xl font-bold text-violet-600 mb-4">{t('section19.title')}</h2>
                   <p className="text-gray-700 mb-4">{t('section19.content')}</p>
                   <p className="text-gray-700 mb-2">
                     <strong>{tCommon('email')}:</strong>{' '}

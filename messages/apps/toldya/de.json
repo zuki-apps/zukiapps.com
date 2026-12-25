@@ -5,7 +5,8 @@
       "subtitle": "Ich habe es dir gesagt! Beweisen Sie es.",
       "structuredDataDescription": "ToldYa! — soziales Netzwerk für Vorhersagen, Arena-Abstimmung, Auflösung durch den Autor, private Räume, Ergebniskarten und Reputation. Offene Registrierung in der Beta. Android com.zuki.apps.toldya; iOS App Store id6756342206 von Zuki Apps.",
       "seoTitle": "ToldYa! — Soziale Vorhersagen | Zuki Apps",
-      "metaDescription": "Kostenlose soziale Vorhersagen (offene Beta). Arena, private Räume, Reputation. Keine Werbung. iOS & Android."
+      "metaDescription": "Kostenlose soziale Vorhersagen (offene Beta). Arena, private Räume, Reputation. Keine Werbung. iOS & Android.",
+      "description": "Soziale Prognosen (offene Beta): Posten Sie Ihre Vorhersage, bevor es passiert, lassen Sie die Arena abstimmen, lösen Sie auf und beweisen Sie, dass Sie recht hatten. Kostenloser Kern auf iOS und Android, keine Werbung, optionale Abos ToldYa! Plus und Max für mehr Räume und ausführlichere Statistiken. Es geht nur um Reputation, nicht um Glücksspiel mit echtem Geld."
     },
     "back": "Zurück nach Hause",
     "legalNav": {
@@ -21,7 +22,8 @@
       "appStoreUrl": "https://apps.apple.com/app/id6756342206",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.toldya",
       "appStoreAlt": "Download auf der App Store",
-      "googlePlayAlt": "Schalten Sie es ein Google Play"
+      "googlePlayAlt": "Schalten Sie es ein Google Play",
+      "title": "ToldYa! herunterladen"
     },
     "privacy": {
       "title": "Datenschutzrichtlinie",
@@ -38,13 +40,14 @@
         "items": [
           "Kontodaten: E-Mail-Adresse, Benutzername, Anzeigename, Passwort (von unserem Authentifizierungsanbieter in gehashter Form gespeichert), optionale Profilbiografie und Avatarbild, Spracheinstellung und einladungsbezogene Metadaten.",
           "Sozial- und Inhaltsdaten: Vorhersagen (Text, Kategorie, Zieldaten, Status), Stimmen, Likes, Kommentare, Retweets/Shares, Follower-Beziehungen, Reputations- oder Kategoriebewertungen sowie Direktnachrichten, die Sie senden oder empfangen.",
-          "Resolution & dispute data: outcomes submitted by prediction authors (including optional notes and evidence links), resolution timestamps, dispute reports filed by other members, and moderation-queue records related to outcomes.",
-          "Private room data: room names, membership lists, invitations, and predictions scoped to a room (visible only to room members, excluded from public feeds and global leaderboards).",
-          "Safety & moderation data: content reports, block lists, automated content-filter signals, and enforcement actions taken on your account or content.",
+          "Daten zu Ergebnissen und Einsprüchen: von Autoren eingereichte Ergebnisse (einschließlich optionaler Notizen und Beleglinks), Zeitstempel der Auflösung, Einsprüche anderer Mitglieder und zugehörige Datensätze der Moderationswarteschlange.",
+          "Daten privater Räume: Raumnamen, Mitgliederlisten, Einladungen und raumbezogene Prognosen (nur für Raummitglieder sichtbar, nicht in öffentlichen Feeds und globalen Bestenlisten).",
+          "Sicherheits- und Moderationsdaten: Inhaltsmeldungen, Sperrlisten, Signale automatischer Inhaltsfilter und Maßnahmen zu Ihrem Konto oder Ihren Inhalten.",
           "Medien: Fotos oder Videos, die Sie den Vorhersagen hinzufügen, wenn Sie sich dafür entscheiden, sie hochzuladen.",
           "Geräte- und Nutzungsdaten: Gerätetyp, Betriebssystem, App-Version, Push-Benachrichtigungstoken (sofern Sie Benachrichtigungen aktivieren), IP-abgeleitete Region (sofern verfügbar), Absturzprotokolle und Analyseereignisse über Google Firebase Analytics und Crashlytics.",
           "Support und Sicherheit: Informationen, die Sie senden, wenn Sie den Support kontaktieren oder Inhalte oder Benutzer melden.",
-          "Kommunikationsmetadaten: Zeitstempel und Zustellungsstatus für Benachrichtigungen und Nachrichten."
+          "Kommunikationsmetadaten: Zeitstempel und Zustellungsstatus für Benachrichtigungen und Nachrichten.",
+          "Käufe und Abos: Wenn Sie ToldYa! Plus oder Max kaufen, erhalten wir von Apple oder Google Kauf- bzw. Abokennungen und den Status (zum Beispiel Transaktions- oder Kauftoken, Produkt-ID, Ablaufdatum sowie Verlängerungs- oder Erstattungshinweise), um Leistungen freizuschalten, Käufe wiederherzustellen und Missbrauch zu verhindern. Ihre vollständige Kartennummer erhalten oder speichern wir nicht. Die Abrechnung erfolgt durch Apple oder Google."
         ]
       },
       "section3": {
@@ -53,8 +56,8 @@
         "items": [
           "Erstellen und verwalten Sie Ihr Konto, Ihren Einladungszugriff und Ihr Profil",
           "Zeigen Sie Feeds, Arenaansichten, Abstimmungsergebnisse, Kommentare und Benachrichtigungen an",
-          "Operate mandatory prediction resolution, overdue reminders, and dispute review",
-          "Operate private rooms, membership, and room-scoped feeds",
+          "Betrieb der verpflichtenden Auflösung von Vorhersagen, der Erinnerungen bei Verzug und der Prüfung von Einsprüchen",
+          "Betrieb privater Räume, der Mitgliedschaft und der raumbezogenen Feeds",
           "Betreiben Sie Follower-Funktionen, Suche und Reputationsbewertung",
           "Senden Sie von Ihnen aktivierte Push- oder In-App-Benachrichtigungen",
           "Erkennen Sie Missbrauch, setzen Sie unsere Bedingungen durch und reagieren Sie auf Meldungen",
@@ -74,7 +77,8 @@
       },
       "section6": {
         "title": "6. Benutzergenerierte Inhalte und Moderation",
-        "content": "Vorhersagen, Kommentare, Nachrichten und Medien werden vom Benutzer generiert. Wir können Inhalte und Konten überprüfen, entfernen oder einschränken, die gegen unsere Nutzungsbedingungen oder geltendes Recht verstoßen. Entfernte Inhalte bleiben möglicherweise für einen begrenzten Zeitraum in Backups, bevor sie gelöscht werden."
+        "content": "Vorhersagen, Kommentare, Nachrichten und Medien werden vom Benutzer generiert. Wir können Inhalte und Konten überprüfen, entfernen oder einschränken, die gegen unsere Nutzungsbedingungen oder geltendes Recht verstoßen. Entfernte Inhalte bleiben möglicherweise für einen begrenzten Zeitraum in Backups, bevor sie gelöscht werden.",
+        "content2": "Wir können Inhalte und Konten, die gegen unsere Bedingungen oder geltendes Recht verstoßen, prüfen, entfernen, einschränken oder berichtigen, auch nach einem Einspruch gegen ein Ergebnis. Entfernte Inhalte können vor der endgültigen Löschung für begrenzte Zeit in Sicherungen verbleiben. Zum Kinderschutz siehe https://zukiapps.com/toldya/safety"
       },
       "section7": {
         "title": "7. Aufbewahrung",
@@ -110,9 +114,30 @@
         "title": "Kontakt",
         "content": "Fragen zu dieser Datenschutzerklärung oder Ihren Daten:",
         "email": "zukiapps@gmail.com",
-        "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
+        "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL",
+        "content2": "Nutzungsbedingungen: https://zukiapps.com/toldya/terms · Support und Hilfe: https://zukiapps.com/toldya/support · Kinderschutzstandards: https://zukiapps.com/toldya/child-safety"
       },
-      "metaDescription": "Datenschutzrichtlinie für ToldYa! soziales Netzwerk – Konto, UGC, Firebase, Moderation, Ihre Rechte und Kontolöschung."
+      "metaDescription": "Datenschutzrichtlinie für ToldYa! soziales Netzwerk – Konto, UGC, Firebase, Moderation, Ihre Rechte und Kontolöschung.",
+      "section14": {
+        "title": "14. Auflösung von Prognosen und Einsprüche",
+        "content": "Nach Ablauf der Abstimmungsfrist muss der Autor das Ergebnis (eingetroffen, nicht eingetroffen oder ungültig/abgesagt) mit einer gegebenenfalls erforderlichen Notiz einreichen. Andere Mitglieder können Einspruch erheben, wenn sie das Ergebnis für falsch halten. Einsprüche werden mit Ihrer Kontokennung, dem Verweis auf die Prognose, einer optionalen Begründung und einem Zeitstempel gespeichert und zur Prüfung durch Menschen an unsere Moderation weitergeleitet.",
+        "content2": "Ein Einspruch ändert das angezeigte Ergebnis nicht sofort. Wir bemühen uns, Einsprüche ohne Bezug zum Kinderschutz in angemessener Zeit zu prüfen (in der Regel innerhalb von 14 Werktagen). Wir können ein Ergebnis berichtigen, vom Autor weitere Angaben verlangen oder einen Einspruch bei unzureichenden Belegen ablehnen. Überfällige, nicht aufgelöste öffentliche Prognosen können Erinnerungen auslösen und in manchen Fällen das Posten neuer öffentlicher Prognosen einschränken, bis sie aufgelöst sind."
+      },
+      "section15": {
+        "title": "15. Private Räume",
+        "content": "In privaten Räumen erstellen eingeladene Mitglieder Prognosen, die nur in diesem Raum sichtbar sind. Wir verarbeiten Raumnamen, Nutzer-IDs von Erstellern und Mitgliedern, Einladungen sowie raumbezogene Prognosen, Stimmen und Kommentare. Diese Daten erscheinen nicht in öffentlichen Feeds oder globalen Reputationslisten.",
+        "content2": "Die Mitgliedschaft in einem Raum ist für andere Mitglieder desselben Raums sichtbar. In privaten Räumen gelten dieselben Community-Standards sowie Melde-, Blockier- und Moderationsverfahren. Raumdaten werden gelöscht oder anonymisiert, wenn Sie Ihr Konto löschen oder ein Raum entfernt wird, vorbehaltlich der oben beschriebenen Sicherungen und gesetzlichen Aufbewahrungspflichten."
+      },
+      "section16": {
+        "title": "16. Teilen außerhalb des Dienstes",
+        "content": "Der Dienst kann Ihnen ermöglichen, eine teilbare Bildkarte zu erstellen (zum Beispiel nach einer aufgelösten Prognose), die Ihren Benutzernamen, den Prognosetext, das Ergebnis, eine Stimmenübersicht und unser Branding enthält. Diese Karte wird auf Ihrem Gerät erstellt und über von Ihnen gewählte Drittanbieter-Apps geteilt (über das Teilen-Menü des Systems). Wir posten geteilte Karten nicht automatisch in Ihrem Namen.",
+        "content2": "Sobald Sie Inhalte außerhalb von ToldYa! teilen, gelten für diese Kopie die Bedingungen und die Datenschutzerklärung der empfangenden Plattform. Sie sind dafür verantwortlich, was Sie mit wem teilen. Enthaltene Deep Links können eine Anmeldung erfordern, um die vollständige Arena zu sehen."
+      },
+      "section17": {
+        "title": "17. Käufe und Abos",
+        "content": "ToldYa! Plus und Max sind optionale, sich automatisch verlängernde Abos, die über den Apple App Store oder Google Play gekauft werden. Wir verarbeiten Kaufverlauf und Abostatus ausschließlich für die Funktion der App (Leistungen, Wiederherstellung, Betrugsprävention). Wir verkaufen diese Daten nicht und nutzen sie nicht für App-übergreifendes Tracking.",
+        "content2": "Apple und Google verarbeiten Ihre Zahlung nach ihren Datenschutzrichtlinien. Wenden Sie sich für Erstattungen gemäß deren Richtlinien an Apple oder Google. Sie können jederzeit in den Kontoeinstellungen des Stores oder über Abo verwalten in ToldYa! verwalten oder kündigen, wenn ein Tarif aktiv ist."
+      }
     },
     "terms": {
       "title": "Nutzungsbedingungen",
@@ -142,8 +167,8 @@
           "Verwenden Sie Ihre wahre Identität nur so, wie es das Produkt zulässt (keine Identitätsfälschungen oder irreführenden Profile).",
           "Ohne Genehmigung dürfen Sie den Dienst nicht scrapen, zurückentwickeln oder überlasten",
           "Stimmen, Rankings oder Ruf nicht durch Bots, koordiniertes unauthentisches Verhalten oder Exploits manipulieren",
-          "Resolve your own predictions honestly after the deadline when you are the author",
-          "Not submit false or misleading resolution outcomes",
+          "Lösen Sie als Autor Ihre eigenen Prognosen nach der Frist ehrlich auf",
+          "Keine falschen oder irreführenden Ergebnisse einreichen",
           "Melden Sie Inhalte oder Benutzer, von denen Sie glauben, dass sie gegen diese Bedingungen verstoßen"
         ]
       },
@@ -186,7 +211,8 @@
       },
       "section9": {
         "title": "9. Haftungsausschluss für Abstimmungen und Vorhersagen",
-        "content": "Abstimmungen und Kommentare spiegeln die Meinung der Community wider, nicht die von uns überprüften Fakten. Wir übernehmen keine Garantie für die Genauigkeit von Vorhersagen oder Ergebnissen. Die Nutzung der Inhalte anderer erfolgt auf eigenes Risiko."
+        "content": "Abstimmungen und Kommentare spiegeln die Meinung der Community wider, nicht die von uns überprüften Fakten. Wir übernehmen keine Garantie für die Genauigkeit von Vorhersagen oder Ergebnissen. Die Nutzung der Inhalte anderer erfolgt auf eigenes Risiko.",
+        "content2": "Die Nutzung fremder Inhalte und von der Community gemeldeter Ergebnisse erfolgt auf eigenes Risiko. Reputationswerte und Bestenlisten berücksichtigen keine unaufgelösten Prognosen und keine reinen Rauminhalte, wie im Produkt beschrieben."
       },
       "section10": {
         "title": "10. Datenschutz",
@@ -207,8 +233,52 @@
         "content": "Diese Bedingungen unterliegen den Gesetzen des Staates Israel, ohne Rücksicht auf Kollisionsnormen, es sei denn, zwingende Verbraucherschutzbestimmungen in Ihrem Land erfordern etwas anderes. Gerichte in Israel haben die ausschließliche Zuständigkeit, soweit zulässig, vorbehaltlich zwingender örtlicher Rechte."
       },
       "section19": {
-        "title": "Kontakt",
+        "title": "19. Abos (ToldYa! Plus und Max)",
+        "content": "ToldYa! bietet optionale, sich automatisch verlängernde Abos an: ToldYa! Plus und ToldYa! Max (monatlich oder jährlich), die nur über den Apple App Store und Google Play verkauft werden. Sie schalten Extras frei, etwa mehr eigene Räume, ausführlichere persönliche Statistiken, Designs und Raumwerkzeuge. Ein Abo ändert nie Punkte, Reputation, Rang oder Bestenlisten. Die Preise werden beim Kauf im Store angezeigt und können je nach Land und Steuern abweichen. Die Zahlung wird bei Kaufbestätigung über Ihre Apple-ID oder Ihr Google-Play-Konto abgerechnet.",
+        "content2": "Abos verlängern sich automatisch um denselben Zeitraum zum dann geltenden Preis, sofern Sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums (Apple) oder vor dessen Ende (Google Play) kündigen. Verwalten oder kündigen Sie in den Kontoeinstellungen des Stores (iOS: Einstellungen → [Ihr Name] → Abonnements; Android: Google Play → Zahlungen und Abos → Abos) oder über Abo verwalten unter ToldYa! Einstellungen → Mitgliedschaft. Erstattungen erfolgen durch Apple oder Google nach deren Richtlinien. Nutzen Sie nach einer Neuinstallation Käufe wiederherstellen. Ein Abo ist mit einem ToldYa!-Konto verknüpft. Herabstufung oder Ablauf löschen keine Räume oder Inhalte, aber Beschränkungen und kostenpflichtige Werkzeuge können gelten, bis Sie erneut abonnieren. Das Löschen des Kontos beendet die Abrechnung im Store nicht.",
+        "items": [
+          "Automatische Verlängerung bis zur Kündigung im App Store oder bei Google Play (oder über Abo verwalten in der App)",
+          "Jederzeit in den Abo-Einstellungen des Stores kündbar; Erstattungen nach den Richtlinien von Apple oder Google",
+          "Käufe wiederherstellen verknüpft das Store-Abo mit einem ToldYa!-Konto",
+          "Wir verkaufen keine digitalen Abos außerhalb von Apple oder Google"
+        ]
+      },
+      "section14": {
+        "title": "14. Pflichten des Autors bei der Auflösung",
+        "content": "Wenn Sie eine Prognose erstellen, sind Sie dafür verantwortlich, nach Ablauf der Abstimmungsfrist das richtige Ergebnis einzureichen (eingetroffen, nicht eingetroffen oder ungültig/abgesagt). Sie dürfen Ergebnisse nicht absichtlich falsch angeben. Überfällige Prognosen können als „Ergebnis ausstehend“ angezeigt werden, Erinnerungen auslösen und Ihre Möglichkeit einschränken, neue öffentliche Prognosen zu erstellen, bis sie aufgelöst sind.",
+        "content2": "Optionale Notizen oder Beleglinks, die Sie bei der Auflösung angeben, werden mit der Prognose gespeichert und können für Mitglieder sichtbar sein, die diese Prognose sehen können. Wir können Ergebnisse für ungültig erklären oder berichtigen, wenn sie gegen diese Bedingungen verstoßen oder einem Einspruch stattgegeben wurde."
+      },
+      "section15": {
+        "title": "15. Einsprüche gegen Ergebnisse",
+        "content": "Mitglieder, die nicht Autor sind, können ein eingereichtes Ergebnis anfechten, wenn sie es für falsch halten. Einsprüche müssen in gutem Glauben über die App eingereicht werden. Ein Einspruch ändert weder Ergebnis noch Abstimmungsverlauf oder Reputationswert sofort.",
+        "content2": "Wir prüfen Einsprüche in unserem Moderationsverfahren und können ihnen stattgeben, sie ablehnen oder ein Ergebnis berichtigen. Wiederholte leichtfertige oder missbräuchliche Einsprüche können zu Kontoeinschränkungen führen. Wir entscheiden nach billigem Ermessen, um die Integrität der Community zu schützen."
+      },
+      "section16": {
+        "title": "16. Private Räume",
+        "content": "In privaten Räumen können eingeladene Mitglieder Prognosen posten, die nur in diesem Raum sichtbar sind. Ersteller und Mitglieder müssen diese Bedingungen und die Community-Standards einhalten. Prognosen in Räumen sind keine Wetten, Einsätze oder Verträge über Geld oder Preise.",
+        "content2": "Die Zahl der Raummitglieder ist wie in der App angegeben begrenzt. Nutzen Sie private Räume nicht, um andere zu belästigen, illegale Inhalte zu teilen oder Maßnahmen zu umgehen. Wir können Räume, Prognosen oder Mitglieder entfernen, die gegen diese Bedingungen verstoßen. Globale Bestenlisten und die öffentliche Reputation berücksichtigen keine reinen Raumprognosen."
+      },
+      "section17": {
+        "title": "17. Teilen von Ergebniskarten",
+        "content": "Der Dienst kann Ihnen ermöglichen, eine Bildkarte mit der Zusammenfassung einer aufgelösten Prognose zu exportieren (einschließlich Benutzername, Frage, Ergebnis und Branding) und über Drittanbieter-Apps zu teilen. Sie sind dafür verantwortlich, dass geteilte Inhalte diesen Bedingungen und den Richtlinien der jeweiligen Plattform entsprechen.",
+        "content2": "Verwenden Sie geteilte Karten nicht, um Ergebnisse falsch darzustellen, sich als andere auszugeben oder verbotene Inhalte zu bewerben. Geteilte Deep Links können ein Konto erfordern, um die zugrunde liegende Arena zu sehen."
+      },
+      "section18": {
+        "title": "18. Sicherheitswerkzeuge (Anforderungen von Apple und Google)",
+        "content": "Da ToldYa! nutzergenerierte Inhalte enthält, stellen wir Folgendes bereit:",
+        "items": [
+          "Meldefunktion in der App für Prognosen, Kommentare, Profile und Nachrichten (soweit verfügbar)",
+          "Die Möglichkeit, Nutzer zu blockieren, sodass ihre Inhalte in Ihrem Feed ausgeblendet werden",
+          "Veröffentlichte Community-Richtlinien und eine Seite mit Kinderschutzstandards",
+          "Eine veröffentlichte Support-Adresse und eine zuständige Kontaktperson für Kinderschutz",
+          "Moderation und Durchsetzung, einschließlich Entfernung verstoßender Inhalte und Sperrung oder Kündigung von Konten"
+        ],
+        "content2": "Sie müssen diese Werkzeuge verantwortungsvoll nutzen. Falsche oder böswillige Meldungen können zu Maßnahmen gegen Ihr Konto führen."
+      },
+      "section20": {
+        "title": "20. Kontakt",
         "content": "Fragen zu diesen Bedingungen:",
+        "content2": "Datenschutzerklärung: https://zukiapps.com/toldya/privacy · Community-Richtlinien: https://zukiapps.com/toldya/community · Support und Hilfe: https://zukiapps.com/toldya/support · Kinderschutzstandards: https://zukiapps.com/toldya/child-safety · Konto löschen: https://zukiapps.com/toldya/delete-account",
         "email": "zukiapps@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       }
@@ -230,7 +300,7 @@
       },
       "stepsEmail": {
         "title": "Sie können nicht auf die App zugreifen?",
-        "content": "Email zukiapps@gmail.com from the address linked to your account with the subject “Delete my ToldYa account”. Include your username so we can verify ownership. We may ask for additional verification before processing the request."
+        "content": "Schreiben Sie von der mit Ihrem Konto verknüpften Adresse an zukiapps@gmail.com mit dem Betreff „Delete my ToldYa account“. Geben Sie Ihren Benutzernamen an, damit wir die Inhaberschaft prüfen können. Vor der Bearbeitung können wir eine weitere Bestätigung verlangen."
       },
       "data": {
         "title": "Daten entfernt",
@@ -251,6 +321,10 @@
         "email": "zukiapps@gmail.com",
         "privacyLink": "Datenschutzrichtlinie",
         "termsLink": "Nutzungsbedingungen"
+      },
+      "subscriptionNote": {
+        "title": "Abos",
+        "content": "Wenn Sie ToldYa! Plus oder Max haben, kündigen Sie das Abo vor oder nach dem Löschen Ihres Kontos im App Store oder bei Google Play. Andernfalls kann der Store weiter abrechnen."
       }
     },
     "childSafety": {
@@ -300,7 +374,7 @@
         "title": "8. Ausgewiesener Ansprechpartner für Kindersicherheit",
         "content": "Der ausgewiesene Ansprechpartner für Kindersicherheit, CSAM-Präventionspraktiken und Einhaltung der Google Play-Kindersicherheitsstandards ist bereit, auf Anfragen von Plattformen, Regulierungsbehörden und Benutzern zu antworten:",
         "email": "liorzukman@gmail.com",
-        "content2": "For general app support (non–child-safety), you may also contact zukiapps@gmail.com. For privacy requests, see our Privacy Policy.",
+        "content2": "Für allgemeinen App-Support (nicht Kinderschutz) können Sie auch an zukiapps@gmail.com schreiben. Zu Datenschutzanfragen siehe unsere Datenschutzerklärung.",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       },
       "metaDescription": "ToldYa! veröffentlichte Kindersicherheitsstandards gegen CSAE – Nulltoleranz, In-App-Berichterstattung, Moderation, Einhaltung gesetzlicher Vorschriften und benannter Ansprechpartner."
@@ -308,7 +382,17 @@
     "pilot": {
       "badge": "Beta — kostenlos beitreten",
       "title": "Jetzt in der Beta",
-      "message": "ToldYa! ist in offener Beta im App Store und bei Google Play. Posten Sie Vorhersagen, stimmen Sie in der Arena ab, lösen Sie auf, wenn Sie recht hatten, teilen Sie Ergebniskarten und nutzen Sie private Räume mit Freunden."
+      "message": "ToldYa! ist in offener Beta im App Store und bei Google Play. Posten Sie Vorhersagen, stimmen Sie in der Arena ab, lösen Sie auf, wenn Sie recht hatten, teilen Sie Ergebniskarten und nutzen Sie private Räume mit Freunden.",
+      "inviteNote": "Jeder kann sich mit E-Mail und Passwort registrieren, ohne Einladungscode. Kostenloser Kern ohne Werbung, optional Plus und Max über die Stores, kein Glücksspiel mit echtem Geld. Nicht für Kinder unter 13 Jahren.",
+      "highlights": [
+        "Posten Sie Prognosen, die Ihre Follower sehen; Abstimmung in der Arena mit Kommentaren und Reaktionen",
+        "Autoren müssen nach der Frist auflösen: Verantwortung ist eingebaut",
+        "Trefferquoten nach Kategorie (0–100) und Bestenliste: Beweisen Sie Ihr Wissen",
+        "Private Räume für Prognosen mit Freunden (Raumlimits je nach Free / Plus / Max)",
+        "Teilen Sie Ergebniskarten, wenn Sie recht hatten",
+        "12 Sprachen, darunter Englisch, Hebräisch und Arabisch mit Rechts-nach-links-Layout · Melden, Blockieren und Sicherheitswerkzeuge",
+        "Kostenloser Kern + optional ToldYa! Plus und Max: nur Reputation, nie Pay-to-win"
+      ]
     },
     "underConstruction": {
       "badge": "Coming Soon",
@@ -341,12 +425,17 @@
         "childSafety": {
           "title": "Kindersicherheitsstandards",
           "description": "CSAE Richtlinie und benannter Kontakt"
+        },
+        "community": {
+          "title": "Community-Richtlinien",
+          "description": "Regeln für Prognosen, Abstimmungen und nutzergenerierte Inhalte"
         }
       },
       "faq": {
         "title": "Häufig gestellte Fragen",
         "q1": {
-          "question": "Was ist ToldYa!?"
+          "question": "Was ist ToldYa!?",
+          "answer": "ToldYa! ist eine soziale App für Prognosen: Posten Sie Ihre Vorhersage, bevor es passiert, stimmen Sie in der Arena ab, bauen Sie Reputation auf und beweisen Sie, dass Sie recht hatten. Kostenloser Kern auf iOS und Android ohne Werbung. Optionale Mitgliedschaften Plus und Max. Offene Registrierung während der Beta."
         },
         "q2": {
           "question": "Brauche ich einen Einladungscode?",
@@ -362,7 +451,7 @@
         },
         "q6": {
           "question": "Wie melde ich Bedenken hinsichtlich der Sicherheit von Kindern?",
-          "answer": "See our Child Safety Standards page at https://zukiapps.com/toldya/child-safety for CSAE policy and the designated child safety contact. For general support, email zukiapps@gmail.com."
+          "answer": "Auf unserer Seite mit Kinderschutzstandards unter https://zukiapps.com/toldya/safety finden Sie die CSAE-Richtlinie und die zuständige Kontaktperson. Allgemeiner Support: zukiapps@gmail.com."
         },
         "q7": {
           "question": "Wie funktioniert Arena-Voting?",
@@ -373,12 +462,24 @@
           "answer": "iOS: https://apps.apple.com/il/app/toldya-double-or-nothing/id6756342206 · Android: https://play.google.com/store/apps/details?id=com.zuki.apps.toldya · Produktseite: https://zukiapps.com/toldya"
         },
         "q9": {
-          "question": "How do prediction resolution and disputes work?",
-          "answer": "After the voting deadline, the prediction author must submit the outcome. Other members can dispute an outcome they believe is wrong through the in-app flow. Disputes are reviewed by our team and do not instantly change the result. See our Terms of Use for details."
+          "question": "Wie funktionieren die Auflösung von Vorhersagen und Einsprüche?",
+          "answer": "Nach der Abstimmungsfrist muss der Autor das Ergebnis einreichen. Andere Mitglieder können ein Ergebnis, das sie für falsch halten, in der App anfechten. Unser Team prüft Einsprüche; das Ergebnis ändert sich nicht sofort. Einzelheiten stehen in unseren Nutzungsbedingungen."
         },
         "q10": {
-          "question": "What are private rooms?",
-          "answer": "Private rooms let invited friends make predictions visible only within that room—not in public feeds or global leaderboards. The same community rules, reporting, and blocking apply inside rooms."
+          "question": "Was sind private Räume?",
+          "answer": "In privaten Räumen erstellen eingeladene Freunde Prognosen, die nur in diesem Raum sichtbar sind, nicht in öffentlichen Feeds oder globalen Bestenlisten. Dieselben Community-Regeln sowie Melden und Blockieren gelten auch dort."
+        },
+        "q4": {
+          "question": "Hat ToldYa! Werbung oder Abos?",
+          "answer": "Keine Werbung. Der Kern der App ist kostenlos. Optionale, sich automatisch verlängernde Abos ToldYa! Plus und Max werden über Apple und Google verkauft und bieten mehr Räume, ausführlichere Statistiken, Designs und Raumwerkzeuge. Eine Mitgliedschaft ändert nie Punkte oder Bestenlisten."
+        },
+        "q11": {
+          "question": "Wo finde ich die Community-Regeln?",
+          "answer": "Die Community-Richtlinien (Respekt, ehrliche Prognosen, verbotene Inhalte, Melden und Blockieren) stehen unter https://zukiapps.com/toldya/community. Kinderschutz / CSAE: https://zukiapps.com/toldya/child-safety"
+        },
+        "q12": {
+          "question": "Wie kündige ich Plus oder Max?",
+          "answer": "Kündigen Sie in Ihrem Store-Konto: iOS Einstellungen → Abonnements oder Google Play → Zahlungen und Abos → Abos. Sie können auch Abo verwalten unter ToldYa! Einstellungen → Mitgliedschaft nutzen. Für Erstattungen gelten die Richtlinien von Apple oder Google."
         }
       },
       "additionalHelp": {
@@ -409,7 +510,187 @@
     },
     "faq": {
       "title": "Häufige Fragen",
-      "viewAllSupport": "Support & Hilfe →"
+      "viewAllSupport": "Support & Hilfe →",
+      "subtitle": "Offene Beta auf iOS und Android: kostenloser Kern, keine Werbung, optionale Mitgliedschaften Plus und Max.",
+      "items": [
+        {
+          "question": "Was ist ToldYa!?",
+          "answer": "ToldYa! ist eine App für soziale Prognosen von Zuki Apps. Posten Sie Ihre Vorhersage, bevor es passiert, stimmen Sie in der Arena ab, bauen Sie eine Reputation auf und beweisen Sie, dass Sie recht hatten. Posten, Abstimmen, Folgen und Reputation sind kostenlos. Optional schalten ToldYa! Plus und Max mehr Räume und ausführlichere Statistiken frei. Offene Beta auf iOS und Android, keine Werbung, kein Glücksspiel mit echtem Geld."
+        },
+        {
+          "question": "Brauche ich einen Einladungscode?",
+          "answer": "Nein. Jeder kann sich mit E-Mail und Passwort registrieren. Kein Einladungscode."
+        },
+        {
+          "question": "Ist ToldYa! kostenlos?",
+          "answer": "Ja, der Kern der App ist kostenlos und werbefrei. Optionale, sich automatisch verlängernde Abos ToldYa! Plus und Max (monatlich oder jährlich über App Store oder Google Play) schalten Extras frei, etwa mehr eigene Räume, ausführlichere persönliche Statistiken, Designs und Raumwerkzeuge. Eine Mitgliedschaft ändert nie Punkte oder Bestenlisten. Es geht nur um Reputation, nicht um Glücksspiel mit echtem Geld."
+        },
+        {
+          "question": "Was sind ToldYa! Plus und Max?",
+          "answer": "Optionale Mitgliedschaften, die nur über den Apple App Store und Google Play verkauft werden. Sie verlängern sich automatisch, sofern Sie nicht in den Kontoeinstellungen des Stores (oder über Abo verwalten in der App) kündigen. Preise sehen Sie beim Kauf im Store. Für Erstattungen gelten die Richtlinien von Apple oder Google. Nutzen Sie nach einer Neuinstallation Käufe wiederherstellen. Ein Abo ist mit einem ToldYa!-Konto verknüpft."
+        },
+        {
+          "question": "Wie funktioniert die Abstimmung in der Arena?",
+          "answer": "Sie posten eine Prognose, und die Community stimmt ab, ob sie eintrifft. Nach der Frist muss der Autor das Ergebnis einreichen. Ergebnisse aktualisieren Ihre Reputation in der Kategorie."
+        },
+        {
+          "question": "Was sind private Räume?",
+          "answer": "In privaten Räumen erstellen eingeladene Freunde Prognosen, die nur dort sichtbar sind, nicht in öffentlichen Feeds oder globalen Bestenlisten. Es gelten dieselben Community-Regeln."
+        },
+        {
+          "question": "Welche Sprachen werden unterstützt?",
+          "answer": "12 Sprachen in der App, darunter Englisch, Hebräisch und Arabisch, mit vollständigem Rechts-nach-links-Layout für Hebräisch und Arabisch."
+        },
+        {
+          "question": "Wie lösche ich mein Konto?",
+          "answer": "In der App: Einstellungen → Konto löschen. Oder folgen Sie https://zukiapps.com/toldya/delete-account. Die Löschung ist endgültig. Ein Store-Abo kündigen Sie separat in den Abonnements des App Store oder von Google Play."
+        },
+        {
+          "question": "Wo melde ich Bedenken zum Kinderschutz?",
+          "answer": "Unter https://zukiapps.com/toldya/child-safety finden Sie die CSAE-Standards und die zuständige Kontaktperson. Allgemeiner Support: zukiapps@gmail.com."
+        },
+        {
+          "question": "Wo finde ich die Community-Regeln?",
+          "answer": "Die Community-Richtlinien stehen unter https://zukiapps.com/toldya/community. In privaten Räumen gelten dieselben Regeln."
+        },
+        {
+          "question": "Ist ToldYa! eine Glücksspiel- oder Wett-App?",
+          "answer": "Nein. Es gibt kein echtes Geld, keine Wallets, keine Geldpreise und keine Auszahlungen. Bei ToldYa! geht es nur um Reputation. Prognosen sind Unterhaltung, keine Finanzverträge."
+        },
+        {
+          "question": "Was passiert, wenn ein Autor eine Prognose nie auflöst?",
+          "answer": "Die Prognose bleibt im Status „Ergebnis ausstehend“. Der Autor erhält Erinnerungen, und überfällige Prognosen können ihn daran hindern, neue öffentliche Prognosen zu posten, bis sie aufgelöst sind."
+        },
+        {
+          "question": "Kann ich meine Stimme ändern?",
+          "answer": "Nein, pro Prognose gibt es eine Stimme. Sobald Sie in der Arena abgestimmt haben, steht sie fest."
+        }
+      ]
+    },
+    "pageNav": {
+      "screenshots": "Screenshots",
+      "howTo": "So funktioniert es",
+      "faq": "FAQ",
+      "download": "Download"
+    },
+    "screenshots": {
+      "title": "Screenshots",
+      "subtitle": "Echte App-Bildschirme aus ToldYa!: Prognosen posten, in der Arena abstimmen und beweisen, dass Sie es vorhergesagt haben.",
+      "featuresTitle": "App-Bildschirme",
+      "items": [
+        {
+          "id": "home-feed",
+          "title": "Startseite",
+          "description": "Sehen Sie Prognosen der Nutzer, denen Sie folgen. Stimmen Sie in der Arena ab oder posten Sie Ihre eigene.",
+          "image": "/images/toldya/sim-home-feed.webp",
+          "alt": "Startseite von ToldYa! mit aktuellen Prognosen",
+          "category": "features"
+        },
+        {
+          "id": "create",
+          "title": "Prognose erstellen",
+          "description": "Schreiben Sie Ihre Prognose, wählen Sie Kategorie und Frist und veröffentlichen Sie sie zur Abstimmung in der Arena.",
+          "image": "/images/toldya/sim-create.webp",
+          "alt": "ToldYa!-Bildschirm zum Erstellen einer Prognose",
+          "category": "features"
+        },
+        {
+          "id": "arena",
+          "title": "Abstimmung in der Arena",
+          "description": "Die Arena zeigt Stimmen, Kommentare und Reaktionen zu einer Prognose in Echtzeit. Sehen Sie, wer richtig liegt.",
+          "image": "/images/toldya/sim-arena.webp",
+          "alt": "ToldYa!-Arena mit Stimmen und Kommentaren zu einer Prognose",
+          "category": "features"
+        },
+        {
+          "id": "profile",
+          "title": "Ihr Profil",
+          "description": "Verfolgen Sie Ihre Trefferquote nach Kategorie, sehen Sie aufgelöste Prognosen und teilen Sie Ihre Reputation.",
+          "image": "/images/toldya/sim-profile.webp",
+          "alt": "ToldYa!-Profil mit Trefferquoten nach Kategorie",
+          "category": "features"
+        },
+        {
+          "id": "search-categories",
+          "title": "Suche und Kategorien",
+          "description": "Entdecken Sie Prognosen nach Kategorie: Sport, Unterhaltung, Technik und mehr.",
+          "image": "/images/toldya/sim-search-categories.webp",
+          "alt": "Such- und Kategoriebildschirm von ToldYa!",
+          "category": "features"
+        },
+        {
+          "id": "messages",
+          "title": "Direktnachrichten",
+          "description": "Senden Sie anderen ToldYa!-Mitgliedern private Nachrichten.",
+          "image": "/images/toldya/sim-messages.webp",
+          "alt": "Bildschirm für Direktnachrichten in ToldYa!",
+          "category": "features"
+        }
+      ]
+    },
+    "links": {
+      "navTitle": "Offizielle ToldYa!-Seiten (App Store und Google Play)",
+      "productPage": "Produktseite",
+      "websiteLabel": "Website / Support",
+      "privacyLabel": "Datenschutzerklärung",
+      "termsLabel": "Nutzungsbedingungen",
+      "communityLabel": "Community-Richtlinien",
+      "supportLabel": "Support und Hilfe",
+      "deleteAccountLabel": "Konto löschen",
+      "childSafetyLabel": "Kinderschutzstandards"
+    },
+    "community": {
+      "title": "Community-Richtlinien",
+      "lastUpdated": "Zuletzt aktualisiert: Dezember 2026",
+      "intro": "ToldYa! ist eine App für soziale Prognosen. Posten Sie Vorhersagen, stimmen Sie in der Arena ab und beweisen Sie, dass Sie recht hatten, ohne Belästigung, Betrug oder illegale Inhalte.",
+      "section1": {
+        "title": "1. Respektvoll bleiben",
+        "content": "Widersprechen Sie Prognosen, aber greifen Sie nicht die Person an.",
+        "items": [
+          "Keine Belästigung, Hassrede, Drohungen oder Mobbing",
+          "Geben Sie sich nicht als andere Personen, Marken oder Nutzer aus",
+          "Bleiben Sie in Kommentaren und Nachrichten höflich, auch in privaten Räumen"
+        ]
+      },
+      "section2": {
+        "title": "2. Ehrlich bleiben",
+        "content": "Prognosen sind Meinungen, keine Finanz-, Rechts- oder medizinische Beratung.",
+        "items": [
+          "Kein Spam, keine Bots und keine Manipulation von Stimmen, Followern oder Meldungen",
+          "Täuschen Sie andere nicht über Ergebnisse oder Ihre Identität",
+          "Verwenden Sie Ergebniskarten nicht, um ein Resultat falsch darzustellen"
+        ]
+      },
+      "section3": {
+        "title": "3. Verbotene Inhalte",
+        "content": "Folgendes ist auf ToldYa! nicht erlaubt:",
+        "items": [
+          "Illegale Inhalte, einschließlich sexuellen Missbrauchs und Ausbeutung von Kindern (siehe Kinderschutzstandards)",
+          "Sexuelle Inhalte mit Minderjährigen oder Inhalte, die Minderjährige sexualisieren",
+          "Nacktheit, Pornografie oder sexuell explizites Material",
+          "Glücksspiel mit echtem Geld, Betrug oder Phishing",
+          "Drastische Gewalt oder Inhalte, die zur Schädigung anderer aufrufen"
+        ],
+        "content2": "Vollständige Kinderschutzstandards: https://zukiapps.com/toldya/child-safety"
+      },
+      "section4": {
+        "title": "4. Melden und blockieren",
+        "content": "Nutzen Sie Melden in der App bei Prognosen, Kommentaren oder Nutzern und Blockieren, um jemanden sofort nicht mehr zu sehen. Wir prüfen Meldungen und können Inhalte entfernen oder Konten sperren."
+      },
+      "section5": {
+        "title": "5. Durchsetzung",
+        "content": "Verstöße können zur Entfernung von Inhalten, zu Funktionseinschränkungen oder zur Sperrung oder Kündigung des Kontos führen. Bei CSAE/CSAM gilt null Toleranz, und wir melden solche Fälle wie gesetzlich vorgeschrieben."
+      },
+      "section6": {
+        "title": "6. Alter",
+        "content": "ToldYa! richtet sich nicht an Kinder unter 13 Jahren (oder unter dem in Ihrem Land geltenden Mindestalter)."
+      },
+      "sectionContact": {
+        "title": "Kontakt",
+        "content": "Fragen zu diesen Richtlinien:",
+        "content2": "Nutzungsbedingungen: https://zukiapps.com/toldya/terms · Kinderschutzstandards: https://zukiapps.com/toldya/child-safety · Support und Hilfe: https://zukiapps.com/toldya/support"
+      },
+      "metaDescription": "Community-Richtlinien von ToldYa!: Respekt, ehrliche Prognosen, verbotene Inhalte, Melden und Blockieren sowie Durchsetzung."
     }
   }
 }

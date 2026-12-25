@@ -43,16 +43,16 @@
     },
     "status": {
       "title": "可用性",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.noisemeter. Store links appear when listings are public.",
+      "description": "适用于 iOS 和 Android。Android 应用 ID:com.zuki.apps.noisemeter。商店链接见下方。",
       "version": "版本",
       "status": "平台",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.4+14",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "下载",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "在 App Store 和 Google Play 获取 Noise Meter — Shusher。",
+      "soon": "使用下方徽章打开商店页面。",
       "appStoreUrl": "https://apps.apple.com/il/app/noise-meter-shusher/id6763019075",
       "appStoreAlt": "下载App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.noisemeter",
@@ -140,36 +140,36 @@
       "featuresTitle": "应用程序屏幕",
       "items": [
         {
-          "id": "活计",
+          "id": "live-meter",
           "title": "现场声级计",
           "description": "测量时实时 dB 计和波形。",
           "image": "/images/noise-meter-shusher/screenshot-live-meter.webp",
           "alt": "现场声音计 — 噪音计 shusher",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "结果",
+          "id": "results",
           "title": "会议结果",
           "description": "每次训练后的平均、最小、最大、噪音类别和提示。",
           "image": "/images/noise-meter-shusher/screenshot-results.webp",
           "alt": "会议结果 — 噪音计 shusher",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "舒舍尔",
+          "id": "shusher",
           "title": "嘘警报",
           "description": "设置阈值，并在噪音越过您的界限时获得应用内的提示。",
           "image": "/images/noise-meter-shusher/screenshot-shusher.webp",
           "alt": "Shusher 警报 — 噪音计 Shusher",
-          "category": "特征"
+          "category": "features"
         },
         {
-          "id": "历史",
+          "id": "history",
           "title": "历史",
           "description": "比较房间和时间 - 数据保留在您的设备上。",
           "image": "/images/noise-meter-shusher/screenshot-history.webp",
           "alt": "历史 — 噪音计 shusher",
-          "category": "特征"
+          "category": "features"
         },
         {
           "id": "premium",
@@ -177,7 +177,7 @@
           "description": "更长的会话、图表、CSV 导出、主题，并且无广告。",
           "image": "/images/noise-meter-shusher/screenshot-premium.webp",
           "alt": "Premium — 噪音计嘘声",
-          "category": "特征"
+          "category": "features"
         }
       ]
     },
@@ -271,31 +271,31 @@
         },
         {
           "title": "何时使用短会话和长会话",
-          "description": "|目标|建议 | |------|------------| |快速快照 | 5 秒（默认）| |暖通空调循环| 15–30 秒 (Premium) | |对话级别 |人们自然交谈时 10-15 秒 | |街道噪音| 30–60 秒 (Premium) 即可赶上高峰 | ---"
+          "description": "快速快照: 5 秒（默认） · 暖通空调循环: 15–30 秒 (Premium) · 对话级别: 人们自然交谈时 10-15 秒 · 街道噪音: 30–60 秒 (Premium) 即可赶上高峰"
         },
         {
           "title": "简单平均值与能量平均值 (Leq)",
-          "description": "稳定的嗡嗡声（风扇、AC 恒定）→ 简单平均即可。 - 突发噪音（菜肴、交通、教室声atter）→ 在“设置”中切换到能量平均值 (Leq) 以获得更公平的分数。 ---"
+          "description": "稳定的嗡嗡声（风扇、AC 恒定）→ 简单平均即可。 - 突发噪音（菜肴、交通、教室声atter）→ 在“设置”中切换到能量平均值 (Leq) 以获得更公平的分数。"
         },
         {
           "title": "舒舍尔用例",
-          "description": "|场景 |起始门槛| |----------|--------------------| |图书馆/书房| 45–55 分贝 | |开放式办公焦点| 55–65 分贝 | |有孩子的客厅| 65–75 分贝 | |车间/车库| 75–85 分贝 |如果警报很少触发，则降低阈值；如果太敏感，请提高它。 ---"
+          "description": "图书馆/书房: 45–55 分贝 · 开放式办公焦点: 55–65 分贝 · 有孩子的客厅: 65–75 分贝 · 车间/车库: 75–85 分贝. 如果警报很少触发，则降低阈值；如果太敏感，请提高它。"
         },
         {
           "title": "前后比较",
-          "description": "1. 更换前进行测量（地毯、窗帘、门封、“安静时间”标志）。 2. 应用更改。 3. 在一天中的同一时间进行测量。 4. 将两者以清晰的名称保存到历史记录中。小的分贝下降可能意味着空间明显更加平静。 ---"
+          "description": "1. 更换前进行测量（地毯、窗帘、门封、“安静时间”标志）。 2. 应用更改。 3. 在一天中的同一时间进行测量。 4. 将两者以清晰的名称保存到历史记录中。小的分贝下降可能意味着空间明显更加平静。"
         },
         {
           "title": "分享结果，无需戏剧化",
-          "description": "使用中性标签：“周二晚上 8 点公寓”而不是“防邻居噪音”。 - 共享单个快照的结果图形，而不是实时参数表。 - 请记住：电话读数是近似值，不是法律证据。 ---"
+          "description": "使用中性标签：“周二晚上 8 点公寓”而不是“防邻居噪音”。 - 共享单个快照的结果图形，而不是实时参数表。 - 请记住：电话读数是近似值，不是法律证据。"
         },
         {
           "title": "减少假高",
-          "description": "测量环境噪音时请勿直接对着麦克风说话。 - 远离电视扬声器和手机通知。 - 室外的风会使读数出现峰值——屏蔽麦克风或在室内测量。 ---"
+          "description": "测量环境噪音时请勿直接对着麦克风说话。 - 远离电视扬声器和手机通知。 - 室外的风会使读数出现峰值——屏蔽麦克风或在室内测量。"
         },
         {
           "title": "Premium值得吗？",
-          "description": "如果您符合以下条件，请考虑使用Premium： - 为房东、学校或内部报告导出CSV - 需要会话图表以查看会议期间的峰值 - 想要更长的样本并且在重复的每日检查期间没有广告 一次性购买 - 无需订阅。 ---"
+          "description": "如果您符合以下条件，请考虑使用Premium： - 为房东、学校或内部报告导出CSV - 需要会话图表以查看会议期间的峰值 - 想要更长的样本并且在重复的每日检查期间没有广告 一次性购买 - 无需订阅。"
         }
       ]
     },

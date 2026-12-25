@@ -5,8 +5,11 @@ import { localePrefix } from '@/lib/localePath';
 import { HOME_APP_ICON_WEBP } from '@/lib/homeAppIcons';
 import { FREE_TOOLS, FREE_TOOLS_PATH } from '@/lib/freeTools';
 
-/** "More free tools" on each tool page: links the other tools and /tools (growth plan 3.7). */
-export default async function RelatedTools({ locale, currentPath }: { locale: string; currentPath: string }) {
+/**
+ * "More free tools" on each tool page: links the other tools and /tools (growth plan 3.7).
+ * Without `currentPath` (home page) it lists every tool under the "Free online tools" title.
+ */
+export default async function RelatedTools({ locale, currentPath }: { locale: string; currentPath?: string }) {
   const t = await getTranslations({ locale, namespace: 'tools' });
   const tRoot = await getTranslations({ locale });
   const prefix = localePrefix(locale);
@@ -16,7 +19,7 @@ export default async function RelatedTools({ locale, currentPath }: { locale: st
     <section className="mt-14" aria-labelledby="related-tools">
       <div className="flex flex-wrap items-baseline justify-between gap-3 mb-5">
         <h2 id="related-tools" className="text-2xl md:text-3xl font-bold text-white">
-          {t('related')}
+          {t(currentPath ? 'related' : 'title')}
         </h2>
         <Link
           href={`${prefix}${FREE_TOOLS_PATH}`}
@@ -31,6 +34,7 @@ export default async function RelatedTools({ locale, currentPath }: { locale: st
           <li key={tool.path}>
             <Link
               href={`${prefix}${tool.path}`}
+              prefetch={currentPath ? undefined : false}
               className="flex items-center gap-3 rounded-xl bg-gray-900/70 border border-gray-800 hover:border-indigo-400/60 transition-colors p-4 h-full"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}

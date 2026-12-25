@@ -71,7 +71,7 @@
       "description": "Sudoku Fun Go è disponibile su App Store e Google Play.",
       "version": "Versione",
       "status": "Stato",
-      "versionValue": "1.0.4+10",
+      "versionValue": "1.0.9+20",
       "statusValue": "Disponibile"
     },
     "download": {
@@ -189,36 +189,36 @@
       "featuresTitle": "Schermate dell'app",
       "items": [
         {
-          "id": "casa",
+          "id": "home",
           "title": "Nuovo enigma",
           "description": "Scegli la difficoltà e inizia una nuova griglia.",
           "image": "/images/sudoku-puzzle/screenshot-home.webp",
           "alt": "Nuovo puzzle: sudoku",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "gioco",
+          "id": "gameplay",
           "title": "Gioco",
           "description": "Riempi la griglia con note e suggerimenti intelligenti.",
           "image": "/images/sudoku-puzzle/screenshot-gameplay.webp",
           "alt": "Dinamica di gioco: sudoku",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "vittoria",
+          "id": "victory",
           "title": "Vittoria",
           "description": "Festeggia il completamento con tempo e statistiche.",
           "image": "/images/sudoku-puzzle/screenshot-victory.webp",
           "alt": "Vittoria: sudoku",
-          "category": "caratteristiche"
+          "category": "features"
         },
         {
-          "id": "statistiche",
+          "id": "statistics",
           "title": "Statistiche",
           "description": "Tieni traccia delle vittorie, delle serie consecutive e dei tempi migliori.",
           "image": "/images/sudoku-puzzle/screenshot-statistics.webp",
           "alt": "Statistiche: sudoku",
-          "category": "caratteristiche"
+          "category": "features"
         }
       ]
     },
@@ -266,7 +266,7 @@
         },
         {
           "question": "Quali sono i livelli di difficoltà?",
-          "answer": "| Livello | Per chi | |-------|----------| | Facile | Principianti: meno celle vuote | | Medio | Sfida quotidiana equilibrata | | Difficile | Risolutori esperti | | Esperto | Numero massimo di celle vuote: solo i giocatori più coraggiosi |"
+          "answer": "Facile: Principianti: meno celle vuote · Medio: Sfida quotidiana equilibrata · Difficile: Risolutori esperti · Esperto: Numero massimo di celle vuote: solo i giocatori più coraggiosi"
         },
         {
           "question": "Posso mettere in pausa a metà partita?",
@@ -301,6 +301,43 @@
           "answer": "Automaticamente quando raggiungi gli obiettivi (prima vittoria, serie consecutive, risoluzione impeccabile, ecc.). Apri Statistiche → Risultati per visualizzare i progressi."
         }
       ]
+    },
+    "privacy": {
+      "title": "Informativa sulla privacy",
+      "lastUpdated": "Ultimo aggiornamento: 13 dicembre 2026",
+      "section1": {
+        "title": "1. Informazioni che raccogliamo",
+        "content": "Sudoku Fun Go è fornito da Zuki Apps. Progressi, statistiche e impostazioni del gioco sono salvati sul tuo dispositivo e non ci vengono inviati. Se usi il backup del dispositivo di Apple o Google, possono essere inclusi nel tuo backup. L'app scarica inoltre da zukiapps.com un elenco di altre app di Zuki Apps, quindi il nostro sito riceve il tuo indirizzo IP, come per qualsiasi richiesta web. Se scrivi all'assistenza, riceviamo il tuo indirizzo e il messaggio, oltre alla versione dell'app e al tipo di dispositivo che indichi. Per verificare un acquisto di Rimuovi annunci, l'app accede in modo anonimo con Firebase Authentication e invia al nostro servizio di verifica l'ID del prodotto, la piattaforma e la transazione firmata di Apple o il token di acquisto di Google Play. Il servizio riceve con la richiesta un ID utente anonimo. Firebase Crashlytics raccoglie rapporti sugli arresti anomali, tra cui stack trace, versione dell'app, modello del dispositivo, versione del sistema operativo e log diagnostici. Se vengono mostrati annunci, Google AdMob e i suoi partner pubblicitari possono raccogliere identificatori del dispositivo, posizione approssimativa dedotta dall'indirizzo IP, interazioni con gli annunci e dati diagnostici usati per mostrarli e misurarli. Dove richiesto, il modulo di consenso di Google registra le tue scelte pubblicitarie. Se usi Game Center o Google Play Games, punteggi e obiettivi vengono inviati ad Apple o Google."
+      },
+      "section2": {
+        "title": "2. Come usiamo le tue informazioni",
+        "content": "Usiamo queste informazioni per far funzionare il gioco, verificare e ripristinare Rimuovi annunci, rilevare i rimborsi, mantenere disponibile il controllo degli acquisti, diagnosticare gli arresti anomali, mostrare annunci nella versione gratuita, ricordare il consenso pubblicitario dove la legge lo richiede, offrire classifiche e obiettivi facoltativi e rispondere alle richieste di assistenza. Su iPhone e iPad l'app non chiede il permesso di tracciarti e le richieste di annunci chiedono a Google annunci non personalizzati."
+      },
+      "section3": {
+        "title": "3. Condivisione delle informazioni",
+        "content": "Non vendiamo le tue informazioni personali. Condividiamo dati solo con fornitori che li trattano per gli scopi di questa informativa: Google AdMob per gli annunci, Google Firebase per l'autenticazione anonima, la verifica degli acquisti e i rapporti sugli arresti anomali, e Apple o Google per i pagamenti e, se li usi, Game Center o Play Games. Le reti pubblicitarie e gli altri SDK che ricevono questi dati devono proteggerli con una protezione uguale o equivalente a quella descritta qui, compresi gli impegni sulla privacy pubblicati da Google. Possiamo anche divulgare informazioni se la legge lo richiede. Punteggi e obiettivi sono condivisi con Apple Game Center o Google Play Games solo quando usi quelle funzioni."
+      },
+      "section4": {
+        "title": "4. Sicurezza dei dati",
+        "content": "I controlli degli acquisti e i rapporti sugli arresti anomali sono inviati tramite connessioni cifrate. Il diritto a Rimuovi annunci è salvato nell'archivio sicuro del dispositivo. L'accesso alla verifica si limita a confermare se Rimuovi annunci è stato acquistato. Non riceviamo i tuoi dati di gioco. Apple, Google e Firebase proteggono i dati che trattano secondo le proprie pratiche di sicurezza, sulle quali facciamo affidamento per offrire una protezione uguale o equivalente."
+      },
+      "section5": {
+        "title": "5. I tuoi diritti e le richieste di eliminazione",
+        "content": "Puoi azzerare le statistiche nella schermata Statistiche dell'app e cancellare i dati di gioco dal dispositivo eliminando l'app. Dove è presente la voce sulle opzioni di privacy pubblicitaria, puoi modificare lì il consenso. I dati di Game Center e Play Games si gestiscono nelle impostazioni del dispositivo o dell'account. Per chiedere accesso, correzione o eliminazione dei dati che conserviamo, scrivi a zuki.apps.dev@gmail.com con oggetto \"Sudoku Fun Go data deletion\" e descrivi la richiesta. L'account anonimo non è collegato al tuo nome o indirizzo email, quindi per i dati di verifica degli acquisti indica la piattaforma e la data e l'ora approssimative in cui hai acquistato o ripristinato Rimuovi annunci. Senza queste informazioni potremmo non riuscire a identificare l'account. Eliminiamo l'account Firebase anonimo e i record di verifica che riusciamo a identificare, e chiediamo ai nostri responsabili di eliminare i dati collegati dove lo consentono. Apple e Google conservano i record di acquisto del tuo account dello store; richiedili ad Apple o Google. Rispondiamo alle richieste di eliminazione via email."
+      },
+      "section6": {
+        "title": "6. Pubblicità e acquisti in-app",
+        "content": "La versione gratuita può mostrare annunci tramite Google Mobile Ads. Per mostrarli e misurarli possono essere usati identificatori del dispositivo, posizione approssimativa ricavata dall'indirizzo IP e dati di interazione con gli annunci. Su iOS vengono richiesti annunci non personalizzati e l'identificatore pubblicitario non è usato per il tracciamento, perché l'app non chiede il permesso di tracciamento. Dopo l'acquisto di Rimuovi annunci non vengono mostrati annunci. Il pagamento è gestito da Apple o Google. Non riceviamo numeri di carta. Inviamo la prova d'acquisto dello store al nostro servizio di verifica per poter attivare e ripristinare Rimuovi annunci."
+      },
+      "section7": {
+        "title": "7. Conservazione ed eliminazione dei dati",
+        "content": "I dati di gioco locali restano sul dispositivo finché non li azzeri o elimini l'app. Il diritto a Rimuovi annunci e il record di acquisto sono conservati nell'archivio sicuro del dispositivo. Su Android vengono rimossi con l'eliminazione dell'app. Su iPhone e iPad possono restare nel Portachiavi del dispositivo dopo l'eliminazione dell'app. Lo store può ripristinare l'acquisto in seguito. L'account anonimo di Firebase Authentication è conservato finché non viene eliminato dopo una richiesta verificata; in seguito Firebase Authentication rimuove i dati dell'account dai sistemi attivi e di backup entro 180 giorni. Firebase Authentication conserva anche gli indirizzi IP registrati per alcune settimane. Firebase Crashlytics conserva i rapporti sugli arresti anomali e i relativi identificatori di installazione per 90 giorni, poi inizia a rimuoverli. Cloud Functions usa gli indirizzi IP solo temporaneamente per fornire il servizio. I log di verifica con ID utente anonimo, piattaforma ed esito seguono il periodo di conservazione di Google Cloud per questo progetto e vengono rimossi al suo termine. I partner pubblicitari conservano i dati secondo le proprie politiche. Le email di assistenza sono conservate solo per il tempo necessario a rispondere e a dare seguito, poi vengono eliminate."
+      },
+      "section8": {
+        "title": "8. Contatti",
+        "content": "Per domande su questa informativa sulla privacy, contattaci:"
+      },
+      "metaDescription": "Informativa sulla privacy di Sudoku Fun Go: raccolta, condivisione, conservazione, eliminazione, annunci, arresti anomali e verifica degli acquisti."
     }
   }
 }

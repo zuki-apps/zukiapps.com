@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Disponibilité",
-      "description": "Native app for iOS and Android (bundle / application ID: com.zuki.apps.trackledger). Store links appear below when listings are public.",
+      "description": "Pour iOS et Android. ID de l'application Android : com.zuki.apps.trackledger. Les liens vers les boutiques sont ci-dessous.",
       "version": "Version",
       "status": "Plate-forme",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.2+15",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Télécharger",
-      "description": "App Store and Google Play badges will appear here once the app is published.",
-      "soon": "Coming soon",
+      "description": "Téléchargez Track Ledger sur l'App Store et Google Play.",
+      "soon": "Utilisez les boutons ci-dessous pour ouvrir les pages des boutiques.",
       "appStoreUrl": "https://apps.apple.com/il/app/track-ledger-log-gps-data/id6762567364",
       "appStoreAlt": "Téléchargez sur le App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.trackledger",
@@ -140,36 +140,36 @@
       "featuresTitle": "Écrans d'application",
       "items": [
         {
-          "id": "enregistrement",
+          "id": "recording",
           "title": "Enregistrement",
           "description": "Distance, vitesse et précision en direct lors de l'enregistrement.",
           "image": "/images/track-ledger/screenshot-recording.webp",
           "alt": "Enregistrement – grand livre de suivi",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "carte",
+          "id": "map",
           "title": "Superposition de carte",
           "description": "Examinez les traces sur les tuiles OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
           "alt": "Superposition de cartes – suivre le grand livre",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "résumé",
+          "id": "summary",
           "title": "Résumé du suivi",
           "description": "Altitude par rapport à la distance et statistiques de session.",
           "image": "/images/track-ledger/screenshot-summary.webp",
           "alt": "Suivre le résumé – suivre le grand livre",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "paramètres",
+          "id": "settings",
           "title": "Paramètres",
           "description": "Options d'échantillonnage, de projets et d'exportation.",
           "image": "/images/track-ledger/screenshot-settings.webp",
           "alt": "Paramètres – suivre le grand livre",
-          "category": "caractéristiques"
+          "category": "features"
         }
       ]
     },
@@ -263,7 +263,7 @@
         },
         {
           "title": "Stratégie d'échantillonnage",
-          "description": "| Scénario | Paramètre suggéré | |----------|---------| | Marche / randonnée | Temps : toutes les 5 à 10 s | | Enquête de conduite/véhicule | Distance : tous les 25 à 50 m | | Longue durée de vie de la batterie | Intervalles plus larges (temps ou distance) | | Capture de chemin détaillée | Intervalles plus serrés (plus de points, fichiers plus volumineux) |"
+          "description": "Marche / randonnée: Temps : toutes les 5 à 10 s · Enquête de conduite/véhicule: Distance : tous les 25 à 50 m · Longue durée de vie de la batterie: Intervalles plus larges (temps ou distance) · Capture de chemin détaillée: Intervalles plus serrés (plus de points, fichiers plus volumineux)"
         },
         {
           "title": "Battery",

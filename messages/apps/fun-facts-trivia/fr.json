@@ -52,7 +52,7 @@
       "description": "Fun Facts! Trivia est disponible sur l’App Store et Google Play.",
       "version": "Version",
       "status": "Statut",
-      "versionValue": "1.0.0 (2)",
+      "versionValue": "1.0.3+16",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
@@ -208,12 +208,12 @@
       "featuresTitle": "Écrans d'application",
       "items": [
         {
-          "id": "maison",
+          "id": "home",
           "title": "Maison et jeu",
           "description": "Choisissez une catégorie et lancez-vous dans une partie chronométrée.",
           "image": "/images/fun-facts-trivia/screenshot-home.webp",
           "alt": "Maison et jeu – faits amusants",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
           "id": "question",
@@ -221,31 +221,31 @@
           "description": "Répondez avant la fin du temps imparti.",
           "image": "/images/fun-facts-trivia/screenshot-question.webp",
           "alt": "Jeu-questionnaire – questionnaire sur des faits amusants",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "résultats",
+          "id": "results",
           "title": "Résultats",
           "description": "Consultez le score, la séquence et ce que vous avez appris.",
           "image": "/images/fun-facts-trivia/screenshot-results.webp",
           "alt": "Résultats – faits amusants",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "catégories",
+          "id": "categories",
           "title": "Catégories",
           "description": "Science, histoire, sport et bien plus encore.",
           "image": "/images/fun-facts-trivia/screenshot-categories.webp",
           "alt": "Catégories — faits amusants",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "classements",
+          "id": "leaderboards",
           "title": "Classements",
           "description": "Comparez les scores avec ceux des joueurs du monde entier.",
           "image": "/images/fun-facts-trivia/screenshot-leaderboards.webp",
           "alt": "Classements – faits amusants",
-          "category": "caractéristiques"
+          "category": "features"
         }
       ]
     },
@@ -309,7 +309,7 @@
         },
         {
           "question": "Comment fonctionne la notation ?",
-          "answer": "Les points proviennent de la valeur de base × difficulté, plus un bonus de temps, plus un bonus de séquence (jusqu'à +50 %), plus un bonus de tour parfait de +150 si vous obtenez 10/10. Voir le [manuel de l'utilisateur](../how-to/user_manual.md) pour plus de détails."
+          "answer": "Les points proviennent de la valeur de base × difficulté, plus un bonus de temps, plus un bonus de séquence (jusqu'à +50 %), plus un bonus de tour parfait de +150 si vous obtenez 10/10. Voir le manuel de l'utilisateur pour plus de détails."
         },
         {
           "question": "Que se passe-t-il lorsque le temps est écoulé ?",
@@ -347,7 +347,7 @@
         },
         {
           "title": "4. Faites correspondre la difficulté à votre objectif",
-          "description": "Facile : apprenez les catégories, développez votre mémoire musculaire - Moyen : le meilleur équilibre pour les poussées du classement - Difficile : multiplicateur × 2,0 ; des réalisations comme Hard Mode Win récompensent cela ---"
+          "description": "Facile : apprenez les catégories, développez votre mémoire musculaire - Moyen : le meilleur équilibre pour les poussées du classement - Difficile : multiplicateur × 2,0 ; des réalisations comme Hard Mode Win récompensent cela"
         },
         {
           "title": "5. Échauffez-vous avec le jeu mixte",
@@ -363,7 +363,7 @@
         },
         {
           "title": "8. Utiliser le processus d'élimination",
-          "description": "Quatre options à chaque fois. Rayez deux choix manifestement erronés avant que le chronomètre ne soit serré. ---"
+          "description": "Quatre options à chaque fois. Rayez deux choix manifestement erronés avant que le chronomètre ne soit serré."
         }
       ]
     }

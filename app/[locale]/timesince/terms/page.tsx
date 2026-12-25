@@ -84,7 +84,7 @@ export default async function TimeSinceTermsPage({
               <p className="text-4xl font-bold text-orange-700">{brandName}</p>
               <Link
                 href={`${localePrefix(locale)}/timesince`}
-                className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-700 rounded-lg hover:bg-orange-600 hover:text-white transition-colors text-sm"
+                className="px-4 py-2 border-2 border-orange-600 bg-white text-orange-700 rounded-lg hover:bg-orange-700 hover:text-white transition-colors text-sm"
               >
                 {tCommon('back')}
               </Link>
@@ -92,7 +92,7 @@ export default async function TimeSinceTermsPage({
 
             <div className={rtl ? 'text-right' : 'text-left'}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-4">{t('lastUpdated')}</p>
+              <p className="text-gray-600 mb-4">{t('lastUpdated')}</p>
               <p className="text-gray-700 leading-relaxed mb-8">{t('intro')}</p>
 
               <LegalSections

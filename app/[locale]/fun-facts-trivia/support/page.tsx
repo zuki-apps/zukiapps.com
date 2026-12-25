@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -24,8 +25,8 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'funFactsTrivia.support' });
 
   return {
-    title: t('metaTitle'),
-    description: t('metaDescription'),
+    title: seoTitle(t('metaTitle')),
+    description: seoDescription(t('metaDescription')),
     robots: 'index, follow',
     alternates: {
       canonical: buildCanonical(locale, '/fun-facts-trivia/support'),
@@ -80,7 +81,7 @@ export default async function FunFactsTriviaSupportPage({
               <div className="flex gap-2">
                 <Link
                   href={`${localePrefix(locale)}/fun-facts-trivia`}
-                  className="px-4 py-2 border-2 border-amber-600 bg-white text-amber-700 rounded-lg hover:bg-amber-600 hover:text-white transition-colors text-sm"
+                  className="px-4 py-2 border-2 border-amber-600 bg-white text-amber-700 rounded-lg hover:bg-amber-700 hover:text-white transition-colors text-sm"
                 >
                   {tCommon('back')}
                 </Link>
@@ -89,7 +90,7 @@ export default async function FunFactsTriviaSupportPage({
 
             <div className={`${locale === 'he' || locale === 'ar' ? 'text-right' : 'text-left'}`}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-8">{t('subtitle')}</p>
+              <p className="text-gray-600 mb-8">{t('subtitle')}</p>
 
               <Link
                 href={`${localePrefix(locale)}/fun-facts-trivia`}
@@ -101,7 +102,7 @@ export default async function FunFactsTriviaSupportPage({
 
               <section className="bg-white rounded-lg p-6 mb-8 border-s-4 border-amber-600">
                 <div className="flex items-start gap-4">
-                  <Mail className="w-6 h-6 text-amber-600 flex-shrink-0 mt-1" />
+                  <Mail className="w-6 h-6 text-amber-700 flex-shrink-0 mt-1" />
                   <div>
                     <h2 className="text-2xl font-bold text-amber-700 mb-3">{t('contact.title')}</h2>
                     <p className="text-gray-700 mb-4">{t('contact.description')}</p>
@@ -124,10 +125,10 @@ export default async function FunFactsTriviaSupportPage({
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">
-                      <Shield className="w-5 h-5 text-amber-600 flex-shrink-0 mt-1" />
+                      <Shield className="w-5 h-5 text-amber-700 flex-shrink-0 mt-1" />
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">{t('quickLinks.privacy.title')}</h3>
-                        <p className="text-sm text-gray-400">{t('quickLinks.privacy.description')}</p>
+                        <p className="text-sm text-gray-600">{t('quickLinks.privacy.description')}</p>
                       </div>
                     </div>
                   </Link>
@@ -136,10 +137,10 @@ export default async function FunFactsTriviaSupportPage({
                     className="bg-white rounded-lg p-4 hover:shadow-lg transition-shadow border border-gray-200"
                   >
                     <div className="flex items-start gap-3">
-                      <FileText className="w-5 h-5 text-amber-600 flex-shrink-0 mt-1" />
+                      <FileText className="w-5 h-5 text-amber-700 flex-shrink-0 mt-1" />
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">{t('quickLinks.terms.title')}</h3>
-                        <p className="text-sm text-gray-400">{t('quickLinks.terms.description')}</p>
+                        <p className="text-sm text-gray-600">{t('quickLinks.terms.description')}</p>
                       </div>
                     </div>
                   </Link>
@@ -152,7 +153,7 @@ export default async function FunFactsTriviaSupportPage({
                   {faqItems.map((item, index) => (
                   <div key={index} className="bg-white rounded-lg p-6 border border-gray-200">
                     <div className="flex items-start gap-3">
-                      <HelpCircle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-1" />
+                      <HelpCircle className="w-5 h-5 text-amber-700 flex-shrink-0 mt-1" />
                       <div>
                         <h3 className="text-xl font-semibold text-gray-900 mb-2">
                           {item.question}
@@ -169,7 +170,7 @@ export default async function FunFactsTriviaSupportPage({
 
               <section className="bg-gray-100 p-6 rounded-lg border-s-4 border-amber-600 mt-8">
                 <div className="flex items-start gap-3">
-                  <MessageCircle className="w-6 h-6 text-amber-600 flex-shrink-0 mt-1" />
+                  <MessageCircle className="w-6 h-6 text-amber-700 flex-shrink-0 mt-1" />
                   <div>
                     <h2 className="text-2xl font-bold text-amber-700 mb-3">{t('additionalHelp.title')}</h2>
                     <p className="text-gray-700 mb-4">{t('additionalHelp.description')}</p>

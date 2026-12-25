@@ -111,7 +111,7 @@
       "description": "Power Interval Timer זמין להורדה",
       "version": "גרסה",
       "status": "סטטוס",
-      "versionValue": "1.0.5+11",
+      "versionValue": "1.0.7+16",
       "statusValue": "זמין"
     },
     "download": {
@@ -176,11 +176,11 @@
         },
         "q4": {
           "question": "אילו מצבי תצוגה זמינים?",
-          "answer": "Power Interval Timer offers 7 different display modes: circular progress timer, digital countdown, linear progress bar, minimal clean design, analog clock style, dual timer display, and chronograph watch style. You can switch between modes in the settings or during a workout."
+          "answer": "Power Interval Timer מציע 10 מצבי תצוגה. משתמשים בחינם מקבלים 3 מצבים בסיסיים: עגול, דיגיטלי וליניארי. משתמשי Premium (2.99$ בתשלום חד-פעמי) פותחים את כל 10 המצבים, כולל מינימלי, אנלוגי, כפול, כרונוגרף, עגול מקוטע, מינימליסטי ועגול מקונן. אפשר לעבור בין מצבים בהגדרות או בזמן הגדרת האימון."
         },
         "q5": {
-          "question": "How do I customize the timer appearance?",
-          "answer": "Go to Settings → Customization. You can customize timer images, color themes, font sizes, sound selection, and choose between Dark, Light, or System theme. Changes will be applied immediately to your timer display."
+          "question": "אפשר להתאים את הצלילים והרטט?",
+          "answer": "כן. אפשר להפעיל או לכבות התראות קול ורטט, ולקבוע בהגדרות איך האפליקציה מסמנת מעבר בין שלבים (עבודה, מנוחה, הכנה ומעבר בין סבבים), כך שהטיימר יתאים לחדר הכושר, לבית או לאימון שקט."
         },
         "q7": {
           "question": "מהו השדרוג Premium?",
@@ -266,31 +266,31 @@
         "content": "Power Interval Timer עשוי לבקש גישה לספריית התמונות כדי לבחור תמונות טיימר מותאמות. אנו ניגשים לתמונות רק כשאתה בוחר במפורש להוסיף תמונה. התמונות מאוחסנות מקומית ואינן מועלות לשרתים שלנו."
       },
       "section7": {
-        "title": "7. Crash Reporting and Error Analytics",
-        "content": "We use Firebase Crashlytics, a service provided by Google, to collect information about app crashes and errors. This helps us identify and fix issues to improve your experience.",
-        "dataCollected": "Data Collected:",
+        "title": "7. דיווח קריסות וניתוח שגיאות",
+        "content": "אנחנו משתמשים ב-Firebase Crashlytics, שירות של Google, כדי לאסוף מידע על קריסות ושגיאות באפליקציה. כך אנחנו מזהים ומתקנים תקלות ומשפרים את החוויה שלכם.",
+        "dataCollected": "הנתונים שנאספים:",
         "dataCollectedItems": [
-          "Technical information about crashes and errors (stack traces, error messages)",
-          "Device information (operating system, device model, app version)",
-          "Installation ID (a unique identifier for your app installation, not linked to your personal identity)",
-          "Custom diagnostic information related to errors (error codes, operation types)"
+          "מידע טכני על קריסות ושגיאות (עקבות מחסנית, הודעות שגיאה)",
+          "מידע על המכשיר (מערכת הפעלה, דגם, גרסת האפליקציה)",
+          "מזהה התקנה (מזהה ייחודי של התקנת האפליקציה, שאינו מקושר לזהות האישית שלכם)",
+          "מידע אבחוני מותאם הקשור לשגיאות (קודי שגיאה, סוגי פעולות)"
         ],
-        "purpose": "Purpose:",
+        "purpose": "מטרה:",
         "purposeItems": [
-          "Identify and fix bugs and crashes",
-          "Improve app stability and performance",
-          "Analyze error patterns"
+          "זיהוי ותיקון של תקלות וקריסות",
+          "שיפור היציבות והביצועים של האפליקציה",
+          "ניתוח דפוסי שגיאות"
         ],
-        "dataSharing": "Data Sharing:",
+        "dataSharing": "שיתוף נתונים:",
         "dataSharingContent": "נתוני קריסות מעובדים על ידי Google Firebase וכפופים למדיניות הפרטיות של Google. בנפרד, נתוני פרסום עשויים להיות מעובדים על ידי Google AdMob כמתואר בסעיף הפרסום למטה.",
-        "dataRetention": "Data Retention:",
-        "dataRetentionContent": "Crash reports are retained by Firebase for up to 90 days and are then automatically deleted.",
-        "yourRights": "Your Rights:",
-        "yourRightsContent": "You can opt-out of crash reporting by disabling it in your device settings, though this may prevent us from fixing issues that affect you."
+        "dataRetention": "שמירת נתונים:",
+        "dataRetentionContent": "דוחות קריסה נשמרים ב-Firebase עד 90 ימים ואז נמחקים אוטומטית.",
+        "yourRights": "הזכויות שלכם:",
+        "yourRightsContent": "אפשר לבטל את דיווח הקריסות בהגדרות המכשיר, אך ייתכן שזה ימנע מאיתנו לתקן תקלות שמשפיעות עליכם."
       },
       "section8": {
         "title": "10. צור קשר",
-        "content": "If you have any questions about this Privacy Policy, please contact us at:",
+        "content": "אם יש לכם שאלות על מדיניות הפרטיות, אפשר לפנות אלינו:",
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, SAAR, p.o. 22805, ISRAEL"
       },
@@ -319,36 +319,36 @@
       "featuresTitle": "מסכי אפליקציה",
       "items": [
         {
-          "id": "בַּיִת",
+          "id": "home",
           "title": "בַּיִת",
           "description": "בחר הגדרת אימון מראש או בנה מרווחים משלך.",
           "image": "/images/power-interval-timer/screenshot-home.webp",
           "alt": "בית - טיימר מרווחי חשמל",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "שָׁעוֹן עֶצֶר",
+          "id": "timer",
           "title": "מרווח עבודה",
           "description": "ספירה גדולה לאחור עם שלבי עבודה/מנוחה ברורים.",
           "image": "/images/power-interval-timer/screenshot-timer.webp",
           "alt": "מרווח עבודה - טיימר מרווחי חשמל",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "הגדרה",
+          "id": "setup",
           "title": "הגדרה",
           "description": "הגדר סיבובים, משכי זמן ותקופות מנוחה.",
           "image": "/images/power-interval-timer/screenshot-setup.webp",
           "alt": "הגדרה - טיימר מרווחי חשמל",
-          "category": "תכונות"
+          "category": "features"
         },
         {
-          "id": "לְהַצִיג",
+          "id": "display",
           "title": "מצבי תצוגה",
           "description": "בחר את הנוף שעובד בחדר הכושר או בבית.",
           "image": "/images/power-interval-timer/screenshot-display.webp",
           "alt": "מצבי תצוגה - טיימר מרווחי חשמל",
-          "category": "תכונות"
+          "category": "features"
         }
       ]
     },
@@ -438,7 +438,7 @@
         },
         {
           "question": "האם אני יכול לדלג על מנוחה או לסיים מוקדם?",
-          "answer": "השתמש ב-**דלג** עבור השלב הנוכחי או ב-**עצור** כדי לסיים את ההפעלה."
+          "answer": "השתמש ב-דלג עבור השלב הנוכחי או ב-עצור כדי לסיים את ההפעלה."
         },
         {
           "question": "איך אני עוצר עם כפפות?",

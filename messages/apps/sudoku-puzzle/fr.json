@@ -71,7 +71,7 @@
       "description": "Sudoku Fun Go est disponible sur les App Store et Google Play.",
       "version": "Version",
       "status": "Statut",
-      "versionValue": "1.0.4+10",
+      "versionValue": "1.0.9+20",
       "statusValue": "Disponible"
     },
     "download": {
@@ -189,12 +189,12 @@
       "featuresTitle": "Écrans d'application",
       "items": [
         {
-          "id": "maison",
+          "id": "home",
           "title": "Nouveau casse-tête",
           "description": "Choisissez la difficulté et démarrez une nouvelle grille.",
           "image": "/images/sudoku-puzzle/screenshot-home.webp",
           "alt": "Nouveau puzzle — puzzle sudoku",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
           "id": "gameplay",
@@ -202,23 +202,23 @@
           "description": "Remplissez la grille de notes et d'astuces intelligentes.",
           "image": "/images/sudoku-puzzle/screenshot-gameplay.webp",
           "alt": "Gameplay - puzzle sudoku",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "victoire",
+          "id": "victory",
           "title": "Victoire",
           "description": "Célébrez l'achèvement avec le temps et les statistiques.",
           "image": "/images/sudoku-puzzle/screenshot-victory.webp",
           "alt": "Victoire — puzzle sudoku",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "statistiques",
+          "id": "statistics",
           "title": "Statistiques",
           "description": "Suivez les victoires, les séquences et les meilleurs temps.",
           "image": "/images/sudoku-puzzle/screenshot-statistics.webp",
           "alt": "Statistiques — puzzle sudoku",
-          "category": "caractéristiques"
+          "category": "features"
         }
       ]
     },
@@ -266,7 +266,7 @@
         },
         {
           "question": "Quels sont les niveaux de difficulté ?",
-          "answer": "| Niveau | Pour qui | |-------|--------------| | Facile | Débutants — moins de cellules vides | | Moyen | Défi quotidien équilibré | | Difficile | Solveurs expérimentés | | Expert | Nombre maximum de cellules vides — joueurs les plus courageux uniquement |"
+          "answer": "Facile: Débutants — moins de cellules vides · Moyen: Défi quotidien équilibré · Difficile: Solveurs expérimentés · Expert: Nombre maximum de cellules vides — joueurs les plus courageux uniquement"
         },
         {
           "question": "Puis-je faire une pause en cours de partie ?",
@@ -301,6 +301,43 @@
           "answer": "Automatiquement lorsque vous atteignez vos objectifs (première victoire, séquences, résolution sans faille, etc.). Ouvrez Statistiques → Réalisations pour voir les progrès."
         }
       ]
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "lastUpdated": "Dernière mise à jour : 13 décembre 2026",
+      "section1": {
+        "title": "1. Informations que nous collectons",
+        "content": "Sudoku Fun Go est proposé par Zuki Apps. La progression, les statistiques et les réglages du jeu sont enregistrés sur votre appareil et ne nous sont pas envoyés. Si vous utilisez la sauvegarde d'Apple ou de Google, ils peuvent être inclus dans votre propre sauvegarde. L'application télécharge aussi depuis zukiapps.com une liste d'autres applications de Zuki Apps ; notre site reçoit donc votre adresse IP, comme pour toute requête web. Si vous écrivez à l'assistance, nous recevons votre adresse et votre message, ainsi que la version de l'application et le type d'appareil que vous indiquez. Pour vérifier un achat Supprimer les publicités, l'application se connecte anonymement avec Firebase Authentication et envoie à notre service de vérification l'identifiant du produit, la plateforme et la transaction signée d'Apple ou le jeton d'achat Google Play. Ce service reçoit un identifiant utilisateur anonyme avec la requête. Firebase Crashlytics collecte des rapports de plantage : traces d'appels, version de l'application, modèle d'appareil, version du système et journaux de diagnostic. Si des publicités sont affichées, Google AdMob et ses partenaires publicitaires peuvent collecter des identifiants d'appareil, une position approximative déduite de l'adresse IP, les interactions avec les publicités et des données de diagnostic servant à diffuser et mesurer les publicités. Lorsque c'est requis, le formulaire de consentement de Google enregistre vos choix publicitaires. Si vous utilisez Game Center ou Google Play Games, les scores et succès sont envoyés à Apple ou Google."
+      },
+      "section2": {
+        "title": "2. Utilisation de vos informations",
+        "content": "Nous utilisons ces informations pour faire fonctionner le jeu, vérifier et restaurer Supprimer les publicités, détecter les remboursements, garder la vérification d'achat disponible, diagnostiquer les plantages, afficher des publicités dans la version gratuite, mémoriser le consentement publicitaire lorsque la loi l'exige, proposer des classements et succès facultatifs et répondre aux demandes d'assistance. Sur iPhone et iPad, l'application ne demande pas l'autorisation de vous suivre, et les requêtes publicitaires demandent à Google des annonces non personnalisées."
+      },
+      "section3": {
+        "title": "3. Partage des informations",
+        "content": "Nous ne vendons pas vos informations personnelles. Nous partageons des données uniquement avec des prestataires qui les traitent aux fins de cette politique : Google AdMob pour les publicités, Google Firebase pour l'authentification anonyme, la vérification des achats et les rapports de plantage, et Apple ou Google pour les paiements et, si vous les utilisez, Game Center ou Play Games. Les réseaux publicitaires et autres SDK qui reçoivent ces données doivent leur assurer une protection identique ou équivalente à celle décrite ici, y compris les engagements de confidentialité publiés par Google. Nous pouvons aussi divulguer des informations si la loi l'exige. Les scores et succès ne sont partagés avec Apple Game Center ou Google Play Games que lorsque vous utilisez ces fonctions."
+      },
+      "section4": {
+        "title": "4. Sécurité des données",
+        "content": "Les vérifications d'achat et les rapports de plantage sont envoyés par des connexions chiffrées. Le droit Supprimer les publicités est conservé dans le stockage sécurisé de l'appareil. L'accès à la vérification se limite à confirmer si Supprimer les publicités a été acheté. Nous ne recevons pas vos données de jeu. Apple, Google et Firebase protègent les données qu'ils traitent selon leurs propres pratiques de sécurité, sur lesquelles nous nous appuyons pour assurer une protection identique ou équivalente."
+      },
+      "section5": {
+        "title": "5. Vos droits et demandes de suppression",
+        "content": "Vous pouvez réinitialiser les statistiques sur l'écran Statistiques de l'application et effacer les données de jeu de votre appareil en supprimant l'application. Lorsque l'option de confidentialité publicitaire est affichée, vous pouvez y modifier votre consentement. Les données Game Center et Play Games se gèrent dans les réglages de l'appareil ou du compte. Pour demander l'accès, la rectification ou la suppression des données que nous détenons, écrivez à zuki.apps.dev@gmail.com avec l'objet \"Sudoku Fun Go data deletion\" et décrivez la demande. Le compte anonyme n'est pas relié à votre nom ni à votre adresse e-mail ; pour les données de vérification d'achat, indiquez donc votre plateforme ainsi que la date et l'heure approximatives de l'achat ou de la restauration de Supprimer les publicités. Sans cela, nous ne pourrons peut-être pas identifier le compte. Nous supprimons le compte Firebase anonyme et les enregistrements de vérification que nous pouvons identifier, et demandons à nos sous-traitants de supprimer les données associées lorsqu'ils le permettent. Apple et Google conservent les enregistrements d'achat de votre compte de boutique ; adressez-vous à eux pour les obtenir. Nous répondons aux demandes de suppression par e-mail."
+      },
+      "section6": {
+        "title": "6. Publicité et achats intégrés",
+        "content": "La version gratuite peut afficher des publicités via Google Mobile Ads. Leur diffusion et leur mesure peuvent utiliser des identifiants d'appareil, une position approximative déduite de l'adresse IP et des données d'interaction. Sur iOS, des annonces non personnalisées sont demandées, et l'identifiant publicitaire ne sert pas au suivi, car l'application ne demande pas cette autorisation. Après l'achat de Supprimer les publicités, aucune publicité n'est affichée. Apple ou Google traite le paiement. Nous ne recevons pas de numéro de carte. Nous envoyons la preuve d'achat de la boutique à notre service de vérification afin d'activer et de restaurer Supprimer les publicités."
+      },
+      "section7": {
+        "title": "7. Conservation et suppression des données",
+        "content": "Les données de jeu locales restent sur l'appareil jusqu'à ce que vous les réinitialisiez ou supprimiez l'application. Le droit Supprimer les publicités et l'enregistrement d'achat sont conservés dans le stockage sécurisé de l'appareil. Sur Android, ils sont effacés avec l'application. Sur iPhone et iPad, ils peuvent rester dans le trousseau de l'appareil après la suppression de l'application. La boutique peut restaurer l'achat plus tard. Le compte Firebase Authentication anonyme est conservé jusqu'à sa suppression à la suite d'une demande vérifiée ; Firebase Authentication efface ensuite les données du compte des systèmes actifs et de sauvegarde sous 180 jours. Firebase Authentication conserve aussi les adresses IP enregistrées pendant quelques semaines. Firebase Crashlytics conserve les rapports de plantage et les identifiants d'installation associés pendant 90 jours, puis commence à les supprimer. Cloud Functions n'utilise les adresses IP que temporairement pour fournir le service. Les journaux de vérification contenant l'identifiant anonyme, la plateforme et le résultat suivent la durée de conservation Google Cloud de ce projet et sont supprimés à son terme. Les partenaires publicitaires conservent leurs données selon leurs propres politiques. Les e-mails d'assistance ne sont gardés que le temps nécessaire pour répondre et assurer le suivi, puis supprimés."
+      },
+      "section8": {
+        "title": "8. Nous contacter",
+        "content": "Pour toute question sur cette politique de confidentialité, contactez-nous :"
+      },
+      "metaDescription": "Politique de confidentialité de Sudoku Fun Go : collecte, partage, conservation, suppression, publicités, plantages et vérification des achats."
     }
   }
 }

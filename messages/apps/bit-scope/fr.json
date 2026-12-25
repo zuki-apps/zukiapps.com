@@ -78,7 +78,7 @@
       "description": "L'application est actuellement en développement",
       "version": "Version",
       "status": "Statut",
-      "versionValue": "1.0.2+6",
+      "versionValue": "1.0.6+11",
       "statusValue": "Bientôt disponible"
     },
     "download": {
@@ -232,36 +232,36 @@
       "featuresTitle": "Écrans d'application",
       "items": [
         {
-          "id": "calculatrice",
+          "id": "calculator",
           "title": "Calculatrice",
           "description": "Convertissez et inspectez les valeurs sur les bases numériques et les largeurs de bits.",
           "image": "/images/bit-scope/screenshot-calculator.webp",
           "alt": "Calculatrice — bit scope",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "toile",
+          "id": "canvas",
           "title": "Toile peu",
           "description": "Retournez les éléments sur un canevas en direct et copiez les résultats en un seul clic.",
           "image": "/images/bit-scope/screenshot-canvas.webp",
           "alt": "Toile de bits — bit scope",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "convertisseurs",
+          "id": "converters",
           "title": "Convertisseurs",
           "description": "IEEE 754, CRC, hachage et autres utilitaires d'ingénierie.",
           "image": "/images/bit-scope/screenshot-converters.webp",
           "alt": "Convertisseurs — bit scope",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "utilitaires",
+          "id": "utilities",
           "title": "Utilitaires",
           "description": "Premium outils pour les utilisateurs expérimentés – déverrouillage unique.",
           "image": "/images/bit-scope/screenshot-utilities.webp",
           "alt": "Utilitaires — bit scope",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
           "id": "widgets",
@@ -269,7 +269,7 @@
           "description": "Widgets de l'écran d'accueil pour des conversions rapides.",
           "image": "/images/bit-scope/screenshot-widgets.webp",
           "alt": "Widgets — bit scope",
-          "category": "caractéristiques"
+          "category": "features"
         }
       ]
     },
@@ -317,7 +317,7 @@
         },
         {
           "question": "Quelles plateformes sont prises en charge ?",
-          "answer": "iPhone et iPad (iOS). La disponibilité Android suit votre annonce Google Play. Voir les liens de la boutique sur [zukiapps.com/bit-scope](https://zukiapps.com/bit-scope)."
+          "answer": "Sur iPhone et iPad (App Store) et sur Android (Google Play). Liens : https://zukiapps.com/bit-scope"
         },
         {
           "question": "Quelles langues sont prises en charge ?",
@@ -387,7 +387,7 @@
         },
         {
           "title": "Premium",
-          "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
+          "description": "21. Un seul achat : restaurez-le sur un nouveau téléphone avant de racheter. 22. Outils à venir : Premium inclut aussi ceux que nous ajouterons plus tard. Une astuce à nous proposer ? zuki.apps.dev@gmail.com"
         }
       ]
     },

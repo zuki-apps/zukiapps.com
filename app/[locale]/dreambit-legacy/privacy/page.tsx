@@ -1,4 +1,5 @@
 import { localePrefix } from '@/lib/localePath';
+import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
@@ -18,20 +19,21 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'dreambitLegacy.privacy' });
   const canonical = buildCanonical(locale, '/dreambit-legacy/privacy');
   return {
-    title: t('metaTitle'),
-    description: t('description'),
+    title: seoTitle(t('metaTitle')),
+    description: seoDescription(t('description')),
     robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
     alternates: {
       canonical,
       languages: buildLanguageAlternates('/dreambit-legacy/privacy')
     },
     openGraph: {
-      title: t('metaTitle'),
-      description: t('description'),
+      title: seoTitle(t('metaTitle')),
+      description: seoDescription(t('description')),
       locale: openGraphLocale(locale),
       url: canonical,
       type: 'article',
       siteName: 'Zuki Apps',
+      images: [{ url: '/dreambit-legacy/opengraph-image', width: 1200, height: 630, type: 'image/png' }],
     },
   };
 }

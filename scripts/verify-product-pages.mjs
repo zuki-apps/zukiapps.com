@@ -99,6 +99,24 @@ for (const slug of slugs) {
   }
 }
 
+// Images and technical fields must be the same in every language (a missing image renders as src="").
+for (const slug of slugs) {
+  const itemsOf = (locale) => Object.values(loadJson(`messages/apps/${slug}/${locale}.json`))[0]?.screenshots?.items;
+  const en = itemsOf('en');
+  if (!en) continue;
+  for (const file of readdirSync(join(appsDir, slug))) {
+    const locale = file.replace(/\.json$/, '');
+    const items = file.endsWith('.json') ? itemsOf(locale) : null;
+    if (!items) continue;
+    assert(items.length === en.length, `${slug}/${locale} has ${items.length} screenshots, en has ${en.length}`);
+    items.forEach((item, i) => {
+      for (const key of ['id', 'image', 'category']) {
+        assert(item[key] === en[i][key], `${slug}/${locale} screenshots.items[${i}].${key} must match en`);
+      }
+    });
+  }
+}
+
 const flags = readFileSync(join(ROOT, 'lib/appPublishState.ts'), 'utf8');
 for (const slug of UNPUBLISHED) {
   const flag = slug === 'roamguard' ? 'ROAMGUARD' : slug.replace(/-/g, '_').toUpperCase();

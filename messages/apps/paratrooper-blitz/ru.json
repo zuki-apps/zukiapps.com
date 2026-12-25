@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Доступность",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.paratrooperblitz. Store links appear when listings are public.",
+      "description": "Для iOS и Android. Идентификатор приложения Android: com.zuki.apps.paratrooperblitz. Ссылки на магазины ниже.",
       "version": "Версия",
       "status": "Платформа",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.8+21",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Скачать",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Скачайте Paratrooper Blitz в App Store и Google Play.",
+      "soon": "Кнопки ниже открывают страницы магазинов.",
       "appStoreUrl": "https://apps.apple.com/il/app/paratrooper-blitz/id6763775995",
       "appStoreAlt": "Скачать на App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.paratrooperblitz",
@@ -139,44 +139,44 @@
       "featuresTitle": "Экраны приложений",
       "items": [
         {
-          "id": "меню",
+          "id": "menu",
           "title": "Главное меню",
           "description": "Выберите «Аркаду» или «Классику» и просмотрите свои лучшие результаты.",
           "image": "/images/paratrooper-blitz/screenshot-menu.webp",
           "alt": "Главное меню — блиц-десантник",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "классический",
+          "id": "classic",
           "title": "Классический режим",
           "description": "Стрельба десантника с подсчетом очков на экране.",
           "image": "/images/paratrooper-blitz/screenshot-classic.webp",
           "alt": "Классический режим — десантный блиц",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "аркада",
+          "id": "arcade",
           "title": "Аркадный режим",
           "description": "Скользите и стреляйте волнами самолетов и парашютов.",
           "image": "/images/paratrooper-blitz/screenshot-arcade.webp",
           "alt": "Аркадный режим — десантный блиц",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "желоб",
+          "id": "chute",
           "title": "Выстрелы с парашютом",
           "description": "Рассчитайте время для выстрела до того, как приземлятся десантники.",
           "image": "/images/paratrooper-blitz/screenshot-chute.webp",
           "alt": "Выстрелы из парашюта — блиц-десант",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "волна",
+          "id": "wave",
           "title": "Волновое давление",
           "description": "Переживите нарастающие волны и наберите высокий балл.",
           "image": "/images/paratrooper-blitz/screenshot-wave.webp",
           "alt": "Волновое давление — десантный блиц",
-          "category": "функции"
+          "category": "features"
         }
       ]
     },
@@ -254,7 +254,7 @@
         },
         {
           "question": "Как мне проиграть?",
-          "answer": "Четыре парашютиста приземляются с **одной стороны** вашей башни, или на землю падает бомба."
+          "answer": "Четыре парашютиста приземляются с одной стороны вашей башни, или на землю падает бомба."
         },
         {
           "question": "Почему мой счет снизился, когда я выстрелил?",
@@ -266,7 +266,7 @@
         },
         {
           "question": "Почему мой результат не появился в таблице лидеров?",
-          "answer": "Вы должны войти в систему Google Play Games (Android) или Game Center (iOS). Откройте **Глобальный рейтинг** в главном меню один раз, чтобы завершить вход, а затем сыграйте полный раунд."
+          "answer": "Вы должны войти в систему Google Play Games (Android) или Game Center (iOS). Откройте Глобальный рейтинг в главном меню один раз, чтобы завершить вход, а затем сыграйте полный раунд."
         },
         {
           "question": "Разделены ли аркадные и классические игры?",
@@ -327,7 +327,7 @@
         },
         "q6": {
           "question": "Как мне проиграть?",
-          "answer": "Четыре парашютиста приземляются с **одной стороны** вашей башни, или на землю падает бомба."
+          "answer": "Четыре парашютиста приземляются с одной стороны вашей башни, или на землю падает бомба."
         }
       },
       "additionalHelp": {

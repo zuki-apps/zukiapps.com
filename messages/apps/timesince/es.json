@@ -40,7 +40,7 @@
       "faq": "Preguntas frecuentes",
       "premium": "Premium",
       "download": "Descargar",
-      "modes": "Modes"
+      "modes": "Modos"
     },
     "features": {
       "title": "Progreso que puedes ver.",
@@ -123,12 +123,12 @@
       "featuresTitle": "Pantallas de aplicaciones",
       "items": [
         {
-          "id": "hogar",
+          "id": "home",
           "title": "Todas tus rachas, una mirada",
           "description": "Múltiples rayas en la pantalla de inicio: salir y crear modos uno al lado del otro.",
           "image": "/images/timesince/screenshot-home.webp",
           "alt": "Time Since pantalla de inicio con múltiples tarjetas de racha",
-          "category": "características"
+          "category": "features"
         },
         {
           "id": "widget",
@@ -136,31 +136,31 @@
           "description": "Los widgets de la pantalla de inicio en iOS y Android se actualizan todos los días.",
           "image": "/images/timesince/screenshot-widget.webp",
           "alt": "Time Since vista previa del widget de la pantalla de inicio",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "detalle",
+          "id": "detail",
           "title": "Grandes números. Progreso claro.",
           "description": "Detalle de racha con recuento de días en vivo y anillo de gol.",
           "image": "/images/timesince/screenshot-detail.webp",
           "alt": "Detalle de racha Time Since con contador de días y anillo de portería",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "archivos",
+          "id": "records",
           "title": "Tu salón de la fama",
           "description": "Récords personales, totales y una tabla de clasificación de tus rachas.",
           "image": "/images/timesince/screenshot-records.webp",
           "alt": "Time Since registros y pantalla de mejores marcas personales",
-          "category": "características"
+          "category": "features"
         },
         {
-          "id": "compartir",
+          "id": "share",
           "title": "Celebrar hitos",
           "description": "Tarjetas de racha para compartir que vale la pena publicar en amigos y redes sociales.",
           "image": "/images/timesince/screenshot-share.webp",
           "alt": "Time Since tarjeta de racha compartible",
-          "category": "características"
+          "category": "features"
         },
         {
           "id": "editor",
@@ -168,22 +168,22 @@
           "description": "Nombra tu racha, elige el modo, establece un objetivo, no se necesita una cuenta.",
           "image": "/images/timesince/screenshot-editor.webp",
           "alt": "Time Since nuevo editor de rachas",
-          "category": "características"
+          "category": "features"
         },
         {
           "id": "modes",
-          "title": "Quit or build — your way",
-          "description": "Two tracking modes with language that fits quitting or building habits.",
+          "title": "Dejar o crear hábitos, a su manera",
+          "description": "Dos modos de seguimiento con textos adaptados a dejar un hábito o crearlo.",
           "image": "/images/timesince/screenshot-modes.webp",
-          "alt": "Time Since quit and build mode selection",
+          "alt": "Time Since: Dejar o crear hábitos, a su manera",
           "category": "features"
         },
         {
           "id": "trust",
-          "title": "Yours alone",
-          "description": "Streak data stays on your device. Premium removes ads — one-time purchase.",
+          "title": "Solo suyo",
+          "description": "Sus rachas se quedan en su dispositivo. Premium quita los anuncios con una compra única.",
           "image": "/images/timesince/screenshot-trust.webp",
-          "alt": "Time Since privacy and Premium settings",
+          "alt": "Time Since: Solo suyo",
           "category": "features"
         }
       ]
@@ -385,7 +385,7 @@
       "description": "Time Since: Streak Tracker está disponible en App Store y Google Play.",
       "version": "Versión de destino",
       "status": "Disponibilidad",
-      "versionValue": "1.0.0",
+      "versionValue": "1.0.3+6",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {

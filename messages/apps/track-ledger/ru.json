@@ -42,16 +42,16 @@
     },
     "status": {
       "title": "Доступность",
-      "description": "Native app for iOS and Android (bundle / application ID: com.zuki.apps.trackledger). Store links appear below when listings are public.",
+      "description": "Для iOS и Android. Идентификатор приложения Android: com.zuki.apps.trackledger. Ссылки на магазины ниже.",
       "version": "Версия",
       "status": "Платформа",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.2+15",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Скачать",
-      "description": "App Store and Google Play badges will appear here once the app is published.",
-      "soon": "Coming soon",
+      "description": "Скачайте Track Ledger в App Store и Google Play.",
+      "soon": "Кнопки ниже открывают страницы магазинов.",
       "appStoreUrl": "https://apps.apple.com/il/app/track-ledger-log-gps-data/id6762567364",
       "appStoreAlt": "Скачать на App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.trackledger",
@@ -120,7 +120,7 @@
         "email": "zuki.apps.dev@gmail.com",
         "address": "Nachshol 36, СААР, п.о. 22805, ИЗРАИЛЬ"
       },
-      "metaDescription": "Политика конфиденциальности для Track Ledger — приложения для регистрации треков GPS/GNSS. Как обрабатываются данные о местоположении, экспорт и дополнительная аналитика."
+      "metaDescription": "Политика конфиденциальности Track Ledger, приложения для записи треков GPS/GNSS: данные о местоположении, экспорт и дополнительная аналитика."
     },
     "footer": {
       "copyright": "© 2026 Track Ledger – Все права защищены.",
@@ -140,36 +140,36 @@
       "featuresTitle": "Экраны приложений",
       "items": [
         {
-          "id": "запись",
+          "id": "recording",
           "title": "Запись",
           "description": "Расстояние в реальном времени, скорость и точность при регистрации.",
           "image": "/images/track-ledger/screenshot-recording.webp",
           "alt": "Запись — журнал отслеживания",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "карта",
+          "id": "map",
           "title": "Наложение карты",
           "description": "Просмотрите треки на плитках OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
           "alt": "Наложение карты — журнал отслеживания",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "краткое содержание",
+          "id": "summary",
           "title": "Обзор трека",
           "description": "Высота по сравнению с расстоянием и статистикой сеанса.",
           "image": "/images/track-ledger/screenshot-summary.webp",
           "alt": "Сводка треков — журнал треков",
-          "category": "функции"
+          "category": "features"
         },
         {
-          "id": "настройки",
+          "id": "settings",
           "title": "Настройки",
           "description": "Выборка, проекты и варианты экспорта.",
           "image": "/images/track-ledger/screenshot-settings.webp",
           "alt": "Настройки — отслеживать реестр",
-          "category": "функции"
+          "category": "features"
         }
       ]
     },
@@ -263,7 +263,7 @@
         },
         {
           "title": "Стратегия выборки",
-          "description": "| Сценарий | Предлагаемая настройка | |----------|-------------------| | Прогулки/походы | Время: каждые 5–10 с | | Осмотр вождения / транспортного средства | Дистанция: каждые 25–50 м | | Долгая жизнь batty | Более широкие интервалы (время или расстояние) | | Подробный захват пути | Более узкие интервалы (больше точек, файлы большего размера) |"
+          "description": "Прогулки/походы: Время: каждые 5–10 с · Осмотр вождения / транспортного средства: Дистанция: каждые 25–50 м · Долгая жизнь batty: Более широкие интервалы (время или расстояние) · Подробный захват пути: Более узкие интервалы (больше точек, файлы большего размера)"
         },
         {
           "title": "Бattery",

@@ -55,7 +55,7 @@ export default async function FootballTriviaPrivacyPage({ params }: { params: Pr
             </div>
             <div className={locale === 'he' || locale === 'ar' ? 'text-right' : 'text-left'}>
               <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('title')}</h1>
-              <p className="text-gray-400 mb-8">{t('lastUpdated')}</p>
+              <p className="text-gray-600 mb-8">{t('lastUpdated')}</p>
               <div className="space-y-6">
                 {[1, 2, 3, 4, 5, 6].map((n) => (
                   <section key={n}>
@@ -70,7 +70,7 @@ export default async function FootballTriviaPrivacyPage({ params }: { params: Pr
                   <p className="text-gray-700 mb-4"><strong>{tCommon('address')}:</strong> {t('section8.address')}</p>
                   <p className="text-gray-700 text-sm">
                     <Link href={`${localePrefix(locale)}/football-trivia/terms`} className="text-blue-700 hover:underline">
-                      {locale === 'he' || locale === 'ar' ? 'קרא את תנאי השימוש' : 'Read the Terms of Service'}
+                      {locale === 'he' ? 'קרא את תנאי השימוש' : locale === 'en' ? 'Read the Terms of Service' : tCommon('termsOfService')}
                     </Link>
                   </p>
                 </section>

@@ -43,16 +43,16 @@
     },
     "status": {
       "title": "Disponibilité",
-      "description": "iOS and Android. Android application ID: com.zuki.apps.noisemeter. Store links appear when listings are public.",
+      "description": "Pour iOS et Android. ID de l'application Android : com.zuki.apps.noisemeter. Les liens vers les boutiques sont ci-dessous.",
       "version": "Version",
       "status": "Plate-forme",
-      "versionValue": "1.0.0+1",
+      "versionValue": "1.0.4+14",
       "statusValue": "iOS & Android"
     },
     "download": {
       "title": "Télécharger",
-      "description": "App Store and Google Play badges will appear here when the app is published.",
-      "soon": "Coming soon",
+      "description": "Téléchargez Noise Meter — Shusher sur l'App Store et Google Play.",
+      "soon": "Utilisez les boutons ci-dessous pour ouvrir les pages des boutiques.",
       "appStoreUrl": "https://apps.apple.com/il/app/noise-meter-shusher/id6763019075",
       "appStoreAlt": "Téléchargez sur le App Store",
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.noisemeter",
@@ -140,36 +140,36 @@
       "featuresTitle": "Écrans d'application",
       "items": [
         {
-          "id": "compteur en direct",
+          "id": "live-meter",
           "title": "Sonomètre en direct",
           "description": "Jauge dB et forme d'onde en temps réel pendant que vous mesurez.",
           "image": "/images/noise-meter-shusher/screenshot-live-meter.webp",
           "alt": "Sonomètre en direct – shusher de sonomètre",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "résultats",
+          "id": "results",
           "title": "Résultats de la séance",
           "description": "Moyenne, min, max, catégorie de bruit et conseils après chaque séance.",
           "image": "/images/noise-meter-shusher/screenshot-results.webp",
           "alt": "Résultats de la session – Shusher du sonomètre",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "faire taire",
+          "id": "shusher",
           "title": "Alertes Shusher",
           "description": "Définissez un seuil et recevez des coups de pouce dans l'application lorsque le bruit franchit votre ligne.",
           "image": "/images/noise-meter-shusher/screenshot-shusher.webp",
           "alt": "Alertes Shusher — Shusher du compteur de bruit",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
-          "id": "histoire",
+          "id": "history",
           "title": "Histoire",
           "description": "Comparez les salles et les horaires : les données restent sur votre appareil.",
           "image": "/images/noise-meter-shusher/screenshot-history.webp",
           "alt": "Histoire — Shusher de sonomètre",
-          "category": "caractéristiques"
+          "category": "features"
         },
         {
           "id": "premium",
@@ -177,7 +177,7 @@
           "description": "Sessions plus longues, graphiques, exportation CSV, thèmes et aucune publicité.",
           "image": "/images/noise-meter-shusher/screenshot-premium.webp",
           "alt": "Premium — shucher du sonomètre",
-          "category": "caractéristiques"
+          "category": "features"
         }
       ]
     },
@@ -271,31 +271,31 @@
         },
         {
           "title": "Quand utiliser une session courte ou longue",
-          "description": "| Objectif | Suggestions | |------|------------| | Aperçu rapide | 5 s (par défaut) | | Cycle CVC | 15–30 s (Premium) | | Niveau de conversation | 10 à 15 s pendant que les gens parlent naturellement | | Bruit de la rue | 30 à 60 s (Premium) pour capturer les pics | ---"
+          "description": "Aperçu rapide: 5 s (par défaut) · Cycle CVC: 15–30 s (Premium) · Niveau de conversation: 10 à 15 s pendant que les gens parlent naturellement · Bruit de la rue: 30 à 60 s (Premium) pour capturer les pics"
         },
         {
           "title": "Moyenne simple vs moyenne énergétique (Leq)",
-          "description": "Bourdonnement constant (ventilateur, CA constant) → une moyenne simple convient. - Bruit en rafale (vaisselle, circulation, chatter en classe) → passer en moyenne d'énergie (Leq) dans Paramètres pour un score plus juste. ---"
+          "description": "Bourdonnement constant (ventilateur, CA constant) → une moyenne simple convient. - Bruit en rafale (vaisselle, circulation, chatter en classe) → passer en moyenne d'énergie (Leq) dans Paramètres pour un score plus juste."
         },
         {
           "title": "Cas d'utilisation de Shusher",
-          "description": "| Scénario | Seuil de départ | |----------|---------| | Bibliothèque / bureau | 45-55 dB | | Focus sur les bureaux ouverts | 55-65 dB | | Salon avec enfants | 65-75 dB | | Atelier/garage | 75-85 dB | Abaissez le seuil si les alertes se déclenchent rarement ; augmentez-le s’il est trop sensible. ---"
+          "description": "Bibliothèque / bureau: 45-55 dB · Focus sur les bureaux ouverts: 55-65 dB · Salon avec enfants: 65-75 dB · Atelier/garage: 75-85 dB. Abaissez le seuil si les alertes se déclenchent rarement ; augmentez-le s’il est trop sensible."
         },
         {
           "title": "Comparez avant et après",
-          "description": "1. Mesurez avant un changement (tapis, rideaux, joint de porte, panneau « heures tranquilles »). 2. Appliquez la modification. 3. Mesurez après à la même heure de la journée. 4. Enregistrez les deux dans l'historique avec des noms clairs. De petites baisses de dB peuvent signifier un espace sensiblement plus calme. ---"
+          "description": "1. Mesurez avant un changement (tapis, rideaux, joint de porte, panneau « heures tranquilles »). 2. Appliquez la modification. 3. Mesurez après à la même heure de la journée. 4. Enregistrez les deux dans l'historique avec des noms clairs. De petites baisses de dB peuvent signifier un espace sensiblement plus calme."
         },
         {
           "title": "Partager les résultats sans drame",
-          "description": "Utilisez des étiquettes neutres : « appartement du mardi à 20 heures » et non « insonorisé par le voisin ». - Partagez le graphique des résultats pour un seul instantané, et non pour un compteur d'arguments en direct. - N'oubliez pas : les relevés téléphoniques sont approximatifs et ne constituent pas une preuve légale. ---"
+          "description": "Utilisez des étiquettes neutres : « appartement du mardi à 20 heures » et non « insonorisé par le voisin ». - Partagez le graphique des résultats pour un seul instantané, et non pour un compteur d'arguments en direct. - N'oubliez pas : les relevés téléphoniques sont approximatifs et ne constituent pas une preuve légale."
         },
         {
           "title": "Réduire les faux sommets",
-          "description": "Ne parlez pas directement dans le micro lorsque vous mesurez le bruit ambiant. - Éloignez-vous des haut-parleurs du téléviseur et des notifications du téléphone. - Le vent à l'extérieur peut augmenter les lectures : protégez le micro ou mesurez à l'intérieur. ---"
+          "description": "Ne parlez pas directement dans le micro lorsque vous mesurez le bruit ambiant. - Éloignez-vous des haut-parleurs du téléviseur et des notifications du téléphone. - Le vent à l'extérieur peut augmenter les lectures : protégez le micro ou mesurez à l'intérieur."
         },
         {
           "title": "Premium ça vaut le coup ?",
-          "description": "Considérez Premium si vous : - Exportez CSV pour un propriétaire, une école ou un rapport interne - Besoin de graphiques de session pour voir les pics lors d'une réunion - Vous souhaitez des échantillons plus longs et aucune publicité lors de contrôles quotidiens répétés Achat unique, sans abonnement. ---"
+          "description": "Considérez Premium si vous : - Exportez CSV pour un propriétaire, une école ou un rapport interne - Besoin de graphiques de session pour voir les pics lors d'une réunion - Vous souhaitez des échantillons plus longs et aucune publicité lors de contrôles quotidiens répétés Achat unique, sans abonnement."
         }
       ]
     },

@@ -78,7 +78,7 @@
       "description": "アプリは現在開発中です",
       "version": "バージョン",
       "status": "ステータス",
-      "versionValue": "1.0.2+6",
+      "versionValue": "1.0.6+11",
       "statusValue": "近日公開"
     },
     "download": {
@@ -232,44 +232,44 @@
       "featuresTitle": "アプリ画面",
       "items": [
         {
-          "id": "電卓",
+          "id": "calculator",
           "title": "電卓",
           "description": "基数およびビット幅全体で値を変換および検査します。",
           "image": "/images/bit-scope/screenshot-calculator.webp",
           "alt": "電卓 — bit scope",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "キャンバス",
+          "id": "canvas",
           "title": "ビットキャンバス",
           "description": "ライブ キャンバス上でビットを反転し、ワンタップで結果をコピーします。",
           "image": "/images/bit-scope/screenshot-canvas.webp",
           "alt": "ビットキャンバス — bit scope",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "コンバーター",
+          "id": "converters",
           "title": "コンバーター",
           "description": "IEEE 754、CRC、ハッシュ、その他のエンジニアリング ユーティリティ。",
           "image": "/images/bit-scope/screenshot-converters.webp",
           "alt": "コンバーター — bit scope",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "公共事業",
+          "id": "utilities",
           "title": "公共事業",
           "description": "パワー ユーザー向けのPremium ツール — 1 回限りのロック解除。",
           "image": "/images/bit-scope/screenshot-utilities.webp",
           "alt": "公共事業 — bit scope",
-          "category": "特徴"
+          "category": "features"
         },
         {
-          "id": "ウィジェット",
+          "id": "widgets",
           "title": "ウィジェット",
           "description": "素早い変換のためのホーム画面ウィジェット。",
           "image": "/images/bit-scope/screenshot-widgets.webp",
           "alt": "ウィジェット — bit scope",
-          "category": "特徴"
+          "category": "features"
         }
       ]
     },
@@ -317,7 +317,7 @@
         },
         {
           "question": "どのプラットフォームがサポートされていますか?",
-          "answer": "iPhone と iPad (iOS)。 Android の在庫状況は Google Play のリストに従います。 [zukiapps.com/bit-scope](https://zukiapps.com/bit-scope)のストアリンクをご覧ください。"
+          "answer": "iPhone・iPad(App Store)と Android(Google Play)で使えます。リンク: https://zukiapps.com/bit-scope"
         },
         {
           "question": "どの言語がサポートされていますか?",
@@ -387,7 +387,7 @@
         },
         {
           "title": "Premium",
-          "description": "21. One purchase — Restore on new phone before rebuying. 22. Future tools — Premium includes utilities we add later—no upsell tier. --- *Have a tip we should add? zuki.apps.dev@gmail.com*"
+          "description": "21. 購入は 1 回だけ:新しいスマートフォンでは、買い直す前に購入を復元してください。22. 今後のツール:プレミアムには、後から追加するツールも含まれます。追加してほしいヒントがあれば zuki.apps.dev@gmail.com まで。"
         }
       ]
     },

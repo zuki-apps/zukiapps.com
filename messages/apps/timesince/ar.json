@@ -40,7 +40,7 @@
       "faq": "التعليمات",
       "premium": "Premium",
       "download": "تحميل",
-      "modes": "Modes"
+      "modes": "الأوضاع"
     },
     "features": {
       "title": "التقدم الذي يمكنك رؤيته",
@@ -123,67 +123,67 @@
       "featuresTitle": "شاشات التطبيقات",
       "items": [
         {
-          "id": "بيت",
+          "id": "home",
           "title": "كل ما تبذلونه من الشرائط، لمحة واحدة",
           "description": "خطوط متعددة على الشاشة الرئيسية — قم بإنهاء الأوضاع وإنشاء الأوضاع جنبًا إلى جنب.",
           "image": "/images/timesince/screenshot-home.webp",
           "alt": "Time Since الشاشة الرئيسية مع بطاقات متتالية متعددة",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "القطعة",
+          "id": "widget",
           "title": "خطك، مرئي دائمًا",
           "description": "يتم تحديث أدوات الشاشة الرئيسية على iOS وAndroid يوميًا.",
           "image": "/images/timesince/screenshot-widget.webp",
           "alt": "Time Since معاينة القطعة على الشاشة الرئيسية",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "التفاصيل",
+          "id": "detail",
           "title": "أعداد كبيرة. تقدم واضح.",
           "description": "تفاصيل خطية مع عدد الأيام الحية وحلقة الهدف.",
           "image": "/images/timesince/screenshot-detail.webp",
           "alt": "Time Since تفاصيل الخط مع عداد اليوم وحلقة الهدف",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "السجلات",
+          "id": "records",
           "title": "قاعة الشهرة الخاصة بك",
           "description": "أفضل النتائج الشخصية والإجماليات ولوحة المتصدرين لخطوطك.",
           "image": "/images/timesince/screenshot-records.webp",
           "alt": "Time Since شاشة السجلات وأفضل النتائج الشخصية",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "يشارك",
+          "id": "share",
           "title": "احتفل بالمعالم",
           "description": "بطاقات متتالية قابلة للمشاركة تستحق النشر على الأصدقاء والتواصل الاجتماعي.",
           "image": "/images/timesince/screenshot-share.webp",
           "alt": "Time Since بطاقة متتالية قابلة للمشاركة",
-          "category": "سمات"
+          "category": "features"
         },
         {
-          "id": "محرر",
+          "id": "editor",
           "title": "إعداد في ثوان",
           "description": "قم بتسمية خطك، واختر الوضع، وحدد هدفًا - لا حاجة إلى حساب.",
           "image": "/images/timesince/screenshot-editor.webp",
           "alt": "Time Since محرر خط جديد",
-          "category": "سمات"
+          "category": "features"
         },
         {
           "id": "modes",
-          "title": "Quit or build — your way",
-          "description": "Two tracking modes with language that fits quitting or building habits.",
+          "title": "أقلع عن عادة أو ابنِ أخرى، على طريقتك",
+          "description": "وضعان للتتبع بصياغة تناسب الإقلاع عن عادة أو بناءها.",
           "image": "/images/timesince/screenshot-modes.webp",
-          "alt": "Time Since quit and build mode selection",
+          "alt": "Time Since: أقلع عن عادة أو ابنِ أخرى، على طريقتك",
           "category": "features"
         },
         {
           "id": "trust",
-          "title": "Yours alone",
-          "description": "Streak data stays on your device. Premium removes ads — one-time purchase.",
+          "title": "لك وحدك",
+          "description": "تبقى بياناتك على جهازك. يزيل Premium الإعلانات بشراء لمرة واحدة.",
           "image": "/images/timesince/screenshot-trust.webp",
-          "alt": "Time Since privacy and Premium settings",
+          "alt": "Time Since: لك وحدك",
           "category": "features"
         }
       ]
@@ -254,7 +254,7 @@
         {
           "title": "3. الحاجيات والمشاركة",
           "steps": [
-            "اضغط لفترة طويلة على الشاشة الرئيسية → أضف عنصر واجهة المستخدم Time Since.",
+            "اضغط لفترة طويلة على الشاشة الرئيسية ← أضف عنصر واجهة المستخدم Time Since.",
             "اختر الخط والأسلوب (كلاسيكي، بسيط، غامق؛ حلقة على Premium).",
             "تقوم علامة التبويب \"مشاركة\" بإنشاء صورة بطاقة متتالية للتواصل الاجتماعي أو الرسائل."
           ]
@@ -264,7 +264,7 @@
           "steps": [
             "مجانًا: ما يصل إلى 3 خطوط، وقطعة واحدة، مدعومة بالإعلانات.",
             "Premium: خطوط غير محدودة، 5 عناصر واجهة مستخدم، أنماط إضافية، بدون إعلانات - شراء لمرة واحدة.",
-            "الإعدادات → اذهب إلى Premium أو استعادة المشتريات.",
+            "الإعدادات ← اذهب إلى Premium أو استعادة المشتريات.",
             "منتقي اللغة: 12 لغة بما في ذلك العبرية والعربية (RTL)."
           ]
         }
@@ -385,7 +385,7 @@
       "description": "Time Since: Streak Tracker متوفر على App Store وGoogle Play.",
       "version": "النسخة المستهدفة",
       "status": "التوفر",
-      "versionValue": "1.0.0",
+      "versionValue": "1.0.3+6",
       "statusValue": "App Store (iOS) · Google Play (Android)"
     },
     "download": {
