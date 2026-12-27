@@ -206,7 +206,7 @@
     "privacy": {
       "title": "Privacy Policy",
       "metaDescription": "Privacy Policy for Coloring My Photo.",
-      "lastUpdated": "Last updated: July 2026",
+      "lastUpdated": "Last updated: December 27, 2026",
       "intro": "This Privacy Policy explains how Zuki Apps handles information when you use Coloring My Photo and related pages at zukiapps.com/coloring-my-photo.",
       "section1": {
         "title": "1. Who we are",
@@ -245,8 +245,8 @@
       },
       "section6": {
         "title": "6. Third-party services",
-        "content": "The app may open system services (photo library, camera, share sheet, app store rating). Free users may see banner and interstitial ads served by Google AdMob. Ad networks may collect device advertising identifiers under their policies. Premium removes ads.",
-        "content2": "Optional Premium unlock is processed by Apple App Store or Google Play. We do not receive your full payment card details."
+        "content": "The app may open system services (photo library, camera, share sheet, app store rating). Free users may see banner and interstitial ads served by Google AdMob. Ad networks may collect device advertising identifiers under their policies. Premium removes ads. Firebase Crashlytics collects crash reports and device information. Google AdMob may also collect approximate location based on your IP address and ad interactions.",
+        "content2": "Optional Premium unlock is processed by Apple App Store or Google Play. We do not receive your full payment card details. To verify a Premium purchase, the app signs in anonymously with Firebase Authentication and sends the product ID, platform, and the store's proof of purchase to our verification service, together with an anonymous user ID. This ID is not connected to your name or email address. Our logs record the ID, the platform, and the result. We never receive your card details. To ask for deletion, email zuki.apps.dev@gmail.com with your platform and the approximate date of the purchase."
       },
       "section7": {
         "title": "7. Your rights and children",

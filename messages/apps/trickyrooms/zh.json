@@ -209,7 +209,7 @@
     "privacy": {
       "title": "隐私政策",
       "metaDescription": "Tricky Rooms益智游戏隐私政策。无需账号；进度存储在您的设备上；说明了AdMob广告和Firebase诊断如何使用数据。",
-      "lastUpdated": "最后更新：2026年10月",
+      "lastUpdated": "最后更新:2026年12月27日",
       "intro": "本隐私政策说明了Zuki Apps在您使用Tricky Rooms及相关页面 (zukiapps.com/trickyrooms) 时如何处理信息。",
       "section1": {
         "title": "1. 我们是谁",
@@ -218,7 +218,7 @@
       },
       "section2": {
         "title": "2. 我们收集的信息",
-        "content": "Tricky Rooms无需账号，我们也不会为此运行任何服务器。",
+        "content": "Tricky Rooms 无需创建账号。我们唯一的服务器仅用于验证购买。",
         "items": [
           "游戏进度（房间、生命值、设置）仅存储在您的设备上，卸载时会随之删除",
           "Google AdMob收集的广告标识符、通过您的IP地址推导的大致位置以及广告互动数据",
@@ -250,7 +250,7 @@
       },
       "section6": {
         "title": "6. 第三方服务",
-        "content": "Google AdMob 和 Firebase 根据 Google 的隐私政策处理数据。应用内购买由 Apple App Store 或 Google Play Billing 根据其各自政策处理。",
+        "content": "Google AdMob 和 Firebase 根据 Google 的隐私政策处理数据。应用内购买由 Apple App Store 或 Google Play Billing 根据其各自政策处理。为了验证 “移除广告” 购买，应用会通过 Firebase Authentication 匿名登录，并将产品 ID、平台和商店的购买凭证连同一个匿名用户 ID 发送到我们的验证服务。该 ID 与您的姓名或电子邮件地址无关。我们的日志会记录该 ID、平台和验证结果。我们绝不会收到您的银行卡信息。如需删除，请发送邮件至 zuki.apps.dev@gmail.com，并注明您的平台和大致购买日期。",
         "content2": "分享房间图片使用您设备的分享功能；我们无法查看您分享的内容或分享对象。"
       },
       "section7": {

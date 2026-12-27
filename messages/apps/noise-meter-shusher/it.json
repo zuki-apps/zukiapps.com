@@ -93,10 +93,10 @@
     },
     "privacy": {
       "title": "politica sulla riservatezza",
-      "lastUpdated": "Ultimo aggiornamento: aprile 2026",
+      "lastUpdated": "Ultimo aggiornamento: 27 dicembre 2026",
       "section1": {
         "title": "1. Informazioni che raccogliamo",
-        "content": "L'app utilizza il microfono del dispositivo per misurare il suono durante una sessione. I risultati e la cronologia delle misurazioni vengono archiviati localmente a meno che non li esporti o li condividi. Gli SDK pubblicitari e di analisi facoltativi possono raccogliere dati limitati sul dispositivo o sull'utilizzo in base alle loro politiche e alle impostazioni del tuo sistema operativo (ad esempio Trasparenza del monitoraggio delle app su iOS)."
+        "content": "L'app utilizza il microfono del dispositivo per misurare il suono durante una sessione. I risultati e la cronologia delle misurazioni vengono archiviati localmente a meno che non li esporti o li condividi. Gli SDK pubblicitari e di analisi facoltativi possono raccogliere dati limitati sul dispositivo o sull'utilizzo in base alle loro politiche e alle impostazioni del tuo sistema operativo (ad esempio Trasparenza del monitoraggio delle app su iOS). Per verificare un acquisto di Premium, l'app accede in modo anonimo con Firebase Authentication e invia al nostro servizio di verifica l'ID del prodotto, la piattaforma e la prova d'acquisto dello store, insieme a un ID utente anonimo. Questo ID non è collegato al tuo nome o al tuo indirizzo email. I nostri registri conservano l'ID, la piattaforma e il risultato. Non riceviamo mai i dati della tua carta. Per chiedere la cancellazione, scrivi a zuki.apps.dev@gmail.com indicando la piattaforma e la data approssimativa dell'acquisto. L'ID anonimo viene creato al primo avvio dell'app, anche se non acquisti nulla. L'audio del microfono viene elaborato sul tuo dispositivo e non ci viene mai inviato. Firebase Crashlytics e Analytics raccolgono segnalazioni di arresti anomali, informazioni sul dispositivo e statistiche d'uso. Google AdMob può raccogliere identificatori del dispositivo, la posizione approssimativa in base all'indirizzo IP e le interazioni con gli annunci."
       },
       "section2": {
         "title": "2. Come utilizziamo le tue informazioni",

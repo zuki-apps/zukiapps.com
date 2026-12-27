@@ -203,7 +203,7 @@
     "privacy": {
       "title": "Datenschutzerklärung",
       "metaDescription": "Datenschutzerklärung für Coloring My Photo.",
-      "lastUpdated": "Zuletzt aktualisiert: Juli 2026",
+      "lastUpdated": "Zuletzt aktualisiert: 27. Dezember 2026",
       "intro": "Diese Datenschutzerklärung erläutert, wie Zuki Apps mit Informationen umgeht, wenn Sie Coloring My Photo und die zugehörigen Seiten unter zukiapps.com/coloring-my-photo nutzen.",
       "section1": {
         "title": "1. Wer wir sind",
@@ -242,8 +242,8 @@
       },
       "section6": {
         "title": "6. Dienste von Drittanbietern",
-        "content": "Die App kann Systemdienste öffnen (Fotomediathek, Kamera, Freigabemenü, App Store-Bewertung). Kostenlose Nutzer sehen möglicherweise Banner- und Interstitial-Anzeigen, die von Google AdMob bereitgestellt werden. Werbenetzwerke können WerbeIDs des Geräts gemäß ihren Richtlinien erfassen. Premium entfernt Werbung.",
-        "content2": "Die optionale Premium-Freischaltung wird über den Apple App Store oder Google Play abgewickelt. Wir erhalten keine vollständigen Zahlungskartendaten von Ihnen."
+        "content": "Die App kann Systemdienste öffnen (Fotomediathek, Kamera, Freigabemenü, App Store-Bewertung). Kostenlose Nutzer sehen möglicherweise Banner- und Interstitial-Anzeigen, die von Google AdMob bereitgestellt werden. Werbenetzwerke können WerbeIDs des Geräts gemäß ihren Richtlinien erfassen. Premium entfernt Werbung. Firebase Crashlytics erfasst Absturzberichte und Geräteinformationen. Google AdMob kann außerdem den ungefähren Standort anhand Ihrer IP-Adresse und Interaktionen mit Werbung erfassen.",
+        "content2": "Die optionale Premium-Freischaltung wird über den Apple App Store oder Google Play abgewickelt. Wir erhalten keine vollständigen Zahlungskartendaten von Ihnen. Um einen Kauf von Premium zu prüfen, meldet sich die App anonym über Firebase Authentication an und sendet die Produkt-ID, die Plattform und den Kaufnachweis des Stores zusammen mit einer anonymen Nutzer-ID an unseren Prüfdienst. Diese ID ist nicht mit Ihrem Namen oder Ihrer E-Mail-Adresse verknüpft. Unsere Protokolle speichern die ID, die Plattform und das Ergebnis. Ihre Kartendaten erhalten wir nie. Für eine Löschung schreiben Sie an zuki.apps.dev@gmail.com und nennen Sie Ihre Plattform und das ungefähre Kaufdatum."
       },
       "section7": {
         "title": "7. Ihre Rechte und Kinder",

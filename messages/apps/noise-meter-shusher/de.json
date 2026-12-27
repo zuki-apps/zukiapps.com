@@ -93,10 +93,10 @@
     },
     "privacy": {
       "title": "Datenschutzrichtlinie",
-      "lastUpdated": "Letzte Aktualisierung: April 2026",
+      "lastUpdated": "Zuletzt aktualisiert: 27. Dezember 2026",
       "section1": {
         "title": "1. Informationen, die wir sammeln",
-        "content": "Die App verwendet das Gerätemikrofon, um den Ton zu messen, während Sie eine Sitzung durchführen. Messergebnisse und Verlauf werden lokal gespeichert, es sei denn, Sie exportieren oder teilen sie. Werbe- und optionale Analyse-SDKs erfassen möglicherweise begrenzte Geräte- oder Nutzungsdaten gemäß ihren Richtlinien und Ihren Betriebssystemeinstellungen (z. B. App-Tracking-Transparenz auf iOS)."
+        "content": "Die App verwendet das Gerätemikrofon, um den Ton zu messen, während Sie eine Sitzung durchführen. Messergebnisse und Verlauf werden lokal gespeichert, es sei denn, Sie exportieren oder teilen sie. Werbe- und optionale Analyse-SDKs erfassen möglicherweise begrenzte Geräte- oder Nutzungsdaten gemäß ihren Richtlinien und Ihren Betriebssystemeinstellungen (z. B. App-Tracking-Transparenz auf iOS). Um einen Kauf von Premium zu prüfen, meldet sich die App anonym über Firebase Authentication an und sendet die Produkt-ID, die Plattform und den Kaufnachweis des Stores zusammen mit einer anonymen Nutzer-ID an unseren Prüfdienst. Diese ID ist nicht mit Ihrem Namen oder Ihrer E-Mail-Adresse verknüpft. Unsere Protokolle speichern die ID, die Plattform und das Ergebnis. Ihre Kartendaten erhalten wir nie. Für eine Löschung schreiben Sie an zuki.apps.dev@gmail.com und nennen Sie Ihre Plattform und das ungefähre Kaufdatum. Die anonyme ID wird beim ersten Start der App erstellt, auch wenn Sie nichts kaufen. Mikrofonton wird auf Ihrem Gerät verarbeitet und nie an uns gesendet. Firebase Crashlytics und Analytics erfassen Absturzberichte, Geräteinformationen und Nutzungsstatistiken. Google AdMob kann Gerätekennungen, den ungefähren Standort anhand Ihrer IP-Adresse und Interaktionen mit Werbung erfassen."
       },
       "section2": {
         "title": "2. Wie wir Ihre Daten verwenden",

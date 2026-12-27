@@ -93,10 +93,10 @@
     },
     "privacy": {
       "title": "Privacy Policy",
-      "lastUpdated": "Last updated: April 2026",
+      "lastUpdated": "Last updated: December 27, 2026",
       "section1": {
         "title": "1. Information We Collect",
-        "content": "The app uses the device microphone to measure sound while you run a session. Measurement results and history are stored locally unless you export or share them. Advertising and optional analytics SDKs may collect limited device or usage data per their policies and your OS settings (e.g. App Tracking Transparency on iOS)."
+        "content": "The app uses the device microphone to measure sound while you run a session. Measurement results and history are stored locally unless you export or share them. Advertising and optional analytics SDKs may collect limited device or usage data per their policies and your OS settings (e.g. App Tracking Transparency on iOS). To verify a Premium purchase, the app signs in anonymously with Firebase Authentication and sends the product ID, platform, and the store's proof of purchase to our verification service, together with an anonymous user ID. This ID is not connected to your name or email address. Our logs record the ID, the platform, and the result. We never receive your card details. To ask for deletion, email zuki.apps.dev@gmail.com with your platform and the approximate date of the purchase. The anonymous ID is created when the app first starts, even if you do not buy anything. Microphone audio is processed on your device and is never sent to us. Firebase Crashlytics and Analytics collect crash reports, device information, and usage statistics. Google AdMob may collect device identifiers, approximate location based on your IP address, and ad interactions."
       },
       "section2": {
         "title": "2. How We Use Your Information",

@@ -203,7 +203,7 @@
     "privacy": {
       "title": "Informativa sulla privacy",
       "metaDescription": "Informativa sulla privacy per Coloring My Photo.",
-      "lastUpdated": "Ultimo aggiornamento: Luglio 2026",
+      "lastUpdated": "Ultimo aggiornamento: 27 dicembre 2026",
       "intro": "La presente Informativa sulla privacy spiega in che modo Zuki Apps gestisce le informazioni quando si utilizza Coloring My Photo e le pagine correlate su zukiapps.com/coloring-my-photo.",
       "section1": {
         "title": "1. Chi siamo",
@@ -242,8 +242,8 @@
       },
       "section6": {
         "title": "6. Servizi di terze parti",
-        "content": "L'app potrebbe aprire servizi di sistema (libreria foto, fotocamera, pannello di condivisione, valutazione sull'app store). Gli utenti della versione gratuita potrebbero visualizzare banner e annunci interstitial forniti da Google AdMob. Le reti pubblicitarie possono raccogliere identificatori pubblicitari del dispositivo in base alle proprie politiche. Premium rimuove gli annunci.",
-        "content2": "Lo sblocco opzionale Premium viene elaborato da Apple App Store o Google Play. Non riceviamo i dettagli completi della carta di pagamento."
+        "content": "L'app potrebbe aprire servizi di sistema (libreria foto, fotocamera, pannello di condivisione, valutazione sull'app store). Gli utenti della versione gratuita potrebbero visualizzare banner e annunci interstitial forniti da Google AdMob. Le reti pubblicitarie possono raccogliere identificatori pubblicitari del dispositivo in base alle proprie politiche. Premium rimuove gli annunci. Firebase Crashlytics raccoglie segnalazioni di arresti anomali e informazioni sul dispositivo. Google AdMob può raccogliere anche la posizione approssimativa in base all'indirizzo IP e le interazioni con gli annunci.",
+        "content2": "Lo sblocco opzionale Premium viene elaborato da Apple App Store o Google Play. Non riceviamo i dettagli completi della carta di pagamento. Per verificare un acquisto di Premium, l'app accede in modo anonimo con Firebase Authentication e invia al nostro servizio di verifica l'ID del prodotto, la piattaforma e la prova d'acquisto dello store, insieme a un ID utente anonimo. Questo ID non è collegato al tuo nome o al tuo indirizzo email. I nostri registri conservano l'ID, la piattaforma e il risultato. Non riceviamo mai i dati della tua carta. Per chiedere la cancellazione, scrivi a zuki.apps.dev@gmail.com indicando la piattaforma e la data approssimativa dell'acquisto."
       },
       "section7": {
         "title": "7. Diritti dell'utente e minori",

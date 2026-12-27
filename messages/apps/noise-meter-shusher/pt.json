@@ -93,10 +93,10 @@
     },
     "privacy": {
       "title": "política de Privacidade",
-      "lastUpdated": "Última atualização: abril de 2026",
+      "lastUpdated": "Última atualização: 27 de dezembro de 2026",
       "section1": {
         "title": "1. Informações que coletamos",
-        "content": "O aplicativo usa o microfone do dispositivo para medir o som enquanto você executa uma sessão. Os resultados e o histórico das medições são armazenados localmente, a menos que você os exporte ou compartilhe. SDKs de publicidade e análises opcionais podem coletar dados limitados de dispositivos ou de uso de acordo com suas políticas e configurações de sistema operacional (por exemplo, Transparência de rastreamento de aplicativos em iOS)."
+        "content": "O aplicativo usa o microfone do dispositivo para medir o som enquanto você executa uma sessão. Os resultados e o histórico das medições são armazenados localmente, a menos que você os exporte ou compartilhe. SDKs de publicidade e análises opcionais podem coletar dados limitados de dispositivos ou de uso de acordo com suas políticas e configurações de sistema operacional (por exemplo, Transparência de rastreamento de aplicativos em iOS). Para verificar uma compra de Premium, o app faz login anônimo com o Firebase Authentication e envia ao nosso serviço de verificação o ID do produto, a plataforma e o comprovante de compra da loja, junto com um ID de usuário anônimo. Esse ID não está ligado ao seu nome nem ao seu e-mail. Nossos registros guardam o ID, a plataforma e o resultado. Nunca recebemos os dados do seu cartão. Para pedir a exclusão, escreva para zuki.apps.dev@gmail.com informando sua plataforma e a data aproximada da compra. O ID anônimo é criado quando o app é iniciado pela primeira vez, mesmo que você não compre nada. O áudio do microfone é processado no seu dispositivo e nunca é enviado para nós. O Firebase Crashlytics e o Analytics coletam relatórios de falhas, informações do dispositivo e estatísticas de uso. O Google AdMob pode coletar identificadores do dispositivo, localização aproximada com base no seu endereço IP e interações com anúncios."
       },
       "section2": {
         "title": "2. Como usamos suas informações",

@@ -93,10 +93,10 @@
     },
     "privacy": {
       "title": "politique de confidentialité",
-      "lastUpdated": "Dernière mise à jour : avril 2026",
+      "lastUpdated": "Dernière mise à jour : 27 décembre 2026",
       "section1": {
         "title": "1. Informations que nous collectons",
-        "content": "L'application utilise le microphone de l'appareil pour mesurer le son pendant que vous exécutez une session. Les résultats des mesures et l'historique sont stockés localement, sauf si vous les exportez ou les partagez. Les SDK de publicité et d'analyse facultative peuvent collecter des données limitées sur l'appareil ou l'utilisation conformément à leurs politiques et aux paramètres de votre système d'exploitation (par exemple, transparence du suivi des applications sur iOS)."
+        "content": "L'application utilise le microphone de l'appareil pour mesurer le son pendant que vous exécutez une session. Les résultats des mesures et l'historique sont stockés localement, sauf si vous les exportez ou les partagez. Les SDK de publicité et d'analyse facultative peuvent collecter des données limitées sur l'appareil ou l'utilisation conformément à leurs politiques et aux paramètres de votre système d'exploitation (par exemple, transparence du suivi des applications sur iOS). Pour vérifier un achat de Premium, l'app se connecte de façon anonyme avec Firebase Authentication et envoie à notre service de vérification l'identifiant du produit, la plateforme et la preuve d'achat de la boutique, avec un identifiant utilisateur anonyme. Cet identifiant n'est pas lié à votre nom ni à votre adresse e-mail. Nos journaux enregistrent l'identifiant, la plateforme et le résultat. Nous ne recevons jamais les données de votre carte. Pour demander la suppression, écrivez à zuki.apps.dev@gmail.com en indiquant votre plateforme et la date approximative de l'achat. L'identifiant anonyme est créé au premier démarrage de l'app, même si vous n'achetez rien. Le son du microphone est traité sur votre appareil et ne nous est jamais envoyé. Firebase Crashlytics et Analytics collectent des rapports de plantage, des informations sur l'appareil et des statistiques d'utilisation. Google AdMob peut collecter des identifiants d'appareil, une position approximative d'après votre adresse IP et les interactions avec les publicités."
       },
       "section2": {
         "title": "2. Comment nous utilisons vos informations",

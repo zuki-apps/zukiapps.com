@@ -203,7 +203,7 @@
     "privacy": {
       "title": "Política de Privacidad",
       "metaDescription": "Política de Privacidad para Coloring My Photo.",
-      "lastUpdated": "Última actualización: julio de 2026",
+      "lastUpdated": "Última actualización: 27 de diciembre de 2026",
       "intro": "Esta Política de Privacidad explica cómo Zuki Apps maneja la información cuando usted utiliza Coloring My Photo y las páginas relacionadas en zukiapps.com/coloring-my-photo.",
       "section1": {
         "title": "1. Quiénes somos",
@@ -242,8 +242,8 @@
       },
       "section6": {
         "title": "6. Servicios de terceros",
-        "content": "La app puede abrir servicios del sistema (biblioteca de fotos, cámara, hoja para compartir, calificación en la tienda de aplicaciones). Los usuarios de la versión gratuita pueden ver anuncios publicitarios en banner y intersticiales ofrecidos por Google AdMob. Las redes publicitarias pueden recopilar identificadores de publicidad del dispositivo según sus políticas. Premium elimina los anuncios.",
-        "content2": "El desbloqueo opcional de Premium es procesado por Apple App Store o Google Play. Nosotros no recibimos los datos completos de su tarjeta de pago."
+        "content": "La app puede abrir servicios del sistema (biblioteca de fotos, cámara, hoja para compartir, calificación en la tienda de aplicaciones). Los usuarios de la versión gratuita pueden ver anuncios publicitarios en banner y intersticiales ofrecidos por Google AdMob. Las redes publicitarias pueden recopilar identificadores de publicidad del dispositivo según sus políticas. Premium elimina los anuncios. Firebase Crashlytics recopila informes de fallos e información del dispositivo. Google AdMob también puede recopilar la ubicación aproximada según su dirección IP y las interacciones con los anuncios.",
+        "content2": "El desbloqueo opcional de Premium es procesado por Apple App Store o Google Play. Nosotros no recibimos los datos completos de su tarjeta de pago. Para verificar una compra de Premium, la app inicia sesión de forma anónima con Firebase Authentication y envía a nuestro servicio de verificación el ID del producto, la plataforma y el comprobante de compra de la tienda, junto con un ID de usuario anónimo. Este ID no está vinculado a su nombre ni a su correo electrónico. Nuestros registros guardan el ID, la plataforma y el resultado. Nunca recibimos los datos de su tarjeta. Para solicitar la eliminación, escriba a zuki.apps.dev@gmail.com indicando su plataforma y la fecha aproximada de la compra."
       },
       "section7": {
         "title": "7. Sus derechos y los menores",

@@ -203,7 +203,7 @@
     "privacy": {
       "title": "Política de Privacidade",
       "metaDescription": "Política de Privacidade do Coloring My Photo.",
-      "lastUpdated": "Última atualização: Julho de 2026",
+      "lastUpdated": "Última atualização: 27 de dezembro de 2026",
       "intro": "Esta Política de Privacidade explica como a Zuki Apps lida com informações quando você usa o Coloring My Photo e as páginas relacionadas em zukiapps.com/coloring-my-photo.",
       "section1": {
         "title": "1. Quem somos",
@@ -242,8 +242,8 @@
       },
       "section6": {
         "title": "6. Serviços de terceiros",
-        "content": "O app pode abrir serviços do sistema (biblioteca de fotos, câmera, folha de compartilhamento, avaliação na app store). Usuários gratuitos podem ver anúncios em banner e intersticiais veiculados pelo Google AdMob. As redes de anúncios podem coletar identificadores de publicidade do dispositivo de acordo com suas políticas. O Premium remove os anúncios.",
-        "content2": "O desbloqueio opcional do Premium é processado pela Apple App Store ou Google Play. Nós não recebemos os detalhes completos do seu cartão de pagamento."
+        "content": "O app pode abrir serviços do sistema (biblioteca de fotos, câmera, folha de compartilhamento, avaliação na app store). Usuários gratuitos podem ver anúncios em banner e intersticiais veiculados pelo Google AdMob. As redes de anúncios podem coletar identificadores de publicidade do dispositivo de acordo com suas políticas. O Premium remove os anúncios. O Firebase Crashlytics coleta relatórios de falhas e informações do dispositivo. O Google AdMob também pode coletar localização aproximada com base no seu endereço IP e interações com anúncios.",
+        "content2": "O desbloqueio opcional do Premium é processado pela Apple App Store ou Google Play. Nós não recebemos os detalhes completos do seu cartão de pagamento. Para verificar uma compra de Premium, o app faz login anônimo com o Firebase Authentication e envia ao nosso serviço de verificação o ID do produto, a plataforma e o comprovante de compra da loja, junto com um ID de usuário anônimo. Esse ID não está ligado ao seu nome nem ao seu e-mail. Nossos registros guardam o ID, a plataforma e o resultado. Nunca recebemos os dados do seu cartão. Para pedir a exclusão, escreva para zuki.apps.dev@gmail.com informando sua plataforma e a data aproximada da compra."
       },
       "section7": {
         "title": "7. Seus direitos e crianças",

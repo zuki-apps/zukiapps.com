@@ -212,7 +212,7 @@
     "privacy": {
       "title": "Privacy Policy",
       "metaDescription": "Privacy Policy for Tricky Rooms — puzzle game. No accounts; progress stays on your device; how AdMob ads and Firebase diagnostics use data.",
-      "lastUpdated": "Last updated: October 2026",
+      "lastUpdated": "Last updated: December 27, 2026",
       "intro": "This Privacy Policy explains how Zuki Apps handles information when you use Tricky Rooms and related pages at zukiapps.com/trickyrooms.",
       "section1": {
         "title": "1. Who we are",
@@ -221,7 +221,7 @@
       },
       "section2": {
         "title": "2. Information we collect",
-        "content": "Tricky Rooms has no accounts and we run no servers for it.",
+        "content": "Tricky Rooms has no accounts to create. Our only server checks purchases.",
         "items": [
           "Game progress (rooms, lives, settings) stored only on your device and deleted when you uninstall",
           "Advertising identifier, approximate location derived from your IP address, and ad interaction data collected by Google AdMob",
@@ -253,7 +253,7 @@
       },
       "section6": {
         "title": "6. Third-party services",
-        "content": "Google AdMob and Firebase process data under Google's privacy policy. In-app purchases are processed by Apple App Store or Google Play Billing under their policies.",
+        "content": "Google AdMob and Firebase process data under Google's privacy policy. In-app purchases are processed by Apple App Store or Google Play Billing under their policies. To verify a Remove Ads purchase, the app signs in anonymously with Firebase Authentication and sends the product ID, platform, and the store's proof of purchase to our verification service, together with an anonymous user ID. This ID is not connected to your name or email address. Our logs record the ID, the platform, and the result. We never receive your card details. To ask for deletion, email zuki.apps.dev@gmail.com with your platform and the approximate date of the purchase.",
         "content2": "Sharing a room picture uses your device's share sheet; we do not see what you share or with whom."
       },
       "section7": {
