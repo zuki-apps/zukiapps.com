@@ -3,18 +3,18 @@
     "back": "Volver a Inicio",
     "hero": {
       "badge": "Zuki Apps",
-      "title": "Seguimiento del libro mayor",
+      "title": "Track Ledger",
       "h1": "Track Ledger — Registrador de rutas GPS sin conexión",
-      "subtitle": "Registrar datos GPS",
-      "description": "Ingeniería sin conexión GPS registrador para dispositivos móviles. Track Ledger registra GNSS puntos sin procesar para sus rutas, sin suavizar. Configure el muestreo basado en el tiempo o la distancia, haga una pausa y reanude, luego exporte desde un resumen de pistas o la lista de pistas (CSV; GPX y GeoJSON con Premium). Utilice la pestaña Mapa para superponer pistas en mosaicos de OpenStreetMap.",
-      "structuredDataDescription": "Track Ledger: registrador de seguimiento GPS/GNSS sin conexión para iOS y Android. Registre puntos sin procesar, perfiles de elevación, superposición de mapas OSM, exporte CSV (gratis) o GPX/GeoJSON (Premium). Android com.zuki.apps.trackledger por Zuki Apps.",
-      "seoTitle": "Libro mayor de seguimiento — GPS Registrador de seguimiento | Zuki Apps",
-      "metaDescription": "Registre GPS pistas sin conexión, exporte GPX/CSV/GeoJSON. No se necesita cuenta. Gratis en iOS y Android."
+      "subtitle": "Registra datos GPS",
+      "description": "Registrador GPS pensado para usarse sin conexión. Track Ledger guarda los puntos GNSS sin procesar de sus rutas, sin suavizado. Configure el muestreo por tiempo o distancia, pause y reanude, y exporte desde el resumen de la ruta o la lista de rutas (CSV; GPX y GeoJSON con Premium). En la pestaña Mapa verá sus rutas sobre OpenStreetMap.",
+      "structuredDataDescription": "Track Ledger: registrador de rutas GPS/GNSS sin conexión para iOS y Android. Puntos sin procesar, perfiles de elevación, capa de mapa OSM, exportación CSV (gratis) o GPX/GeoJSON (Premium). Android com.zuki.apps.trackledger por Zuki Apps.",
+      "seoTitle": "Track Ledger — Registrador de rutas GPS | Zuki Apps",
+      "metaDescription": "Registre rutas GPS sin conexión y expórtelas a GPX, CSV o GeoJSON. Sin cuenta. Gratis en iOS y Android."
     },
     "features": {
       "title": "Características clave",
       "gnss": {
-        "title": "Grabación y pistas",
+        "title": "Grabación y rutas",
         "description": "Registre correcciones sin procesar GNSS con control sobre la frecuencia con la que se almacenan los puntos.",
         "items": [
           "Muestreo basado en tiempo o distancia",
@@ -36,7 +36,7 @@
         "description": "Visualice rutas completadas en mosaicos de mapas familiares.",
         "items": [
           "Superposiciones de OpenStreetMap",
-          "Seleccione una o más pistas",
+          "Seleccione una o más rutas",
           "Compartir imágenes de mapas"
         ]
       }
@@ -81,7 +81,7 @@
           "Grabación de correcciones GNSS/GPS y metadatos relacionados (por ejemplo, precisión, velocidad) en su dispositivo",
           "Muestreo configurable (basado en tiempo o distancia), pausa y reanudación, y seguimiento de resúmenes",
           "Exportar y compartir datos de seguimiento (por ejemplo, CSV; GPX y GeoJSON cuando esté habilitado)",
-          "Visualización de mapas utilizando mosaicos de mapas de terceros (por ejemplo, OpenStreetMap) para pistas completas",
+          "Visualización de mapas utilizando mosaicos de mapas de terceros (por ejemplo, OpenStreetMap) para rutas completas",
           "Compras o anuncios opcionales dentro de la aplicación como se describe en la aplicación"
         ]
       },
@@ -113,7 +113,7 @@
       },
       "section5": {
         "title": "5. Tus derechos",
-        "content": "Dependiendo de su región, es posible que tenga derecho a acceder, corregir o eliminar datos personales, o a optar por no participar en determinado procesamiento. Puede eliminar pistas en la aplicación, desinstalar la aplicación para eliminar datos locales y contactarnos para solicitudes de privacidad."
+        "content": "Dependiendo de su región, es posible que tenga derecho a acceder, corregir o eliminar datos personales, o a optar por no participar en determinado procesamiento. Puede eliminar rutas en la aplicación, desinstalar la aplicación para eliminar datos locales y contactarnos para solicitudes de privacidad."
       },
       "section8": {
         "title": "8. Contáctenos",
@@ -145,23 +145,23 @@
           "title": "Grabación",
           "description": "Vive la distancia, velocidad y precisión mientras registras.",
           "image": "/images/track-ledger/screenshot-recording.webp",
-          "alt": "Grabación: seguimiento del libro mayor",
+          "alt": "Grabación — Track Ledger",
           "category": "features"
         },
         {
           "id": "map",
           "title": "Superposición de mapas",
-          "description": "Revisar pistas en mosaicos de OpenStreetMap.",
+          "description": "Revisar rutas en mosaicos de OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
-          "alt": "Superposición de mapas: seguimiento del libro mayor",
+          "alt": "Superposición de mapas — Track Ledger",
           "category": "features"
         },
         {
           "id": "summary",
-          "title": "Resumen de la pista",
+          "title": "Resumen de la ruta",
           "description": "Elevación vs distancia y estadísticas de sesión.",
           "image": "/images/track-ledger/screenshot-summary.webp",
-          "alt": "Resumen de seguimiento: libro mayor de seguimiento",
+          "alt": "Resumen de la ruta — Track Ledger",
           "category": "features"
         },
         {
@@ -169,7 +169,7 @@
           "title": "Ajustes",
           "description": "Muestreo, proyectos y opciones de exportación.",
           "image": "/images/track-ledger/screenshot-settings.webp",
-          "alt": "Configuración: seguimiento del libro mayor",
+          "alt": "Ajustes — Track Ledger",
           "category": "features"
         }
       ]
@@ -205,7 +205,7 @@
       "viewAllSupport": "Ver soporte completo & FAQ",
       "items": [
         {
-          "question": "¿Qué es el libro mayor de seguimiento?",
+          "question": "¿Qué es Track Ledger?",
           "answer": "Un registrador de seguimiento simple GPS / GNSS enfocado en la exportación de datos y el uso en campo. Registra su ruta como puntos sin procesar con muestreo opcional basado en tiempo o distancia."
         },
         {
@@ -218,7 +218,7 @@
         },
         {
           "question": "¿Funciona sin conexión?",
-          "answer": "Sí. La grabación y visualización de pistas guardadas funcionan sin Internet. La pestaña Mapa necesita red para cargar mosaicos de OpenStreetMap."
+          "answer": "Sí. La grabación y visualización de rutas guardadas funcionan sin Internet. La pestaña Mapa necesita red para cargar mosaicos de OpenStreetMap."
         },
         {
           "question": "¿Cuándo usa la aplicación mi ubicación?",
@@ -233,12 +233,12 @@
           "answer": "Los puntos se guardan a medida que el dispositivo los informa. No aplicamos un filtro de suavizado: usted obtiene el rastro honesto para su propio análisis."
         },
         {
-          "question": "¿Cuántas pistas puedo guardar?",
-          "answer": "Gratis: hasta 10 pistas completadas. Premium: ilimitado (o un límite superior que elijas en Configuración)."
+          "question": "¿Cuántas rutas puedo guardar?",
+          "answer": "Gratis: hasta 10 rutas completadas. Premium: ilimitado (o un límite superior que elijas en Configuración)."
         },
         {
-          "question": "¿Qué sucede cuando el libro mayor está lleno?",
-          "answer": "En Configuración → Libro mayor, usted elige: eliminar automáticamente las pistas más antiguas o rechazar nuevas grabaciones hasta que elimine las pistas manualmente."
+          "question": "¿Qué sucede cuando el Ledger está lleno?",
+          "answer": "En Configuración → Ledger puede elegir entre eliminar automáticamente las rutas más antiguas o rechazar nuevos registros hasta que elimine rutas manualmente."
         },
         {
           "question": "¿Qué formatos son gratuitos?",
@@ -249,8 +249,8 @@
           "answer": "GPX y GeoJSON."
         },
         {
-          "question": "¿Puedo compartir una pista con otra aplicación?",
-          "answer": "Sí, utilice Compartir desde el resumen de seguimiento o el Libro mayor. Se abre la hoja para compartir del sistema (Correo, Archivos, AirDrop, etc.)."
+          "question": "¿Puedo compartir una ruta con otra aplicación?",
+          "answer": "Sí, utilice Compartir desde el resumen de la ruta o el Ledger. Se abre la hoja para compartir del sistema (Correo, Archivos, AirDrop, etc.)."
         }
       ]
     },
@@ -276,7 +276,7 @@
         },
         {
           "title": "Higiene de datos",
-          "description": "Cambie el nombre de las pistas justo después de detenerse mientras el contexto esté fresco. - Elimine las ejecuciones de prueba para no alcanzar el límite del libro mayor de nivel gratuito. - Premium usuarios: establece el máximo de pistas completadas y la política de cuándo están completas antes de largas temporadas de campo."
+          "description": "Cambie el nombre de las rutas justo después de detenerse mientras el contexto esté fresco. - Elimine las ejecuciones de prueba para no alcanzar el límite del Ledger en la versión gratuita. - Premium usuarios: establece el máximo de rutas completadas y la política de cuándo están completas antes de largas temporadas de campo."
         },
         {
           "title": "Exportaciones y SIG",
@@ -284,15 +284,15 @@
         },
         {
           "title": "Premium vale la pena si…",
-          "description": "Necesita registro en segundo plano mientras usa la cámara o aplicaciones de notas - Exporte a GPX o GeoJSON regularmente - Quiere detenerse automáticamente a una distancia o duración fija - Graba más de 10 pistas completadas Compra única, sin suscripción."
+          "description": "Necesita registro en segundo plano mientras usa la cámara o aplicaciones de notas - Exporte a GPX o GeoJSON regularmente - Quiere detenerse automáticamente a una distancia o duración fija - Graba más de 10 rutas completadas Compra única, sin suscripción."
         }
       ]
     },
     "support": {
       "title": "Soporte y ayuda",
       "subtitle": "¡Estamos aquí para ayudar! Encuentre respuestas sobre Track Ledger o contáctenos directamente.",
-      "metaTitle": "Soporte y ayuda: seguimiento del libro mayor | Zuki Apps",
-      "metaDescription": "Obtenga ayuda con Track Ledger: GPS/GNSS grabación, exportaciones, Premium formatos, permisos de ubicación y límites del libro mayor.",
+      "metaTitle": "Soporte y ayuda — Track Ledger | Zuki Apps",
+      "metaDescription": "Ayuda con Track Ledger: registro GPS/GNSS, exportaciones, formatos Premium, permisos de ubicación y límites del Ledger.",
       "contact": {
         "title": "Contáctenos",
         "description": "¿Tiene alguna pregunta o necesita ayuda? Envíanos un correo electrónico y nos comunicaremos contigo lo antes posible."
@@ -311,7 +311,7 @@
       "faq": {
         "title": "Preguntas frecuentes",
         "q1": {
-          "question": "¿Qué es el libro mayor de seguimiento?",
+          "question": "¿Qué es Track Ledger?",
           "answer": "Un registrador de seguimiento simple GPS / GNSS enfocado en la exportación de datos y el uso en campo. Registra su ruta como puntos sin procesar con muestreo opcional basado en tiempo o distancia."
         },
         "q2": {
@@ -324,7 +324,7 @@
         },
         "q4": {
           "question": "¿Funciona sin conexión?",
-          "answer": "Sí. La grabación y visualización de pistas guardadas funcionan sin Internet. La pestaña Mapa necesita red para cargar mosaicos de OpenStreetMap."
+          "answer": "Sí. La grabación y visualización de rutas guardadas funcionan sin Internet. La pestaña Mapa necesita red para cargar mosaicos de OpenStreetMap."
         },
         "q5": {
           "question": "¿Cuándo usa la aplicación mi ubicación?",

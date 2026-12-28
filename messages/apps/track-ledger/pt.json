@@ -3,18 +3,18 @@
     "back": "De volta para casa",
     "hero": {
       "badge": "Zuki Apps",
-      "title": "Rastrear livro-razão",
+      "title": "Track Ledger",
       "h1": "Track Ledger — Gravador de trilhas GPS offline",
-      "subtitle": "Registrar dados GPS",
-      "description": "Logger GPS de engenharia off-line para dispositivos móveis. Rastreie os registros do Ledger com GNSS pontos brutos para seus caminhos – sem suavização. Defina a amostragem baseada em tempo ou distância, pause e retome e, em seguida, exporte de um resumo de trilha ou da lista de trilhas (CSV; GPX e GeoJSON com Premium). Use a guia Mapa para sobrepor trilhas nos blocos do OpenStreetMap.",
-      "structuredDataDescription": "Track Ledger – primeiro registrador de trilhas GPS/GNSS off-line para iOS e Android. Grave pontos brutos, perfis de elevação, sobreposição de mapas OSM, exporte CSV (gratuito) ou GPX/GeoJSON (Premium). Android com.zuki.apps.trackledger por Zuki Apps.",
-      "seoTitle": "Registro de rastreamento — GPS Registrador de rastreamento | Zuki Apps",
-      "metaDescription": "Registrar GPS trilhas off-line, exportar GPX/CSV/GeoJSON. Nenhuma conta é necessária. Gratuito em iOS e Android."
+      "subtitle": "Registre dados GPS",
+      "description": "Registrador GPS feito para uso off-line. O Track Ledger grava os pontos GNSS brutos dos seus percursos, sem suavização. Defina a amostragem por tempo ou distância, pause e retome e exporte pelo resumo ou pela lista de trilhas (CSV; GPX e GeoJSON com Premium). Na aba Mapa, veja suas trilhas sobre o OpenStreetMap.",
+      "structuredDataDescription": "Track Ledger — gravador de trilhas GPS/GNSS off-line para iOS e Android. Pontos brutos, perfis de elevação, mapa OSM, exportação CSV (gratuita) ou GPX/GeoJSON (Premium). Android com.zuki.apps.trackledger por Zuki Apps.",
+      "seoTitle": "Track Ledger — Gravador de trilhas GPS | Zuki Apps",
+      "metaDescription": "Grave trilhas GPS off-line e exporte em GPX, CSV ou GeoJSON. Sem conta. Grátis no iOS e Android."
     },
     "features": {
       "title": "Principais recursos",
       "gnss": {
-        "title": "Gravação e faixas",
+        "title": "Gravação e trilhas",
         "description": "Registre correções GNSS brutas com controle sobre a frequência com que os pontos são armazenados.",
         "items": [
           "Amostragem baseada em tempo ou distância",
@@ -36,7 +36,7 @@
         "description": "Visualize caminhos concluídos em blocos de mapas familiares.",
         "items": [
           "Sobreposições do OpenStreetMap",
-          "Selecione uma ou mais faixas",
+          "Selecione uma ou mais trilhas",
           "Compartilhe imagens de mapas"
         ]
       }
@@ -113,7 +113,7 @@
       },
       "section5": {
         "title": "5. Seus direitos",
-        "content": "Dependendo da sua região, você pode ter direitos para acessar, corrigir ou excluir dados pessoais, ou para cancelar determinado processamento. Você pode excluir faixas no aplicativo, desinstalar o aplicativo para remover dados locais e entrar em contato conosco para solicitações de privacidade."
+        "content": "Dependendo da sua região, você pode ter direitos para acessar, corrigir ou excluir dados pessoais, ou para cancelar determinado processamento. Você pode excluir trilhas no aplicativo, desinstalar o aplicativo para remover dados locais e entrar em contato conosco para solicitações de privacidade."
       },
       "section8": {
         "title": "8. Contate-nos",
@@ -145,7 +145,7 @@
           "title": "Gravação",
           "description": "Distância, velocidade e precisão ao vivo durante o registro.",
           "image": "/images/track-ledger/screenshot-recording.webp",
-          "alt": "Gravação - registro de rastreamento",
+          "alt": "Gravação — Track Ledger",
           "category": "features"
         },
         {
@@ -153,7 +153,7 @@
           "title": "Sobreposição de mapa",
           "description": "Revise as trilhas nos blocos do OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
-          "alt": "Sobreposição de mapa – registro de rastreamento",
+          "alt": "Sobreposição de mapa — Track Ledger",
           "category": "features"
         },
         {
@@ -161,7 +161,7 @@
           "title": "Resumo da trilha",
           "description": "Elevação vs distância e estatísticas da sessão.",
           "image": "/images/track-ledger/screenshot-summary.webp",
-          "alt": "Resumo do rastreamento - razão do rastreamento",
+          "alt": "Resumo da trilha — Track Ledger",
           "category": "features"
         },
         {
@@ -169,7 +169,7 @@
           "title": "Configurações",
           "description": "Amostragem, projetos e opções de exportação.",
           "image": "/images/track-ledger/screenshot-settings.webp",
-          "alt": "Configurações - rastreie o razão",
+          "alt": "Configurações — Track Ledger",
           "category": "features"
         }
       ]
@@ -218,7 +218,7 @@
         },
         {
           "question": "Funciona off-line?",
-          "answer": "Sim. A gravação e visualização de faixas salvas funcionam sem internet. A guia Mapa precisa de rede para carregar blocos do OpenStreetMap."
+          "answer": "Sim. A gravação e visualização de trilhas salvas funcionam sem internet. A guia Mapa precisa de rede para carregar blocos do OpenStreetMap."
         },
         {
           "question": "Quando o aplicativo usa minha localização?",
@@ -233,12 +233,12 @@
           "answer": "Os pontos são salvos conforme o dispositivo os reporta. Não aplicamos um filtro de suavização — você obtém um traço honesto para sua própria análise."
         },
         {
-          "question": "Quantas faixas posso salvar?",
-          "answer": "Grátis: até 10 faixas concluídas. Premium: ilimitado (ou um limite maior que você escolher em Configurações)."
+          "question": "Quantas trilhas posso salvar?",
+          "answer": "Grátis: até 10 trilhas concluídas. Premium: ilimitado (ou um limite maior que você escolher em Configurações)."
         },
         {
-          "question": "O que acontece quando o livro-razão está cheio?",
-          "answer": "Em Configurações → Ledger você escolhe: remover automaticamente as faixas mais antigas ou recusar novas gravações até excluir as faixas manualmente."
+          "question": "O que acontece quando o Ledger está cheio?",
+          "answer": "Em Configurações → Ledger você escolhe: remover automaticamente as trilhas mais antigas ou recusar novas gravações até excluir trilhas manualmente."
         },
         {
           "question": "Quais formatos são gratuitos?",
@@ -249,8 +249,8 @@
           "answer": "GPX e GeoJSON."
         },
         {
-          "question": "Posso compartilhar uma faixa com outro aplicativo?",
-          "answer": "Sim – use Compartilhar do resumo da trilha ou Ledger. A planilha de compartilhamento do sistema é aberta (Mail, Arquivos, AirDrop, etc.)."
+          "question": "Posso compartilhar uma trilha com outro aplicativo?",
+          "answer": "Sim – use Compartilhar do resumo da trilha ou do Ledger. A planilha de compartilhamento do sistema é aberta (Mail, Arquivos, AirDrop, etc.)."
         }
       ]
     },
@@ -276,7 +276,7 @@
         },
         {
           "title": "Higiene de dados",
-          "description": "Renomeie as faixas logo após parar enquanto o contexto está atualizado. - Exclua execuções de teste para não atingir o limite do livro-razão de nível gratuito. - Premium usuários: defina o máximo de trilhas concluídas e quando a política estiver completa antes de longas temporadas de campo."
+          "description": "Renomeie as trilhas logo após parar enquanto o contexto está atualizado. - Exclua execuções de teste para não atingir o limite do Ledger na versão gratuita. - Premium usuários: defina o máximo de trilhas concluídas e quando a política estiver completa antes de longas temporadas de campo."
         },
         {
           "title": "Exportações e GIS",
@@ -291,8 +291,8 @@
     "support": {
       "title": "Suporte e Ajuda",
       "subtitle": "Estamos aqui para ajudar! Encontre respostas sobre o Track Ledger ou entre em contato conosco diretamente.",
-      "metaTitle": "Suporte e Ajuda — Rastrear Ledger | Zuki Apps",
-      "metaDescription": "Obtenha ajuda com Track Ledger — gravação GPS/GNSS, exportações, formatos Premium, permissões de localização e limites de razão.",
+      "metaTitle": "Suporte e ajuda — Track Ledger | Zuki Apps",
+      "metaDescription": "Ajuda com o Track Ledger — gravação GPS/GNSS, exportações, formatos Premium, permissões de localização e limites do Ledger.",
       "contact": {
         "title": "Contate-nos",
         "description": "Tem alguma dúvida ou precisa de ajuda? Envie-nos um e-mail e entraremos em contato com você o mais breve possível."
@@ -324,7 +324,7 @@
         },
         "q4": {
           "question": "Funciona off-line?",
-          "answer": "Sim. A gravação e visualização de faixas salvas funcionam sem internet. A guia Mapa precisa de rede para carregar blocos do OpenStreetMap."
+          "answer": "Sim. A gravação e visualização de trilhas salvas funcionam sem internet. A guia Mapa precisa de rede para carregar blocos do OpenStreetMap."
         },
         "q5": {
           "question": "Quando o aplicativo usa minha localização?",

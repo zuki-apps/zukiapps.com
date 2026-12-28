@@ -3,18 +3,18 @@
     "back": "Retour à la maison",
     "hero": {
       "badge": "Zuki Apps",
-      "title": "Suivi du grand livre",
+      "title": "Track Ledger",
       "h1": "Track Ledger — Enregistreur de traces GPS hors ligne",
-      "subtitle": "Enregistrer les données GPS",
-      "description": "Enregistreur d'ingénierie hors ligne GPS pour mobile. Track Ledger enregistre GNSS points bruts pour vos chemins, sans lissage. Définissez un échantillonnage basé sur le temps ou la distance, mettez en pause et reprenez, puis exportez à partir d'un résumé de piste ou de la liste de pistes (CSV ; GPX et GeoJSON avec Premium). Utilisez l'onglet Carte pour superposer les pistes sur les tuiles OpenStreetMap.",
-      "structuredDataDescription": "Track Ledger - enregistreur de suivi hors ligne GPS/GNSS pour iOS et Android. Enregistrez des points bruts, des profils d'élévation, une superposition de carte OSM, exportez CSV (gratuit) ou GPX/GeoJSON (Premium). Android com.zuki.apps.trackledger par Zuki Apps.",
-      "seoTitle": "Grand livre de suivi — GPS Enregistreur de suivi | Zuki Apps",
-      "metaDescription": "Enregistrez GPS les pistes hors ligne, exportez GPX/CSV/GeoJSON. Aucun compte requis. Gratuit les iOS et Android."
+      "subtitle": "Enregistrez vos données GPS",
+      "description": "Enregistreur GPS conçu pour fonctionner hors ligne. Track Ledger enregistre les points GNSS bruts de vos parcours, sans lissage. Réglez l’échantillonnage selon le temps ou la distance, mettez en pause et reprenez, puis exportez depuis le résumé ou la liste des traces (CSV ; GPX et GeoJSON avec Premium). L’onglet Carte affiche vos traces sur OpenStreetMap.",
+      "structuredDataDescription": "Track Ledger — enregistreur de traces GPS/GNSS hors ligne pour iOS et Android. Points bruts, profils d’altitude, carte OSM, export CSV (gratuit) ou GPX/GeoJSON (Premium). Android com.zuki.apps.trackledger par Zuki Apps.",
+      "seoTitle": "Track Ledger — Enregistreur de traces GPS | Zuki Apps",
+      "metaDescription": "Enregistrez vos traces GPS hors ligne et exportez-les en GPX, CSV ou GeoJSON. Sans compte. Gratuit sur iOS et Android."
     },
     "features": {
       "title": "Principales fonctionnalités",
       "gnss": {
-        "title": "Enregistrement et pistes",
+        "title": "Enregistrement et traces",
         "description": "Enregistrez les correctifs bruts GNSS avec contrôle sur la fréquence à laquelle les points sont stockés.",
         "items": [
           "Échantillonnage basé sur le temps ou la distance",
@@ -36,7 +36,7 @@
         "description": "Visualisez les chemins parcourus sur des tuiles de carte familières.",
         "items": [
           "Superpositions OpenStreetMap",
-          "Sélectionnez une ou plusieurs pistes",
+          "Sélectionnez une ou plusieurs traces",
           "Partager des images de carte"
         ]
       }
@@ -80,8 +80,8 @@
         "items": [
           "Enregistrement des correctifs GNSS/GPS et des métadonnées associées (par exemple précision, vitesse) sur votre appareil",
           "Échantillonnage configurable (basé sur le temps ou la distance), pause et reprise, et résumés de suivi",
-          "Exportation et partage des données de piste (par exemple CSV ; GPX et GeoJSON si activé)",
-          "Visualisation de la carte à l'aide de tuiles de carte tierces (par exemple OpenStreetMap) pour les pistes terminées",
+          "Exportation et partage des données de trace (par exemple CSV ; GPX et GeoJSON si activé)",
+          "Visualisation de la carte à l'aide de tuiles de carte tierces (par exemple OpenStreetMap) pour les traces terminées",
           "Achats ou publicités intégrés facultatifs comme décrit dans l'application"
         ]
       },
@@ -113,7 +113,7 @@
       },
       "section5": {
         "title": "5. Vos droits",
-        "content": "Selon votre région, vous pouvez avoir le droit d'accéder, de corriger ou de supprimer vos données personnelles, ou de vous opposer à certains traitements. Vous pouvez supprimer des pistes dans l'application, désinstaller l'application pour supprimer les données locales et nous contacter pour des demandes de confidentialité."
+        "content": "Selon votre région, vous pouvez avoir le droit d'accéder, de corriger ou de supprimer vos données personnelles, ou de vous opposer à certains traitements. Vous pouvez supprimer des traces dans l'application, désinstaller l'application pour supprimer les données locales et nous contacter pour des demandes de confidentialité."
       },
       "section8": {
         "title": "8. Contactez-nous",
@@ -145,7 +145,7 @@
           "title": "Enregistrement",
           "description": "Distance, vitesse et précision en direct lors de l'enregistrement.",
           "image": "/images/track-ledger/screenshot-recording.webp",
-          "alt": "Enregistrement – grand livre de suivi",
+          "alt": "Enregistrement — Track Ledger",
           "category": "features"
         },
         {
@@ -153,15 +153,15 @@
           "title": "Superposition de carte",
           "description": "Examinez les traces sur les tuiles OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
-          "alt": "Superposition de cartes – suivre le grand livre",
+          "alt": "Superposition de carte — Track Ledger",
           "category": "features"
         },
         {
           "id": "summary",
-          "title": "Résumé du suivi",
+          "title": "Résumé de la trace",
           "description": "Altitude par rapport à la distance et statistiques de session.",
           "image": "/images/track-ledger/screenshot-summary.webp",
-          "alt": "Suivre le résumé – suivre le grand livre",
+          "alt": "Résumé de la trace — Track Ledger",
           "category": "features"
         },
         {
@@ -169,7 +169,7 @@
           "title": "Paramètres",
           "description": "Options d'échantillonnage, de projets et d'exportation.",
           "image": "/images/track-ledger/screenshot-settings.webp",
-          "alt": "Paramètres – suivre le grand livre",
+          "alt": "Paramètres — Track Ledger",
           "category": "features"
         }
       ]
@@ -218,7 +218,7 @@
         },
         {
           "question": "Est-ce que ça marche hors ligne ?",
-          "answer": "Oui. L'enregistrement et la visualisation des pistes enregistrées fonctionnent sans Internet. L'onglet Carte a besoin d'un réseau pour charger les tuiles OpenStreetMap."
+          "answer": "Oui. L'enregistrement et la visualisation des traces enregistrées fonctionnent sans Internet. L'onglet Carte a besoin d'un réseau pour charger les tuiles OpenStreetMap."
         },
         {
           "question": "Quand l’application utilise-t-elle ma position ?",
@@ -233,12 +233,12 @@
           "answer": "Les points sont enregistrés au fur et à mesure que l'appareil les signale. Nous n'appliquons pas de filtre de lissage : vous obtenez une trace honnête pour votre propre analyse."
         },
         {
-          "question": "Combien de pistes puis-je sauvegarder ?",
+          "question": "Combien de traces puis-je sauvegarder ?",
           "answer": "Gratuit : jusqu'à 10 titres terminés. Premium : illimité (ou un plafond plus élevé que vous choisissez dans Paramètres)."
         },
         {
-          "question": "Que se passe-t-il lorsque le registre est plein ?",
-          "answer": "Dans Paramètres → Ledger, vous choisissez : supprimer automatiquement les pistes les plus anciennes ou refuser les nouveaux enregistrements jusqu'à ce que vous supprimiez les pistes manuellement."
+          "question": "Que se passe-t-il lorsque le Ledger est plein ?",
+          "answer": "Dans Paramètres → Ledger, vous choisissez : supprimer automatiquement les traces les plus anciennes ou refuser les nouveaux enregistrements jusqu’à ce que vous supprimiez des traces."
         },
         {
           "question": "Quels formats sont gratuits ?",
@@ -249,8 +249,8 @@
           "answer": "GPX et GeoJSON."
         },
         {
-          "question": "Puis-je partager une piste avec une autre application ?",
-          "answer": "Oui – utilisez Partager à partir du résumé de la piste ou du Ledger. La feuille de partage système s'ouvre (Mail, Fichiers, AirDrop, etc.)."
+          "question": "Puis-je partager une trace avec une autre application ?",
+          "answer": "Oui – utilisez Partager à partir du résumé de la trace ou du Ledger. La feuille de partage système s'ouvre (Mail, Fichiers, AirDrop, etc.)."
         }
       ]
     },
@@ -276,7 +276,7 @@
         },
         {
           "title": "Hygiène des données",
-          "description": "Renommez les pistes juste après l'arrêt pendant que le contexte est frais. - Supprimez les tests afin de ne pas atteindre la limite du grand livre du niveau gratuit. - Premium utilisateurs : définissez le nombre maximum de pistes terminées et la politique complète avant les longues saisons sur le terrain."
+          "description": "Renommez les traces juste après l'arrêt pendant que le contexte est frais. - Supprimez les tests afin de ne pas atteindre la limite du Ledger de la version gratuite. - Premium utilisateurs : définissez le nombre maximum de traces terminées et la politique complète avant les longues saisons sur le terrain."
         },
         {
           "title": "Exportations et SIG",
@@ -284,15 +284,15 @@
         },
         {
           "title": "Premium ça vaut le coup si vous…",
-          "description": "Besoin d'une journalisation en arrière-plan lors de l'utilisation d'applications de caméra ou de notes - Exportez régulièrement vers GPX ou GeoJSON - Vous souhaitez un arrêt automatique à une distance ou une durée fixe - Enregistrez plus de 10 pistes terminées Achat unique — pas d'abonnement."
+          "description": "Besoin d'une journalisation en arrière-plan lors de l'utilisation d'applications de caméra ou de notes - Exportez régulièrement vers GPX ou GeoJSON - Vous souhaitez un arrêt automatique à une distance ou une durée fixe - Enregistrez plus de 10 traces terminées Achat unique — pas d'abonnement."
         }
       ]
     },
     "support": {
       "title": "Assistance et aide",
       "subtitle": "Nous sommes là pour vous aider ! Trouvez des réponses à propos de Track Ledger ou contactez-nous directement.",
-      "metaTitle": "Assistance et aide — Suivre le grand livre | Zuki Apps",
-      "metaDescription": "Obtenez de l'aide sur Track Ledger : enregistrement GPS/GNSS, exportations, formats Premium, autorisations de localisation et limites du grand livre.",
+      "metaTitle": "Assistance et aide — Track Ledger | Zuki Apps",
+      "metaDescription": "Aide pour Track Ledger : enregistrement GPS/GNSS, exports, formats Premium, autorisations de localisation et limites du Ledger.",
       "contact": {
         "title": "Contactez-nous",
         "description": "Vous avez une question ou besoin d'aide ? Envoyez-nous un email et nous vous répondrons dans les plus brefs délais."
@@ -324,7 +324,7 @@
         },
         "q4": {
           "question": "Est-ce que ça marche hors ligne ?",
-          "answer": "Oui. L'enregistrement et la visualisation des pistes enregistrées fonctionnent sans Internet. L'onglet Carte a besoin d'un réseau pour charger les tuiles OpenStreetMap."
+          "answer": "Oui. L'enregistrement et la visualisation des traces enregistrées fonctionnent sans Internet. L'onglet Carte a besoin d'un réseau pour charger les tuiles OpenStreetMap."
         },
         "q5": {
           "question": "Quand l’application utilise-t-elle ma position ?",

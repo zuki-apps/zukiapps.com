@@ -3,22 +3,22 @@
     "back": "返回首页",
     "hero": {
       "badge": "Zuki Apps",
-      "title": "跟踪分类帐",
+      "title": "Track Ledger",
       "h1": "Track Ledger — 离线 GPS 轨迹记录器",
-      "subtitle": "记录GPS数据",
-      "description": "离线优先工程GPS移动记录器。 Track Ledger 记录您路径的原始 GNSS 点 - 不进行平滑处理。设置基于时间或距离的采样、暂停和恢复，然后从曲目摘要或曲目列表导出（CSV；GPX和GeoJSON以及Premium）。使用“地图”选项卡在 OpenStreetMap 图块上覆盖轨迹。",
-      "structuredDataDescription": "Track Ledger — 离线优先 GPS/GNSS iOS 和 Android 的跟踪记录器。记录原始点、高程剖面、OSM 地图叠加、导出 CSV（免费）或 GPX/GeoJSON (Premium)。 Android com.zuki.apps.trackledger，作者：Zuki Apps。",
-      "seoTitle": "追踪分类帐 — GPS 追踪记录器 | Zuki Apps",
-      "metaDescription": "记录GPS离线轨迹，导出GPX/CSV/GeoJSON。无需帐户。 iOS & Android 免费。"
+      "subtitle": "记录 GPS 数据",
+      "description": "离线优先的 GPS 记录工具。Track Ledger 记录路径的原始 GNSS 点，不做平滑处理。可按时间或距离设置采样，随时暂停和继续，并从轨迹摘要或轨迹列表导出（CSV；GPX 和 GeoJSON 需 Premium）。在“地图”标签页中可在 OpenStreetMap 上查看轨迹。",
+      "structuredDataDescription": "Track Ledger — 适用于 iOS 和 Android 的离线 GPS/GNSS 轨迹记录器。原始点、海拔剖面、OSM 地图叠加，导出 CSV（免费）或 GPX/GeoJSON（Premium）。Android com.zuki.apps.trackledger，由 Zuki Apps 提供。",
+      "seoTitle": "Track Ledger — GPS 轨迹记录器 | Zuki Apps",
+      "metaDescription": "离线记录 GPS 轨迹，导出为 GPX、CSV 或 GeoJSON。无需账户。iOS 和 Android 免费。"
     },
     "features": {
       "title": "主要特点",
       "gnss": {
-        "title": "录音与曲目",
+        "title": "记录与轨迹",
         "description": "记录原始GNSS修复了对点存储频率的控制。",
         "items": [
           "基于时间或距离的采样",
-          "暂停、恢复和跟踪摘要",
+          "暂停、恢复和轨迹摘要",
           "速度、距离和准确性一目了然"
         ]
       },
@@ -36,7 +36,7 @@
         "description": "在熟悉的地图图块上可视化完成的路径。",
         "items": [
           "OpenStreetMap 叠加层",
-          "选择一首或多首曲目",
+          "选择一条或多条轨迹",
           "分享地图图像"
         ]
       }
@@ -79,7 +79,7 @@
         "content": "Track Ledger 是一款移动应用程序，可记录您选择记录的路径的位置相关数据。该服务包括：",
         "items": [
           "在您的设备上记录GNSS/GPS修复和相关元数据（例如准确性、速度）",
-          "可配置的采样（基于时间或距离）、暂停和恢复以及跟踪摘要",
+          "可配置的采样（基于时间或距离）、暂停和恢复以及轨迹摘要",
           "导出和共享轨迹数据（例如，CSV；GPX 和 GeoJSON（启用时））",
           "使用第三方地图图块（例如 OpenStreetMap）对已完成的轨迹进行地图可视化",
           "可选的应用内购买或广告（如应用中所述）"
@@ -113,7 +113,7 @@
       },
       "section5": {
         "title": "5. 您的权利",
-        "content": "根据您所在的地区，您可能有权访问、更正或删除个人数据，或选择退出某些处理。您可以删除应用程序中的曲目、卸载应用程序以删除本地数据，以及联系我们提出隐私请求。"
+        "content": "根据您所在的地区，您可能有权访问、更正或删除个人数据，或选择退出某些处理。您可以删除应用程序中的轨迹、卸载应用程序以删除本地数据，以及联系我们提出隐私请求。"
       },
       "section8": {
         "title": "8. 联系我们",
@@ -145,7 +145,7 @@
           "title": "记录",
           "description": "记录时的实时距离、速度和准确性。",
           "image": "/images/track-ledger/screenshot-recording.webp",
-          "alt": "记录——跟踪账本",
+          "alt": "记录 — Track Ledger",
           "category": "features"
         },
         {
@@ -153,15 +153,15 @@
           "title": "地图叠加",
           "description": "查看 OpenStreetMap 图块上的轨迹。",
           "image": "/images/track-ledger/screenshot-map.webp",
-          "alt": "地图覆盖——追踪账本",
+          "alt": "地图叠加 — Track Ledger",
           "category": "features"
         },
         {
           "id": "summary",
-          "title": "曲目摘要",
+          "title": "轨迹摘要",
           "description": "海拔与距离和会话统计数据。",
           "image": "/images/track-ledger/screenshot-summary.webp",
-          "alt": "轨迹总结——轨迹分类账",
+          "alt": "轨迹摘要 — Track Ledger",
           "category": "features"
         },
         {
@@ -169,7 +169,7 @@
           "title": "设置",
           "description": "采样、项目和导出选项。",
           "image": "/images/track-ledger/screenshot-settings.webp",
-          "alt": "设置——跟踪账本",
+          "alt": "设置 — Track Ledger",
           "category": "features"
         }
       ]
@@ -184,7 +184,7 @@
         },
         {
           "number": "2",
-          "title": "开始录音",
+          "title": "开始记录",
           "description": "使用您选择的采样模式记录原始 GNSS 点。"
         },
         {
@@ -205,7 +205,7 @@
       "viewAllSupport": "查看完整支持 & FAQ",
       "items": [
         {
-          "question": "什么是追踪账本？",
+          "question": "什么是 Track Ledger？",
           "answer": "一个简单的 GPS / GNSS 轨迹记录器，专注于数据导出和现场使用。它通过可选的基于时间或距离的采样将您的路径记录为原始点。"
         },
         {
@@ -218,14 +218,14 @@
         },
         {
           "question": "可以离线使用吗？",
-          "answer": "是的。无需互联网即可录制和查看已保存的曲目。地图选项卡需要网络来加载 OpenStreetMap 图块。"
+          "answer": "是的。无需互联网即可录制和查看已保存的轨迹。地图选项卡需要网络来加载 OpenStreetMap 图块。"
         },
         {
           "question": "该应用程序何时使用我的位置？",
           "answer": "仅当您正在进行活动录制时（如果您启用了 Premium 并启用了后台录制，则可以选择在后台进行录制）。"
         },
         {
-          "question": "为什么切换应用程序时录音会暂停？",
+          "question": "为什么切换应用程序时记录会暂停？",
           "answer": "在免费计划中，仅当 Track Ledger 位于前台时才会记录新的 GPS 点。 Premium 启用后台录制后，当您离开应用程序时会继续记录。"
         },
         {
@@ -233,12 +233,12 @@
           "answer": "点在设备报告时保存。我们不应用平滑过滤器——您会得到诚实的跟踪供您自己分析。"
         },
         {
-          "question": "我可以保存多少曲目？",
-          "answer": "免费：最多 10 个已完成的曲目。 Premium：无限制（或您在“设置”中选择的更高上限）。"
+          "question": "我可以保存多少轨迹？",
+          "answer": "免费：最多 10 个已完成的轨迹。 Premium：无限制（或您在“设置”中选择的更高上限）。"
         },
         {
-          "question": "当账本已满时会发生什么？",
-          "answer": "在“设置”→“分类帐”中，您可以选择：自动删除最旧的曲目，或拒绝新的录音，直到您手动删除曲目。"
+          "question": "Ledger 已满时会发生什么？",
+          "answer": "在“设置”→“Ledger”中可以选择：自动删除最旧的轨迹，或在您手动删除轨迹之前不再开始新的记录。"
         },
         {
           "question": "哪些格式是免费的？",
@@ -249,8 +249,8 @@
           "answer": "GPX 和 GeoJSON。"
         },
         {
-          "question": "我可以将曲目分享给其他应用程序吗？",
-          "answer": "是的 - 使用来自跟踪摘要或 Ledger 的共享。系统共享表打开（邮件、文件、AirDrop 等）。"
+          "question": "我可以将轨迹分享给其他应用程序吗？",
+          "answer": "是的 - 使用来自轨迹摘要或 Ledger 的共享。系统共享表打开（邮件、文件、AirDrop 等）。"
         }
       ]
     },
@@ -276,7 +276,7 @@
         },
         {
           "title": "数据卫生",
-          "description": "停止后立即重命名曲目，同时上下文是新鲜的。 - 删除测试运行，这样您就不会达到免费套餐的分类帐限制。 - Premium 用户：设置最大完成赛道以及在漫长的野外季节之前的满政策。"
+          "description": "停止后立即重命名轨迹，同时上下文是新鲜的。 - 删除测试运行，这样您就不会达到免费版的 Ledger 上限。 - Premium 用户：设置已完成轨迹的数量上限以及在漫长的野外季节之前的满政策。"
         },
         {
           "title": "出口和地理信息系统",
@@ -284,15 +284,15 @@
         },
         {
           "title": "Premium 值得，如果你...",
-          "description": "使用相机或笔记应用程序时需要后台记录 - 定期导出到 GPX 或 GeoJSON - 想要在固定距离或固定持续时间内自动停止 - 记录超过 10 个已完成的曲目 一次性购买 - 无需订阅。"
+          "description": "使用相机或笔记应用程序时需要后台记录 - 定期导出到 GPX 或 GeoJSON - 想要在固定距离或固定持续时间内自动停止 - 记录超过 10 个已完成的轨迹 一次性购买 - 无需订阅。"
         }
       ]
     },
     "support": {
       "title": "支持与帮助",
       "subtitle": "我们随时为您提供帮助！查找有关 Track Ledger 的答案或直接联系我们。",
-      "metaTitle": "支持与帮助 — 跟踪分类账 | Zuki Apps",
-      "metaDescription": "获取有关 Track Ledger 的帮助 — GPS/GNSS 记录、导出、Premium 格式、位置权限和分类帐限制。",
+      "metaTitle": "支持与帮助 — Track Ledger | Zuki Apps",
+      "metaDescription": "Track Ledger 帮助 — GPS/GNSS 记录、导出、Premium 格式、位置权限和 Ledger 限制。",
       "contact": {
         "title": "联系我们",
         "description": "有疑问或需要帮助吗？给我们发送电子邮件，我们会尽快回复您。"
@@ -311,7 +311,7 @@
       "faq": {
         "title": "常见问题解答",
         "q1": {
-          "question": "什么是追踪账本？",
+          "question": "什么是 Track Ledger？",
           "answer": "一个简单的 GPS / GNSS 轨迹记录器，专注于数据导出和现场使用。它通过可选的基于时间或距离的采样将您的路径记录为原始点。"
         },
         "q2": {
@@ -324,14 +324,14 @@
         },
         "q4": {
           "question": "可以离线使用吗？",
-          "answer": "是的。无需互联网即可录制和查看已保存的曲目。地图选项卡需要网络来加载 OpenStreetMap 图块。"
+          "answer": "是的。无需互联网即可录制和查看已保存的轨迹。地图选项卡需要网络来加载 OpenStreetMap 图块。"
         },
         "q5": {
           "question": "该应用程序何时使用我的位置？",
           "answer": "仅当您正在进行活动录制时（如果您启用了 Premium 并启用了后台录制，则可以选择在后台进行录制）。"
         },
         "q6": {
-          "question": "为什么切换应用程序时录音会暂停？",
+          "question": "为什么切换应用程序时记录会暂停？",
           "answer": "在免费计划中，仅当 Track Ledger 位于前台时才会记录新的 GPS 点。 Premium 启用后台录制后，当您离开应用程序时会继续记录。"
         }
       },

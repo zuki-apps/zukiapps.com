@@ -3,13 +3,13 @@
     "back": "Ritorno a casa",
     "hero": {
       "badge": "Zuki Apps",
-      "title": "Traccia registro",
+      "title": "Track Ledger",
       "h1": "Track Ledger — Registratore di tracce GPS offline",
-      "subtitle": "Registra GPS dati",
-      "description": "Logger GPS di progettazione offline per dispositivi mobili. Track Ledger registra GNSS punti grezzi per i tuoi percorsi, senza livellamenti. Imposta il campionamento basato sul tempo o sulla distanza, metti in pausa e riprendi, quindi esporta da un riepilogo della traccia o dall'elenco delle tracce (CSV; GPX e GeoJSON con Premium). Utilizza la scheda Mappa per sovrapporre le tracce ai riquadri OpenStreetMap.",
+      "subtitle": "Registra i dati GPS",
+      "description": "Logger GPS pensato per l’uso offline. Track Ledger registra i punti GNSS grezzi dei tuoi percorsi, senza smussamenti. Imposta il campionamento per tempo o distanza, metti in pausa e riprendi, poi esporta dal riepilogo o dall’elenco delle tracce (CSV; GPX e GeoJSON con Premium). Nella scheda Mappa vedi le tracce su OpenStreetMap.",
       "structuredDataDescription": "Track Ledger: registratore di tracce GPS/GNSS offline-first per iOS e Android. Registra punti grezzi, profili altimetrici, sovrapposizione mappa OSM, esporta CSV (gratuito) o GPX/GeoJSON (Premium). Android com.zuki.apps.trackledger di Zuki Apps.",
-      "seoTitle": "Registro tracce — GPS Registratore tracce | Zuki Apps",
-      "metaDescription": "Registra GPS tracce offline, esporta GPX/CSV/GeoJSON. Nessun account necessario. Gratis su iOS e Android."
+      "seoTitle": "Track Ledger — Registratore di tracce GPS | Zuki Apps",
+      "metaDescription": "Registra tracce GPS offline ed esportale in GPX, CSV o GeoJSON. Nessun account necessario. Gratis su iOS e Android."
     },
     "features": {
       "title": "Caratteristiche principali",
@@ -145,7 +145,7 @@
           "title": "Registrazione",
           "description": "Distanza, velocità e precisione in tempo reale durante la registrazione.",
           "image": "/images/track-ledger/screenshot-recording.webp",
-          "alt": "Registrazione: registro delle tracce",
+          "alt": "Registrazione — Track Ledger",
           "category": "features"
         },
         {
@@ -153,7 +153,7 @@
           "title": "Sovrapposizione della mappa",
           "description": "Rivedi le tracce sui riquadri OpenStreetMap.",
           "image": "/images/track-ledger/screenshot-map.webp",
-          "alt": "Sovrapposizione mappa: registro delle tracce",
+          "alt": "Sovrapposizione della mappa — Track Ledger",
           "category": "features"
         },
         {
@@ -161,7 +161,7 @@
           "title": "Riepilogo traccia",
           "description": "Elevazione vs distanza e statistiche della sessione.",
           "image": "/images/track-ledger/screenshot-summary.webp",
-          "alt": "Riepilogo traccia: registro traccia",
+          "alt": "Riepilogo traccia — Track Ledger",
           "category": "features"
         },
         {
@@ -169,7 +169,7 @@
           "title": "Impostazioni",
           "description": "Campionamento, progetti e opzioni di esportazione.",
           "image": "/images/track-ledger/screenshot-settings.webp",
-          "alt": "Impostazioni: traccia registro",
+          "alt": "Impostazioni — Track Ledger",
           "category": "features"
         }
       ]
@@ -205,7 +205,7 @@
       "viewAllSupport": "Visualizza il supporto completo e FAQ",
       "items": [
         {
-          "question": "Cos'è il registro traccia?",
+          "question": "Cos’è Track Ledger?",
           "answer": "Un semplice registratore di tracce GPS / GNSS focalizzato sull'esportazione dei dati e sull'uso sul campo. Registra il tuo percorso come punti grezzi con campionamento opzionale basato sul tempo o sulla distanza."
         },
         {
@@ -234,11 +234,11 @@
         },
         {
           "question": "Quante tracce posso salvare?",
-          "answer": "Gratuito: fino a 10 brani completati. Premium: illimitato (o un limite superiore scelto in Impostazioni)."
+          "answer": "Gratuito: fino a 10 tracce completate. Premium: illimitato (o un limite superiore scelto in Impostazioni)."
         },
         {
-          "question": "Cosa succede quando il registro è pieno?",
-          "answer": "In Impostazioni → Registro puoi scegliere: rimuovere automaticamente le tracce più vecchie o rifiutare nuove registrazioni finché non elimini le tracce manualmente."
+          "question": "Cosa succede quando il Ledger è pieno?",
+          "answer": "In Impostazioni → Ledger puoi scegliere se rimuovere automaticamente le tracce più vecchie o rifiutare nuove registrazioni finché non elimini le tracce manualmente."
         },
         {
           "question": "Quali formati sono gratuiti?",
@@ -250,7 +250,7 @@
         },
         {
           "question": "Posso condividere una traccia con un'altra app?",
-          "answer": "Sì: utilizza Condividi dal riepilogo della traccia o dal registro. Si apre il foglio di condivisione del sistema (Mail, File, AirDrop, ecc.)."
+          "answer": "Sì: utilizza Condividi dal riepilogo della traccia o dal Ledger. Si apre il foglio di condivisione del sistema (Mail, File, AirDrop, ecc.)."
         }
       ]
     },
@@ -276,7 +276,7 @@
         },
         {
           "title": "Igiene dei dati",
-          "description": "Rinomina le tracce subito dopo l'interruzione mentre il contesto è fresco. - Elimina le esecuzioni di test in modo da non raggiungere il limite del registro del livello gratuito. - Premium utenti: imposta il numero massimo di piste completate e la politica di completamento prima delle lunghe stagioni sul campo."
+          "description": "Rinomina le tracce subito dopo l'interruzione mentre il contesto è fresco. - Elimina le esecuzioni di test in modo da non raggiungere il limite del Ledger nella versione gratuita. - Premium utenti: imposta il numero massimo di tracce completate e la politica di completamento prima delle lunghe stagioni sul campo."
         },
         {
           "title": "Esportazioni e GIS",
@@ -291,8 +291,8 @@
     "support": {
       "title": "Supporto e aiuto",
       "subtitle": "Siamo qui per aiutarti! Trova risposte su Track Ledger o contattaci direttamente.",
-      "metaTitle": "Supporto e aiuto - Traccia registro | Zuki Apps",
-      "metaDescription": "Ottieni assistenza con Track Ledger: registrazione GPS/GNSS, esportazioni, formati Premium, autorizzazioni di posizione e limiti del registro.",
+      "metaTitle": "Supporto e aiuto — Track Ledger | Zuki Apps",
+      "metaDescription": "Assistenza per Track Ledger: registrazione GPS/GNSS, esportazioni, formati Premium, autorizzazioni di posizione e limiti del Ledger.",
       "contact": {
         "title": "Contattaci",
         "description": "Hai una domanda o hai bisogno di assistenza? Inviaci un'e-mail e ti risponderemo il prima possibile."
@@ -311,7 +311,7 @@
       "faq": {
         "title": "Domande frequenti",
         "q1": {
-          "question": "Cos'è il registro traccia?",
+          "question": "Cos’è Track Ledger?",
           "answer": "Un semplice registratore di tracce GPS / GNSS focalizzato sull'esportazione dei dati e sull'uso sul campo. Registra il tuo percorso come punti grezzi con campionamento opzionale basato sul tempo o sulla distanza."
         },
         "q2": {

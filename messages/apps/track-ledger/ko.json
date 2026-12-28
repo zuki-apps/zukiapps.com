@@ -3,18 +3,18 @@
     "back": "홈으로 돌아가기",
     "hero": {
       "badge": "Zuki Apps",
-      "title": "트랙 원장",
+      "title": "Track Ledger",
       "h1": "Track Ledger — 오프라인 GPS 트랙 로거",
       "subtitle": "GPS 데이터 기록",
-      "description": "오프라인 우선 엔지니어링 GPS 모바일용 로거. Track Ledger는 경로에 대한 원시 GNSS 포인트를 기록합니다. 시간 또는 거리 기반 샘플링을 설정하고 일시 중지 및 재개한 다음 트랙 요약 또는 트랙 목록에서 내보냅니다(CSV; GPX 및 GeoJSON와 Premium). OpenStreetMap 타일에 트랙을 오버레이하려면 지도 탭을 사용하세요.",
-      "structuredDataDescription": "추적 원장 — 오프라인 우선 GPS/GNSS iOS 및 Android에 대한 추적 로거입니다. 원시 지점, 고도 프로필, OSM 지도 오버레이를 기록하고 CSV(무료) 또는 GPX/GeoJSON(Premium) 내보내기를 수행합니다. Android com.zuki.apps.trackledger 작성자: Zuki Apps.",
-      "seoTitle": "트랙 원장 — GPS 트랙 로거 | Zuki Apps",
-      "metaDescription": "로그 GPS는 오프라인으로 추적하고, GPX/CSV/GeoJSON로 내보냅니다. 계정이 필요하지 않습니다. iOS 및 Android에서는 무료입니다."
+      "description": "오프라인에서 쓰는 GPS 로거입니다. Track Ledger는 이동 경로의 GNSS 원시 포인트를 보정 없이 기록합니다. 시간 또는 거리 기준으로 기록 간격을 정하고, 일시 중지와 재개를 거쳐 트랙 요약이나 트랙 목록에서 내보내세요(CSV, Premium은 GPX와 GeoJSON). 지도 탭에서 OpenStreetMap 위에 트랙을 볼 수 있습니다.",
+      "structuredDataDescription": "Track Ledger — iOS 및 Android용 오프라인 GPS/GNSS 트랙 로거. 원시 포인트, 고도 프로필, OSM 지도 표시, CSV(무료) 또는 GPX/GeoJSON(Premium) 내보내기. Android com.zuki.apps.trackledger, 제공: Zuki Apps.",
+      "seoTitle": "Track Ledger — GPS 트랙 로거 | Zuki Apps",
+      "metaDescription": "GPS 트랙을 오프라인으로 기록하고 GPX, CSV, GeoJSON으로 내보내세요. 계정이 필요 없습니다. iOS 및 Android에서 무료입니다."
     },
     "features": {
       "title": "주요 특징",
       "gnss": {
-        "title": "녹음 및 트랙",
+        "title": "기록 및 트랙",
         "description": "포인트 저장 빈도를 제어하여 원시 GNSS 수정 사항을 기록합니다.",
         "items": [
           "시간 또는 거리 기반 샘플링",
@@ -97,11 +97,11 @@
       "lastUpdated": "최종 업데이트 날짜: 2026년 4월",
       "section1": {
         "title": "1. 당사가 수집하는 정보",
-        "content": "Track Ledger는 녹음을 시작할 때 앱 설정 및 앱 실행에 필요한 트랙 메타데이터와 함께 위치 데이터(GNSS/GPS)를 처리합니다. 기기 및 구성에 따라 앱은 분석 또는 충돌 보고를 사용하여 안정성을 향상할 수 있습니다(주로 타사 SDK를 통해). 내보내거나 공유하는 데이터는 내보내기 또는 공유를 명시적으로 선택한 경우에만 전송됩니다. 지도 기능을 사용할 때 지도 타일은 타사 공급자로부터 로드될 수 있습니다."
+        "content": "Track Ledger는 기록을 시작할 때 앱 설정 및 앱 실행에 필요한 트랙 메타데이터와 함께 위치 데이터(GNSS/GPS)를 처리합니다. 기기 및 구성에 따라 앱은 분석 또는 충돌 보고를 사용하여 안정성을 향상할 수 있습니다(주로 타사 SDK를 통해). 내보내거나 공유하는 데이터는 내보내기 또는 공유를 명시적으로 선택한 경우에만 전송됩니다. 지도 기능을 사용할 때 지도 타일은 타사 공급자로부터 로드될 수 있습니다."
       },
       "section2": {
         "title": "2. 당사가 귀하의 정보를 사용하는 방법",
-        "content": "당사는 위에 설명된 정보를 사용하여 녹음, 장치에 저장, 실행하는 내보내기/공유 기능, 활성화된 경우 집계 진단을 통한 선택적 제품 개선을 제공합니다. 우리는 귀하의 개인 이력을 상품으로 판매하지 않습니다."
+        "content": "당사는 위에 설명된 정보를 사용하여 기록, 장치에 저장, 실행하는 내보내기/공유 기능, 활성화된 경우 집계 진단을 통한 선택적 제품 개선을 제공합니다. 우리는 귀하의 개인 이력을 상품으로 판매하지 않습니다."
       },
       "section3": {
         "title": "3. 정보 공유",
@@ -124,7 +124,7 @@
       "metaDescription": "Track Ledger 개인정보 보호정책 — GPS/GNSS 트랙 로깅 앱. 위치 데이터, 내보내기 및 선택적 분석이 처리되는 방식입니다."
     },
     "footer": {
-      "copyright": "© 2026 트랙 레저 - 판권 소유",
+      "copyright": "© 2026 Track Ledger - 판권 소유",
       "tagline": "Zuki Apps의 일부 • 이스라엘의 개발자 • ❤️로 제작됨"
     },
     "pageNav": {
@@ -142,10 +142,10 @@
       "items": [
         {
           "id": "recording",
-          "title": "녹음",
+          "title": "기록",
           "description": "로깅하는 동안 실시간 거리, 속도, 정확도를 확인하세요.",
           "image": "/images/track-ledger/screenshot-recording.webp",
-          "alt": "녹음 - 트랙 원장",
+          "alt": "기록 — Track Ledger",
           "category": "features"
         },
         {
@@ -153,7 +153,7 @@
           "title": "지도 오버레이",
           "description": "OpenStreetMap 타일의 트랙을 검토하세요.",
           "image": "/images/track-ledger/screenshot-map.webp",
-          "alt": "지도 오버레이 - 트랙 원장",
+          "alt": "지도 오버레이 — Track Ledger",
           "category": "features"
         },
         {
@@ -161,7 +161,7 @@
           "title": "트랙 요약",
           "description": "고도 대 거리 및 세션 통계.",
           "image": "/images/track-ledger/screenshot-summary.webp",
-          "alt": "트랙 요약 - 트랙 원장",
+          "alt": "트랙 요약 — Track Ledger",
           "category": "features"
         },
         {
@@ -169,7 +169,7 @@
           "title": "설정",
           "description": "샘플링, 프로젝트 및 내보내기 옵션.",
           "image": "/images/track-ledger/screenshot-settings.webp",
-          "alt": "설정 - 추적 원장",
+          "alt": "설정 — Track Ledger",
           "category": "features"
         }
       ]
@@ -184,7 +184,7 @@
         },
         {
           "number": "2",
-          "title": "녹음 시작",
+          "title": "기록 시작",
           "description": "선택한 샘플링 모드로 원시 GNSS 포인트를 기록하세요."
         },
         {
@@ -205,7 +205,7 @@
       "viewAllSupport": "전체 지원 보기 & FAQ",
       "items": [
         {
-          "question": "추적 원장은 무엇입니까?",
+          "question": "Track Ledger란 무엇인가요?",
           "answer": "데이터 내보내기 및 현장 사용에 초점을 맞춘 간단한 GPS / GNSS 트랙 로거입니다. 선택적 시간 또는 거리 기반 샘플링을 통해 경로를 원시 지점으로 기록합니다."
         },
         {
@@ -218,14 +218,14 @@
         },
         {
           "question": "오프라인에서도 작동하나요?",
-          "answer": "예. 저장된 트랙의 녹음 및 보기는 인터넷 없이도 가능합니다. 지도 탭에서 OpenStreetMap 타일을 로드하려면 네트워크가 필요합니다."
+          "answer": "예. 저장된 트랙의 기록 및 보기는 인터넷 없이도 가능합니다. 지도 탭에서 OpenStreetMap 타일을 로드하려면 네트워크가 필요합니다."
         },
         {
           "question": "앱은 언제 내 위치를 사용하나요?",
-          "answer": "활성 녹음이 있는 동안에만 가능합니다(Premium 및 백그라운드 녹음이 활성화된 경우 선택적으로 백그라운드에서도 가능)."
+          "answer": "활성 기록이 있는 동안에만 가능합니다(Premium 및 백그라운드 기록이 활성화된 경우 선택적으로 백그라운드에서도 가능)."
         },
         {
-          "question": "앱을 전환할 때 녹음이 일시 중지되는 이유는 무엇입니까?",
+          "question": "앱을 전환할 때 기록이 일시 중지되는 이유는 무엇입니까?",
           "answer": "무료 플랜에서는 Track Ledger가 포그라운드에 있는 동안에만 새로운 GPS 포인트가 기록됩니다. Premium 백그라운드 녹화가 활성화된 상태에서 앱을 종료해도 계속 로깅됩니다."
         },
         {
@@ -237,8 +237,8 @@
           "answer": "무료: 최대 10개의 완성된 트랙. Premium: 무제한(또는 설정에서 더 높은 한도 선택)."
         },
         {
-          "question": "장부가 가득 차면 어떻게 되나요?",
-          "answer": "설정 → Ledger에서 가장 오래된 트랙을 자동으로 제거하거나 트랙을 수동으로 삭제할 때까지 새 녹음을 거부하도록 선택할 수 있습니다."
+          "question": "Ledger가 가득 차면 어떻게 되나요?",
+          "answer": "설정 → Ledger에서 가장 오래된 트랙을 자동으로 삭제하거나, 트랙을 직접 삭제할 때까지 새 기록을 시작하지 않도록 선택할 수 있습니다."
         },
         {
           "question": "어떤 형식이 무료인가요?",
@@ -260,7 +260,7 @@
       "items": [
         {
           "title": "GPS 품질",
-          "description": "시작을 누르기 전에 문제가 해결될 때까지 기다리세요. 녹음 화면에서 GPS 정확성을 확인하세요. - 탁 트인 하늘은 도시의 협곡과 빽빽한 나무를 능가합니다. - 원시 포인트는 평활화 없이 기록됩니다. 정확도가 낮으면 데이터에서 볼 수 있습니다(설계상)."
+          "description": "시작을 누르기 전에 문제가 해결될 때까지 기다리세요. 기록 화면에서 GPS 정확성을 확인하세요. - 탁 트인 하늘은 도시의 협곡과 빽빽한 나무를 능가합니다. - 원시 포인트는 평활화 없이 기록됩니다. 정확도가 낮으면 데이터에서 볼 수 있습니다(설계상)."
         },
         {
           "title": "샘플링 전략",
@@ -272,11 +272,11 @@
         },
         {
           "title": "현장 작업흐름",
-          "description": "1. 작업 현장 또는 고객별로 프로젝트를 생성합니다. 2. 프로젝트 유형별로 일관된 샘플링 사전 설정으로 녹음합니다. 3. 빠른 확인을 위해 CSV를 현장으로 내보냅니다. 사무실로 돌아가서 GPX/GeoJSON를 사용하세요. 4. 동일한 복도에 있는 여러 패스를 비교하려면 지도 탭을 사용하세요."
+          "description": "1. 작업 현장 또는 고객별로 프로젝트를 생성합니다. 2. 프로젝트 유형별로 일관된 샘플링 사전 설정으로 기록합니다. 3. 빠른 확인을 위해 CSV를 현장으로 내보냅니다. 사무실로 돌아가서 GPX/GeoJSON를 사용하세요. 4. 동일한 복도에 있는 여러 패스를 비교하려면 지도 탭을 사용하세요."
         },
         {
           "title": "데이터 위생",
-          "description": "컨텍스트가 신선한 동안 중지 직후 트랙 이름을 바꿉니다. - 무료 계층 원장 제한에 도달하지 않도록 테스트 실행을 삭제합니다. - Premium 사용자: 긴 필드 시즌 전에 최대 완료 트랙 및 전체 정책을 설정합니다."
+          "description": "컨텍스트가 신선한 동안 중지 직후 트랙 이름을 바꿉니다. - 무료 버전의 Ledger 한도에 도달하지 않도록 테스트 실행을 삭제합니다. - Premium 사용자: 긴 필드 시즌 전에 최대 완료 트랙 및 전체 정책을 설정합니다."
         },
         {
           "title": "수출 및 GIS",
@@ -284,15 +284,15 @@
         },
         {
           "title": "Premium 그렇다면 그만한 가치가 있습니다…",
-          "description": "카메라 또는 메모 앱을 사용하는 동안 백그라운드 로깅이 필요합니다. - 정기적으로 GPX 또는 GeoJSON로 내보내기 - 고정된 거리 또는 기간에서 자동 중지를 원합니다. - 완성된 트랙을 10개 이상 녹음합니다. 일회성 구매 — 구독이 없습니다."
+          "description": "카메라 또는 메모 앱을 사용하는 동안 백그라운드 로깅이 필요합니다. - 정기적으로 GPX 또는 GeoJSON로 내보내기 - 고정된 거리 또는 기간에서 자동 중지를 원합니다. - 완성된 트랙을 10개 이상 기록합니다. 일회성 구매 — 구독이 없습니다."
         }
       ]
     },
     "support": {
       "title": "지원 및 도움말",
       "subtitle": "우리가 도와드리겠습니다! Track Ledger에 대한 답변을 찾거나 당사에 직접 문의하십시오.",
-      "metaTitle": "지원 및 도움말 — 추적 원장 | Zuki Apps",
-      "metaDescription": "Track Ledger에 대한 도움을 받으세요 — GPS/GNSS 녹음, 내보내기, Premium 형식, 위치 권한 및 원장 제한.",
+      "metaTitle": "지원 및 도움말 — Track Ledger | Zuki Apps",
+      "metaDescription": "Track Ledger 도움말 — GPS/GNSS 기록, 내보내기, Premium 형식, 위치 권한 및 Ledger 한도.",
       "contact": {
         "title": "문의하기",
         "description": "질문이 있거나 도움이 필요하신가요? 이메일을 보내주시면 최대한 빨리 연락드리겠습니다."
@@ -311,7 +311,7 @@
       "faq": {
         "title": "자주 묻는 질문",
         "q1": {
-          "question": "추적 원장은 무엇입니까?",
+          "question": "Track Ledger란 무엇인가요?",
           "answer": "데이터 내보내기 및 현장 사용에 초점을 맞춘 간단한 GPS / GNSS 트랙 로거입니다. 선택적 시간 또는 거리 기반 샘플링을 통해 경로를 원시 지점으로 기록합니다."
         },
         "q2": {
@@ -324,14 +324,14 @@
         },
         "q4": {
           "question": "오프라인에서도 작동하나요?",
-          "answer": "예. 저장된 트랙의 녹음 및 보기는 인터넷 없이도 가능합니다. 지도 탭에서 OpenStreetMap 타일을 로드하려면 네트워크가 필요합니다."
+          "answer": "예. 저장된 트랙의 기록 및 보기는 인터넷 없이도 가능합니다. 지도 탭에서 OpenStreetMap 타일을 로드하려면 네트워크가 필요합니다."
         },
         "q5": {
           "question": "앱은 언제 내 위치를 사용하나요?",
-          "answer": "활성 녹음이 있는 동안에만 가능합니다(Premium 및 백그라운드 녹음이 활성화된 경우 선택적으로 백그라운드에서도 가능)."
+          "answer": "활성 기록이 있는 동안에만 가능합니다(Premium 및 백그라운드 기록이 활성화된 경우 선택적으로 백그라운드에서도 가능)."
         },
         "q6": {
-          "question": "앱을 전환할 때 녹음이 일시 중지되는 이유는 무엇입니까?",
+          "question": "앱을 전환할 때 기록이 일시 중지되는 이유는 무엇입니까?",
           "answer": "무료 플랜에서는 Track Ledger가 포그라운드에 있는 동안에만 새로운 GPS 포인트가 기록됩니다. Premium 백그라운드 녹화가 활성화된 상태에서 앱을 종료해도 계속 로깅됩니다."
         }
       },

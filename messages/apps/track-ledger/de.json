@@ -3,13 +3,13 @@
     "back": "Zurück nach Hause",
     "hero": {
       "badge": "Zuki Apps",
-      "title": "Hauptbuch verfolgen",
+      "title": "Track Ledger",
       "h1": "Track Ledger – GPS-Track-Logger, offline",
-      "subtitle": "Protokollieren Sie GPS Daten",
-      "description": "Offline-First-Engineering GPS Logger für Mobilgeräte. Track Ledger zeichnet GNSS Rohpunkte für Ihre Pfade auf – keine Glättung. Stellen Sie zeit- oder distanzbasiertes Sampling ein, pausieren und fortsetzen und exportieren Sie dann aus einer Track-Zusammenfassung oder der Track-Liste (CSV; GPX und GeoJSON mit Premium). Verwenden Sie die Registerkarte „Karte“, um Tracks auf OpenStreetMap-Kacheln zu überlagern.",
+      "subtitle": "GPS-Daten aufzeichnen",
+      "description": "GPS-Logger für den Einsatz ohne Internet. Track Ledger zeichnet GNSS-Rohpunkte Ihrer Wege auf, ohne Glättung. Legen Sie die Abtastung nach Zeit oder Distanz fest, pausieren und setzen Sie fort und exportieren Sie aus der Track-Übersicht oder der Track-Liste (CSV; GPX und GeoJSON mit Premium). Im Karten-Tab sehen Sie Ihre Tracks auf OpenStreetMap.",
       "structuredDataDescription": "Track Ledger – Offline-First GPS/GNSS Tracklogger für iOS und Android. Rohpunkte, Höhenprofile, OSM-Karten-Overlay aufzeichnen, CSV (kostenlos) oder GPX/GeoJSON (Premium) exportieren. Android com.zuki.apps.trackledger von Zuki Apps.",
-      "seoTitle": "Track Ledger – GPS Track Logger | Zuki Apps",
-      "metaDescription": "GPS Tracks offline protokollieren, GPX/CSV/GeoJSON exportieren. Kein Konto erforderlich. Kostenlos am iOS und Android."
+      "seoTitle": "Track Ledger — GPS-Track-Logger | Zuki Apps",
+      "metaDescription": "GPS-Tracks offline aufzeichnen und als GPX, CSV oder GeoJSON exportieren. Kein Konto erforderlich. Kostenlos für iOS und Android."
     },
     "features": {
       "title": "Hauptmerkmale",
@@ -36,7 +36,7 @@
         "description": "Visualisieren Sie abgeschlossene Pfade auf vertrauten Kartenkacheln.",
         "items": [
           "OpenStreetMap-Overlays",
-          "Wählen Sie einen oder mehrere Titel aus",
+          "Wählen Sie einen oder mehrere Tracks aus",
           "Teilen Sie Kartenbilder"
         ]
       }
@@ -113,7 +113,7 @@
       },
       "section5": {
         "title": "5. Ihre Rechte",
-        "content": "Abhängig von Ihrer Region haben Sie möglicherweise das Recht, auf personenbezogene Daten zuzugreifen, diese zu korrigieren oder zu löschen oder bestimmte Verarbeitungen abzulehnen. Sie können Titel in der App löschen, die App deinstallieren, um lokale Daten zu entfernen, und uns für Datenschutzanfragen kontaktieren."
+        "content": "Abhängig von Ihrer Region haben Sie möglicherweise das Recht, auf personenbezogene Daten zuzugreifen, diese zu korrigieren oder zu löschen oder bestimmte Verarbeitungen abzulehnen. Sie können Tracks in der App löschen, die App deinstallieren, um lokale Daten zu entfernen, und uns für Datenschutzanfragen kontaktieren."
       },
       "section8": {
         "title": "8. Kontaktieren Sie uns",
@@ -145,7 +145,7 @@
           "title": "Aufnahme",
           "description": "Live-Distanz, Geschwindigkeit und Genauigkeit beim Protokollieren.",
           "image": "/images/track-ledger/screenshot-recording.webp",
-          "alt": "Aufzeichnung – Hauptbuch verfolgen",
+          "alt": "Aufnahme — Track Ledger",
           "category": "features"
         },
         {
@@ -153,7 +153,7 @@
           "title": "Kartenüberlagerung",
           "description": "Überprüfen Sie Tracks auf OpenStreetMap-Kacheln.",
           "image": "/images/track-ledger/screenshot-map.webp",
-          "alt": "Kartenüberlagerung – Hauptbuch verfolgen",
+          "alt": "Kartenüberlagerung — Track Ledger",
           "category": "features"
         },
         {
@@ -161,7 +161,7 @@
           "title": "Track-Zusammenfassung",
           "description": "Höhenmeter vs. Distanz und Sitzungsstatistiken.",
           "image": "/images/track-ledger/screenshot-summary.webp",
-          "alt": "Track-Zusammenfassung – Track-Ledger",
+          "alt": "Track-Zusammenfassung — Track Ledger",
           "category": "features"
         },
         {
@@ -169,7 +169,7 @@
           "title": "Einstellungen",
           "description": "Sampling, Projekte und Exportoptionen.",
           "image": "/images/track-ledger/screenshot-settings.webp",
-          "alt": "Einstellungen – Hauptbuch verfolgen",
+          "alt": "Einstellungen — Track Ledger",
           "category": "features"
         }
       ]
@@ -218,7 +218,7 @@
         },
         {
           "question": "Funktioniert es offline?",
-          "answer": "Ja. Das Aufzeichnen und Anzeigen gespeicherter Titel funktioniert ohne Internet. Die Registerkarte „Karte“ benötigt ein Netzwerk, um OpenStreetMap-Kacheln zu laden."
+          "answer": "Ja. Das Aufzeichnen und Anzeigen gespeicherter Tracks funktioniert ohne Internet. Die Registerkarte „Karte“ benötigt ein Netzwerk, um OpenStreetMap-Kacheln zu laden."
         },
         {
           "question": "Wann nutzt die App meinen Standort?",
@@ -233,12 +233,12 @@
           "answer": "Punkte werden gespeichert, wenn das Gerät sie meldet. Wir wenden keinen Glättungsfilter an – Sie erhalten die ehrliche Spur für Ihre eigene Analyse."
         },
         {
-          "question": "Wie viele Titel kann ich speichern?",
+          "question": "Wie viele Tracks kann ich speichern?",
           "answer": "Kostenlos: bis zu 10 abgeschlossene Tracks. Premium: unbegrenzt (oder eine höhere Obergrenze, die Sie in den Einstellungen auswählen)."
         },
         {
-          "question": "Was passiert, wenn das Hauptbuch voll ist?",
-          "answer": "Unter Einstellungen → Hauptbuch wählen Sie: Älteste Titel automatisch entfernen oder neue Aufnahmen ablehnen, bis Sie Titel manuell löschen."
+          "question": "Was passiert, wenn der Ledger voll ist?",
+          "answer": "Unter Einstellungen → Ledger wählen Sie: älteste Tracks automatisch entfernen oder neue Aufzeichnungen ablehnen, bis Sie Tracks manuell löschen."
         },
         {
           "question": "Welche Formate sind kostenlos?",
@@ -249,8 +249,8 @@
           "answer": "GPX und GeoJSON."
         },
         {
-          "question": "Kann ich einen Titel mit einer anderen App teilen?",
-          "answer": "Ja – verwenden Sie „Aus Track-Zusammenfassung teilen“ oder „Hauptbuch“. Das Systemfreigabeblatt wird geöffnet (Mail, Dateien, AirDrop usw.)."
+          "question": "Kann ich einen Track mit einer anderen App teilen?",
+          "answer": "Ja – verwenden Sie „Teilen“ in der Track-Zusammenfassung oder im Ledger. Das Systemfreigabeblatt wird geöffnet (Mail, Dateien, AirDrop usw.)."
         }
       ]
     },
@@ -276,7 +276,7 @@
         },
         {
           "title": "Datenhygiene",
-          "description": "Benennen Sie Titel direkt nach dem Stopp um, solange der Kontext frisch ist. - Löschen Sie Testläufe, damit Sie nicht das Free-Tier-Ledger-Limit erreichen. - Premium Benutzer: Legen Sie vor langen Feldsaisons die maximale Anzahl abgeschlossener Strecken und die vollständige Richtlinie fest."
+          "description": "Benennen Sie Tracks direkt nach dem Stopp um, solange der Kontext frisch ist. - Löschen Sie Testläufe, damit Sie nicht das Free-Tier-Ledger-Limit erreichen. - Premium Benutzer: Legen Sie vor langen Feldsaisons die maximale Anzahl abgeschlossener Strecken und die vollständige Richtlinie fest."
         },
         {
           "title": "Exporte & GIS",
@@ -291,8 +291,8 @@
     "support": {
       "title": "Support & Hilfe",
       "subtitle": "Wir sind hier, um zu helfen! Finden Sie Antworten zu Track Ledger oder kontaktieren Sie uns direkt.",
-      "metaTitle": "Support und Hilfe – Hauptbuch verfolgen | Zuki Apps",
-      "metaDescription": "Erhalten Sie Hilfe zu Track Ledger – GPS/GNSS Aufzeichnung, Exporte, Premium Formate, Standortberechtigungen und Ledger-Limits.",
+      "metaTitle": "Support und Hilfe — Track Ledger | Zuki Apps",
+      "metaDescription": "Hilfe zu Track Ledger – GPS/GNSS-Aufzeichnung, Exporte, Premium-Formate, Standortberechtigungen und Ledger-Limits.",
       "contact": {
         "title": "Kontaktieren Sie uns",
         "description": "Haben Sie eine Frage oder benötigen Sie Hilfe? Senden Sie uns eine E-Mail und wir werden uns so schnell wie möglich bei Ihnen melden."
@@ -324,7 +324,7 @@
         },
         "q4": {
           "question": "Funktioniert es offline?",
-          "answer": "Ja. Das Aufzeichnen und Anzeigen gespeicherter Titel funktioniert ohne Internet. Die Registerkarte „Karte“ benötigt ein Netzwerk, um OpenStreetMap-Kacheln zu laden."
+          "answer": "Ja. Das Aufzeichnen und Anzeigen gespeicherter Tracks funktioniert ohne Internet. Die Registerkarte „Karte“ benötigt ein Netzwerk, um OpenStreetMap-Kacheln zu laden."
         },
         "q5": {
           "question": "Wann nutzt die App meinen Standort?",
