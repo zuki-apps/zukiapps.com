@@ -54,7 +54,7 @@ export const ZUKI_SITE_APPS: SiteCatalogEntry[] = [
   {
     path: '/toldya',
     name: 'ToldYa!',
-    description: 'ToldYa is a social predictions app (open beta): Arena voting, reputation, private rooms. Free, no ads. iOS and Android.',
+    description: 'ToldYa is a social predictions app: Arena voting, reputation, private rooms. Free core, no ads; optional Plus & Max. iOS and Android.',
   },
   {
     path: '/eventtick',

@@ -1,3 +1,5 @@
+import { getAppVideo, videoEmbedUrl, videoPosterPath, videoWatchUrl } from '@/lib/appVideos';
+import { getSiteUrl } from '@/lib/hreflang';
 
 type FaqItem = { question: string; answer: string };
 type HowToStep = { number?: string; title: string; description: string };
@@ -19,6 +21,29 @@ export function FaqStructuredData({ id, items }: { id: string; items: FaqItem[] 
   return (
     <script
       id={id}
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+    />
+  );
+}
+
+export function VideoStructuredData({ slug, description }: { slug: string; description: string }) {
+  const video = getAppVideo(slug);
+  if (!video) return null;
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: video.title,
+    description,
+    thumbnailUrl: `${getSiteUrl()}${videoPosterPath(slug)}`,
+    uploadDate: video.uploadDate,
+    embedUrl: videoEmbedUrl(video.id),
+    url: videoWatchUrl(video.id),
+  };
+
+  return (
+    <script
+      id={`${slug}-video-structured-data`}
       type="application/ld+json"
       dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
     />

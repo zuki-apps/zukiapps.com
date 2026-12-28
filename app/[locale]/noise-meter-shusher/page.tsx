@@ -45,7 +45,7 @@ export default function NoiseMeterShusherPage() {
           <div className="max-w-7xl mx-auto text-center">
             <div className="mb-8">
               <AppIconFrame
-                src="/images/noise-meter-shusher-icon.png"
+                src="/images/noise-meter-shusher-icon.webp?v=8"
                 alt={t('hero.title')}
                 sizes="(max-width: 768px) 96px, 128px"
                 priority

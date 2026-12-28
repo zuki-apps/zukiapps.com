@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { legalCopy } from '@/lib/legalMeta';
 import { getTranslations } from 'next-intl/server';
 import { routing } from '@/routing';
-import { buildCanonical, buildLanguageAlternates, getSiteUrl, openGraphLocale } from '@/lib/hreflang';
+import { buildCanonical, buildLanguageAlternates, pageRobots, getSiteUrl, openGraphLocale } from '@/lib/hreflang';
 
 export async function generateMetadata({
   params
@@ -44,10 +44,7 @@ export async function generateMetadata({
       title,
       description,
     },
-    robots: {
-      index: true,
-      follow: true,
-    },
+    robots: pageRobots(locale, '/zulist/delete-data'),
   };
 }
 

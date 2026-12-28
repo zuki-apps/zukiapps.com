@@ -3,7 +3,7 @@ import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
-import { buildCanonical, buildLanguageAlternates, openGraphLocale } from '@/lib/hreflang';
+import { buildCanonical, buildLanguageAlternates, pageRobots, openGraphLocale } from '@/lib/hreflang';
 import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
@@ -21,7 +21,7 @@ export async function generateMetadata({
   return {
     title: seoTitle(t('metaTitle')),
     description: seoDescription(t('description')),
-    robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
+    robots: pageRobots(locale, '/dreambit-legacy/privacy'),
     alternates: {
       canonical,
       languages: buildLanguageAlternates('/dreambit-legacy/privacy')

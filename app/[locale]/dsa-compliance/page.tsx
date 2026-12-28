@@ -3,7 +3,7 @@ import { legalCopy } from '@/lib/legalMeta';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
-import { buildCanonical, buildLanguageAlternates, getSiteUrl } from '@/lib/hreflang';
+import { buildCanonical, buildLanguageAlternates, pageRobots, getSiteUrl } from '@/lib/hreflang';
 import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
@@ -34,10 +34,7 @@ export async function generateMetadata({
       canonical: buildCanonical(locale, '/dsa-compliance'),
       languages: buildLanguageAlternates('/dsa-compliance'),
     },
-    robots: {
-      index: true,
-      follow: true,
-    },
+    robots: pageRobots(locale, '/dsa-compliance'),
   };
 }
 

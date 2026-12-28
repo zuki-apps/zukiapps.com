@@ -58,7 +58,7 @@ export default function QuestivoPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-extrabold mb-4 bg-gradient-to-r from-violet-400 via-violet-300 to-violet-500 bg-clip-text text-transparent">
-            {t('hero.title')}
+            {t('hero.h1')}
           </h1>
           <p className="text-xl text-violet-300/90 mb-2">{t('hero.subtitle')}</p>
           <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">{t('hero.description')}</p>

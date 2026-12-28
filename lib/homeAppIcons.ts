@@ -27,7 +27,7 @@ export const HOME_APP_ICON_WEBP: Record<HomeAppId, string> = {
   'contacts-toolbox': `/images/contacts-toolbox-icon.webp?v=${v}`,
   'coloring-my-photo': `/images/coloring-my-photo-icon.webp?v=${v}`,
   'ztl-guard': `/images/ztl-guard-icon.webp?v=${v}`,
-  questivo: `/images/questivo-icon.png?v=${v}`,
-  drawingpilot: `/images/drawingpilot-icon.png?v=${v}`,
-  trickyrooms: `/images/trickyrooms-icon.png?v=${v}`,
+  questivo: `/images/questivo-icon.webp?v=${v}`,
+  drawingpilot: `/images/drawingpilot-icon.webp?v=${v}`,
+  trickyrooms: `/images/trickyrooms-icon.webp?v=${v}`,
 };

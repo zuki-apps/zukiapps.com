@@ -7,6 +7,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useTranslations, useLocale } from 'next-intl';
 import { asArray, hasMessage, safeRaw } from '@/lib/safeTranslations';
+import AppVideoSection from '@/components/AppVideoSection';
 import OtherZukiApps from '@/components/OtherZukiApps';
 import PromoMascotStill, { hasPromoMascot } from '@/components/PromoMascotStill';
 
@@ -352,6 +353,8 @@ export default function ProductMarketingSections({
           </div>
         </section>
       )}
+
+      <AppVideoSection slug={slug} />
 
       {showFeatures && (
         <section className="py-12 px-4 relative z-10" id={featuresId}>

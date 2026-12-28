@@ -4,7 +4,7 @@ import { seoTitle } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
-import { buildCanonical, buildLanguageAlternates } from '@/lib/hreflang';
+import { buildCanonical, buildLanguageAlternates, pageRobots } from '@/lib/hreflang';
 import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       canonical: buildCanonical(locale, '/football-trivia/terms'),
       languages: buildLanguageAlternates('/football-trivia/terms')
     },
-    robots: { index: true, follow: true },
+    robots: pageRobots(locale, '/football-trivia/terms'),
   };
 }
 

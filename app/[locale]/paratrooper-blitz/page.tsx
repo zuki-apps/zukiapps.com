@@ -45,7 +45,7 @@ export default function ParatrooperBlitzPage() {
           <div className="max-w-7xl mx-auto text-center">
             <div className="mb-8">
               <AppIconFrame
-                src="/images/paratrooper-blitz-icon.png"
+                src="/images/paratrooper-blitz-icon.webp?v=8"
                 alt={t('hero.title')}
                 sizes="(max-width: 768px) 96px, 128px"
                 priority
@@ -64,7 +64,7 @@ export default function ParatrooperBlitzPage() {
                 filter: 'drop-shadow(0 0 8px rgba(251, 146, 60, 0.45))',
               }}
             >
-              {t('hero.title')}
+              {t('hero.h1')}
             </h1>
             <p className="text-xl md:text-2xl mb-4 text-gray-300 max-w-3xl mx-auto">{t('hero.subtitle')}</p>
             <p className="text-lg text-gray-400 mb-8 max-w-3xl mx-auto">{t('hero.description')}</p>

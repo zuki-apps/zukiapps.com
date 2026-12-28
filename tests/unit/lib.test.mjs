@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { afterEach, describe, it } from 'node:test';
-import { LIMITED_LOCALE_APPS, getPathLocales } from '@/lib/appLocales';
+import { LIMITED_LOCALE_APPS, getIndexedLocales, getPathLocales } from '@/lib/appLocales';
 import { deepMergeMessages } from '@/lib/deepMergeMessages';
-import { buildCanonical, buildLanguageAlternates, openGraphLocale } from '@/lib/hreflang';
+import { buildCanonical, buildLanguageAlternates, openGraphLocale, pageRobots } from '@/lib/hreflang';
 import { dismissLanguageSuggestion, languageSuggestionDismissed } from '@/lib/languageSuggestion';
 import { localePath, localePrefix } from '@/lib/localePath';
 import {
@@ -91,6 +91,18 @@ describe('locale URLs', () => {
     assert.equal(Object.keys(full).length, all.length + 1);
     assert.equal(full.ar, 'https://zukiapps.com/ar/ztl-guard');
     assert.equal(full['x-default'], full.en);
+  });
+  it('indexes legal pages in English only and keeps their own canonical', () => {
+    for (const path of ['/privacy', '/zulist/terms', '/toldya/child-safety', '/zulist/delete-data']) {
+      assert.deepEqual(getIndexedLocales(path, all), ['en'], path);
+      assert.deepEqual(pageRobots('he', path), { index: false, follow: true });
+      assert.deepEqual(pageRobots('en', path), { index: true, follow: true });
+      assert.deepEqual(Object.keys(buildLanguageAlternates(path)).sort(), ['en', 'x-default']);
+      assert.equal(buildCanonical('he', path), `https://zukiapps.com/he${path}`);
+    }
+    for (const path of ['', '/zulist', '/zulist/support', '/tools']) {
+      assert.deepEqual(getIndexedLocales(path, all), all, path);
+    }
   });
   it('maps Open Graph locales', () => {
     assert.equal(openGraphLocale('pt'), 'pt_BR');

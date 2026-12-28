@@ -47,7 +47,7 @@ export default function BitScopePage() {
           <div className="max-w-7xl mx-auto text-center">
             <div className="mb-8">
               <AppIconFrame
-                src="/images/bit-scope-icon.png"
+                src="/images/bit-scope-icon.webp?v=8"
                 alt="Bit Scope"
                 sizes="(max-width: 768px) 96px, 128px"
                 priority

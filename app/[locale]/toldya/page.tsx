@@ -43,7 +43,7 @@ export default function ToldyaPage() {
         <section className="py-16 px-4 relative z-10" id="download">
           <div className="max-w-2xl mx-auto text-center">
             <AppIconFrame
-              src="/images/toldya-icon.png"
+              src="/images/toldya-icon.webp?v=8"
               alt={t('hero.title')}
               sizes="(max-width: 768px) 96px, 128px"
               priority
@@ -58,7 +58,7 @@ export default function ToldyaPage() {
             </div>
 
             <h1 className="text-4xl md:text-5xl font-extrabold mb-4 bg-gradient-to-r from-emerald-400 via-teal-300 to-blue-400 bg-clip-text text-transparent">
-              {t('hero.title')}
+              {t('hero.h1')}
             </h1>
             <p className="text-xl text-gray-300 mb-2">{t('hero.subtitle')}</p>
             <p className="text-gray-400 mb-8 leading-relaxed">{t('hero.description')}</p>

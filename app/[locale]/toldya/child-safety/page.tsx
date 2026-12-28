@@ -3,7 +3,7 @@ import { seoTitle, seoDescription } from '@/lib/productSeo';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
-import { buildCanonical, buildLanguageAlternates } from '@/lib/hreflang';
+import { buildCanonical, buildLanguageAlternates, pageRobots } from '@/lib/hreflang';
 import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
@@ -37,7 +37,7 @@ export async function generateMetadata({
   return {
     title: seoTitle(`${t('title')} — ToldYa! | Zuki Apps`),
     description: seoDescription(t('metaDescription')),
-    robots: { index: true, follow: true },
+    robots: pageRobots(locale, '/toldya/child-safety'),
     alternates: {
       canonical: buildCanonical(locale, '/toldya/child-safety'),
       languages: buildLanguageAlternates('/toldya/child-safety'),

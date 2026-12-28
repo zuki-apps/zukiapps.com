@@ -60,9 +60,9 @@ export default function TimeSincePage() {
             </div>
 
             <h1 className="text-4xl md:text-5xl font-extrabold mb-4 bg-gradient-to-r from-orange-400 via-amber-300 to-orange-500 bg-clip-text text-transparent">
-              {t('hero.title')}
+              {t('hero.h1')}
             </h1>
-            <p className="text-xl text-orange-300/90 mb-2">{t('hero.subtitle')}</p>
+            <p className="text-xl text-orange-300/90 mb-2">{t('hero.title')}</p>
             <p className="text-lg text-gray-400 mb-4 max-w-3xl mx-auto">{t('hero.description')}</p>
             <Link
               href={`${localePrefix(locale)}/timesince/days-since-calculator`}

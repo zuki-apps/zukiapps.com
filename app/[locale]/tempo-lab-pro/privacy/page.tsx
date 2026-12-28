@@ -2,7 +2,7 @@ import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
-import { buildCanonical, buildLanguageAlternates, getSiteUrl } from '@/lib/hreflang';
+import { buildCanonical, buildLanguageAlternates, pageRobots, getSiteUrl } from '@/lib/hreflang';
 import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
@@ -24,7 +24,7 @@ export async function generateMetadata({
   return {
     title: `${t('title')} — TempoLab Pro | Zuki Apps`,
     description: t('metaDescription'),
-    robots: 'index, follow',
+    robots: pageRobots(locale, '/tempo-lab-pro/privacy'),
     alternates: {
       canonical: buildCanonical(locale, '/tempo-lab-pro/privacy'),
       languages: buildLanguageAlternates('/tempo-lab-pro/privacy')

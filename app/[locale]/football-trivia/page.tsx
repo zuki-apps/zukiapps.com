@@ -45,7 +45,7 @@ export default function FootballTriviaPage() {
           <div className="max-w-7xl mx-auto text-center">
             <div className="mb-8">
               <AppIconFrame
-                src="/images/football-trivia-icon.png"
+                src="/images/football-trivia-icon.webp?v=8"
                 alt={t('hero.title')}
                 sizes="(max-width: 768px) 96px, 128px"
                 priority

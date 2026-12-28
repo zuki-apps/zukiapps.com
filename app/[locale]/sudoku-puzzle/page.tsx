@@ -45,7 +45,7 @@ export default function SudokuPuzzlePage() {
           <div className="max-w-7xl mx-auto text-center">
             <div className="mb-8">
               <AppIconFrame
-                src="/images/sudoku-puzzle-icon.png"
+                src="/images/sudoku-puzzle-icon.webp?v=8"
                 alt="Sudoku Fun Go"
                 sizes="(max-width: 768px) 96px, 128px"
                 priority

@@ -9,7 +9,7 @@ import {
   resolveRouteLastModified,
   buildLanguageAlternateMap,
 } from '@/lib/sitemap-build';
-import { getPathLocales } from '@/lib/appLocales';
+import { getIndexedLocales } from '@/lib/appLocales';
 import { HUSH_GALLERY_GUIDES_PATH, HUSH_GALLERY_GUIDE_SLUGS } from '@/lib/hushGalleryGuides';
 
 /**
@@ -340,7 +340,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         : locale;
 
     routes.forEach((route) => {
-      const pathLocales = getPathLocales(route.path, routing.locales);
+      const pathLocales = getIndexedLocales(route.path, routing.locales);
       if (!pathLocales.includes(locale)) return;
       const url = joinPublicUrl(baseUrl, localeSegment, route.path);
       const lastModified = resolveRouteLastModified(route, defaultLastModified);

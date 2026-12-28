@@ -2,7 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
 import ProductRootOnly from '@/components/ProductRootOnly';
 import SoftwareApplicationStructuredData from '@/components/SoftwareApplicationStructuredData';
-import { FaqStructuredData, HowToStructuredData } from '@/components/FaqHowToStructuredData';
+import { FaqStructuredData, HowToStructuredData, VideoStructuredData } from '@/components/FaqHowToStructuredData';
 import { getAppStoreRating } from '@/lib/appStoreRatings';
 import { getProductApp, type ProductAppSlug } from '@/lib/productApps';
 import { getSiteUrl } from '@/lib/hreflang';
@@ -63,6 +63,7 @@ export default async function ProductStructuredDataBlock({
         googlePlayUrl={t('download.googlePlayUrl')}
       />
       {faqItems.length > 0 && <FaqStructuredData id={config.faqId} items={faqItems} />}
+      <VideoStructuredData slug={slug} description={t.has('hero.metaDescription') ? t('hero.metaDescription') : t('hero.description')} />
       {howToSteps.length > 0 && (
         <HowToStructuredData
           id={config.howToId}

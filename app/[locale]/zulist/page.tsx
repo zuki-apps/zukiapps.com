@@ -48,7 +48,7 @@ export default function ZuListPage() {
         <div className="max-w-7xl mx-auto text-center">
           <div className="mb-8">
             <AppIconFrame
-              src="/images/zulist-icon.png"
+              src="/images/zulist-icon.webp?v=8"
               alt={t('download.appIconAlt')}
               sizes="(max-width: 768px) 96px, 128px"
               priority
@@ -64,7 +64,7 @@ export default function ZuListPage() {
           <h1 className="text-5xl md:text-6xl font-extrabold mb-6 bg-gradient-to-r from-blue-400 via-blue-300 to-blue-500 bg-clip-text text-transparent" style={{
             filter: 'drop-shadow(0 0 8px rgba(96, 165, 250, 0.6))',
           }}>
-            {t('hero.title')}
+            {t('hero.h1')}
           </h1>
           <p className="text-xl md:text-2xl mb-4 text-gray-300 max-w-3xl mx-auto">
             {t('hero.subtitle')}

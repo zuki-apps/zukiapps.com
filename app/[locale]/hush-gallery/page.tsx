@@ -16,6 +16,7 @@ import { HUSH_GALLERY_GUIDES_PATH } from '@/lib/hushGalleryGuides';
 import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import { HUSH_GALLERY_ICON } from '@/lib/appIcons';
 import StarBackground from '@/components/StarBackground';
+import AppVideoSection from '@/components/AppVideoSection';
 import ScreenshotLightbox from '@/components/ScreenshotLightbox';
 import OtherZukiApps from '@/components/OtherZukiApps';
 import StoreRatingBadge from '@/components/StoreRatingBadge';
@@ -180,6 +181,8 @@ export default function HushGalleryPage() {
             <p className="text-lg text-gray-200 leading-relaxed">{t('facts.body')}</p>
           </div>
         </section>
+
+        <AppVideoSection slug="hush-gallery" />
 
         {/* Features Section */}
         <section className="py-12 px-4 relative z-10" id="features">

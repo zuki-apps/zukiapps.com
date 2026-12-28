@@ -2,7 +2,7 @@ import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
-import { buildCanonical, buildLanguageAlternates, getSiteUrl } from '@/lib/hreflang';
+import { buildCanonical, buildLanguageAlternates, pageRobots, getSiteUrl } from '@/lib/hreflang';
 import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${t('title')} — Football Trivia Master | Zuki Apps`,
     description: t('metaDescription'),
-    robots: 'index, follow',
+    robots: pageRobots(locale, '/football-trivia/privacy'),
     alternates: {
       canonical: buildCanonical(locale, '/football-trivia/privacy'),
       languages: buildLanguageAlternates('/football-trivia/privacy')

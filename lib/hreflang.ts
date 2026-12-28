@@ -1,5 +1,5 @@
 import { routing } from '@/routing';
-import { getPathLocales } from '@/lib/appLocales';
+import { getIndexedLocales, getPathLocales } from '@/lib/appLocales';
 
 /** Open Graph `og:locale` (language_TERRITORY) per locale code */
 const OG_LOCALE: Record<string, string> = {
@@ -57,7 +57,7 @@ export function buildLanguageAlternates(pathname: string): Record<string, string
         : `/${pathname}`;
   const defaultLocaleUrl = `${baseUrl}${path}`;
   const languages = Object.fromEntries(
-    getPathLocales(path, routing.locales).map((loc) => [
+    getIndexedLocales(path, routing.locales).map((loc) => [
       loc,
       loc === routing.defaultLocale && routing.localePrefix === 'as-needed'
         ? defaultLocaleUrl
@@ -66,4 +66,9 @@ export function buildLanguageAlternates(pathname: string): Record<string, string
   ) as Record<string, string>;
   languages['x-default'] = defaultLocaleUrl;
   return languages;
+}
+
+/** `robots` metadata: index only the locales advertised in hreflang and the sitemap. */
+export function pageRobots(locale: string, pathname: string): { index: boolean; follow: boolean } {
+  return { index: getIndexedLocales(pathname, routing.locales).includes(locale as never), follow: true };
 }

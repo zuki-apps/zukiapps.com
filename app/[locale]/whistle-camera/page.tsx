@@ -36,6 +36,7 @@ import StoreDownloadBadges from '@/components/StoreDownloadBadges';
 import { WHISTLE_CAMERA_ICON } from '@/lib/appIcons';
 import StarBackground from '@/components/StarBackground';
 import OtherZukiApps from '@/components/OtherZukiApps';
+import AppVideoSection from '@/components/AppVideoSection';
 import ScreenshotLightbox from '@/components/ScreenshotLightbox';
 import StoreRatingBadge from '@/components/StoreRatingBadge';
 import { DownloadStoreFab } from '@/lib/lazyProductComponents';
@@ -123,7 +124,7 @@ export default function WhistleCameraPage() {
               className="text-5xl md:text-6xl font-extrabold mb-6 bg-gradient-to-r from-amber-400 via-amber-300 to-amber-500 bg-clip-text text-transparent"
               style={{ filter: 'drop-shadow(0 0 8px rgba(245, 158, 11, 0.6))' }}
             >
-              {t('hero.title')}
+              {t('hero.h1')}
             </h1>
             <p className="text-xl md:text-2xl mb-4 text-gray-300 max-w-3xl mx-auto">{t('hero.subtitle')}</p>
             <StoreRatingBadge appPath="/whistle-camera" className="mb-4" />
@@ -197,6 +198,8 @@ export default function WhistleCameraPage() {
             <p className="text-lg text-gray-200 leading-relaxed">{t('facts.body')}</p>
           </div>
         </section>
+
+        <AppVideoSection slug="whistle-camera" />
 
         <section className="py-12 px-4 relative z-10" id="features">
           <div className="max-w-7xl mx-auto">

@@ -3,7 +3,7 @@ import { localePrefix } from '@/lib/localePath';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/routing';
-import { buildCanonical, buildLanguageAlternates } from '@/lib/hreflang';
+import { buildCanonical, buildLanguageAlternates, pageRobots } from '@/lib/hreflang';
 import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import BreadcrumbsStructuredData from '@/components/BreadcrumbsStructuredData';
@@ -32,10 +32,7 @@ export async function generateMetadata({
       canonical: buildCanonical(locale, '/paratrooper-blitz/terms'),
       languages: buildLanguageAlternates('/paratrooper-blitz/terms'),
     },
-    robots: {
-      index: true,
-      follow: true,
-    },
+    robots: pageRobots(locale, '/paratrooper-blitz/terms'),
   };
 }
 

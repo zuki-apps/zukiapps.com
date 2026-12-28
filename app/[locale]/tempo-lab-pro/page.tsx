@@ -45,7 +45,7 @@ export default function TempoLabProPage() {
           <div className="max-w-7xl mx-auto text-center">
             <div className="mb-8">
               <AppIconFrame
-                src="/images/tempo-lab-pro-icon.png"
+                src="/images/tempo-lab-pro-icon.webp?v=8"
                 alt="TempoLab Pro"
                 sizes="(max-width: 768px) 96px, 128px"
                 priority

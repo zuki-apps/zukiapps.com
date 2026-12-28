@@ -44,7 +44,7 @@ export default function FunFactsTriviaPage() {
           <div className="max-w-7xl mx-auto text-center">
             <div className="mb-8">
               <AppIconFrame
-                src="/images/fun-facts-trivia-icon.png"
+                src="/images/fun-facts-trivia-icon.webp?v=8"
                 alt="Fun Facts! Trivia"
                 sizes="(max-width: 768px) 96px, 128px"
                 priority

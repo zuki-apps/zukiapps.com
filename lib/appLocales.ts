@@ -18,3 +18,19 @@ export function getPathLocales<T extends string>(
   }
   return allLocales;
 }
+
+/**
+ * Legal and compliance pages: translated for visitors, but indexed in English only, so ~70 near-identical
+ * pages × 11 languages don't use up Google's crawl. Other languages stay reachable, with `noindex, follow`.
+ */
+const ENGLISH_ONLY_INDEX =
+  /\/(privacy|terms|delete-account|delete-data|child-safety|safety|community|accessibility|dsa-compliance)\/?$/;
+
+/** Locales of `pathname` that search engines may index: drives robots, hreflang and the sitemap. */
+export function getIndexedLocales<T extends string>(
+  pathname: string,
+  allLocales: readonly T[]
+): readonly T[] {
+  const locales = getPathLocales(pathname, allLocales);
+  return ENGLISH_ONLY_INDEX.test(pathname) ? locales.filter((l) => l === 'en') : locales;
+}

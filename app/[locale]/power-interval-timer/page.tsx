@@ -48,7 +48,7 @@ export default function PowerIntervalTimerPage() {
           <div className="max-w-7xl mx-auto text-center">
             <div className="mb-8">
               <AppIconFrame
-                src="/images/power-interval-timer-icon.png"
+                src="/images/power-interval-timer-icon.webp?v=8"
                 alt="Power Interval Timer"
                 sizes="(max-width: 768px) 96px, 128px"
                 priority
