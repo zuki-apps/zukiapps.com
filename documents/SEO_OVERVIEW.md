@@ -82,7 +82,7 @@
   "description": "Mobile App Developer from Israel...",
   "sameAs": [
     "https://www.instagram.com/zuki.apps/",
-    "https://www.facebook.com/profile.php?id=61581736876235"
+    "https://www.facebook.com/ZukiApps/"
   ],
   "contactPoint": {
     "@type": "ContactPoint",

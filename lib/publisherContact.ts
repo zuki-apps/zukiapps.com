@@ -41,7 +41,7 @@ export const PUBLISHER_SAME_AS = [
   'https://apps.apple.com/us/developer/lior-zukman/id1845410217',
   'https://x.com/zuki_apps',
   'https://www.instagram.com/zuki.apps/',
-  'https://www.facebook.com/profile.php?id=61581736876235',
+  'https://www.facebook.com/ZukiApps/',
   'https://www.tiktok.com/@zukiapps',
   'https://www.youtube.com/@ZukiApps',
   'https://whatsapp.com/channel/0029VbCgjkcDzgTDclgLLR0T',
