@@ -76,9 +76,9 @@ export default function FootballTriviaPage() {
             <StoreRatingBadge appPath="/football-trivia" className="mb-6" />
             <ProductPageNav namespace="footballTrivia" accent="sky" />
             {(t.raw('statsBar.items') as Array<{ label: string; value: string }>).length > 0 && (
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto mb-8">
+              <div className="grid grid-cols-3 gap-2 md:gap-4 max-w-3xl mx-auto mb-8">
                 {(t.raw('statsBar.items') as Array<{ label: string; value: string }>).map((stat) => (
-                  <div key={stat.label} className="rounded-xl bg-white/5 border border-white/10 px-4 py-3">
+                  <div key={stat.label} className="rounded-xl bg-white/5 border border-white/10 px-2 md:px-4 py-3">
                     <p className="text-2xl font-bold text-sky-200">{stat.value}</p>
                     <p className="text-sm text-gray-400">{stat.label}</p>
                   </div>

@@ -2,6 +2,10 @@
 
 Use with Search Console (Performance → Pages, compare 28 days before/after) to judge CTR changes.
 
+## 2026-12-29 — Football Trivia: question count removed
+
+"450+" removed at the owner's request from titles, descriptions, stats bar, structured data and llms files, in all 12 languages. Titles changed in EN, JA and KO; the numbers in the 2026-11-09 table below are history.
+
 ## 2026-11-09 — focus bets: Football Trivia (KO/JA/ES/HE/EN), Hush Gallery, Whistle Camera, Bit Scope, home
 
 Drafted from common search patterns (no GSC query export yet). Also fixed stale facts on the same day: Football Trivia hero "210+" → "450+" in 11 locales; "coming soon" removed from live apps on home cards (Football Trivia, Fun Facts, Hush Gallery, Whistle Camera, ZuList).

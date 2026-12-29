@@ -43,7 +43,7 @@ export const APP_VIDEOS: Partial<Record<ProductAppSlug, AppVideo>> = {
   },
   'football-trivia': {
     id: 'simKUBpNv34',
-    title: "Football Trivia Master — 450+ Questions, Beat the Clock",
+    title: "Football Trivia Master — Beat the Clock",
     uploadDate: '2026-12-27',
   },
   'fun-facts-trivia': {

@@ -7,7 +7,7 @@
 
 ## What is Football Trivia Master?
 
-Free football quiz with **450+ timed questions**, four themed categories, streak scoring, and global leaderboards. Independent entertainment by Zuki Apps — not affiliated with FIFA or any league.
+Free football quiz with **timed questions**, four themed categories, streak scoring, and global leaderboards. Independent entertainment by Zuki Apps — not affiliated with FIFA or any league.
 
 ## Getting started
 
