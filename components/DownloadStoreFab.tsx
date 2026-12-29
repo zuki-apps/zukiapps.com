@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { withStoreUtm } from '@/lib/withStoreUtm';
 
@@ -28,7 +29,10 @@ type Props = {
   utmContent?: string;
 };
 
-/** Fixed bottom-end (opposite the accessibility button) App Store + Google Play badges when at least one URL is set */
+/**
+ * Fixed bottom-end (opposite the accessibility button) App Store + Google Play badges when at least one URL is set.
+ * Hidden on the first screen, where the hero shows the same badges and these would cover its text.
+ */
 export default function DownloadStoreFab({
   appStoreUrl = '',
   googlePlayUrl = '',
@@ -41,13 +45,26 @@ export default function DownloadStoreFab({
   const playHref = withStoreUtm(googlePlayUrl, { campaign: 'store-fab', content: utmContent });
   const hasApp = Boolean(appHref);
   const hasPlay = Boolean(playHref);
+  const [pastHero, setPastHero] = useState(false);
+
+  useEffect(() => {
+    const update = () => setPastHero(window.scrollY > window.innerHeight * 0.9);
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    return () => {
+      window.removeEventListener('scroll', update);
+      window.removeEventListener('resize', update);
+    };
+  }, []);
+
   if (!hasApp && !hasPlay) return null;
 
   const ring = ACCENT[accent] ?? ACCENT.blue;
 
   return (
     <div
-      className="fixed bottom-6 end-6 z-50 flex flex-col gap-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pe-[max(0px,env(safe-area-inset-right))]"
+      className={`fixed bottom-6 end-6 z-50 flex flex-col gap-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pe-[max(0px,env(safe-area-inset-right))] transition-opacity duration-300 ${pastHero ? 'opacity-100' : 'invisible opacity-0'}`}
       role="navigation"
       aria-label="App store downloads"
     >

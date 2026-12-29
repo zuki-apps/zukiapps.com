@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { buildCanonical, buildLanguageAlternates, openGraphLocale } from '@/lib/hreflang';
 
 const BRAND_SUFFIX = ' | Zuki Apps';
-const MAX_TITLE = 58;
 const MAX_META_DESC = 155;
 
 type TranslateFn = {
@@ -19,10 +18,10 @@ export function truncateSeoText(text: string, max: number): string {
   return `${(lastSpace > max * 0.6 ? slice.slice(0, lastSpace) : slice).trim()}…`;
 }
 
-/** Page title for search results: drops the brand suffix before cutting any words. */
+/** Page title for search results: drops the trailing " | Brand" before cutting any words. */
 export function seoTitle(text: string): string {
   if (text.length <= 65) return text;
-  return truncateSeoText(text.replace(/\s*\|\s*Zuki Apps$/, ''), 65);
+  return truncateSeoText(text.replace(/\s*\|[^|]*$/, ''), 65);
 }
 
 export function seoDescription(text: string): string {
@@ -30,13 +29,13 @@ export function seoDescription(text: string): string {
 }
 
 export function resolveProductSeoTitle(t: TranslateFn): string {
-  if (t.has?.('hero.seoTitle')) return truncateSeoText(t('hero.seoTitle'), MAX_TITLE);
+  if (t.has?.('hero.seoTitle')) return seoTitle(t('hero.seoTitle'));
   const title = t('hero.title');
   const subtitle = t.has?.('hero.subtitle') ? t('hero.subtitle') : '';
   const combined = subtitle
     ? `${title} — ${subtitle}${BRAND_SUFFIX}`
     : `${title}${BRAND_SUFFIX}`;
-  return truncateSeoText(combined, MAX_TITLE);
+  return seoTitle(combined);
 }
 
 export function resolveProductMetaDescription(t: TranslateFn): string {

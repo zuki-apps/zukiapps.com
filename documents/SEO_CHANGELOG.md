@@ -2,6 +2,10 @@
 
 Use with Search Console (Performance → Pages, compare 28 days before/after) to judge CTR changes.
 
+## 2026-12-29 — app names and Google titles fixed in the 11 translated languages
+
+Machine translation had turned app names into other words ("Football Trivia Master" → RU "master of football trifles", "Power Interval Timer" → KO "electric power interval timer", Bit Scope → DE "developer number tool"). Page titles and `seoTitle` now keep the store name plus a descriptor in the local language: Football Trivia, Fun Facts, Power Interval Timer, Paratrooper Blitz, GEO Calc, Bit Scope, Noise Meter, ToldYa, Whistle Camera, Sudoku Fun Go, TempoLab Pro (AR), TriggerLab (PT). Baseline: Search Console, 28 days before; check on 2027-01-26.
+
 ## 2026-12-29 — Football Trivia: question count removed
 
 "450+" removed at the owner's request from titles, descriptions, stats bar, structured data and llms files, in all 12 languages. Titles changed in EN, JA and KO; the numbers in the 2026-11-09 table below are history.
