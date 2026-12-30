@@ -149,7 +149,7 @@
         },
         {
           "question": "Puis-je désactiver les publicités personnalisées ?",
-          "answer": "Oui. Ouvrez les Réglages → Choix de confidentialité pour examiner ou modifier votre consentement publicitaire. Sur iPhone, vous pouvez également refuser le suivi via l'invitation App Tracking Transparency."
+          "answer": "Oui. Ouvrez Réglages → Choix de confidentialité pour examiner ou modifier votre consentement publicitaire, là où il s'applique. Sur iPhone, les publicités ne sont jamais personnalisées."
         }
       ]
     },
@@ -178,7 +178,7 @@
     "privacy": {
       "title": "Politique de confidentialité",
       "metaDescription": "Politique de confidentialité pour TriggerLab — chronomètre d'événements. Pas de compte ; les mesures restent sur votre appareil ; publicités par Google AdMob avec consentement.",
-      "lastUpdated": "Dernière mise à jour : novembre 2026",
+      "lastUpdated": "Dernière mise à jour : décembre 2026",
       "intro": "Cette Politique de confidentialité explique comment Zuki Apps traite les informations lorsque vous utilisez TriggerLab et les pages que nous publions pour cette application.",
       "section1": {
         "title": "1. Qui nous sommes",
@@ -190,9 +190,15 @@
         "content": "TriggerLab ne nécessite aucun compte et nous ne gérons aucun serveur pour cette application.",
         "items": [
           "Les mesures, noms, notes, historiques, profils et paramètres sont stockés uniquement sur votre appareil et supprimés lorsque vous les effacez dans l'application ou que vous la désinstallez. Nous n'y avons jamais accès.",
-          "Publicité : Google AdMob peut traiter l'identifiant publicitaire de votre appareil, votre adresse IP et vos interactions publicitaires pour afficher et mesurer les publicités. Sur iOS, l'identifiant publicitaire n'est utilisé que si vous autorisez le suivi.",
+          "Micro, caméra et capteurs de mouvement : utilisés uniquement pour les déclencheurs que vous choisissez (son et claquement de mains ; lumière, couleur, code QR et personne ; secousse, accélération et rotation). Ils sont analysés sur votre appareil en temps réel et ne sont jamais enregistrés, conservés ni envoyés. L'app demande une autorisation seulement quand un déclencheur en a besoin, et vous pouvez la retirer dans les réglages du téléphone.",
+          "Position : utilisée uniquement quand l'app est ouverte, pour les déclencheurs de vitesse, de distance et de lieu. Elle est traitée sur votre appareil et ne nous est jamais envoyée. Un lieu enregistré dans un profil reste dans ce profil.",
+          "Bluetooth : utilisé uniquement quand l'app est ouverte, pour détecter un appareil que vous avez choisi. Son identifiant reste sur votre appareil.",
+          "MQTT et lien Wi-Fi : l'app se connecte uniquement au broker MQTT que vous saisissez, et cette connexion n'est chiffrée que si vous activez TLS. Le mot de passe est conservé dans le stockage sécurisé du téléphone. Le lien Wi-Fi fonctionne sur votre réseau local.",
+          "La détection de codes QR et de personnes sur Android utilise Google ML Kit. Les images restent sur votre appareil, mais Google reçoit des informations sur l'appareil et l'app, un identifiant d'installation et des données de performance.",
+          "Achats : Google Play ou l'App Store gère le paiement. Nous ne recevons jamais les données de votre carte.",
+          "Publicité : Google AdMob peut traiter l'identifiant publicitaire de votre appareil, votre adresse IP (qui donne une position approximative) et vos interactions publicitaires pour afficher et mesurer les publicités. Sur iPhone et iPad, l'app ne vous suit pas et ne demande que des publicités non personnalisées.",
           "Rapports de plantage et diagnostics (Firebase Crashlytics) : modèle de l'appareil, version de l'OS, version de l'application et détails techniques d'un plantage. Ils n'incluent pas vos mesures.",
-          "Analyses d'utilisation (Firebase Analytics), uniquement après votre consentement : écrans ouverts et événements généraux de fonctionnalités. Les événements ne contiennent jamais vos noms de mesures, notes ou chronos."
+          "Analyse d'utilisation (Firebase Analytics) : écrans ouverts, événements généraux de fonctionnalités et achats intégrés. La collecte ne commence qu'une fois l'étape de consentement publicitaire terminée ; là où aucun formulaire n'est requis, elle commence sans celui-ci. Les événements ne contiennent jamais les noms, notes ou temps exacts de vos mesures."
         ]
       },
       "section3": {
@@ -201,23 +207,23 @@
         "items": [
           "Afficher et mesurer les publicités (Google AdMob)",
           "Identifier et corriger les plantages",
-          "Comprendre quelles fonctionnalités sont utilisées, si vous avez donné votre consentement"
+          "Comprendre quelles fonctionnalités sont utilisées"
         ],
         "content2": "Nous ne vendons pas vos informations personnelles."
       },
       "section4": {
         "title": "4. Publicité et consentement",
-        "content": "Si nécessaire, votre consentement vous sera demandé avant l'affichage de publicités personnalisées, via le formulaire de consentement de Google. Sur iOS, l'invite App Tracking Transparency d'Apple demande votre autorisation avant que l'identifiant publicitaire ne soit utilisé.",
+        "content": "Si nécessaire, votre consentement vous sera demandé avant l'affichage de publicités personnalisées, via le formulaire de consentement de Google. Sur iPhone et iPad, les publicités ne sont jamais personnalisées et l'app n'utilise pas l'identifiant publicitaire.",
         "content2": "Vous pouvez consulter ou modifier votre consentement publicitaire dans l'application sous Paramètres → Choix de confidentialité, et limiter le suivi publicitaire dans les réglages de votre appareil."
       },
       "section5": {
         "title": "5. Stockage et sécurité",
-        "content": "Vos mesures ne quittent jamais votre appareil à moins que vous ne les exportiez ou partagiez vous-même. Les données envoyées par les SDK sont chiffrées lors du transfert.",
+        "content": "Vos mesures restent sur votre appareil, sauf si vous les exportez ou les partagez, ou si la sauvegarde de votre téléphone (Google ou Apple) inclut les données de l'app. Les données envoyées par les SDK sont chiffrées lors du transfert.",
         "content2": "Google conserve les données publicitaires, de plantage et d'analyse selon ses propres politiques."
       },
       "section6": {
         "title": "6. Services tiers",
-        "content": "Google AdMob et Firebase (Crashlytics, Analytics) traitent les données conformément à la politique de confidentialité de Google.",
+        "content": "Google AdMob, Firebase (Crashlytics, Analytics) et ML Kit traitent les données conformément à la politique de confidentialité de Google.",
         "content2": "L'exportation CSV utilise la feuille de partage de votre appareil ; nous ne voyons pas ce que vous partagez ni avec qui."
       },
       "section7": {

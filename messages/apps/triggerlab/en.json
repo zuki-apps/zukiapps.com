@@ -149,7 +149,7 @@
         },
         {
           "question": "Can I turn off personalised ads?",
-          "answer": "Yes. Open Settings → Privacy choices to review or change ad consent. On iPhone you can also decline tracking in the App Tracking Transparency prompt."
+          "answer": "Yes. Open Settings → Privacy choices to review or change ad consent, where it applies. On iPhone, ads are always non-personalised."
         }
       ]
     },
@@ -179,7 +179,7 @@
     "privacy": {
       "title": "Privacy Policy",
       "metaDescription": "Privacy Policy for TriggerLab — event timer. No accounts; measurements stay on your device; ads by Google AdMob with consent.",
-      "lastUpdated": "Last updated: November 2026",
+      "lastUpdated": "Last updated: December 2026",
       "intro": "This Privacy Policy explains how Zuki Apps handles information when you use TriggerLab and the pages we publish for it.",
       "section1": {
         "title": "1. Who we are",
@@ -191,9 +191,15 @@
         "content": "TriggerLab has no accounts and we run no servers for it.",
         "items": [
           "Measurements, names, notes, history, profiles and settings are stored only on your device and deleted when you delete them in the app or uninstall it. We never receive them.",
-          "Advertising: Google AdMob may process your device's advertising identifier, IP address and ad interactions to show and measure ads. On iOS, the advertising identifier is used only if you allow tracking.",
+          "Microphone, camera and motion sensors: used only for the triggers you choose (sound and clap; light, color, QR code and person; shake, acceleration and rotation). They are analysed on your device as they happen and are never recorded, stored or sent. The app asks for a permission only when a trigger needs it, and you can withdraw it in your phone's settings.",
+          "Location: used only while the app is open, for the speed, distance and place triggers. It is processed on your device and never sent to us. A place you save in a profile stays in that profile.",
+          "Bluetooth: used only while the app is open, to notice a device you chose. Its identifier stays on your device.",
+          "MQTT and Wi-Fi link: the app connects only to the MQTT broker you enter, and that connection is encrypted only if you turn on TLS. The password is kept in your phone's secure storage. The Wi-Fi link works on your local network.",
+          "QR code and person detection on Android use Google ML Kit. Images stay on your device, but Google receives device and app information, an installation identifier and performance data.",
+          "Purchases: Google Play or the App Store handles the payment. We never receive your card details.",
+          "Advertising: Google AdMob may process your device's advertising identifier, IP address (which gives an approximate location) and ad interactions to show and measure ads. On iPhone and iPad, the app does not track you and asks only for non-personalised ads.",
           "Crash reports and diagnostics (Firebase Crashlytics): device model, OS version, app version and the technical details of a crash. They do not include your measurements.",
-          "Usage analytics (Firebase Analytics), only after you give consent: screens opened and coarse feature events. Events never contain your measurement names, notes or times."
+          "Usage analytics (Firebase Analytics): screens opened, coarse feature events and in-app purchases. Collection starts only after the ad consent step has finished; where no consent form is required, it starts without one. Events never contain your measurement names, notes or exact times."
         ]
       },
       "section3": {
@@ -202,23 +208,23 @@
         "items": [
           "Show and measure ads (Google AdMob)",
           "Find and fix crashes",
-          "Understand which features are used, if you consented"
+          "Understand which features are used"
         ],
         "content2": "We do not sell your personal information."
       },
       "section4": {
         "title": "4. Advertising and consent",
-        "content": "Where required, you are asked for consent before personalised ads are shown, using Google's consent form. On iOS, Apple's App Tracking Transparency prompt asks before the advertising identifier is used.",
+        "content": "Where required, you are asked for consent before personalised ads are shown, using Google's consent form. On iPhone and iPad, ads are always non-personalised and the app does not use the advertising identifier.",
         "content2": "You can review or change ad consent in the app under Settings → Privacy choices, and limit ad tracking in your device settings."
       },
       "section5": {
         "title": "5. Storage and security",
-        "content": "Your measurements never leave your device unless you export or share them yourself. Data sent by the SDKs is encrypted in transit.",
+        "content": "Your measurements stay on your device unless you export or share them, or your phone's own backup (Google or Apple) includes the app's data. Data sent by the SDKs is encrypted in transit.",
         "content2": "Google retains advertising, crash and analytics data under its own policies."
       },
       "section6": {
         "title": "6. Third-party services",
-        "content": "Google AdMob and Firebase (Crashlytics, Analytics) process data under Google's privacy policy.",
+        "content": "Google AdMob, Firebase (Crashlytics, Analytics) and ML Kit process data under Google's privacy policy.",
         "content2": "CSV export uses your device's share sheet; we do not see what you share or with whom."
       },
       "section7": {
