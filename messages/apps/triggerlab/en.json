@@ -2,7 +2,7 @@
   "triggerLab": {
     "back": "Back to Home",
     "hero": {
-      "badge": "Coming soon · iOS & Android",
+      "badge": "Free · Google Play",
       "title": "TriggerLab — Event Timer",
       "productName": "TriggerLab — Event Timer",
       "subtitle": "TriggerLab",
@@ -10,10 +10,11 @@
       "socialProof": "Millisecond display · Laps & stages · Reaction test · No account · 12 languages · iOS & Android",
       "structuredDataDescription": "TriggerLab is an event timer for iOS and Android. It measures the time between a start event and a stop event on a monotonic clock that keeps counting while the phone sleeps, with single, repeated, lap, multi-stage and reaction modes, history, profiles and CSV export.",
       "seoTitle": "TriggerLab — Event Timer & Millisecond Stopwatch | Zuki Apps",
-      "metaDescription": "Time the gap between two events to the millisecond. Stopwatch, laps, multi-stage runs and a reaction test. Coming soon to iOS and Android."
+      "metaDescription": "Time the gap between two events to the millisecond. Stopwatch, laps, multi-stage runs and a reaction test. Free on Google Play."
     },
     "pageNav": {
       "features": "Features",
+      "screenshots": "Screenshots",
       "howTo": "How to use",
       "tips": "Tips",
       "faq": "FAQ",
@@ -49,6 +50,52 @@
         ]
       }
     },
+    "screenshots": {
+      "title": "TriggerLab in action",
+      "subtitle": "Real screens from the Android app.",
+      "items": [
+        {
+          "id": "ss-timer",
+          "title": "A clock you can read from afar",
+          "description": "Pick how the run starts and stops, then tap Start.",
+          "image": "/images/triggerlab/01-timer.webp",
+          "alt": "TriggerLab — A clock you can read from afar",
+          "category": "features"
+        },
+        {
+          "id": "ss-triggers",
+          "title": "Trigger Library",
+          "description": "Every start and stop trigger, with a short explanation.",
+          "image": "/images/triggerlab/02-triggers.webp",
+          "alt": "TriggerLab — Trigger Library",
+          "category": "features"
+        },
+        {
+          "id": "ss-clap",
+          "title": "Start with a clap",
+          "description": "A clap, clapper board or starting pistol can start or stop the run.",
+          "image": "/images/triggerlab/03-clap.webp",
+          "alt": "TriggerLab — Start with a clap",
+          "category": "features"
+        },
+        {
+          "id": "ss-history",
+          "title": "History",
+          "description": "Every run is saved on the phone. Filter by date or mode.",
+          "image": "/images/triggerlab/04-history.webp",
+          "alt": "TriggerLab — History",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "Display settings",
+          "description": "Choose language, appearance, time format and precision.",
+          "image": "/images/triggerlab/05-settings.webp",
+          "alt": "TriggerLab — Display settings",
+          "category": "features"
+        }
+      ]
+    },
     "tips": {
       "title": "Tips",
       "subtitle": "Get cleaner timings.",
@@ -74,7 +121,7 @@
       "items": [
         {
           "question": "Is TriggerLab free?",
-          "answer": "Yes. TriggerLab is free to download and use. It shows ads."
+          "answer": "Yes. TriggerLab is free to download and use, with ads. Pro and Premium are optional one-time purchases that add triggers, unlimited history, statistics and CSV export, and remove ads."
         },
         {
           "question": "How precise is it?",
@@ -90,11 +137,11 @@
         },
         {
           "question": "Can I export my results?",
-          "answer": "Yes. Results can be exported as CSV and shared with any app through the share sheet."
+          "answer": "Yes, with Pro or Premium. Results can be exported as CSV and shared with any app through the share sheet."
         },
         {
           "question": "Which triggers are supported?",
-          "answer": "This version uses manual start and stop and the volume keys. Camera, microphone and location triggers are not in this version."
+          "answer": "Free: manual start and stop, volume keys, sound and clap. Pro adds shake, acceleration, rotation, light and color. Premium adds QR code, person, GPS speed and distance, geofence, Bluetooth, MQTT and a link on your Wi-Fi. Camera, microphone and location are processed on your device."
         },
         {
           "question": "Which languages does TriggerLab support?",
@@ -108,19 +155,19 @@
     },
     "status": {
       "title": "Availability",
-      "description": "TriggerLab is in development. App Store and Google Play listings coming soon.",
+      "description": "TriggerLab is free on Google Play. The iPhone version is waiting for App Store approval.",
       "version": "Version",
       "status": "Platform",
-      "versionValue": "0.1.0",
-      "statusValue": "iOS & Android · Coming soon"
+      "versionValue": "0.1.1",
+      "statusValue": "Android · Google Play"
     },
     "download": {
       "title": "Download TriggerLab",
-      "description": "An event timer with millisecond display. Coming soon to the App Store and Google Play.",
-      "soon": "Coming soon to the App Store and Google Play",
-      "googlePlaySoon": "Coming soon on Google Play",
+      "description": "An event timer with millisecond display. Free on Google Play.",
+      "soon": "Coming soon on the App Store",
+      "googlePlaySoon": "",
       "appStoreUrl": "",
-      "googlePlayUrl": "",
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.triggerlab",
       "appIconAlt": "TriggerLab app icon",
       "appStoreAlt": "Download on the App Store",
       "googlePlayAlt": "Get it on Google Play"
@@ -273,7 +320,7 @@
         "title": "Frequently Asked Questions",
         "q1": {
           "question": "Is TriggerLab free?",
-          "answer": "Yes. It's free to download and use, and it shows ads."
+          "answer": "Yes. It's free to download and use, with ads. Optional one-time purchases add more triggers and remove ads."
         },
         "q2": {
           "question": "Do I need an account?",

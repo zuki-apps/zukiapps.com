@@ -59,6 +59,7 @@ const APP_NAMES = {
   blockiva: { strong: ['Blockiva'] },
   questivo: { strong: ['Questivo'] },
   drawingpilot: { strong: ['DrawingPilot'] },
+  triggerlab: { strong: ['TriggerLab'] },
   zulist: { strong: ['ZuList', 'ZusList'] },
   'sudoku-puzzle': { strong: ['Sudoku Fun Go'] },
   'football-trivia': { strong: ['Football Trivia Master'] },

@@ -13,7 +13,6 @@ const ROOT = process.cwd();
 
 const UNPUBLISHED = [
   { slug: 'roamguard', namespace: 'roamGuard', flag: 'ROAMGUARD' },
-  { slug: 'triggerlab', namespace: 'triggerLab', flag: 'TRIGGERLAB' },
 ];
 
 const LEGAL_PAGES = ['privacy', 'terms', 'support'];

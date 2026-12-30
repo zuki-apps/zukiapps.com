@@ -2,7 +2,7 @@
   "triggerLab": {
     "back": "Zurück zur Startseite",
     "hero": {
-      "badge": "Demnächst verfügbar · iOS & Android",
+      "badge": "Kostenlos · Google Play",
       "title": "TriggerLab — Event Timer",
       "productName": "TriggerLab — Event Timer",
       "subtitle": "TriggerLab",
@@ -10,10 +10,11 @@
       "socialProof": "Millisekundengenaue Anzeige · Runden & Etappen · Reaktionstest · Kein Konto erforderlich · 12 Sprachen · iOS & Android",
       "structuredDataDescription": "TriggerLab ist ein Event Timer für iOS und Android. Er misst die Zeit zwischen einem Start- und Stopp-Ereignis mittels einer monotonen Uhr, die auch im Standby-Modus weiterläuft. Mit Einzel-, Wiederholungs-, Runden-, Etappen- und Reaktionsmodi, Historie, Profilen und CSV-Export.",
       "seoTitle": "TriggerLab — Event Timer & Millisekunden-Stoppuhr | Zuki Apps",
-      "metaDescription": "Messen Sie die Zeit zwischen zwei Ereignissen auf die Millisekunde genau. Stoppuhr, Runden, Etappenläufe und ein Reaktionstest. Demnächst für iOS und Android."
+      "metaDescription": "Messen Sie die Zeit zwischen zwei Ereignissen auf die Millisekunde genau. Stoppuhr, Runden, Etappenläufe und ein Reaktionstest. Kostenlos bei Google Play."
     },
     "pageNav": {
       "features": "Funktionen",
+      "screenshots": "Screenshots",
       "howTo": "Anwendung",
       "tips": "Tipps",
       "faq": "FAQ",
@@ -49,6 +50,52 @@
         ]
       }
     },
+    "screenshots": {
+      "title": "TriggerLab in Aktion",
+      "subtitle": "Echte Bildschirme aus der Android-App.",
+      "items": [
+        {
+          "id": "ss-timer",
+          "title": "Eine Uhr, die man von Weitem lesen kann",
+          "description": "Wählen Sie Start- und Stopp-Trigger und tippen Sie auf Start.",
+          "image": "/images/triggerlab/01-timer.webp",
+          "alt": "TriggerLab — Eine Uhr, die man von Weitem lesen kann",
+          "category": "features"
+        },
+        {
+          "id": "ss-triggers",
+          "title": "Trigger-Bibliothek",
+          "description": "Alle Start- und Stopp-Trigger mit kurzer Erklärung.",
+          "image": "/images/triggerlab/02-triggers.webp",
+          "alt": "TriggerLab — Trigger-Bibliothek",
+          "category": "features"
+        },
+        {
+          "id": "ss-clap",
+          "title": "Mit einem Klatschen starten",
+          "description": "Klatschen, Filmklappe oder Startpistole können die Messung starten oder stoppen.",
+          "image": "/images/triggerlab/03-clap.webp",
+          "alt": "TriggerLab — Mit einem Klatschen starten",
+          "category": "features"
+        },
+        {
+          "id": "ss-history",
+          "title": "Verlauf",
+          "description": "Jede Messung wird auf dem Telefon gespeichert. Filtern Sie nach Datum oder Modus.",
+          "image": "/images/triggerlab/04-history.webp",
+          "alt": "TriggerLab — Verlauf",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "Anzeige-Einstellungen",
+          "description": "Wählen Sie Sprache, Darstellung, Zeitformat und Genauigkeit.",
+          "image": "/images/triggerlab/05-settings.webp",
+          "alt": "TriggerLab — Anzeige-Einstellungen",
+          "category": "features"
+        }
+      ]
+    },
     "tips": {
       "title": "Tipps",
       "subtitle": "Präzisere Ergebnisse erzielen.",
@@ -74,7 +121,7 @@
       "items": [
         {
           "question": "Ist TriggerLab kostenlos?",
-          "answer": "Ja. TriggerLab kann kostenlos heruntergeladen und genutzt werden. Die App enthält Werbung."
+          "answer": "Ja. TriggerLab kann kostenlos heruntergeladen und genutzt werden und enthält Werbung. Pro und Premium sind optionale Einmalkäufe: Sie bringen weitere Trigger, unbegrenzten Verlauf, Statistiken und CSV-Export und entfernen die Werbung."
         },
         {
           "question": "Wie präzise ist die App?",
@@ -90,11 +137,11 @@
         },
         {
           "question": "Kann ich meine Ergebnisse exportieren?",
-          "answer": "Ja. Ergebnisse können als CSV-Datei exportiert und über die Teilen-Funktion an jede beliebige App gesendet werden."
+          "answer": "Ja, mit Pro oder Premium. Ergebnisse können als CSV-Datei exportiert und über die Teilen-Funktion an jede beliebige App gesendet werden."
         },
         {
           "question": "Welche Trigger werden unterstützt?",
-          "answer": "Diese Version nutzt den manuellen Start und Stopp sowie die Lautstärketasten. Kamera-, Mikrofon- und Standort-Trigger sind in dieser Version nicht enthalten."
+          "answer": "Kostenlos: manueller Start und Stopp, Lautstärketasten, Geräusch und Klatschen. Pro ergänzt Schütteln, Beschleunigung, Drehung, Licht und Farbe. Premium ergänzt QR-Code, Person, GPS-Geschwindigkeit und -Strecke, Geofence, Bluetooth, MQTT und einen Link im eigenen WLAN. Kamera, Mikrofon und Standort werden auf Ihrem Gerät verarbeitet."
         },
         {
           "question": "Welche Sprachen unterstützt TriggerLab?",
@@ -108,19 +155,21 @@
     },
     "status": {
       "title": "Verfügbarkeit",
-      "description": "TriggerLab befindet sich derzeit in der Entwicklung. Die Veröffentlichung im App Store und bei Google Play erfolgt in Kürze.",
+      "description": "TriggerLab ist kostenlos bei Google Play erhältlich. Die iPhone-Version wartet auf die Freigabe im App Store.",
       "version": "Version",
       "status": "Plattform",
-      "statusValue": "iOS & Android · Bald verfügbar"
+      "statusValue": "Android · Google Play",
+      "versionValue": "0.1.1"
     },
     "download": {
       "title": "TriggerLab herunterladen",
-      "description": "Ein Event-Timer mit Millisekunden-Anzeige. Bald im App Store und bei Google Play erhältlich.",
-      "soon": "Bald im App Store und bei Google Play",
-      "googlePlaySoon": "Bald bei Google Play",
+      "description": "Ein Event-Timer mit Millisekunden-Anzeige. Kostenlos bei Google Play.",
+      "soon": "Demnächst im App Store",
+      "googlePlaySoon": "",
       "appIconAlt": "TriggerLab App-Icon",
       "appStoreAlt": "Im App Store laden",
-      "googlePlayAlt": "Jetzt bei Google Play"
+      "googlePlayAlt": "Jetzt bei Google Play",
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.triggerlab"
     },
     "footer": {
       "copyright": "© 2026 TriggerLab — Alle Rechte vorbehalten",
@@ -265,7 +314,7 @@
         "title": "Häufig gestellte Fragen",
         "q1": {
           "question": "Ist TriggerLab kostenlos?",
-          "answer": "Ja. Die App ist kostenlos herunterladbar und nutzbar, zeigt jedoch Werbung an."
+          "answer": "Ja. Die App ist kostenlos und enthält Werbung. Optionale Einmalkäufe bringen weitere Trigger und entfernen die Werbung."
         },
         "q2": {
           "question": "Benötige ich ein Konto?",

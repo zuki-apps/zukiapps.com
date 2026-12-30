@@ -34,6 +34,7 @@ const TITLE_KEY: Record<HomeAppId, string> = {
   questivo: 'questivo.title',
   drawingpilot: 'drawingPilot.title',
   trickyrooms: 'trickyRooms.title',
+  triggerlab: 'triggerLab.title',
 };
 
 type OtherZukiAppsProps = {

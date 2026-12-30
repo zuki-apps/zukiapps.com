@@ -45,6 +45,7 @@ const HOME_KEY_OVERRIDES: Record<string, string> = {
   '/eventtick': 'eventTick',
   '/drawingpilot': 'drawingPilot',
   '/trickyrooms': 'trickyRooms',
+  '/triggerlab': 'triggerLab',
 };
 
 function appMessageKey(path: string): string {

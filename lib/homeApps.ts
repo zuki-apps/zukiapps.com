@@ -13,6 +13,7 @@ import {
   QUESTIVO_PUBLISHED,
   DRAWINGPILOT_PUBLISHED,
   TRICKYROOMS_PUBLISHED,
+  TRIGGERLAB_PUBLISHED,
 } from '@/lib/appPublishState';
 
 /**
@@ -46,6 +47,7 @@ export const HOME_APP_IDS = [
   'questivo',
   'drawingpilot',
   'trickyrooms',
+  'triggerlab',
 ] as const;
 
 export type HomeAppId = (typeof HOME_APP_IDS)[number];
@@ -66,6 +68,7 @@ const HOME_PUBLISH_REQUIRED: Partial<Record<HomeAppId, boolean>> = {
   questivo: QUESTIVO_PUBLISHED,
   drawingpilot: DRAWINGPILOT_PUBLISHED,
   trickyrooms: TRICKYROOMS_PUBLISHED,
+  triggerlab: TRIGGERLAB_PUBLISHED,
 };
 
 /** Home-visible apps (respects publish flags). */
@@ -82,7 +85,7 @@ const RELATED_APPS: Record<HomeAppId, readonly HomeAppId[]> = {
   'hush-gallery': ['whistle-camera', 'photo-stamp', 'zuli-collage', 'contacts-toolbox'],
   'whistle-camera': ['hush-gallery', 'photo-stamp', 'zuli-collage', 'coloring-my-photo'],
   'geo-calc': ['track-ledger', 'ztl-guard', 'photo-stamp', 'bit-scope'],
-  'power-interval-timer': ['tempo-lab-pro', 'timesince', 'tally-nudge', 'noise-meter-shusher'],
+  'power-interval-timer': ['tempo-lab-pro', 'triggerlab', 'timesince', 'tally-nudge'],
   'bit-scope': ['geo-calc', 'contacts-toolbox', 'noise-meter-shusher', 'track-ledger'],
   'track-ledger': ['geo-calc', 'ztl-guard', 'power-interval-timer', 'photo-stamp'],
   'noise-meter-shusher': ['tempo-lab-pro', 'power-interval-timer', 'bit-scope', 'tally-nudge'],
@@ -104,6 +107,7 @@ const RELATED_APPS: Record<HomeAppId, readonly HomeAppId[]> = {
   questivo: ['toldya', 'fun-facts-trivia', 'football-trivia', 'zulist'],
   drawingpilot: ['coloring-my-photo', 'zuli-collage', 'photo-stamp', 'whistle-camera'],
   trickyrooms: ['sudoku-puzzle', 'blockiva', 'fun-facts-trivia', 'paratrooper-blitz'],
+  triggerlab: ['power-interval-timer', 'tempo-lab-pro', 'timesince', 'tally-nudge'],
 };
 
 /** Related published apps for a product page; unpublished picks are skipped and the rest filled in home order. */

@@ -116,16 +116,17 @@ export const ZUKI_SITE_APPS: SiteCatalogEntry[] = [
     description:
       'Spot-the-mistake puzzle game: 30 hand-drawn rooms in 6 themed halls, one mistake in each. Free on the App Store (id6822868371). Google Play is not listed yet. com.zuki.apps.trickyrooms.',
   },
+  {
+    path: '/triggerlab',
+    name: 'TriggerLab',
+    description:
+      'Event timer: measure the time between a start and a stop, down to the millisecond. Stopwatch, laps, reaction test. Free on Google Play. The App Store version is not listed yet. com.zuki.apps.triggerlab.',
+  },
   { path: '/dreambit-legacy', name: 'DreamBit legacy archive', description: 'DreamBit Apps (2012–2016) archive stewarded by Zuki Apps — historic Play listings, press notes, UpdateStar Excellent for Whistle Camera - Legacy.' },
 ];
 
 /** Unpublished / under-construction titles — About portfolio only, not home or JSON-LD ItemList. */
 export const ZUKI_IN_DEVELOPMENT_APPS: SiteCatalogEntry[] = [
-  {
-    path: '/triggerlab',
-    name: 'TriggerLab',
-    description: 'Event timer: measure the time between a start and a stop, down to the millisecond. Stopwatch, laps, reaction test. Coming soon. com.zuki.apps.triggerlab.',
-  },
   {
     path: '/roamguard',
     name: 'Roam Guard',

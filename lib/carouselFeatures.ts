@@ -672,6 +672,30 @@ export function getCarouselFeatureCells(appId: string): CarouselFeatureCell[] | 
           iconClassName: 'w-8 h-8 text-emerald-300 mb-2',
         },
       ];
+    case 'triggerlab':
+      return [
+        {
+          Icon: Timer,
+          labelKey: 'triggerLab.features.precise',
+          cellClass:
+            'flex flex-col items-center p-4 bg-gradient-to-br from-indigo-950/65 to-slate-950/85 rounded-xl border-2 border-cyan-600/35 shadow-lg hover:shadow-xl hover:scale-105 hover:border-cyan-400/45 transition-all duration-300',
+          iconClassName: 'w-8 h-8 text-cyan-300 mb-2',
+        },
+        {
+          Icon: Volume2,
+          labelKey: 'triggerLab.features.sound',
+          cellClass:
+            'flex flex-col items-center p-4 bg-gradient-to-br from-indigo-950/65 to-slate-950/85 rounded-xl border-2 border-cyan-600/30 shadow-lg hover:shadow-xl hover:scale-105 hover:border-cyan-400/40 transition-all duration-300',
+          iconClassName: 'w-8 h-8 text-sky-200 mb-2',
+        },
+        {
+          Icon: Shield,
+          labelKey: 'triggerLab.features.private',
+          cellClass:
+            'flex flex-col items-center p-4 bg-gradient-to-br from-indigo-950/65 to-slate-950/85 rounded-xl border-2 border-cyan-600/35 shadow-lg hover:shadow-xl hover:scale-105 hover:border-cyan-400/45 transition-all duration-300',
+          iconClassName: 'w-8 h-8 text-cyan-300 mb-2',
+        },
+      ];
     default:
       return null;
   }

@@ -2,7 +2,7 @@
   "triggerLab": {
     "back": "ホームに戻る",
     "hero": {
-      "badge": "近日公開 · iOS & Android",
+      "badge": "無料 · Google Play",
       "title": "TriggerLab — イベントタイマー",
       "productName": "TriggerLab — イベントタイマー",
       "subtitle": "TriggerLab",
@@ -10,10 +10,11 @@
       "socialProof": "ミリ秒表示 · ラップ・ステージ計測 · 反応速度テスト · アカウント不要 · 12言語対応 · iOS & Android",
       "structuredDataDescription": "TriggerLabはiOSおよびAndroid向けのイベントタイマーです。開始から終了までの時間をモノトーンクロックで計測し、スマホがスリープ中でも計測を継続します。シングル、繰り返し、ラップ、多段階、反応速度テストなどのモードに対応し、履歴保存、プロファイル、CSVエクスポートも可能です。",
       "seoTitle": "TriggerLab — イベントタイマー＆ミリ秒ストップウォッチ | Zuki Apps",
-      "metaDescription": "2つのイベント間の時間をミリ秒単位で計測。ストップウォッチ、ラップ計測、多段階計測、反応速度テスト機能を備えたアプリ。iOSおよびAndroidで近日公開。"
+      "metaDescription": "2つのイベント間の時間をミリ秒単位で計測。ストップウォッチ、ラップ計測、多段階計測、反応速度テスト機能を備えたアプリ。Google Playで無料。"
     },
     "pageNav": {
       "features": "主な機能",
+      "screenshots": "スクリーンショット",
       "howTo": "使い方",
       "tips": "ヒント",
       "faq": "よくある質問",
@@ -49,6 +50,52 @@
         ]
       }
     },
+    "screenshots": {
+      "title": "TriggerLabの画面",
+      "subtitle": "Androidアプリの実際の画面です。",
+      "items": [
+        {
+          "id": "ss-timer",
+          "title": "離れていても読める時計",
+          "description": "開始と停止の方法を選んで、スタートをタップします。",
+          "image": "/images/triggerlab/01-timer.webp",
+          "alt": "TriggerLab — 離れていても読める時計",
+          "category": "features"
+        },
+        {
+          "id": "ss-triggers",
+          "title": "トリガーライブラリ",
+          "description": "開始・停止トリガーの一覧と簡単な説明。",
+          "image": "/images/triggerlab/02-triggers.webp",
+          "alt": "TriggerLab — トリガーライブラリ",
+          "category": "features"
+        },
+        {
+          "id": "ss-clap",
+          "title": "拍手でスタート",
+          "description": "拍手、カチンコ、スターターピストルの音で計測を開始・停止できます。",
+          "image": "/images/triggerlab/03-clap.webp",
+          "alt": "TriggerLab — 拍手でスタート",
+          "category": "features"
+        },
+        {
+          "id": "ss-history",
+          "title": "履歴",
+          "description": "計測はすべて端末に保存されます。日付やモードで絞り込めます。",
+          "image": "/images/triggerlab/04-history.webp",
+          "alt": "TriggerLab — 履歴",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "表示設定",
+          "description": "言語、外観、時間の形式、精度を選べます。",
+          "image": "/images/triggerlab/05-settings.webp",
+          "alt": "TriggerLab — 表示設定",
+          "category": "features"
+        }
+      ]
+    },
     "tips": {
       "title": "ヒント",
       "subtitle": "より正確な計測のために。",
@@ -74,7 +121,7 @@
       "items": [
         {
           "question": "TriggerLabは無料ですか？",
-          "answer": "はい。TriggerLabは無料でダウンロードしてご利用いただけます。広告が表示されます。"
+          "answer": "はい。TriggerLabは無料でダウンロードしてご利用いただけます（広告あり）。ProとPremiumは任意の買い切りで、トリガーの追加、無制限の履歴、統計、CSVエクスポートが使え、広告も消えます。"
         },
         {
           "question": "精度はどのくらいですか？",
@@ -90,11 +137,11 @@
         },
         {
           "question": "計測結果をエクスポートできますか？",
-          "answer": "はい。結果はCSV形式でエクスポートでき、共有シート経由で他のアプリへ転送可能です。"
+          "answer": "はい、ProまたはPremiumで利用できます。結果はCSV形式でエクスポートでき、共有シート経由で他のアプリへ転送可能です。"
         },
         {
           "question": "どのようなトリガーに対応していますか？",
-          "answer": "本バージョンでは手動による開始・停止および音量ボタンでの操作に対応しています。カメラ、マイク、位置情報によるトリガーは本バージョンには含まれていません。"
+          "answer": "無料：手動の開始・停止、音量ボタン、音、拍手。Proでは振る、加速、回転、光、色が追加されます。Premiumではさらに、QRコード、人物、GPSの速度と距離、ジオフェンス、Bluetooth、MQTT、Wi-Fi上のリンクが使えます。カメラ、マイク、位置情報は端末内で処理されます。"
         },
         {
           "question": "対応言語を教えてください。",
@@ -108,19 +155,21 @@
     },
     "status": {
       "title": "提供状況",
-      "description": "TriggerLabは現在開発中です。App StoreおよびGoogle Playでの公開まで今しばらくお待ちください。",
+      "description": "TriggerLabはGoogle Playで無料で配信中です。iPhone版はApp Storeの承認待ちです。",
       "version": "バージョン",
       "status": "プラットフォーム",
-      "statusValue": "iOS & Android · 近日公開"
+      "statusValue": "Android · Google Play",
+      "versionValue": "0.1.1"
     },
     "download": {
       "title": "TriggerLabをダウンロード",
-      "description": "ミリ秒表示対応のイベントタイマー。App StoreとGoogle Playで近日公開予定です。",
-      "soon": "App StoreとGoogle Playで近日公開予定",
-      "googlePlaySoon": "Google Playで近日公開予定",
+      "description": "ミリ秒表示対応のイベントタイマー。Google Playで無料配信中。",
+      "soon": "App Storeで近日公開",
+      "googlePlaySoon": "",
       "appIconAlt": "TriggerLabアプリアイコン",
       "appStoreAlt": "App Storeからダウンロード",
-      "googlePlayAlt": "Google Playで手に入れよう"
+      "googlePlayAlt": "Google Playで手に入れよう",
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.triggerlab"
     },
     "footer": {
       "copyright": "© 2026 TriggerLab — All rights reserved",
@@ -265,7 +314,7 @@
         "title": "よくある質問",
         "q1": {
           "question": "TriggerLabは無料ですか？",
-          "answer": "はい。ダウンロードおよび利用は無料ですが、広告が表示されます。"
+          "answer": "はい。無料でダウンロードしてご利用いただけます（広告あり）。任意の買い切りでトリガーを追加し、広告を消すことができます。"
         },
         "q2": {
           "question": "アカウント作成は必要ですか？",

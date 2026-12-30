@@ -29,7 +29,7 @@ const CACHE = join(tmpdir(), 'zuki-translate-gemini');
 const BATCH = 60;
 const PARALLEL = 4;
 const TRIES = 3;
-const UNPUBLISHED = new Set(['roamguard', 'triggerlab']);
+const UNPUBLISHED = new Set(['roamguard']);
 const LANGS = {
   ar: 'Arabic (Modern Standard)',
   de: 'German (formal Sie)',

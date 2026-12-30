@@ -32,6 +32,7 @@ const TITLE_KEY: Record<HomeAppId, string> = {
   questivo: 'questivo.title',
   drawingpilot: 'drawingPilot.title',
   trickyrooms: 'trickyRooms.title',
+  triggerlab: 'triggerLab.title',
 };
 
 const EDGE_TO_EDGE = new Set<HomeAppId>([
@@ -50,6 +51,7 @@ const EDGE_TO_EDGE = new Set<HomeAppId>([
   'questivo',
   'drawingpilot',
   'trickyrooms',
+  'triggerlab',
 ]);
 
 export default async function AppsGrid({ locale }: { locale: string }) {

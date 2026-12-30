@@ -123,7 +123,7 @@ export const APP_VIDEOS: Partial<Record<ProductAppSlug, AppVideo>> = {
   },
   'triggerlab': {
     id: 'UM8qdrIuO3Q',
-    title: "TriggerLab — Time Events to the Millisecond, Coming Soon",
+    title: "TriggerLab — Time Events to the Millisecond",
     uploadDate: '2026-12-27',
   },
   'whistle-camera': {

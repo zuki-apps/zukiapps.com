@@ -2,7 +2,7 @@
   "triggerLab": {
     "back": "Retour à l'accueil",
     "hero": {
-      "badge": "Bientôt disponible · iOS et Android",
+      "badge": "Gratuit · Google Play",
       "title": "TriggerLab — Chronomètre d'événements",
       "productName": "TriggerLab — Chronomètre d'événements",
       "subtitle": "TriggerLab",
@@ -10,10 +10,11 @@
       "socialProof": "Affichage à la milliseconde · Tours et étapes · Test de réaction · Sans compte · 12 langues · iOS et Android",
       "structuredDataDescription": "TriggerLab est un chronomètre pour iOS et Android. Il mesure le temps entre un événement de départ et d'arrêt sur une horloge monotone qui continue de fonctionner pendant la veille du téléphone, avec des modes simple, répété, tours, étapes multiples et réaction, ainsi que l'historique, les profils et l'exportation CSV.",
       "seoTitle": "TriggerLab — Chronomètre d'événements et précision à la milliseconde | Zuki Apps",
-      "metaDescription": "Chronométrez l'écart entre deux événements à la milliseconde près. Chronomètre, tours, courses à étapes multiples et test de réaction. Bientôt sur iOS et Android."
+      "metaDescription": "Chronométrez l'écart entre deux événements à la milliseconde près. Chronomètre, tours, courses à étapes multiples et test de réaction. Gratuit sur Google Play."
     },
     "pageNav": {
       "features": "Fonctionnalités",
+      "screenshots": "Captures d'écran",
       "howTo": "Comment l'utiliser",
       "tips": "Conseils",
       "faq": "FAQ",
@@ -49,6 +50,52 @@
         ]
       }
     },
+    "screenshots": {
+      "title": "TriggerLab en action",
+      "subtitle": "De vrais écrans de l'app Android.",
+      "items": [
+        {
+          "id": "ss-timer",
+          "title": "Une horloge lisible de loin",
+          "description": "Choisissez comment la mesure démarre et s'arrête, puis touchez Démarrer.",
+          "image": "/images/triggerlab/01-timer.webp",
+          "alt": "TriggerLab — Une horloge lisible de loin",
+          "category": "features"
+        },
+        {
+          "id": "ss-triggers",
+          "title": "Bibliothèque de déclencheurs",
+          "description": "Tous les déclencheurs de départ et d'arrêt, avec une courte explication.",
+          "image": "/images/triggerlab/02-triggers.webp",
+          "alt": "TriggerLab — Bibliothèque de déclencheurs",
+          "category": "features"
+        },
+        {
+          "id": "ss-clap",
+          "title": "Démarrez d'un claquement de mains",
+          "description": "Un claquement, un clap de cinéma ou un pistolet de départ peut lancer ou arrêter la mesure.",
+          "image": "/images/triggerlab/03-clap.webp",
+          "alt": "TriggerLab — Démarrez d'un claquement de mains",
+          "category": "features"
+        },
+        {
+          "id": "ss-history",
+          "title": "Historique",
+          "description": "Chaque mesure est enregistrée sur le téléphone. Filtrez par date ou par mode.",
+          "image": "/images/triggerlab/04-history.webp",
+          "alt": "TriggerLab — Historique",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "Réglages d'affichage",
+          "description": "Choisissez la langue, l'apparence, le format de l'heure et la précision.",
+          "image": "/images/triggerlab/05-settings.webp",
+          "alt": "TriggerLab — Réglages d'affichage",
+          "category": "features"
+        }
+      ]
+    },
     "tips": {
       "title": "Conseils",
       "subtitle": "Obtenez des mesures plus précises.",
@@ -74,7 +121,7 @@
       "items": [
         {
           "question": "TriggerLab est-il gratuit ?",
-          "answer": "Oui. TriggerLab est gratuit au téléchargement et à l'utilisation. L'application contient des publicités."
+          "answer": "Oui. TriggerLab est gratuit au téléchargement et à l'utilisation, avec des publicités. Pro et Premium sont des achats uniques facultatifs qui ajoutent des déclencheurs, un historique illimité, des statistiques et l'export CSV, et suppriment les publicités."
         },
         {
           "question": "Quelle est sa précision ?",
@@ -90,11 +137,11 @@
         },
         {
           "question": "Puis-je exporter mes résultats ?",
-          "answer": "Oui. Les résultats peuvent être exportés en format CSV et partagés avec n'importe quelle application via la feuille de partage."
+          "answer": "Oui, avec Pro ou Premium. Les résultats peuvent être exportés en format CSV et partagés avec n'importe quelle application via la feuille de partage."
         },
         {
           "question": "Quels déclencheurs sont pris en charge ?",
-          "answer": "Cette version utilise le départ et l'arrêt manuels ainsi que les touches de volume. Les déclenchements par caméra, micro et localisation ne sont pas inclus dans cette version."
+          "answer": "Gratuit : départ et arrêt manuels, touches de volume, son et claquement de mains. Pro ajoute secousse, accélération, rotation, lumière et couleur. Premium ajoute code QR, personne, vitesse et distance GPS, zone géographique, Bluetooth, MQTT et un lien sur votre Wi-Fi. La caméra, le micro et la position sont traités sur votre appareil."
         },
         {
           "question": "Quelles langues sont supportées par TriggerLab ?",
@@ -108,19 +155,21 @@
     },
     "status": {
       "title": "Disponibilité",
-      "description": "TriggerLab est en cours de développement. Les liens App Store et Google Play seront bientôt disponibles.",
+      "description": "TriggerLab est gratuit sur Google Play. La version iPhone attend l'approbation de l'App Store.",
       "version": "Version",
       "status": "Plateforme",
-      "statusValue": "iOS & Android · Bientôt disponible"
+      "statusValue": "Android · Google Play",
+      "versionValue": "0.1.1"
     },
     "download": {
       "title": "Télécharger TriggerLab",
-      "description": "Un chronomètre d'événements avec affichage en millisecondes. Bientôt disponible sur l'App Store et Google Play.",
-      "soon": "Bientôt disponible sur l'App Store et Google Play",
-      "googlePlaySoon": "Bientôt disponible sur Google Play",
+      "description": "Un chronomètre d'événements avec affichage en millisecondes. Gratuit sur Google Play.",
+      "soon": "Bientôt disponible sur l'App Store",
+      "googlePlaySoon": "",
       "appIconAlt": "Icône de l'application TriggerLab",
       "appStoreAlt": "Télécharger dans l'App Store",
-      "googlePlayAlt": "Disponible sur Google Play"
+      "googlePlayAlt": "Disponible sur Google Play",
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.triggerlab"
     },
     "footer": {
       "copyright": "© 2026 TriggerLab — Tous droits réservés",
@@ -265,7 +314,7 @@
         "title": "Foire aux questions",
         "q1": {
           "question": "TriggerLab est-il gratuit ?",
-          "answer": "Oui. Le téléchargement et l'utilisation sont gratuits, et l'app affiche des publicités."
+          "answer": "Oui. Le téléchargement et l'utilisation sont gratuits, avec des publicités. Des achats uniques facultatifs ajoutent des déclencheurs et suppriment les publicités."
         },
         "q2": {
           "question": "Ai-je besoin d'un compte ?",

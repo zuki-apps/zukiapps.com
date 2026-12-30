@@ -109,10 +109,10 @@ export const DRAWINGPILOT_PILOT = true;
 export const DRAWINGPILOT_PUBLISHED = true;
 export const DRAWINGPILOT_APP_PATH = '/drawingpilot' as const;
 
-/** TriggerLab — coming soon; legal pages live for store compliance. */
-export const TRIGGERLAB_UNDER_CONSTRUCTION = true;
-export const TRIGGERLAB_PILOT = false;
-export const TRIGGERLAB_PUBLISHED = false;
+/** TriggerLab — live on Google Play. The iOS version is waiting for App Store review. */
+export const TRIGGERLAB_UNDER_CONSTRUCTION = false;
+export const TRIGGERLAB_PILOT = true;
+export const TRIGGERLAB_PUBLISHED = true;
 export const TRIGGERLAB_APP_PATH = '/triggerlab' as const;
 
 /** Contacts Toolbox — dual-store live. */

@@ -405,6 +405,19 @@ export default function AppsCarousel() {
       link: `${localePrefix(locale)}/trickyrooms`,
       isComingSoon: false,
     },
+    triggerlab: {
+      id: 'triggerlab',
+      icon: <Timer className="w-16 h-16 text-cyan-300" aria-hidden="true" />,
+      iconImage: HOME_APP_ICON_WEBP.triggerlab,
+      iconEdgeToEdge: true,
+      titleKey: 'triggerLab.title',
+      subtitleKey: 'triggerLab.subtitle',
+      descriptionKey: 'triggerLab.description',
+      featuresKey: 'triggerLab.features',
+      learnMoreKey: 'triggerLab.learnMore',
+      link: `${localePrefix(locale)}/triggerlab`,
+      isComingSoon: false,
+    },
     }),
     [locale]
   );

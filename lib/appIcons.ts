@@ -15,3 +15,4 @@ export const BLOCKIVA_ICON = '/images/blockiva-icon.webp?v=8' as const;
 export const ZTL_GUARD_ICON = '/images/ztl-guard-icon.webp?v=1' as const;
 export const DRAWINGPILOT_ICON = '/images/drawingpilot-icon.webp?v=8' as const;
 export const TRICKYROOMS_ICON = '/images/trickyrooms-icon.webp?v=8' as const;
+export const TRIGGERLAB_ICON = '/images/triggerlab-icon.webp?v=8' as const;

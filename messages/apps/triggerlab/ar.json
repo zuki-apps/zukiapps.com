@@ -2,7 +2,7 @@
   "triggerLab": {
     "back": "العودة إلى الصفحة الرئيسية",
     "hero": {
-      "badge": "قريباً · iOS و Android",
+      "badge": "مجاني · Google Play",
       "title": "TriggerLab — مؤقت الأحداث",
       "productName": "TriggerLab — مؤقت الأحداث",
       "subtitle": "TriggerLab",
@@ -10,10 +10,11 @@
       "socialProof": "عرض بالمللي ثانية · دورات ومراحل · اختبار الاستجابة · بدون حساب · 12 لغة · iOS و Android",
       "structuredDataDescription": "TriggerLab هو مؤقت أحداث لنظامي iOS و Android. يقيس الوقت بين حدث البدء وحدث التوقف باستخدام ساعة رتيبة تستمر في العد أثناء وضع السكون، مع أوضاع فردية، متكررة، دورات، مراحل متعددة، واختبار استجابة، بالإضافة إلى السجل، الملفات الشخصية، وتصدير البيانات بصيغة CSV.",
       "seoTitle": "TriggerLab — مؤقت الأحداث وساعة إيقاف بالمللي ثانية | Zuki Apps",
-      "metaDescription": "احسب الفارق الزمني بين حدثين بدقة المللي ثانية. ساعة إيقاف، دورات، سباقات متعددة المراحل، واختبار استجابة. قريباً على iOS و Android."
+      "metaDescription": "احسب الفارق الزمني بين حدثين بدقة المللي ثانية. ساعة إيقاف، دورات، سباقات متعددة المراحل، واختبار استجابة. مجاني على Google Play."
     },
     "pageNav": {
       "features": "المميزات",
+      "screenshots": "لقطات الشاشة",
       "howTo": "كيفية الاستخدام",
       "tips": "نصائح",
       "faq": "الأسئلة الشائعة",
@@ -49,6 +50,52 @@
         ]
       }
     },
+    "screenshots": {
+      "title": "TriggerLab أثناء العمل",
+      "subtitle": "شاشات حقيقية من تطبيق Android.",
+      "items": [
+        {
+          "id": "ss-timer",
+          "title": "ساعة تُقرأ من بعيد",
+          "description": "اختر طريقة البدء والإيقاف، ثم اضغط على البدء.",
+          "image": "/images/triggerlab/01-timer.webp",
+          "alt": "TriggerLab — ساعة تُقرأ من بعيد",
+          "category": "features"
+        },
+        {
+          "id": "ss-triggers",
+          "title": "مكتبة المشغّلات",
+          "description": "كل مشغّلات البدء والإيقاف مع شرح قصير.",
+          "image": "/images/triggerlab/02-triggers.webp",
+          "alt": "TriggerLab — مكتبة المشغّلات",
+          "category": "features"
+        },
+        {
+          "id": "ss-clap",
+          "title": "ابدأ بتصفيقة",
+          "description": "يمكن لتصفيقة أو لوح كلاكيت أو مسدس انطلاق بدء القياس أو إيقافه.",
+          "image": "/images/triggerlab/03-clap.webp",
+          "alt": "TriggerLab — ابدأ بتصفيقة",
+          "category": "features"
+        },
+        {
+          "id": "ss-history",
+          "title": "السجل",
+          "description": "يُحفظ كل قياس على الهاتف. صفِّ حسب التاريخ أو الوضع.",
+          "image": "/images/triggerlab/04-history.webp",
+          "alt": "TriggerLab — السجل",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "إعدادات العرض",
+          "description": "اختر اللغة والمظهر وتنسيق الوقت والدقة.",
+          "image": "/images/triggerlab/05-settings.webp",
+          "alt": "TriggerLab — إعدادات العرض",
+          "category": "features"
+        }
+      ]
+    },
     "tips": {
       "title": "نصائح",
       "subtitle": "للحصول على توقيت أدق.",
@@ -74,7 +121,7 @@
       "items": [
         {
           "question": "هل تطبيق TriggerLab مجاني؟",
-          "answer": "نعم. TriggerLab مجاني للتنزيل والاستخدام، ويعرض إعلانات."
+          "answer": "نعم. TriggerLab مجاني للتنزيل والاستخدام مع إعلانات. Pro و Premium عمليتا شراء اختياريتان لمرة واحدة تضيفان مشغّلات وسجلاً غير محدود وإحصاءات وتصدير CSV، وتزيلان الإعلانات."
         },
         {
           "question": "ما مدى دقة التطبيق؟",
@@ -90,11 +137,11 @@
         },
         {
           "question": "هل يمكنني تصدير النتائج؟",
-          "answer": "نعم. يمكن تصدير النتائج بصيغة CSV ومشاركتها مع أي تطبيق عبر قائمة المشاركة."
+          "answer": "نعم، مع Pro أو Premium. يمكن تصدير النتائج بصيغة CSV ومشاركتها مع أي تطبيق عبر قائمة المشاركة."
         },
         {
           "question": "ما هي المشغلات المدعومة؟",
-          "answer": "يستخدم هذا الإصدار البدء والتوقف اليدوي وأزرار الصوت. لا تتوفر مشغلات الكاميرا والميكروفون والموقع في هذا الإصدار."
+          "answer": "مجاناً: البدء والإيقاف اليدويان وأزرار مستوى الصوت والصوت والتصفيق. يضيف Pro الهز والتسارع والدوران والضوء واللون. ويضيف Premium رمز QR واكتشاف شخص والسرعة والمسافة عبر GPS والنطاق الجغرافي و Bluetooth و MQTT ورابطاً على شبكة Wi-Fi. تتم معالجة الكاميرا والميكروفون والموقع على جهازك."
         },
         {
           "question": "ما هي اللغات التي يدعمها TriggerLab؟",
@@ -108,19 +155,21 @@
     },
     "status": {
       "title": "التوفر",
-      "description": "TriggerLab قيد التطوير. ستتوفر روابط App Store و Google Play قريباً.",
+      "description": "TriggerLab متاح مجاناً على Google Play. نسخة iPhone بانتظار موافقة App Store.",
       "version": "الإصدار",
       "status": "المنصة",
-      "statusValue": "iOS & Android · قريباً"
+      "statusValue": "Android · Google Play",
+      "versionValue": "0.1.1"
     },
     "download": {
       "title": "تنزيل TriggerLab",
-      "description": "مؤقت أحداث مع عرض بالملي ثانية. قريباً على App Store و Google Play.",
-      "soon": "قريباً على App Store و Google Play",
-      "googlePlaySoon": "قريباً على Google Play",
+      "description": "مؤقت أحداث مع عرض بالملي ثانية. مجاني على Google Play.",
+      "soon": "قريباً على App Store",
+      "googlePlaySoon": "",
       "appIconAlt": "أيقونة تطبيق TriggerLab",
       "appStoreAlt": "تنزيل من App Store",
-      "googlePlayAlt": "احصل عليه من Google Play"
+      "googlePlayAlt": "احصل عليه من Google Play",
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.triggerlab"
     },
     "footer": {
       "copyright": "© 2026 TriggerLab — جميع الحقوق محفوظة",
@@ -265,7 +314,7 @@
         "title": "الأسئلة الشائعة",
         "q1": {
           "question": "هل تطبيق TriggerLab مجاني؟",
-          "answer": "نعم، التطبيق مجاني للتنزيل والاستخدام، ويعرض إعلانات."
+          "answer": "نعم، التطبيق مجاني للتنزيل والاستخدام مع إعلانات. تضيف عمليات الشراء الاختيارية لمرة واحدة مشغّلات أكثر وتزيل الإعلانات."
         },
         "q2": {
           "question": "هل أحتاج إلى إنشاء حساب؟",

@@ -30,4 +30,5 @@ export const HOME_APP_ICON_WEBP: Record<HomeAppId, string> = {
   questivo: `/images/questivo-icon.webp?v=${v}`,
   drawingpilot: `/images/drawingpilot-icon.webp?v=${v}`,
   trickyrooms: `/images/trickyrooms-icon.webp?v=${v}`,
+  triggerlab: `/images/triggerlab-icon.webp?v=${v}`,
 };

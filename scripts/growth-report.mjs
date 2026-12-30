@@ -25,7 +25,7 @@ const SAVE = process.argv.includes('--save');
 const BRAND = [
   'zuki', 'zulist', 'zuslist', 'toldya', 'shushometer', 'shushmeter', 'shusher', 'hushgallery', 'whistlecamera',
   'tempolab', 'bitscope', 'trickyrooms', 'questivo', 'tallynudge', 'eventtick', 'ztlguard',
-  'trackledger', 'drawingpilot', 'paratrooperblitz', 'zulicollage', 'collagio', 'geocalc',
+  'trackledger', 'drawingpilot', 'triggerlab', 'paratrooperblitz', 'zulicollage', 'collagio', 'geocalc',
   'contactstoolbox', 'timesince', 'dreambit', 'navigup',
 ];
 const isBrand = (q) => {

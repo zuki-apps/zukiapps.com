@@ -2,7 +2,7 @@
   "triggerLab": {
     "back": "חזרה לדף הבית",
     "hero": {
-      "badge": "בקרוב · iOS & Android",
+      "badge": "חינם · Google Play",
       "title": "TriggerLab — טיימר אירועים",
       "productName": "TriggerLab — טיימר אירועים",
       "subtitle": "TriggerLab",
@@ -10,10 +10,11 @@
       "socialProof": "תצוגת מילי-שניות · הקפות ושלבים · בדיקת תגובה · ללא חשבון · 12 שפות · iOS & Android",
       "structuredDataDescription": "TriggerLab הוא טיימר אירועים עבור iOS ו-Android. הוא מודד את הזמן בין אירוע התחלה לאירוע סיום על גבי שעון מונוטוני שממשיך לספור בזמן שהטלפון במצב שינה, עם מצבי מדידה בודדת, חוזרת, הקפות, שלבים מרובים ובדיקת תגובה, היסטוריה, פרופילים וייצוא ל-CSV.",
       "seoTitle": "TriggerLab — טיימר אירועים ושעון עצר במילי-שניות | Zuki Apps",
-      "metaDescription": "מדדו את המרווח בין שני אירועים עד לרמת המילי-שנייה. שעון עצר, הקפות, ריצות רב-שלביות ובדיקת תגובה. בקרוב ב-iOS וב-Android."
+      "metaDescription": "מדדו את המרווח בין שני אירועים עד לרמת המילי-שנייה. שעון עצר, הקפות, ריצות רב-שלביות ובדיקת תגובה. חינם ב-Google Play."
     },
     "pageNav": {
       "features": "מאפיינים",
+      "screenshots": "צילומי מסך",
       "howTo": "איך להשתמש",
       "tips": "טיפים",
       "faq": "שאלות נפוצות",
@@ -49,6 +50,52 @@
         ]
       }
     },
+    "screenshots": {
+      "title": "TriggerLab בפעולה",
+      "subtitle": "מסכים אמיתיים מאפליקציית Android.",
+      "items": [
+        {
+          "id": "ss-timer",
+          "title": "שעון שקוראים מרחוק",
+          "description": "בוחרים איך המדידה מתחילה ונעצרת, ולוחצים על התחלה.",
+          "image": "/images/triggerlab/01-timer.webp",
+          "alt": "TriggerLab — שעון שקוראים מרחוק",
+          "category": "features"
+        },
+        {
+          "id": "ss-triggers",
+          "title": "ספריית הטריגרים",
+          "description": "כל הטריגרים להתחלה ולעצירה, עם הסבר קצר.",
+          "image": "/images/triggerlab/02-triggers.webp",
+          "alt": "TriggerLab — ספריית הטריגרים",
+          "category": "features"
+        },
+        {
+          "id": "ss-clap",
+          "title": "מתחילים במחיאת כף",
+          "description": "מחיאת כף, קלאפר או אקדח הזנקה יכולים להתחיל או לעצור את המדידה.",
+          "image": "/images/triggerlab/03-clap.webp",
+          "alt": "TriggerLab — מתחילים במחיאת כף",
+          "category": "features"
+        },
+        {
+          "id": "ss-history",
+          "title": "היסטוריה",
+          "description": "כל מדידה נשמרת בטלפון. אפשר לסנן לפי תאריך או מצב.",
+          "image": "/images/triggerlab/04-history.webp",
+          "alt": "TriggerLab — היסטוריה",
+          "category": "features"
+        },
+        {
+          "id": "ss-settings",
+          "title": "הגדרות תצוגה",
+          "description": "בוחרים שפה, מראה, תבנית זמן ורמת דיוק.",
+          "image": "/images/triggerlab/05-settings.webp",
+          "alt": "TriggerLab — הגדרות תצוגה",
+          "category": "features"
+        }
+      ]
+    },
     "tips": {
       "title": "טיפים",
       "subtitle": "קבלו מדידות מדויקות יותר.",
@@ -74,7 +121,7 @@
       "items": [
         {
           "question": "האם TriggerLab בחינם?",
-          "answer": "כן. ניתן להוריד ולהשתמש ב-TriggerLab בחינם. האפליקציה מציגה פרסומות."
+          "answer": "כן. ניתן להוריד ולהשתמש ב-TriggerLab בחינם, עם פרסומות. Pro ו-Premium הן רכישות חד-פעמיות לבחירתכם, שמוסיפות טריגרים, היסטוריה ללא הגבלה, סטטיסטיקה וייצוא CSV, ומסירות את הפרסומות."
         },
         {
           "question": "עד כמה זה מדויק?",
@@ -90,11 +137,11 @@
         },
         {
           "question": "האם אפשר לייצא את התוצאות?",
-          "answer": "כן. ניתן לייצא את התוצאות כ-CSV ולשתף אותן עם כל אפליקציה דרך תפריט השיתוף."
+          "answer": "כן, עם Pro או Premium. ניתן לייצא את התוצאות כ-CSV ולשתף אותן עם כל אפליקציה דרך תפריט השיתוף."
         },
         {
           "question": "אילו טריגרים נתמכים?",
-          "answer": "גרסה זו משתמשת בהתחלה ועצירה ידנית ובמקשי עוצמת הקול. טריגרים של מצלמה, מיקרופון ומיקום אינם כלולים בגרסה זו."
+          "answer": "בחינם: התחלה ועצירה ידנית, מקשי עוצמת הקול, צליל ומחיאת כף. Pro מוסיפה ניעור, תאוצה, סיבוב, אור וצבע. Premium מוסיפה קוד QR, זיהוי אדם, מהירות ומרחק לפי GPS, אזור גאוגרפי, Bluetooth, MQTT וקישור ברשת ה-Wi-Fi שלכם. המצלמה, המיקרופון והמיקום מעובדים במכשיר."
         },
         {
           "question": "באילו שפות TriggerLab תומכת?",
@@ -108,19 +155,21 @@
     },
     "status": {
       "title": "זמינות",
-      "description": "TriggerLab נמצאת בתהליך פיתוח. דפי האפליקציה ב-App Store וב-Google Play יהיו זמינים בקרוב.",
+      "description": "TriggerLab זמינה בחינם ב-Google Play. גרסת ה-iPhone ממתינה לאישור ב-App Store.",
       "version": "גרסה",
       "status": "פלטפורמה",
-      "statusValue": "iOS & Android · בקרוב"
+      "statusValue": "Android · Google Play",
+      "versionValue": "0.1.1"
     },
     "download": {
       "title": "הורידו את TriggerLab",
-      "description": "טיימר אירועים עם תצוגת מילי-שניות. בקרוב ב-App Store וב-Google Play.",
-      "soon": "בקרוב ב-App Store וב-Google Play",
-      "googlePlaySoon": "בקרוב ב-Google Play",
+      "description": "טיימר אירועים עם תצוגת מילי-שניות. חינם ב-Google Play.",
+      "soon": "בקרוב ב-App Store",
+      "googlePlaySoon": "",
       "appIconAlt": "אייקון האפליקציה TriggerLab",
       "appStoreAlt": "הורידו ב-App Store",
-      "googlePlayAlt": "הורידו ב-Google Play"
+      "googlePlayAlt": "הורידו ב-Google Play",
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zuki.apps.triggerlab"
     },
     "footer": {
       "copyright": "© 2026 TriggerLab — כל הזכויות שמורות",
@@ -265,7 +314,7 @@
         "title": "שאלות נפוצות",
         "q1": {
           "question": "האם TriggerLab בחינם?",
-          "answer": "כן. ההורדה והשימוש בחינם, והאפליקציה מציגה פרסומות."
+          "answer": "כן. ההורדה והשימוש בחינם, עם פרסומות. רכישות חד-פעמיות לבחירתכם מוסיפות טריגרים ומסירות את הפרסומות."
         },
         "q2": {
           "question": "האם אני צריך חשבון?",

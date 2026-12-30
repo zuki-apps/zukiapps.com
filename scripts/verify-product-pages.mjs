@@ -16,11 +16,10 @@ const SKIP_SLUGS = new Set(['dreambit-legacy']);
 
 const UNPUBLISHED = new Set([
   'roamguard',
-  'triggerlab',
 ]);
 
 const IOS_ONLY = new Set(['trickyrooms']);
-const ANDROID_ONLY = new Set(['roamguard']);
+const ANDROID_ONLY = new Set(['roamguard', 'triggerlab']);
 
 function fail(msg) {
   console.error(`product-pages: FAIL — ${msg}`);
