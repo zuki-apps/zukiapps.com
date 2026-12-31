@@ -47,6 +47,7 @@ const routes: SitemapRouteMeta[] = [
     (slug) => ({ path: `${HUSH_GALLERY_GUIDES_PATH}/${slug}`, priority: 0.7, changefreq: 'monthly' }) satisfies SitemapRouteMeta
   ),
   { path: '/whistle-camera', priority: 0.9, changefreq: 'weekly' },
+  { path: '/whistle-camera/fishing-selfies', priority: 0.8, changefreq: 'monthly' },
   { path: '/whistle-camera/privacy', priority: 0.5, changefreq: 'monthly' },
   { path: '/whistle-camera/terms', priority: 0.5, changefreq: 'monthly' },
   { path: '/whistle-camera/support', priority: 0.7, changefreq: 'monthly' },

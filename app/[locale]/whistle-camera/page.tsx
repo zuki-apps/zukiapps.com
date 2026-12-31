@@ -20,6 +20,7 @@ import {
   PawPrint,
   Users,
   ChefHat,
+  Fish,
   Mountain,
 } from 'lucide-react';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
@@ -313,6 +314,16 @@ export default function WhistleCameraPage() {
                 );
               })}
             </div>
+            <Link
+              href={`${localePrefix(locale)}/whistle-camera/fishing-selfies`}
+              className="mt-8 mx-auto flex max-w-xl items-center gap-3 rounded-xl border border-amber-500/40 bg-amber-950/40 px-5 py-4 text-start hover:bg-amber-900/40 transition-colors"
+            >
+              <Fish className="w-6 h-6 shrink-0 text-amber-300" aria-hidden />
+              <span>
+                <span className="block font-semibold text-amber-200">{t('fishing.cardTitle')}</span>
+                <span className="block text-sm text-gray-400">{t('fishing.cardText')}</span>
+              </span>
+            </Link>
           </div>
         </section>
 

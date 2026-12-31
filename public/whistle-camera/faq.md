@@ -17,6 +17,10 @@ Prop or hold your phone, enable whistle detection, and whistle when you are in f
 
 Whistle to get your pet’s attention, then Whistle Camera captures in the same moment. Calibrate with Practice whistle in Settings for reliable detection in quiet or noisy environments.
 
+## Fishing alone: how do I take a photo with my catch?
+
+Put the phone on a tripod or bank stick, set the 3 second timer, hold the fish and whistle. The photo is taken after the whistle, with no remote and no touch. Take a test photo from the same spot before you fish. Works offline at the lake. Full guide: https://zukiapps.com/whistle-camera/fishing-selfies
+
 ## Detection troubleshooting
 
 Lower sensitivity (level 1), widen the 0–100 frequency band in Settings, enable the debug overlay, and use Practice whistle to calibrate from session peaks.
