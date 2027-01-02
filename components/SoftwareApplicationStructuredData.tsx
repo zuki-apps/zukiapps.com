@@ -69,6 +69,7 @@ export default function SoftwareApplicationStructuredData({
     '/tally-nudge': '/images/tally-nudge-icon.png?v=1',
     '/blockiva': '/images/blockiva-icon.png?v=1',
     '/photo-stamp': '/images/photo-stamp-icon.webp?v=2',
+    '/papersubs': '/images/papersubs-icon.png?v=1',
     '/roamguard': '/images/roamguard-icon.png?v=1',
     '/questivo': '/images/questivo-icon.png?v=1',
     '/drawingpilot': '/images/drawingpilot-icon.png?v=1',

@@ -16,6 +16,7 @@ const SKIP_SLUGS = new Set(['dreambit-legacy']);
 
 const UNPUBLISHED = new Set([
   'roamguard',
+  'papersubs',
 ]);
 
 const IOS_ONLY = new Set(['trickyrooms']);

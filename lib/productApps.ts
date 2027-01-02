@@ -27,6 +27,7 @@ export type ProductAppSlug =
   | 'trickyrooms'
   | 'triggerlab'
   | 'drawingpilot'
+  | 'papersubs'
   | 'toldya';
 
 export type ProductAppNamespace =
@@ -55,6 +56,7 @@ export type ProductAppNamespace =
   | 'ztlGuard'
   | 'contactsToolbox'
   | 'trickyRooms'
+  | 'paperSubs'
   | 'triggerLab'
   | 'drawingPilot'
   | 'toldya';
@@ -232,6 +234,17 @@ export const PRODUCT_APPS: Record<ProductAppSlug, ProductAppConfig> = {
     faqId: 'contacts-toolbox-faq-ld',
     howToId: 'contacts-toolbox-howto-ld',
     accent: 'violet',
+    hasSupportPage: true,
+    operatingSystem: 'iOS,Android',
+  },
+  papersubs: {
+    slug: 'papersubs',
+    namespace: 'paperSubs',
+    appPath: '/papersubs',
+    applicationCategory: 'GameApplication',
+    faqId: 'papersubs-faq-ld',
+    howToId: 'papersubs-howto-ld',
+    accent: 'blue',
     hasSupportPage: true,
     operatingSystem: 'iOS,Android',
   },

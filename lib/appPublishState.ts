@@ -120,3 +120,9 @@ export const CONTACTS_TOOLBOX_UNDER_CONSTRUCTION = false;
 export const CONTACTS_TOOLBOX_PILOT = true;
 export const CONTACTS_TOOLBOX_PUBLISHED = true;
 export const CONTACTS_TOOLBOX_APP_PATH = '/contacts-toolbox' as const;
+
+/** Paper Subs — hidden until published; legal pages for store review. */
+export const PAPERSUBS_UNDER_CONSTRUCTION = true;
+export const PAPERSUBS_PILOT = false;
+export const PAPERSUBS_PUBLISHED = false;
+export const PAPERSUBS_APP_PATH = '/papersubs' as const;

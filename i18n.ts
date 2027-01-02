@@ -37,6 +37,7 @@ const APPS = [
   'trickyrooms',
   'triggerlab',
   'drawingpilot',
+  'papersubs',
 ] as const;
 
 export default getRequestConfig(async ({ requestLocale }) => {

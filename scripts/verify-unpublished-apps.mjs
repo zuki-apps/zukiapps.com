@@ -13,6 +13,7 @@ const ROOT = process.cwd();
 
 const UNPUBLISHED = [
   { slug: 'roamguard', namespace: 'roamGuard', flag: 'ROAMGUARD' },
+  { slug: 'papersubs', namespace: 'paperSubs', flag: 'PAPERSUBS' },
 ];
 
 const LEGAL_PAGES = ['privacy', 'terms', 'support'];

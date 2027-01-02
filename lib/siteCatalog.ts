@@ -132,6 +132,11 @@ export const ZUKI_IN_DEVELOPMENT_APPS: SiteCatalogEntry[] = [
     name: 'Roam Guard',
     description: 'Travel data monitor for Android. Per-app usage and eSIM alerts. Coming soon. com.zuki.apps.roamguard.',
   },
+  {
+    path: '/papersubs',
+    name: 'Paper Subs',
+    description: 'Pen-and-paper sea battle for iOS and Android. Solo, online or over Bluetooth. Coming soon. com.zuki.apps.papersubs.',
+  },
 ];
 
 export function buildSoftwareCatalogItemList(baseUrl: string) {

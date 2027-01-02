@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Paper Subs: join the battle</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;font:18px/1.5 system-ui,sans-serif;color:#14205c;
+background:#fdf9ec;background-image:linear-gradient(#dde5f3 1px,transparent 1px),linear-gradient(90deg,#dde5f3 1px,transparent 1px);background-size:24px 24px}
+main{max-width:340px;padding:28px;text-align:center;background:#fffdf6;border:2px solid #2337b5;border-radius:16px}
+h1{margin:0 0 8px;font-size:26px}
+#code{font-size:52px;font-weight:800;letter-spacing:12px;color:#c81e2c;direction:ltr}
+a{display:block;margin-top:12px;padding:13px;border:2px solid #2337b5;border-radius:12px;color:#14205c;text-decoration:none;font-weight:700}
+a.main{background:#1f49d6;color:#fff}
+</style>
+</head>
+<body>
+<main>
+<h1 id="title">Join the battle</h1>
+<div id="code"></div>
+<p id="body">Install Paper Subs, tap "I have a code" and type this code.</p>
+<a class="main" id="open" href="papersubs://join">Open the game</a>
+<a href="https://apps.apple.com/app/id6855423979">App Store</a>
+<a href="https://play.google.com/store/apps/details?id=com.zuki.apps.papersubs">Google Play</a>
+</main>
+<script>
+const code = new URLSearchParams(location.search).get("code") || "";
+if (/^\d{4}$/.test(code)) {
+  document.getElementById("code").textContent = code;
+  document.getElementById("open").href = "papersubs://join?code=" + code;
+}
+if (navigator.language.startsWith("he")) {
+  document.documentElement.lang = "he";
+  document.documentElement.dir = "rtl";
+  document.getElementById("title").textContent = "מצטרפים לקרב";
+  document.getElementById("body").textContent = "מתקינים את צוללות, לוחצים על \"יש לי קוד\" ומקלידים את הקוד.";
+  document.getElementById("open").textContent = "פתיחת המשחק";
+}
+</script>
+</body>
+</html>
